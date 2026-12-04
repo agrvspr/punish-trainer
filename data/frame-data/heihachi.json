@@ -1,0 +1,3302 @@
+{
+ "character": "Heihachi",
+ "slug": "heihachi",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Heihachi-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1"
+  },
+  {
+   "id": "Heihachi-1,1",
+   "input": "1,1",
+   "name": null,
+   "parentId": "Heihachi-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with 3f delay",
+    "Combo from 1st hit with 3F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2C1"
+  },
+  {
+   "id": "Heihachi-1,1,2",
+   "input": "1,1,2",
+   "name": "Flash Punch Combo",
+   "parentId": "Heihachi-1,1",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "[[Heihachi combos#Wall|+19a (+9)]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 1st block with 1F delay",
+    "Combo from 1st hit with 12f delay",
+    "Clean wall splat when near the wall",
+    "Applies 70% combo scaling on wall splat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2C1%2C2"
+  },
+  {
+   "id": "Heihachi-1,1,WAR.2",
+   "input": "1,1,WAR.2",
+   "name": "Ultimate Flash Punch Combo",
+   "parentId": "Heihachi-1,1",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+28a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 12f delay",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2C1%2CWAR.2"
+  },
+  {
+   "id": "Heihachi-1+2",
+   "input": "1+2",
+   "name": "Demon Breath",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "[[Heihachi combos#Wall|+24a (+14)]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2B2"
+  },
+  {
+   "id": "Heihachi-1,2",
+   "input": "1,2",
+   "name": "One Two Strike",
+   "parentId": "Heihachi-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 4f delay",
+    "Move can be delayed 3f",
+    "Input can be delayed by 4F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2C2"
+  },
+  {
+   "id": "Heihachi-1,2,2",
+   "input": "1,2,2",
+   "name": "Back Fist Combo",
+   "parentId": "Heihachi-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with 2F delay",
+    "Combo from 1st hit with 2F delay",
+    "Enter FUJ -9 +4 r30 with D on frame 22",
+    "Move cannot be delayed",
+    "Input can be delayed by 2F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2C2%2C2"
+  },
+  {
+   "id": "Heihachi-1,2,2~1",
+   "input": "1,2,2~1",
+   "name": null,
+   "parentId": "Heihachi-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH",
+    "Input 1 at frame 13 (effective startup i26)",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SSL, SWL from 1st block",
+    "Cancel to SS -5 -16 with D_U"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2C2%2C2~1"
+  },
+  {
+   "id": "Heihachi-1,2,2~1,1+2",
+   "input": "1,2,2~1,1+2",
+   "name": "Demon Executioner Volley",
+   "parentId": "Heihachi-1,2,2~1",
+   "hitLevels": "h,h,m,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 57,
+   "hit": "[[Heihachi combos#Wall|+11a (+2)]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH or 3rd hit with 10F delay",
+    "Interrupt with i8 from 3rd block",
+    "Move can be delayed by 12F",
+    "Input can be delayed by 14F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2C2%2C2~1%2C1%2B2"
+  },
+  {
+   "id": "Heihachi-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can&#039;t block for 5 seconds",
+    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
+    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Attacks taken will be CH for 5 seconds"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Heihachi-1,2,4",
+   "input": "1,2,4",
+   "name": "Wailing Demon Otoko Geri",
+   "parentId": "Heihachi-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+16cg",
+   "counterHit": "+52a",
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Combo from 2nd CH with 2f delay or 8F charge delay (i30~31)",
+    "Interrupt with i2 from 2nd block",
+    "Can be charged with up to 27F (i31~32)",
+    "Move can be delayed by 1F",
+    "Input can be delayed by 2F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2C2%2C4"
+  },
+  {
+   "id": "Heihachi-1,2,4*",
+   "input": "1,2,4*",
+   "name": "Wailing Demon Otoko Geri (charged)",
+   "parentId": "Heihachi-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+67a (+51)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Instant Tornado",
+    "28F minimum charge",
+    "Interrupt with i11 from 1st block",
+    "Move cannot be interrupted from 1st hit (crouch assist bufferable)",
+    "Realign properties from 1st block or hit",
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2C2%2C4*"
+  },
+  {
+   "id": "Heihachi-1+3",
+   "input": "1+3",
+   "name": "Neck Breaker",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "-1d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2B3"
+  },
+  {
+   "id": "Heihachi-1+4",
+   "input": "1+4",
+   "name": "Mishima-Style Ultimate Technique: Warrior Instinct",
+   "parentId": null,
+   "hitLevels": "SL",
+   "lastHit": "SL",
+   "startup": 17,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+21g",
+   "counterHit": null,
+   "notes": [
+    "Reversal Break",
+    "Balcony Break",
+    "Can only be used once per match",
+    "Ultimate Count 3 required to use",
+    "Can be used while in FUJ",
+    "Opponent recovers crouching on hit",
+    "Cannot cause a K.O"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2B4"
+  },
+  {
+   "id": "Heihachi-1,b+2",
+   "input": "1,b+2",
+   "name": null,
+   "parentId": "Heihachi-1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH with 3f delay",
+    "Interrupt with i6 from 1st block",
+    "Can be powercrushed by i22 or faster power crushes",
+    "Input can be delayed 10f",
+    "Move can be delayed 7f",
+    "Enter FUJ r30 with D at frame 25"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2Cb%2B2"
+  },
+  {
+   "id": "Heihachi-1,b+2,1",
+   "input": "1,b+2,1",
+   "name": "Demon Massacre",
+   "parentId": "Heihachi-1,b+2",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "[[Heihachi combos#Wall|+30a (+20)]]",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH",
+    "Interrupt with i6 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2Cb%2B2%2C1"
+  },
+  {
+   "id": "Heihachi-1,b+2,2",
+   "input": "1,b+2,2",
+   "name": "Demon Basara",
+   "parentId": "Heihachi-1,b+2",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-13c",
+    "value": -13,
+    "crouch": true
+   },
+   "damage": 39,
+   "hit": "+6c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Head",
+    "Jail from 2nd block",
+    "Combo from 1st CH or 2nd hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2Cb%2B2%2C2"
+  },
+  {
+   "id": "Heihachi-1,b+2,4",
+   "input": "1,b+2,4",
+   "name": "Demon Lair",
+   "parentId": "Heihachi-1,b+2",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": "+30a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i10 from 2nd block",
+    "May whiff vs delayed SWL (SSL -> late SWL, inconsistent)",
+    "12 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2Cb%2B2%2C4"
+  },
+  {
+   "id": "Heihachi-1,b+2,WAR.2",
+   "input": "1,b+2,WAR.2",
+   "name": "Ultimate Demon Basara",
+   "parentId": "Heihachi-1,b+2",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-13c",
+    "value": -13,
+    "crouch": true
+   },
+   "damage": 44,
+   "hit": "+23a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Reversal Break",
+    "Balcony Break",
+    "Head",
+    "Combo from 2nd hit",
+    "6 chip damage on block",
+    "Erases opponent&#039;s recoverable health on hit",
+    "+42d on airborne hit, opponent can tech roll after"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2Cb%2B2%2CWAR.2"
+  },
+  {
+   "id": "Heihachi-2",
+   "input": "2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-2"
+  },
+  {
+   "id": "Heihachi-2,2",
+   "input": "2,2",
+   "name": "Dogenkotsu",
+   "parentId": "Heihachi-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+3c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st hit with 2f delay",
+    "Interrupt with i2 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-2%2C2"
+  },
+  {
+   "id": "Heihachi-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "Cancel to r45 with b,b on frame 42",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-2%2B3"
+  },
+  {
+   "id": "Heihachi-2+3+4",
+   "input": "2+3+4",
+   "name": "Auger",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-2%2B3%2B4"
+  },
+  {
+   "id": "Heihachi-2+4",
+   "input": "2+4",
+   "name": "Jumping Powerbomb",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Homing",
+    "Throw break 1 or 2",
+    "Side switch on break",
+    "Heihachi recovers BT on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-2%2B4"
+  },
+  {
+   "id": "Heihachi-3",
+   "input": "3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-3"
+  },
+  {
+   "id": "Heihachi-3,2",
+   "input": "3,2",
+   "name": "Byakko Gekishin",
+   "parentId": "Heihachi-3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 1st hit",
+    "Enter FUJ -2 +9 r25 with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-3%2C2"
+  },
+  {
+   "id": "Heihachi-4",
+   "input": "4",
+   "name": "Otoko Geri",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+16cg",
+   "counterHit": "[[Heihachi combos#Staples|+52a]]",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Can be charged with up to 20F (i24~25)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-4"
+  },
+  {
+   "id": "Heihachi-4*",
+   "input": "4*",
+   "name": "Otoko Geri (charged)",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 24,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+67a (+51)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "21F minimum charge",
+    "Tornado on standing hit",
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-4*"
+  },
+  {
+   "id": "Heihachi-4~3",
+   "input": "4~3",
+   "name": "Demon Scissors",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 35,
+   "block": {
+    "raw": "-11a",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+21a",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-4~3"
+  },
+  {
+   "id": "Heihachi-b+1",
+   "input": "b+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-b%2B1"
+  },
+  {
+   "id": "Heihachi-b+1+2",
+   "input": "b+1+2",
+   "name": "Heaven&#039;s Merciless Wrath",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 42,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+23a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Gain 1 Ultimate Count on Heat activation",
+    "Parries all mid or high punches or kicks",
+    "Attack is guaranteed after a successful parry"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-b%2B1%2B2"
+  },
+  {
+   "id": "Heihachi-b+1,4",
+   "input": "b+1,4",
+   "name": "Oni Yarai",
+   "parentId": "Heihachi-b+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+7a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Knee",
+    "Combo from 1st hit with 12f delay",
+    "Move can be delayed 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-b%2B1%2C4"
+  },
+  {
+   "id": "Heihachi-b+2",
+   "input": "b+2",
+   "name": "Rashomon",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Balcony break on airborne hit",
+    "Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-b%2B2"
+  },
+  {
+   "id": "Heihachi-b+2*",
+   "input": "b+2*",
+   "name": "True Rashomon",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 39,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "[[Heihachi combos#Mini-combos|+29a (+21)]]",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Reversal Break",
+    "Balcony Break",
+    "Chip damage on block",
+    "Enter RAI +8 +32a (+24) r27 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-b%2B2*"
+  },
+  {
+   "id": "Heihachi-b:2*",
+   "input": "b:2*",
+   "name": "Zenith Rashomon",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 29,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+24a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Reversal Break",
+    "Balcony Break",
+    "Chip damage on block",
+    "recover an additional 3 health on hit or block",
+    "23 damage upon releasing input within the 5f window (frames 18–22)",
+    "28 damage on a perfect input release exactly on frame 17"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-b%3A2*"
+  },
+  {
+   "id": "Heihachi-b+3",
+   "input": "b+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Homing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-b%2B3"
+  },
+  {
+   "id": "Heihachi-b+3,2",
+   "input": "b+3,2",
+   "name": "Hooking Crescent Thrust",
+   "parentId": "Heihachi-b+3",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+15g",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 4f delay",
+    "Interrupt with i1 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-b%2B3%2C2"
+  },
+  {
+   "id": "Heihachi-b+3,3",
+   "input": "b+3,3",
+   "name": "Hooking Crescent Kick",
+   "parentId": "Heihachi-b+3",
+   "hitLevels": "h,M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-12c",
+    "value": -12,
+    "crouch": true
+   },
+   "damage": 39,
+   "hit": "[[Heihachi combos#Mini-combos|+3a]]",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st hit with 4f delay",
+    "Interrupt with i3 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-b%2B3%2C3"
+  },
+  {
+   "id": "Heihachi-b+3,3,H.2",
+   "input": "b+3,3,H.2",
+   "name": "Hooking Battering Ram",
+   "parentId": "Heihachi-b+3,3",
+   "hitLevels": "h,M,SM",
+   "lastHit": "SM",
+   "startup": 14,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 64,
+   "hit": "+0a (-17)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Reversal Break",
+    "Combo from 1st hit",
+    "Jails from 2nd hit",
+    "11 Chip damage on block",
+    "Consumes 300f of remaining heat tiem"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-b%2B3%2C3%2CH.2"
+  },
+  {
+   "id": "Heihachi-b+4",
+   "input": "b+4",
+   "name": "Indra&#039;s Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+30a (+4)",
+   "counterHit": "+53a",
+   "notes": [
+    "Balcony Break",
+    "6 chip damage on block",
+    "Has good left sidestep tracking",
+    "Recovers 11F faster on hit or block (t54 r35)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-b%2B4"
+  },
+  {
+   "id": "Heihachi-Back throw",
+   "input": "Back throw",
+   "name": "Atomic Drop",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-Back%20throw"
+  },
+  {
+   "id": "Heihachi-d+1",
+   "input": "d+1",
+   "name": "Hammer Punch",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Enter FC r28 with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-d%2B1"
+  },
+  {
+   "id": "Heihachi-d+1+2",
+   "input": "d+1+2",
+   "name": "<div class=\"dotlist\">\n\n* Fujin\n* Wind God&#039;s Kamae\n</div>",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Actionable after 30f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-d%2B1%2B2"
+  },
+  {
+   "id": "Heihachi-d+1,2",
+   "input": "d+1,2",
+   "name": "Hammer Beating",
+   "parentId": "Heihachi-d+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+9",
+   "counterHit": "+35a (+28)",
+   "notes": [
+    "Combo from 1st hit with 2f delay",
+    "Input can be delayed 11f",
+    "Move can be delayed 10f",
+    "Enter RAI -5 +13 r24 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-d%2B1%2C2"
+  },
+  {
+   "id": "Heihachi-d+1+4",
+   "input": "d+1+4",
+   "name": "Lightning Hammer",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 60,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+18a",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-d%2B1%2B4"
+  },
+  {
+   "id": "Heihachi-d+3",
+   "input": "d+3",
+   "name": "Jichinsai",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 22,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+3a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-d%2B3"
+  },
+  {
+   "id": "Heihachi-d+3,H.2",
+   "input": "d+3,H.2",
+   "name": "Rending Battering Ram",
+   "parentId": "Heihachi-d+3",
+   "hitLevels": "M,SM",
+   "lastHit": "SM",
+   "startup": 22,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "-10a (-20)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Reversal Break",
+    "Combo from 1st hit",
+    "12 Chip damage on block",
+    "Consumes 300f of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-d%2B3%2CH.2"
+  },
+  {
+   "id": "Heihachi-db+2",
+   "input": "db+2",
+   "name": "Eishomon",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 23,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+6c",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-db%2B2"
+  },
+  {
+   "id": "Heihachi-db+3",
+   "input": "db+3",
+   "name": "Sacred Tree Fell",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-db%2B3"
+  },
+  {
+   "id": "Heihachi-df+1",
+   "input": "df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Decreased opponent blockstun when performing df+1,1 (r18 -> r14)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-df%2B1"
+  },
+  {
+   "id": "Heihachi-df+1,1",
+   "input": "df+1,1",
+   "name": "Muso Palm Strike",
+   "parentId": "Heihachi-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i1 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-df%2B1%2C1"
+  },
+  {
+   "id": "Heihachi-df+1,2",
+   "input": "df+1,2",
+   "name": "Muso Tekken",
+   "parentId": "Heihachi-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-df%2B1%2C2"
+  },
+  {
+   "id": "Heihachi-df+1,2*",
+   "input": "df+1,2*",
+   "name": "True Muso Tekken",
+   "parentId": "Heihachi-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+32a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Reversal Break",
+    "Balcony Break",
+    "11 chip damage on block",
+    "Interrupt with i21 from 1st block",
+    "Interrupt with i9 from 1st hit",
+    "Whiffs vs SS and SW from 1st block",
+    "Whiffs vs SSR and SWR from 1st hit",
+    "Recover an additional 3 health on hit or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-df%2B1%2C2*"
+  },
+  {
+   "id": "Heihachi-df+1:2*",
+   "input": "df+1&#58;2*",
+   "name": "Zenith Muso Tekken",
+   "parentId": "Heihachi-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+19a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Reversal Break",
+    "Combo from 1st hit",
+    "9 chip damage on block",
+    "11 chip damage on block with perfect frame input",
+    "Restores 3 additional recoverable health on hit or block",
+    "Restores 9 additional recoverable health on hit or block with perfect frame input",
+    "23 damage upon releasing input within the 5f window (frames 18–22)",
+    "28 damage on a perfect input release exactly on frame 17 (gold spark)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-df%2B1%3A2*"
+  },
+  {
+   "id": "Heihachi-df+2",
+   "input": "df+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-df%2B2"
+  },
+  {
+   "id": "Heihachi-df+2,1",
+   "input": "df+2,1",
+   "name": "Reverse Muso Renken",
+   "parentId": "Heihachi-df+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+12a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-df%2B2%2C1"
+  },
+  {
+   "id": "Heihachi-df+2,WAR.1",
+   "input": "df+2,WAR.1",
+   "name": "Ultimate Muso Renken",
+   "parentId": "Heihachi-df+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "[[Heihachi combos#Staples|+66a (+50)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-df%2B2%2CWAR.1"
+  },
+  {
+   "id": "Heihachi-df+3",
+   "input": "df+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-df%2B3"
+  },
+  {
+   "id": "Heihachi-df+3,1+2",
+   "input": "df+3,1+2",
+   "name": null,
+   "parentId": "Heihachi-df+3",
+   "hitLevels": "m,h,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-df%2B3%2C1%2B2"
+  },
+  {
+   "id": "Heihachi-df+3,1+2,1",
+   "input": "df+3,1+2,1",
+   "name": "Gokotai Rampage",
+   "parentId": "Heihachi-df+3,1+2",
+   "hitLevels": "m,h,m,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+20a (+15)",
+   "counterHit": null,
+   "notes": [
+    "Balcony break on airborne hit",
+    "Jail from 1st attack",
+    "Powered up input df+3,1+2,qcf+1 (5 additional damage)",
+    "Last button should be input as late as possible?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-df%2B3%2C1%2B2%2C1"
+  },
+  {
+   "id": "Heihachi-df+4",
+   "input": "df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-df%2B4"
+  },
+  {
+   "id": "Heihachi-df+4,2",
+   "input": "df+4,2",
+   "name": "Rapid Crush Combo",
+   "parentId": "Heihachi-df+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+9a (+0)",
+   "counterHit": "+55a",
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 9f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-df%2B4%2C2"
+  },
+  {
+   "id": "Heihachi-f+1+2",
+   "input": "f+1+2",
+   "name": "Chrome Dome",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "[[Heihachi combos#Mini-combos|+14c]]",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Head"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2B1%2B2"
+  },
+  {
+   "id": "Heihachi-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2B2"
+  },
+  {
+   "id": "Heihachi-f+2~1",
+   "input": "f+2~1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Cancel to SS with D_U"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2B2~1"
+  },
+  {
+   "id": "Heihachi-f+2~1,1+2",
+   "input": "f+2~1,1+2",
+   "name": "Demon Shout Volley",
+   "parentId": "Heihachi-f+2~1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+11a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2B2~1%2C1%2B2"
+  },
+  {
+   "id": "Heihachi-f+2,2",
+   "input": "f+2,2",
+   "name": "Tensu Gekishin",
+   "parentId": "Heihachi-f+2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 4f delay",
+    "Enter FUJ -2 +9 r25 with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2B2%2C2"
+  },
+  {
+   "id": "Heihachi-f+3",
+   "input": "f+3",
+   "name": "Lightning Crush",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Enter FUJ -2 +12 r25 with D",
+    "Pseudo-homing to SSR/SWR"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2B3"
+  },
+  {
+   "id": "Heihachi-f+3+4",
+   "input": "f+3+4",
+   "name": "Thunder God&#039;s Kamae",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cancel to r20 with b or db",
+    "Heihachi remains in stance indefinitely unless a move is used",
+    "Actionable after 40f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2B3%2B4"
+  },
+  {
+   "id": "Heihachi-f+4",
+   "input": "f+4",
+   "name": "Right Splits Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+7c",
+   "counterHit": "+26d",
+   "notes": [
+    "Spike",
+    "Enter FUJ r27 with D",
+    "+15c against a crouching opponent"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2B4"
+  },
+  {
+   "id": "Heihachi-FC.df+2",
+   "input": "FC.df+2",
+   "name": "Ascension Upper",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "[[Heihachi combos#Staples|+37a (+27)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-FC.df%2B2"
+  },
+  {
+   "id": "Heihachi-FC.df+4",
+   "input": "FC.df+4",
+   "name": "Crouching Dragon Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+4c",
+   "counterHit": null,
+   "notes": [
+    "Clean hit +17a and 20 damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-FC.df%2B4"
+  },
+  {
+   "id": "Heihachi-f,F+1+2",
+   "input": "f,F+1+2",
+   "name": "Raoh Thrust",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+22a (+12)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "4 chip damage on block",
+    "Gain 1 Ultimate Count on Heat activation"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2CF%2B1%2B2"
+  },
+  {
+   "id": "Heihachi-f,F+2",
+   "input": "f,F+2",
+   "name": "Demon God Fist",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "[[Heihachi combos#Staples|+37a (+27)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2CF%2B2"
+  },
+  {
+   "id": "Heihachi-f,F+3",
+   "input": "f,F+3",
+   "name": "Left Splits Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-3c",
+    "value": -3,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "[[Heihachi combos#Staples|+56a]]",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2CF%2B3"
+  },
+  {
+   "id": "Heihachi-f,f,F+1+2",
+   "input": "f,f,F+1+2",
+   "name": "Roaring Stonehead",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+6d",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Transition to r32 +6 +9d RAI with F",
+    "4 Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2Cf%2CF%2B1%2B2"
+  },
+  {
+   "id": "Heihachi-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Leaping Side Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+13a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "9 Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Heihachi-f,n,d,df",
+   "input": "f,n,d,df",
+   "name": "Wind God Step",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cannot be buffered",
+    "Stance moves can be buffered out of heat dash",
+    "Cancel to SS with u",
+    "Cancel to block with b"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2Cn%2Cd%2Cdf"
+  },
+  {
+   "id": "Heihachi-f,n,d,df${justFrame}1",
+   "input": "f,n,d,df#1",
+   "name": "Electric Thunder God Fist",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+26a (+16)",
+   "counterHit": null,
+   "notes": [
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2Cn%2Cd%2Cdf%24%7BjustFrame%7D1"
+  },
+  {
+   "id": "Heihachi-f,n,d,df${justFrame}2",
+   "input": "f,n,d,df#2",
+   "name": "Electric Wind God Fist",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "[[Heihachi combos#Staples|+39a (+29)]]",
+   "counterHit": null,
+   "notes": [
+    "Chip damage on block",
+    "Can be performed without the d input: f,n,df#2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2Cn%2Cd%2Cdf%24%7BjustFrame%7D2"
+  },
+  {
+   "id": "Heihachi-f,n,d,df+1",
+   "input": "f,n,d,df+1",
+   "name": "Thunder God Fist",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+30a (+20)",
+   "counterHit": null,
+   "notes": [
+    "Becomes Electric/Omen Thunder God Fist (f,n,df#1) during Heat, partially uses remaining Heat Time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2Cn%2Cd%2Cdf%2B1"
+  },
+  {
+   "id": "Heihachi-f,n,d,df+2",
+   "input": "f,n,d,df+2",
+   "name": "Wind God Fist",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Heihachi combos#Staples|+39a (+29)]]",
+   "counterHit": null,
+   "notes": [
+    "Becomes Electric Wind God Fist (f,n,d,df#2) during Heat, partially uses remaining Heat Time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2Cn%2Cd%2Cdf%2B2"
+  },
+  {
+   "id": "Heihachi-f,n,d,df+3",
+   "input": "f,n,d,df+3",
+   "name": "Bone Splinter Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 27,
+   "block": {
+    "raw": "+11g",
+    "value": 11,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+31a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2Cn%2Cd%2Cdf%2B3"
+  },
+  {
+   "id": "Heihachi-f,n,d,DF+3",
+   "input": "f,n,d,DF+3",
+   "name": "Earth Scraper Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 33,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "[[Heihachi combos#Mini-combos|+28a]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2Cn%2Cd%2CDF%2B3"
+  },
+  {
+   "id": "Heihachi-f,n,d,DF+4",
+   "input": "f,n,d,DF+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+8c",
+   "counterHit": "[[Heihachi combos#Staples|+28a]]",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2Cn%2Cd%2CDF%2B4"
+  },
+  {
+   "id": "Heihachi-f,n,d,DF+4,4",
+   "input": "f,n,d,DF+4,4",
+   "name": null,
+   "parentId": "Heihachi-f,n,d,DF+4",
+   "hitLevels": "L,L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+3c",
+   "counterHit": "[[Heihachi combos#Staples|+26a]]",
+   "notes": [
+    "+26a if previous hit connects"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2Cn%2Cd%2CDF%2B4%2C4"
+  },
+  {
+   "id": "Heihachi-f,n,d,DF+4,4,4",
+   "input": "f,n,d,DF+4,4,4",
+   "name": "Spinning Demon",
+   "parentId": "Heihachi-f,n,d,DF+4,4",
+   "hitLevels": "L,L,L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+3c",
+   "counterHit": "[[Heihachi combos#Staples|+26a]]",
+   "notes": [
+    "+26a if previous hit connects"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2Cn%2Cd%2CDF%2B4%2C4%2C4"
+  },
+  {
+   "id": "Heihachi-f,n,d,DF+4,4,4,1",
+   "input": "f,n,d,DF+4,4,4,1",
+   "name": "Spinning Demon Thunder God Fist",
+   "parentId": "Heihachi-f,n,d,DF+4,4,4",
+   "hitLevels": "L,L,L,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 53,
+   "hit": "+25a (+18)",
+   "counterHit": null,
+   "notes": [
+    "Can be performed after any number of f,n,d,DF+4 lows"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2Cn%2Cd%2CDF%2B4%2C4%2C4%2C1"
+  },
+  {
+   "id": "Heihachi-f,n,d,DF+4,4,4,3",
+   "input": "f,n,d,DF+4,4,4,3",
+   "name": "Spinning Demon Bell-Ringer",
+   "parentId": "Heihachi-f,n,d,DF+4,4,4",
+   "hitLevels": "L,L,L,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 63,
+   "hit": "+45a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "10 chip damage on block",
+    "Can be performed after any number of f,n,d,DF+4 lows",
+    "Not duckable from the 2nd and 3rd lows"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2Cn%2Cd%2CDF%2B4%2C4%2C4%2C3"
+  },
+  {
+   "id": "Heihachi-f,n,d,DF+4,4,4,n+4",
+   "input": "f,n,d,DF+4,4,4,n+4",
+   "name": null,
+   "parentId": "Heihachi-f,n,d,DF+4,4,4",
+   "hitLevels": "L,L,L,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Can be performed after any number of f,n,d,DF+4 lows"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2Cn%2Cd%2CDF%2B4%2C4%2C4%2Cn%2B4"
+  },
+  {
+   "id": "Heihachi-f,n,d,DF+4,4,4,n,4,4",
+   "input": "f,n,d,DF+4,4,4,n+4,4",
+   "name": "Spinning Demon Tsunami Kick",
+   "parentId": "Heihachi-f,n,d,DF+4,4,4,n+4",
+   "hitLevels": "L,L,L,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 63,
+   "hit": "+0c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 4th hit with 11?F delay",
+    "Enter FUJ -9 +6c r31 with D",
+    "Can be performed after any number of f,n,d,DF+4 lows"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2Cn%2Cd%2CDF%2B4%2C4%2C4%2Cn%2C4%2C4"
+  },
+  {
+   "id": "Heihachi-f,n,d,df,UF",
+   "input": "f,n,d,df,UF",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Unable to act from frames 3~27"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2Cn%2Cd%2Cdf%2CUF"
+  },
+  {
+   "id": "Heihachi-f,n,df${justFrame}1",
+   "input": "f,n,df#1",
+   "name": "Omen Thunder God Fist",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+25a (+15)",
+   "counterHit": null,
+   "notes": [
+    "11 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-f%2Cn%2Cdf%24%7BjustFrame%7D1"
+  },
+  {
+   "id": "Heihachi-FUJ.1",
+   "input": "FUJ.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-FUJ.1"
+  },
+  {
+   "id": "Heihachi-FUJ.1,1",
+   "input": "FUJ.1,1",
+   "name": "Wind God Hasai Rengeki",
+   "parentId": "Heihachi-FUJ.1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+34a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +34a (+27)",
+    "Balcony Break",
+    "Combo from 1st hit with 9f delay",
+    "Move can be delayed 7f",
+    "Gain 1 Ultimate Count on Heat activation"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-FUJ.1%2C1"
+  },
+  {
+   "id": "Heihachi-FUJ.1+2",
+   "input": "FUJ.1+2",
+   "name": "Tengu&#039;s Wings",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+6a (-3)",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "-7 on block after absorbing an attack",
+    "Chip damage on block after absorbing an attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-FUJ.1%2B2"
+  },
+  {
+   "id": "Heihachi-FUJ.1,2",
+   "input": "FUJ.1,2",
+   "name": "Wind God Tettsui",
+   "parentId": "Heihachi-FUJ.1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+13a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Combo from 1st hit with 8f delay",
+    "Interrupt with i4",
+    "Input can be delayed 9f",
+    "Move can be delayed 7f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-FUJ.1%2C2"
+  },
+  {
+   "id": "Heihachi-FUJ.1+3",
+   "input": "FUJ.1+3",
+   "name": "Fire Starter",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 18,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Unbreakable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-FUJ.1%2B3"
+  },
+  {
+   "id": "Heihachi-FUJ.2",
+   "input": "FUJ.2",
+   "name": "Hidden Wind God Fist",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+75a (+59)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-FUJ.2"
+  },
+  {
+   "id": "Heihachi-FUJ.3",
+   "input": "FUJ.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "-10a (-20)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "2nd hit available only on hit or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-FUJ.3"
+  },
+  {
+   "id": "Heihachi-FUJ.3,4",
+   "input": "FUJ.3,4",
+   "name": "Wind God Hell Axle",
+   "parentId": "Heihachi-FUJ.3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+30a (+23)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Jail from 1st block",
+    "8 chip damage on block",
+    "Unavailable on whiff"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-FUJ.3%2C4"
+  },
+  {
+   "id": "Heihachi-FUJ.4",
+   "input": "FUJ.4",
+   "name": "Wind God Geta Stomp",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "-4",
+   "counterHit": "+12g",
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-FUJ.4"
+  },
+  {
+   "id": "Heihachi-FUJ.DF",
+   "input": "FUJ.DF",
+   "name": "Fujin > Wind God Step",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to r4 CD after 4 frames in FUJ (r8?)",
+    "Low parry on frames 1?~14?",
+    "Doesn&#039;t require a just frame input for Electric or Omen Thunder God Fist"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-FUJ.DF"
+  },
+  {
+   "id": "Heihachi-H.2+3",
+   "input": "H.2+3",
+   "name": "Enraged Tettsui Otoshi",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+10",
+    "value": 10,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Reversal Break",
+    "Floor Break",
+    "15 chip damage on block",
+    "Transition to attack throw on hit",
+    "Transition to RAI on block only",
+    "Cancel RAI transition with B, +6 on block instead"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-H.2%2B3"
+  },
+  {
+   "id": "Heihachi-H.2+3,F",
+   "input": "H.2+3,F",
+   "name": "Eight Thunder Kami Slayer",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+10",
+    "value": 10,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "-2d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Reversal Break",
+    "Balcony Break",
+    "15 chip damage on block",
+    "Transition to attack throw on hit",
+    "Transition to RAI on block only",
+    "Cancel RAI transition with B, +6 on block instead"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-H.2%2B3%2CF"
+  },
+  {
+   "id": "Heihachi-H.b,b,n,3+4",
+   "input": "H.b,b,n,3+4",
+   "name": "Shadow Step",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Consumes all of the remaining Heat time",
+    "Tremendous backwards travel"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-H.b%2Cb%2Cn%2C3%2B4"
+  },
+  {
+   "id": "Heihachi-H.d+1+2,P",
+   "input": "H.d+1+2,P",
+   "name": "Charging Hard",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Parries high or mid punches or kicks",
+    "Regain health on a successful parry",
+    "Consumes 240F? of remaining heat time",
+    "Throws received are unbreakable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-H.d%2B1%2B2%2CP"
+  },
+  {
+   "id": "Heihachi-H.db+1+2",
+   "input": "H.db+1+2",
+   "name": "Thunderous Battering Ram",
+   "parentId": null,
+   "hitLevels": "SM",
+   "lastHit": "SM",
+   "startup": 30,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+0a (-17)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Reversal Break",
+    "Balcony Break",
+    "11 chip damage on block",
+    "12 chip damage on block after absorbing an attack in power crush state",
+    "Consumes 300F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-H.db%2B1%2B2"
+  },
+  {
+   "id": "Heihachi-H.FUJ.1+3",
+   "input": "H.FUJ.1+3",
+   "name": "Firestarter",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 18,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Cancel RAI transition with B (+7)",
+    "Consumes 300f of remaining Heat time",
+    "Throw is unbreakable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-H.FUJ.1%2B3"
+  },
+  {
+   "id": "Heihachi-Left throw",
+   "input": "Left throw",
+   "name": "Guillotine Chop",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-Left%20throw"
+  },
+  {
+   "id": "Heihachi-OTG.d+4",
+   "input": "OTG.d+4",
+   "name": "Geta Stomp",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "-3a (-11)",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-OTG.d%2B4"
+  },
+  {
+   "id": "Heihachi-qcf+2",
+   "input": "qcf+2",
+   "name": "Iron Hand",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+18a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Gain 1 Ultimate Count on Heat activation",
+    "Can be buffered"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-qcf%2B2"
+  },
+  {
+   "id": "Heihachi-RAI.1",
+   "input": "RAI.1",
+   "name": "Hidden Thunder God Fist",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+12a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Gains Reversal Break during Warrior Instinct"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-RAI.1"
+  },
+  {
+   "id": "Heihachi-RAI.1+3",
+   "input": "RAI.1+3",
+   "name": "Thunder Broken Toy",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 15,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable",
+    "42 damage on a wall splat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-RAI.1%2B3"
+  },
+  {
+   "id": "Heihachi-RAI.2",
+   "input": "RAI.2",
+   "name": "Thunder Cutter",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+10",
+    "value": 10,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+51a",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Homing",
+    "Guard Break",
+    "Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-RAI.2"
+  },
+  {
+   "id": "Heihachi-RAI.3",
+   "input": "RAI.3",
+   "name": "Jichinsai",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 22,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+3a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-RAI.3"
+  },
+  {
+   "id": "Heihachi-RAI.4",
+   "input": "RAI.4",
+   "name": "Raijin Spinning Demon",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+8c",
+   "counterHit": "+28a",
+   "notes": [
+    "Links to f,n,d,DF+4 extensions"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-RAI.4"
+  },
+  {
+   "id": "Heihachi-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Mishima Style Ultimate Technique - Tempest Dragon God Fist",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation and on hit",
+    "Restores recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-R.df%2B1%2B2"
+  },
+  {
+   "id": "Heihachi-Right throw",
+   "input": "Right throw",
+   "name": "Freefall",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "-4d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Throw break 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-Right%20throw"
+  },
+  {
+   "id": "Heihachi-SS.2",
+   "input": "SS.2",
+   "name": "Nail Beating",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+9",
+   "counterHit": "+36a (+28)",
+   "notes": [
+    "Enter RAI -5 +13 r24 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-SS.2"
+  },
+  {
+   "id": "Heihachi-ub+1+2",
+   "input": "ub+1+2",
+   "name": "Genkotsu Crusher",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+7c",
+   "counterHit": "+28d",
+   "notes": [
+    "Spike",
+    "Can be charged to power up"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-ub%2B1%2B2"
+  },
+  {
+   "id": "Heihachi-ub+1+2*",
+   "input": "ub+1+2*",
+   "name": "Genkotsu Crusher (charged)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 29,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+28d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-ub%2B1%2B2*"
+  },
+  {
+   "id": "Heihachi-ub+2",
+   "input": "ub+2",
+   "name": "Skull Rupture",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+14c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Parries mid or high punches",
+    "Forces backroll on normal hit",
+    "28dmg, +22a (+12) on successful parry",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-ub%2B2"
+  },
+  {
+   "id": "Heihachi-uf+1",
+   "input": "uf+1",
+   "name": "Demon&#039;s Wings",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+14a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "-8 on block after absorbing an attack",
+    "Chip damage on block after absorbing an attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-uf%2B1"
+  },
+  {
+   "id": "Heihachi-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Stonehead",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+26a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Throw break 1+2",
+    "Side switch on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-uf%2B1%2B2"
+  },
+  {
+   "id": "Heihachi-uf+1+4",
+   "input": "uf+1+4",
+   "name": "Headbutt Clash",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+28d (-30)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Throw break 1+2",
+    "Headbutt can be reversed with input 1 or 2 or 3 or 4",
+    "Only works on Male characters and Reina"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-uf%2B1%2B4"
+  },
+  {
+   "id": "Heihachi-uf+2",
+   "input": "uf+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-uf%2B2"
+  },
+  {
+   "id": "Heihachi-uf+2,1",
+   "input": "uf+2,1",
+   "name": "Kidney Crush Combo",
+   "parentId": "Heihachi-uf+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+21a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a (+26)",
+    "Balcony Break",
+    "Chip damage on block",
+    "Combo from 1st hit with 10f delay",
+    "Gain 1 Ultimate Count on Heat activation"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-uf%2B2%2C1"
+  },
+  {
+   "id": "Heihachi-uf+3",
+   "input": "uf+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "-10a (-20)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "2nd hit available only on hit or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-uf%2B3"
+  },
+  {
+   "id": "Heihachi-uf+3,4",
+   "input": "uf+3,4",
+   "name": "Hell Axle",
+   "parentId": "Heihachi-uf+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "[[Heihachi combos#Staples|+30a (+23)]]",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Chip damage on block",
+    "Unavailable on whiff"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-uf%2B3%2C4"
+  },
+  {
+   "id": "Heihachi-uf+4",
+   "input": "uf+4",
+   "name": "Wind Slicer",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "[[Heihachi combos#Mini-combos|+43a]]",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-uf%2B4"
+  },
+  {
+   "id": "Heihachi-uf+4,H.1",
+   "input": "uf+4,H.1",
+   "name": "Soaring Anvil Smasher",
+   "parentId": "Heihachi-uf+4",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 24,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+5a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Chip damage on block",
+    "Consumes 300F of remaining Heat time",
+    "Combo from 1st hit",
+    "Jail from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-uf%2B4%2CH.1"
+  },
+  {
+   "id": "Heihachi-WAR.1+2",
+   "input": "WAR.1+2",
+   "name": "Ultimate Demon Breath",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+32a (+24)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-WAR.1%2B2"
+  },
+  {
+   "id": "Heihachi-WAR.f,F+2",
+   "input": "WAR.f,F+2",
+   "name": "Ultimate Demon God Fist",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "[[Heihachi combos#Staples|+37a (+27)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Extended range and hitbox",
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-WAR.f%2CF%2B2"
+  },
+  {
+   "id": "Heihachi-WAR.f,F+3",
+   "input": "WAR.f,F+3",
+   "name": "Ultimate Splits Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+1c",
+    "value": 1,
+    "crouch": true
+   },
+   "damage": 25,
+   "hit": "[[Heihachi combos#Staples|+56a]]",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-WAR.f%2CF%2B3"
+  },
+  {
+   "id": "Heihachi-WAR.f,f,F+1+2",
+   "input": "WAR.f,f,F+1+2",
+   "name": "Ultimate Roaring Stonehead",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+6d",
+   "counterHit": null,
+   "notes": [
+    "Removes Recoverable Health",
+    "Spike",
+    "Transition to +9 +9d RAI with F",
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-WAR.f%2Cf%2CF%2B1%2B2"
+  },
+  {
+   "id": "Heihachi-WAR.f,n,d,DF+4",
+   "input": "WAR.f,n,d,DF+4",
+   "name": "Ultimate Spinning Demon",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+8c",
+   "counterHit": "+28a",
+   "notes": [
+    "No stagger on block",
+    "Links to f,n,d,DF+4 extensions",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-WAR.f%2Cn%2Cd%2CDF%2B4"
+  },
+  {
+   "id": "Heihachi-WAR.FUJ.2",
+   "input": "WAR.FUJ.2",
+   "name": "Ultimate Hidden Wind God Fist",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "[[Heihachi combos#Staples|+75a (+59)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Reversal Break",
+    "10 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-WAR.FUJ.2"
+  },
+  {
+   "id": "Heihachi-WAR.RAI.1",
+   "input": "WAR.RAI.1",
+   "name": "Ultimate Hidden Thunder God Fist",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-8~-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+12a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Reversal Break",
+    "11 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-WAR.RAI.1"
+  },
+  {
+   "id": "Heihachi-ws1",
+   "input": "ws1",
+   "name": "Quick Iron Fist",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "[[Heihachi combos#Mini-combos|+35d (+27)]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-ws1"
+  },
+  {
+   "id": "Heihachi-ws2",
+   "input": "ws2",
+   "name": "Dark Thrust",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+8",
+   "counterHit": "[[Heihachi combos#Mini-combos|+14c]]",
+   "notes": [
+    "Balcony break on airborne hit",
+    "8F evasion?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-ws2"
+  },
+  {
+   "id": "Heihachi-ws3",
+   "input": "ws3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-ws3"
+  },
+  {
+   "id": "Heihachi-ws3,1+2",
+   "input": "ws3,1+2",
+   "name": "Holy Demon Cross",
+   "parentId": "Heihachi-ws3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+13a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Interrupt with i2 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-ws3%2C1%2B2"
+  },
+  {
+   "id": "Heihachi-ws4",
+   "input": "ws4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-ws4"
+  },
+  {
+   "id": "Heihachi-ws4,4",
+   "input": "ws4,4",
+   "name": "Tsunami Kick",
+   "parentId": "Heihachi-ws4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+0c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st hit with 9F delay",
+    "Jail from 1st block with 4F delay",
+    "Transition to FUJ r31 with D (-9/+6c)",
+    "Move can be delayed by 8F",
+    "Input can be delayed by 9F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-ws4%2C4"
+  }
+ ]
+}

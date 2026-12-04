@@ -1,0 +1,4283 @@
+{
+ "character": "Alisa",
+ "slug": "alisa",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Alisa-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-1"
+  },
+  {
+   "id": "Alisa-1,1",
+   "input": "1,1",
+   "name": "Stop Bit",
+   "parentId": "Alisa-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+5",
+   "counterHit": "+14d",
+   "notes": [
+    "Combo from 1st hit with 4f delay",
+    "Interrupt with i2 from 1st block",
+    "Input can be delayed 8f",
+    "Enter DES with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-1%2C1"
+  },
+  {
+   "id": "Alisa-1+2",
+   "input": "1+2",
+   "name": "Uninstall",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+15d",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +67a (+50)",
+    "Balcony Break",
+    "Spike",
+    "Head",
+    "6 chip damage on block",
+    "Hit vs BT +10d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-1%2B2"
+  },
+  {
+   "id": "Alisa-1,2",
+   "input": "1,2",
+   "name": "Typing Combo",
+   "parentId": "Alisa-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack with 4f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-1%2C2"
+  },
+  {
+   "id": "Alisa-1,2,2",
+   "input": "1,2,2",
+   "name": "Liftoff Combo",
+   "parentId": "Alisa-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-9~+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+21a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break (airborne)",
+    "Weapon",
+    "Combo from 2nd CH with 1f delay",
+    "Interrupt with i1 from 1st block",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-1%2C2%2C2"
+  },
+  {
+   "id": "Alisa-1+2+3",
+   "input": "1+2+3",
+   "name": "Taunt 1",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can transition to DES with held input 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-1%2B2%2B3"
+  },
+  {
+   "id": "Alisa-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cannot block for 5 seconds",
+    "CH state for 5 seconds",
+    "Transition to DES with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Alisa-1+2+4",
+   "input": "1+2+4",
+   "name": "Taunt 2",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-1%2B2%2B4"
+  },
+  {
+   "id": "Alisa-1,2,d+2",
+   "input": "1,2,d+2",
+   "name": "Coil Punch Combo",
+   "parentId": "Alisa-1,2",
+   "hitLevels": "h,h,l",
+   "lastHit": "l",
+   "startup": 10,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+2",
+   "counterHit": "+33a",
+   "notes": [
+    "Combo from 2nd CH",
+    "Interrupt with i8 from 1st block",
+    "Input can be delayed 8f",
+    "Move can be delayed 7f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-1%2C2%2Cd%2B2"
+  },
+  {
+   "id": "Alisa-1,2,d+2*",
+   "input": "1,2,d+2*",
+   "name": "Coil Punch Combo (Hold)",
+   "parentId": "Alisa-1,2",
+   "hitLevels": "h,h,l",
+   "lastHit": "l",
+   "startup": 10,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+34a",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i17 from 1st block",
+    "Input can be delayed 8f",
+    "Move can be delayed 7f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-1%2C2%2Cd%2B2*"
+  },
+  {
+   "id": "Alisa-1+3",
+   "input": "1+3",
+   "name": "Trigger Shuffle",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break: 1 or 2",
+    "Opponent recovery on hit: FDFT",
+    "Side switch on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-1%2B3"
+  },
+  {
+   "id": "Alisa-2",
+   "input": "2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-2"
+  },
+  {
+   "id": "Alisa-2,2",
+   "input": "2,2",
+   "name": "Troubleshooting",
+   "parentId": "Alisa-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-13~+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+15a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jails attack inputs from 1st block with 1F delay",
+    "Combo from 1st hit with 2f delay",
+    "Duckable",
+    "2nd hit available on hit or block only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-2%2C2"
+  },
+  {
+   "id": "Alisa-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "Cancel to r45 with b,b on frame 42",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-2%2B3"
+  },
+  {
+   "id": "Alisa-2,3",
+   "input": "2,3",
+   "name": null,
+   "parentId": "Alisa-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Combo from 1st CH with 2f delay",
+    "Interrupt with i2 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-2%2C3"
+  },
+  {
+   "id": "Alisa-2,3,3",
+   "input": "2,3,3",
+   "name": "Down Time",
+   "parentId": "Alisa-2,3",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+16a (-7)",
+   "counterHit": "+61a (+41)",
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Combo from 2nd hit with 9f delay",
+    "Interrupt with i2 from 1st block",
+    "Input can be delayed 12f",
+    "Move can be delayed 11f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-2%2C3%2C3"
+  },
+  {
+   "id": "Alisa-2,3,4",
+   "input": "2,3,4",
+   "name": "Down Link",
+   "parentId": "Alisa-2,3",
+   "hitLevels": "h,m,L",
+   "lastHit": "L",
+   "startup": 12,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+13d",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i23 from 2nd block",
+    "Whiffs vs SS, SW from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-2%2C3%2C4"
+  },
+  {
+   "id": "Alisa-2+4",
+   "input": "2+4",
+   "name": "Back Door",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Floor Break",
+    "Throw break: 1 or 2",
+    "Opponent recovery on hit: FDFT",
+    "Side switch",
+    "Transition to DES with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-2%2B4"
+  },
+  {
+   "id": "Alisa-3",
+   "input": "3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-12~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-1~+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-3"
+  },
+  {
+   "id": "Alisa-3,2",
+   "input": "3,2",
+   "name": "Quick Trim",
+   "parentId": "Alisa-3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+20a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Homing",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit",
+    "Interrupt with i6 from 1st block",
+    "6 chip damage on block",
+    "10 chip damage on block in Heat",
+    "Does not transition to DES when using Heat Dash"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-3%2C2"
+  },
+  {
+   "id": "Alisa-3,f+2",
+   "input": "3,f+2",
+   "name": "Quick Access",
+   "parentId": "Alisa-3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st hit",
+    "Interrupt with i4 from 1st block",
+    "2 chip damage on block",
+    "6 chip damage on block in Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-3%2Cf%2B2"
+  },
+  {
+   "id": "Alisa-4",
+   "input": "4",
+   "name": "Accelerator",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+14g",
+   "counterHit": "+38a",
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Enter DES with 1+2",
+    "Hit vs BT +21a (+12)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-4"
+  },
+  {
+   "id": "Alisa-b+1",
+   "input": "b+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-b%2B1"
+  },
+  {
+   "id": "Alisa-b+1,1+2",
+   "input": "b+1,1+2",
+   "name": "Gadget Found",
+   "parentId": "Alisa-b+1",
+   "hitLevels": "m,SL,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "[[Alisa_combos#Staples|+71a]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Head",
+    "Input can be delayed 13f",
+    "2nd hit combos into 3rd on CH only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-b%2B1%2C1%2B2"
+  },
+  {
+   "id": "Alisa-b+1+2",
+   "input": "b+1+2",
+   "name": "Transmission",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "7 chip damage on block",
+    "12 chip damage on block in Heat",
+    "10 chip damage and -9 block advantage on attack absorption",
+    "12 chip damage in Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-b%2B1%2B2"
+  },
+  {
+   "id": "Alisa-b+1+3",
+   "input": "b+1+3",
+   "name": "Model Change",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Parries all highs"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-b%2B1%2B3"
+  },
+  {
+   "id": "Alisa-b+1+3,P",
+   "input": "b+1+3,P",
+   "name": null,
+   "parentId": "Alisa-b+1+3",
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "-5a (-14)",
+   "counterHit": "+27a (-20)",
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i2 or i19 mid extension after parry"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-b%2B1%2B3%2CP"
+  },
+  {
+   "id": "Alisa-b+2",
+   "input": "b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-b%2B2"
+  },
+  {
+   "id": "Alisa-b+2,1",
+   "input": "b+2,1",
+   "name": "Trance Hammer",
+   "parentId": "Alisa-b+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+3c",
+   "counterHit": "+17a",
+   "notes": [
+    "Spike",
+    "Combo from 1st hit with 7f delay",
+    "Move can be delayed 12f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-b%2B2%2C1"
+  },
+  {
+   "id": "Alisa-b+2,3",
+   "input": "b+2,3",
+   "name": "Trance Generator",
+   "parentId": "Alisa-b+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+9a (-8)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 1st hit with 9f delay",
+    "Move can be delayed 12f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-b%2B2%2C3"
+  },
+  {
+   "id": "Alisa-b+2,4",
+   "input": "b+2,4",
+   "name": "Trance Accelerator Kick",
+   "parentId": "Alisa-b+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+12g",
+   "counterHit": "+36a",
+   "notes": [
+    "Balcony Break",
+    "Enter DES with 1+2",
+    "Combo from 1st hit with 12f delay",
+    "Jails attack inputs (movement buffering prioritized)",
+    "Duckable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-b%2B2%2C4"
+  },
+  {
+   "id": "Alisa-b+3",
+   "input": "b+3",
+   "name": "Spinning Top",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+5a (-4)",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-b%2B3"
+  },
+  {
+   "id": "Alisa-b+3+4",
+   "input": "b+3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+32a (+22)",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-b%2B3%2B4"
+  },
+  {
+   "id": "Alisa-b+3+4,3+4",
+   "input": "b+3+4,3+4",
+   "name": "Dynamic Range",
+   "parentId": "Alisa-b+3+4",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "+5c~+10c",
+    "value": 10,
+    "crouch": true
+   },
+   "damage": 84,
+   "hit": "+59a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Aerial combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-b%2B3%2B4%2C3%2B4"
+  },
+  {
+   "id": "Alisa-b+4",
+   "input": "b+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "-4",
+   "counterHit": "[[Alisa_combos#Staples|+54a]]",
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-b%2B4"
+  },
+  {
+   "id": "Alisa-b+4,3",
+   "input": "b+4,3",
+   "name": "Double Threading",
+   "parentId": "Alisa-b+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+6c",
+   "counterHit": "+10a",
+   "notes": [
+    "Spike",
+    "Combo from 1st hit",
+    "Enter DES with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-b%2B4%2C3"
+  },
+  {
+   "id": "Alisa-b+4,4",
+   "input": "b+4,4",
+   "name": "Double Override",
+   "parentId": "Alisa-b+4",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-37",
+    "value": -37,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+9a (-1)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit",
+    "Transition to SBT -19 +27a (+17) with input 3_4",
+    "Transition to DBT -19 +27a (+17) with input f+3_f+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-b%2B4%2C4"
+  },
+  {
+   "id": "Alisa-Back throw",
+   "input": "Back throw",
+   "name": "Random Typing",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Throw break: none",
+    "Opponent recovery on hit: FDFA",
+    "Side switch"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-Back%20throw"
+  },
+  {
+   "id": "Alisa-(Back to wall).b,b,UB",
+   "input": "(Back to wall).b,b,UB",
+   "name": "Wall Jump Attack",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Side switch"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-(Back%20to%20wall).b%2Cb%2CUB"
+  },
+  {
+   "id": "Alisa-b,B+1+4",
+   "input": "b,B+1+4",
+   "name": "Double Rocket Punch",
+   "parentId": null,
+   "hitLevels": "h!",
+   "lastHit": "h!",
+   "startup": 63,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+37a (-18)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-b%2CB%2B1%2B4"
+  },
+  {
+   "id": "Alisa-b,B+2+3",
+   "input": "b,B+2+3",
+   "name": "Hang-Up",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 75,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+44",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Head"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-b%2CB%2B2%2B3"
+  },
+  {
+   "id": "Alisa-BKP.1",
+   "input": "BKP.1",
+   "name": "Recovery Hook",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "+4~+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+27a (+1)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "9 chip damage on block",
+    "Transition to SBT at +6/+29 (+3) with 3 or 4",
+    "Transition to DBT at +6/+29 (+3) with f+3 or f+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-BKP.1"
+  },
+  {
+   "id": "Alisa-BKP.1+2",
+   "input": "BKP.1+2",
+   "name": "Rocket Punch",
+   "parentId": null,
+   "hitLevels": "h!",
+   "lastHit": "h!",
+   "startup": 34,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+58a",
+   "counterHit": null,
+   "notes": [
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-BKP.1%2B2"
+  },
+  {
+   "id": "Alisa-BKP.2",
+   "input": "BKP.2",
+   "name": "Rapid Rocket Punch",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-9~+13",
+    "value": 13,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+21a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-BKP.2"
+  },
+  {
+   "id": "Alisa-BKP.3",
+   "input": "BKP.3",
+   "name": "Meteor Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "[[Alisa_combos#Staples|+72a]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-BKP.3"
+  },
+  {
+   "id": "Alisa-BKP.4",
+   "input": "BKP.4",
+   "name": "Uplink Knee",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9~-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+31a (+21)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-BKP.4"
+  },
+  {
+   "id": "Alisa-BT.4",
+   "input": "BT.4",
+   "name": "Goody Two Shoes",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+19a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-BT.4"
+  },
+  {
+   "id": "Alisa-CLK.3",
+   "input": "CLK.3",
+   "name": "Clockwork Spring Middle",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+12g",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Power up after 2 or more spins (i19?)",
+    "Interrupt with i8 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-CLK.3"
+  },
+  {
+   "id": "Alisa-CLK.d+3",
+   "input": "CLK.d+3",
+   "name": "Clockwork Spring Low",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 30,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Alisa_combos#Staples|+73a (+57)]]",
+   "counterHit": null,
+   "notes": [
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-CLK.d%2B3"
+  },
+  {
+   "id": "Alisa-CLK(Two spins).3",
+   "input": "CLK(Two spins).3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+63a (+43)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Effective startup time is i32~33?",
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-CLK(Two%20spins).3"
+  },
+  {
+   "id": "Alisa-d+1+2",
+   "input": "d+1+2",
+   "name": "Destructive Form",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to r30 with db or d+1+2",
+    "Transition to DBT with DES.f+3_f+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-d%2B1%2B2"
+  },
+  {
+   "id": "Alisa-d+2",
+   "input": "d+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 24,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-d%2B2"
+  },
+  {
+   "id": "Alisa-d+2,4",
+   "input": "d+2,4",
+   "name": "Deadlock",
+   "parentId": "Alisa-d+2",
+   "hitLevels": "M,M",
+   "lastHit": "M",
+   "startup": 24,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+28a (+13a)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Enter DES with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-d%2B2%2C4"
+  },
+  {
+   "id": "Alisa-d+3",
+   "input": "d+3",
+   "name": "Quick Slider",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 23,
+   "block": {
+    "raw": "-10~-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+8c~+17c",
+   "counterHit": "+32a",
+   "notes": [
+    "FC recovery transition is -19~-10/-1c~+8c"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-d%2B3"
+  },
+  {
+   "id": "Alisa-d+3+4",
+   "input": "d+3+4",
+   "name": "Harpoon Sweep",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 27,
+   "block": {
+    "raw": "-37",
+    "value": -37,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Alisa_combos#Staples|+67a (+51)]]",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Instant Tornado",
+    "Stagger on block",
+    "Enter DES with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-d%2B3%2B4"
+  },
+  {
+   "id": "Alisa-d+4",
+   "input": "d+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-1",
+   "counterHit": "+8g",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-d%2B4"
+  },
+  {
+   "id": "Alisa-d+4,1+2",
+   "input": "d+4,1+2",
+   "name": "Optimizer",
+   "parentId": "Alisa-d+4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+11a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Head",
+    "Jail from 1st attack",
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-d%2B4%2C1%2B2"
+  },
+  {
+   "id": "Alisa-db+1",
+   "input": "db+1",
+   "name": "Backup",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Backsway",
+    "Transition to r9? FC with D or after d+3 BKP transition",
+    "Can perform WS moves after 24 frames"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-db%2B1"
+  },
+  {
+   "id": "Alisa-db+2",
+   "input": "db+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-db%2B2"
+  },
+  {
+   "id": "Alisa-db+2,2",
+   "input": "db+2,2",
+   "name": "Daisy Chain",
+   "parentId": "Alisa-db+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 12f delay",
+    "Input can be delayed 15f",
+    "Move can be delayed 14f",
+    "Enter DES with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-db%2B2%2C2"
+  },
+  {
+   "id": "Alisa-db+3",
+   "input": "db+3",
+   "name": "Deep Link",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "-2",
+   "counterHit": "+3",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-db%2B3"
+  },
+  {
+   "id": "Alisa-db+4",
+   "input": "db+4",
+   "name": "Deep Web",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+2c",
+   "counterHit": "+12g",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-db%2B4"
+  },
+  {
+   "id": "Alisa-DBT.1",
+   "input": "DBT.1",
+   "name": "Thruster Left",
+   "parentId": null,
+   "hitLevels": "h,h,h,h,h,h",
+   "lastHit": "h",
+   "startup": 24,
+   "block": {
+    "raw": "+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+11g",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Jail from 1st attack",
+    "3 chip damage on block",
+    "12 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DBT.1"
+  },
+  {
+   "id": "Alisa-DBT.1+2",
+   "input": "DBT.1+2",
+   "name": "Thruster Drill",
+   "parentId": null,
+   "hitLevels": "m,m,M,M",
+   "lastHit": "M",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+21a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Weapon",
+    "Jail from 1st attack",
+    "6 chip damage on block",
+    "9 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DBT.1%2B2"
+  },
+  {
+   "id": "Alisa-DBT.2",
+   "input": "DBT.2",
+   "name": "Thruster Right",
+   "parentId": null,
+   "hitLevels": "M,M,h,h,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+32a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Jail from 1st attack",
+    "2 chip damage on block",
+    "4 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DBT.2"
+  },
+  {
+   "id": "Alisa-DBT.2,1",
+   "input": "DBT.2,1",
+   "name": "Thruster Right - Burst",
+   "parentId": "Alisa-DBT.2",
+   "hitLevels": "M,M,h,h,hh",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-12c~-10c",
+    "value": -10,
+    "crouch": true
+   },
+   "damage": 70,
+   "hit": "+14a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "-28 on whiff",
+    "-11c on block on average",
+    "13 chip damage on block",
+    "18 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DBT.2%2C1"
+  },
+  {
+   "id": "Alisa-DBT.3",
+   "input": "DBT.3",
+   "name": "Eject Slider",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4c~+8c",
+   "counterHit": "[[Alisa_combos#Staples|+28a]]",
+   "notes": [
+    "Frame advantage +8c~+12c on shallow hit, +32 on CH",
+    "fs9~20 on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DBT.3"
+  },
+  {
+   "id": "Alisa-DBT.4",
+   "input": "DBT.4",
+   "name": "Upstream",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-27",
+    "value": -27,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "[[Alisa_combos#Staples|+68a]]",
+   "counterHit": null,
+   "notes": [
+    "Steel pedal"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DBT.4"
+  },
+  {
+   "id": "Alisa-DBT.f+1",
+   "input": "DBT.f+1",
+   "name": "Heartbeat Disabler",
+   "parentId": null,
+   "hitLevels": "M,t",
+   "lastHit": "t",
+   "startup": 19,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 49,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Transition to attack throw on front standing or airborne hit",
+    "14 damage +3c vs BT opponent",
+    "4 chip damage on block",
+    "7 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DBT.f%2B1"
+  },
+  {
+   "id": "Alisa-DBT.f+1+2",
+   "input": "DBT.f+1+2",
+   "name": "Hello World",
+   "parentId": null,
+   "hitLevels": "m,m,m,m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+25a (-1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DBT.f%2B1%2B2"
+  },
+  {
+   "id": "Alisa-DBT.f+2",
+   "input": "DBT.f+2",
+   "name": "Boot Up",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+6c",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "3 chip damage on block",
+    "5 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DBT.f%2B2"
+  },
+  {
+   "id": "Alisa-DBT.f+2,2",
+   "input": "DBT.f+2,2",
+   "name": "Shut Down",
+   "parentId": "Alisa-DBT.f+2",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-33",
+    "value": -33,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "-6a (-13)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit",
+    "7 chip damage on block",
+    "10 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DBT.f%2B2%2C2"
+  },
+  {
+   "id": "Alisa-DES.1",
+   "input": "DES.1",
+   "name": "Shredder",
+   "parentId": null,
+   "hitLevels": "m,m,h,h,h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+17a",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "3 chip damage on block",
+    "7 chip damage on block in heat",
+    "Final hit available only on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.1"
+  },
+  {
+   "id": "Alisa-DES.1+2",
+   "input": "DES.1+2",
+   "name": "Death Marionette",
+   "parentId": null,
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+15g",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Weapon",
+    "6 chip damage on block",
+    "12 chip damage on block in heat",
+    "Jails"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.1%2B2"
+  },
+  {
+   "id": "Alisa-DES.2",
+   "input": "DES.2",
+   "name": "Shredding Uppercut",
+   "parentId": null,
+   "hitLevels": "M,M,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "[[Alisa_combos#Staples|+37a (+27)]]",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Jab evasion",
+    "2 chip damage on block",
+    "8 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.2"
+  },
+  {
+   "id": "Alisa-DES.2,1",
+   "input": "DES.2,1",
+   "name": "Shredding Sky Punch",
+   "parentId": "Alisa-DES.2",
+   "hitLevels": "M,M,m,h!",
+   "lastHit": "h!",
+   "startup": 20,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "[[Alisa_combos#Staples|+85a (+69)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Available only as a combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.2%2C1"
+  },
+  {
+   "id": "Alisa-DES.3",
+   "input": "DES.3",
+   "name": "Idling",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.3"
+  },
+  {
+   "id": "Alisa-DES.b+2",
+   "input": "DES.b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+0",
+   "counterHit": "+18a",
+   "notes": [
+    "Weapon",
+    "5 chip damage on block",
+    "6 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.b%2B2"
+  },
+  {
+   "id": "Alisa-DES.b+2,1",
+   "input": "DES.b+2,1",
+   "name": "Hertz Blade - Tomahawk",
+   "parentId": "Alisa-DES.b+2",
+   "hitLevels": "m,m,SL,SL,SL,SL",
+   "lastHit": "SL",
+   "startup": 18,
+   "block": {
+    "raw": "-3c",
+    "value": -3,
+    "crouch": true
+   },
+   "damage": 45,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Weapon",
+    "Combo from 1st hit with 17F delay",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 23F",
+    "3 chip damage on block",
+    "7 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.b%2B2%2C1"
+  },
+  {
+   "id": "Alisa-DES.b+3",
+   "input": "DES.b+3",
+   "name": "Retro Rockets",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.b%2B3"
+  },
+  {
+   "id": "Alisa-DES.b,b",
+   "input": "DES.b,b",
+   "name": "Move Back",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.b%2Cb"
+  },
+  {
+   "id": "Alisa-DES.BT.1",
+   "input": "DES.BT.1",
+   "name": "Hertz Blade - Flare",
+   "parentId": null,
+   "hitLevels": "m,m,m,m,m,m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+25a",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from any hit",
+    "1 chip damage on block",
+    "11 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.BT.1"
+  },
+  {
+   "id": "Alisa-DES.d+1",
+   "input": "DES.d+1",
+   "name": "Hertz Blade - Scud",
+   "parentId": null,
+   "hitLevels": "L,L,L,L,L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from any hit",
+    "Typically connects at i21?",
+    "1 chip damage on block",
+    "6 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.d%2B1"
+  },
+  {
+   "id": "Alisa-DES.d+2",
+   "input": "DES.d+2",
+   "name": "Clock Boosting",
+   "parentId": null,
+   "hitLevels": "L,L,L",
+   "lastHit": "L",
+   "startup": 22,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+0c",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Weapon",
+    "Combo from any hit",
+    "Transition to DBT (-22/+4) with 3_4",
+    "5 chip damage on block",
+    "7 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.d%2B2"
+  },
+  {
+   "id": "Alisa-DES.d+3",
+   "input": "DES.d+3",
+   "name": "Evasive Action",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "DES.d+3_4 goes to foreground, DES.u+3_4 goes to background",
+    "Transition to r20 DBT with 3_4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.d%2B3"
+  },
+  {
+   "id": "Alisa-DES.d+3,1",
+   "input": "DES.d+3,1",
+   "name": "Evasive Slash",
+   "parentId": "Alisa-DES.d+3",
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": null,
+   "block": {
+    "raw": "-13~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+14c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "7 chip damage on block",
+    "12 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.d%2B3%2C1"
+  },
+  {
+   "id": "Alisa-DES.f+1",
+   "input": "DES.f+1",
+   "name": "Hertz Blade",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "1 chip damage on block",
+    "7 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.f%2B1"
+  },
+  {
+   "id": "Alisa-DES.f+1+2",
+   "input": "DES.f+1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m,m,m,m,m,m,m,m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+33a",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from any hit",
+    "Transition to DBT (+4/+36a) with 3_4",
+    "5 chip damage on block",
+    "8 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.f%2B1%2B2"
+  },
+  {
+   "id": "Alisa-DES.f+1+2,1+2",
+   "input": "DES.f+1+2,1+2",
+   "name": "Hertz Blade - Diablo",
+   "parentId": "Alisa-DES.f+1+2",
+   "hitLevels": "m,m,m,m,m,m,m,m,m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-53",
+    "value": -53,
+    "crouch": false
+   },
+   "damage": 49,
+   "hit": "+41a",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "6 chip damage on block",
+    "10 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.f%2B1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Alisa-DES.f+2",
+   "input": "DES.f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+0c",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Timestop on hit?",
+    "2 chip damage on block",
+    "3 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.f%2B2"
+  },
+  {
+   "id": "Alisa-DES.f+2,1",
+   "input": "DES.f+2,1",
+   "name": null,
+   "parentId": "Alisa-DES.f+2",
+   "hitLevels": "m,m,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "-3c",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st hit with 1?F delay",
+    "Move cannot be delayed",
+    "Timestop on hit?",
+    "2 chip damage on block",
+    "3 chip damage on block in heat",
+    "During heat: Transition to r20 DBT at -6/+3 with 3_4",
+    "DBT transition consumes 150F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.f%2B2%2C1"
+  },
+  {
+   "id": "Alisa-DES.f+2,1,2",
+   "input": "DES.f+2,1,2",
+   "name": "Gigahertz Storm",
+   "parentId": "Alisa-DES.f+2,1",
+   "hitLevels": "m,m,m,m,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+30a",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +62a (+42)",
+    "Weapon",
+    "Combo from 1st or 2nd CH with 3?F delay",
+    "Move cannot be delayed",
+    "6 chip damage on block",
+    "7 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.f%2B2%2C1%2C2"
+  },
+  {
+   "id": "Alisa-DES.f+3",
+   "input": "DES.f+3",
+   "name": "Dual Boot",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cancel to r33? standing block with DBT.B",
+    "Transition to r50? Evasive Action with DBT.u_d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.f%2B3"
+  },
+  {
+   "id": "Alisa-DES.f,f",
+   "input": "DES.f,f",
+   "name": "Move Forward",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.f%2Cf"
+  },
+  {
+   "id": "Alisa-DES.uf+1+2",
+   "input": "DES.uf+1+2",
+   "name": "Spindle Slash",
+   "parentId": null,
+   "hitLevels": "m,M,M",
+   "lastHit": "M",
+   "startup": 29,
+   "block": {
+    "raw": "-9c",
+    "value": -9,
+    "crouch": true
+   },
+   "damage": 27,
+   "hit": "+23a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Weapon",
+    "2 chip damage on block",
+    "6 chip damage on block in heat",
+    "Cancel to standing with DES.1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.uf%2B1%2B2"
+  },
+  {
+   "id": "Alisa-DES.uf+2",
+   "input": "DES.uf+2",
+   "name": "Hertz Blade - Aegis",
+   "parentId": null,
+   "hitLevels": "h,h,h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+35a (+28)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Only hits airborne opponents"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-DES.uf%2B2"
+  },
+  {
+   "id": "Alisa-df+1",
+   "input": "df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+5",
+   "counterHit": "+8",
+   "notes": [
+    "+5c on hit against crouching opponent"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-df%2B1"
+  },
+  {
+   "id": "Alisa-df+1,1",
+   "input": "df+1,1",
+   "name": null,
+   "parentId": "Alisa-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Combo from 1st CH with 2f delay",
+    "Interrupt with i12 from 1st block",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-df%2B1%2C1"
+  },
+  {
+   "id": "Alisa-df+1,1,2",
+   "input": "df+1,1,2",
+   "name": "Cyclone Mixer",
+   "parentId": "Alisa-df+1,1",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 58,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 2nd hit",
+    "2 chip damage on block",
+    "8 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-df%2B1%2C1%2C2"
+  },
+  {
+   "id": "Alisa-df+1,4",
+   "input": "df+1,4",
+   "name": "Cyclone Hacker",
+   "parentId": "Alisa-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+3c",
+   "counterHit": "+13c",
+   "notes": [
+    "Floor Break",
+    "Combo from 1st CH",
+    "Interrupt with i7 from 1st block",
+    "Transition to DES with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-df%2B1%2C4"
+  },
+  {
+   "id": "Alisa-df+2",
+   "input": "df+2",
+   "name": "Pickup",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "[[Alisa_combos#Staples|+32a (+22)]]",
+   "counterHit": null,
+   "notes": [
+    "+7 on hit against crouching opponent",
+    "Does not launch crouching opponent except on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-df%2B2"
+  },
+  {
+   "id": "Alisa-df+3",
+   "input": "df+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-df%2B3"
+  },
+  {
+   "id": "Alisa-df+3,3",
+   "input": "df+3,3",
+   "name": "Double Socket",
+   "parentId": "Alisa-df+3",
+   "hitLevels": "m,L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+1",
+   "counterHit": "+14d",
+   "notes": [
+    "Floor Break",
+    "Combo from 1st hit with 9f delay",
+    "Interrupt with i4 from 1st block",
+    "Input can be delayed 16f",
+    "Move can be delayed 12f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-df%2B3%2C3"
+  },
+  {
+   "id": "Alisa-df+4",
+   "input": "df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "+4c on hit against crouching opponent"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-df%2B4"
+  },
+  {
+   "id": "Alisa-f+1+2",
+   "input": "f+1+2",
+   "name": "Overflow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+14g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Enter SBT -16 +10g r25 with 3_4",
+    "Enter DBT -16 +10g r25 with f+3_f+4",
+    "Opponent recovers crouching"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2B1%2B2"
+  },
+  {
+   "id": "Alisa-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Enter DES with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2B2"
+  },
+  {
+   "id": "Alisa-f+2,1",
+   "input": "f+2,1",
+   "name": "Dual Session",
+   "parentId": "Alisa-f+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+14g",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +62a (+42)",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit",
+    "Interrupt with i5",
+    "6 chip damage on block",
+    "10 chip damage on block in heat",
+    "Opponent recovers crouching on hit",
+    "Does not transition to DES when using Heat Dash"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2B2%2C1"
+  },
+  {
+   "id": "Alisa-f+2,3",
+   "input": "f+2,3",
+   "name": null,
+   "parentId": "Alisa-f+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Combo from 1st CH with 1f delay",
+    "Interrupt with i4 from 1st block",
+    "Move cannot be delayed",
+    "Transition to r40 DES with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2B2%2C3"
+  },
+  {
+   "id": "Alisa-f+2,3,3",
+   "input": "f+2,3,3",
+   "name": "Triple Session",
+   "parentId": "Alisa-f+2,3",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+12a (-3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd hit",
+    "Interrupt with i6"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2B2%2C3%2C3"
+  },
+  {
+   "id": "Alisa-f+3",
+   "input": "f+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2B3"
+  },
+  {
+   "id": "Alisa-f+3,1+2",
+   "input": "f+3,1+2",
+   "name": "Automatic Transmission",
+   "parentId": "Alisa-f+3",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit",
+    "Interrupt with i5 from 1st block",
+    "7 chip damage on block",
+    "12 chip damage on block in heat",
+    "Hit vs BT +15a (+6)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2B3%2C1%2B2"
+  },
+  {
+   "id": "Alisa-f+3,2",
+   "input": "f+3,2",
+   "name": "Lost Access",
+   "parentId": "Alisa-f+3",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+39d (+31)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit",
+    "Interrupt with i5 from 1st block",
+    "6 chip damage on block",
+    "10 chip damage on block in Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2B3%2C2"
+  },
+  {
+   "id": "Alisa-f+3+4",
+   "input": "f+3+4",
+   "name": "Boot",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2B3%2B4"
+  },
+  {
+   "id": "Alisa-f+4",
+   "input": "f+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Enter DES with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2B4"
+  },
+  {
+   "id": "Alisa-f+4,1",
+   "input": "f+4,1",
+   "name": null,
+   "parentId": "Alisa-f+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+15a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Head",
+    "Combo from 1st hit",
+    "Interrupt with i2 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2B4%2C1"
+  },
+  {
+   "id": "Alisa-f+4,1,4",
+   "input": "f+4,1,4",
+   "name": "Logic Bomb",
+   "parentId": "Alisa-f+4,1",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-14~+26g",
+    "value": 26,
+    "crouch": false
+   },
+   "damage": 71,
+   "hit": "-1a~+39a",
+   "counterHit": null,
+   "notes": [
+    "Projectile",
+    "Airborne combo from 2nd hit (-9a~+29a (-17~+21))",
+    "Move cannot be interrupted",
+    "Typically -12 on block from 2nd block",
+    "Typically -1a (-9) on hit from 2nd hit",
+    "Kick is i25~26 and projectile is i27~65",
+    "Kick is -14~-13/-1a~+0a r40"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2B4%2C1%2C4"
+  },
+  {
+   "id": "Alisa-FC.d+1",
+   "input": "FC.d+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing with f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-FC.d%2B1"
+  },
+  {
+   "id": "Alisa-FC.d+2",
+   "input": "FC.d+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-FC.d%2B2"
+  },
+  {
+   "id": "Alisa-FC.d+3",
+   "input": "FC.d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-FC.d%2B3"
+  },
+  {
+   "id": "Alisa-FC.d+4",
+   "input": "FC.d+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-FC.d%2B4"
+  },
+  {
+   "id": "Alisa-FC.db+1+2",
+   "input": "FC.db+1+2",
+   "name": "Double Bull Shoot",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1+2",
+    "Opponent recovery on hit: FUFA",
+    "Side switch"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-FC.db%2B1%2B2"
+  },
+  {
+   "id": "Alisa-f,F+1+2",
+   "input": "f,F+1+2",
+   "name": "Worm Virus",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+4",
+   "counterHit": "+13",
+   "notes": [
+    "13 extra damage on CH, 28 in total"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2CF%2B1%2B2"
+  },
+  {
+   "id": "Alisa-f,F+2",
+   "input": "f,F+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+5a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2CF%2B2"
+  },
+  {
+   "id": "Alisa-f,F+2,3",
+   "input": "f,F+2,3",
+   "name": "Jumper Switch",
+   "parentId": "Alisa-f,F+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+28a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with ~7~8?F delay (character-dependent)",
+    "Input can be delayed 14F",
+    "Move can be delayed 8F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2CF%2B2%2C3"
+  },
+  {
+   "id": "Alisa-f,F+2,H.1+2",
+   "input": "f,F+2,H.1+2",
+   "name": "Emergency Hello World",
+   "parentId": "Alisa-f,F+2",
+   "hitLevels": "m,m,m,m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+25a (-1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit",
+    "Jail from 1st block",
+    "7 chip damage on block",
+    "Consumes 210F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2CF%2B2%2CH.1%2B2"
+  },
+  {
+   "id": "Alisa-f,F+3",
+   "input": "f,F+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2CF%2B3"
+  },
+  {
+   "id": "Alisa-f,F+3,4",
+   "input": "f,F+3,4",
+   "name": null,
+   "parentId": "Alisa-f,F+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+20a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Jail from 1st block",
+    "Enter DES with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2CF%2B3%2C4"
+  },
+  {
+   "id": "Alisa-f,F+3,4,4",
+   "input": "f,F+3,4,4",
+   "name": "Cutover",
+   "parentId": "Alisa-f,F+3,4",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": "+20a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd hit",
+    "Enter DES with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2CF%2B3%2C4%2C4"
+  },
+  {
+   "id": "Alisa-f,F+4",
+   "input": "f,F+4",
+   "name": "Sandbox",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-9~-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+9a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Knee",
+    "Transition to attack throw on front hit only",
+    "+8a (-1) on BT hit",
+    "Just frame input: Input 1 during frames 16-19? to add 5 more dmg"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2CF%2B4"
+  },
+  {
+   "id": "Alisa-f,f,F+1+2",
+   "input": "f,f,F+1+2",
+   "name": "Thruster Double Punch",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "-17a (-26)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Punishable with toekick on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2Cf%2CF%2B1%2B2"
+  },
+  {
+   "id": "Alisa-f,f,F+2",
+   "input": "f,f,F+2",
+   "name": "Linear Punch",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+5~+7",
+    "value": 7,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "[[Alisa_combos#Mini-combos|+28a (+20)]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "9 chip damage on block",
+    "Enter DES with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2Cf%2CF%2B2"
+  },
+  {
+   "id": "Alisa-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Alisa-f,f,F+3,4",
+   "input": "f,f,F+3,4",
+   "name": "Linear Dropkick",
+   "parentId": "Alisa-f,f,F+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+31a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Jail from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-f%2Cf%2CF%2B3%2C4"
+  },
+  {
+   "id": "Alisa-FUFT.1+2",
+   "input": "FUFT.1+2",
+   "name": "Reboot",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-FUFT.1%2B2"
+  },
+  {
+   "id": "Alisa-FUFT.1+2,3",
+   "input": "FUFT.1+2,3",
+   "name": "Reboot Meteor Kick",
+   "parentId": "Alisa-FUFT.1+2",
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": null,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+60a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-FUFT.1%2B2%2C3"
+  },
+  {
+   "id": "Alisa-H.2+3",
+   "input": "H.2+3",
+   "name": "Quick-fix Protocol",
+   "parentId": null,
+   "hitLevels": "m,m,m,M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "-17d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Balcony Break",
+    "Shift to attack throw on 1st hit",
+    "-1a (-10) on last hit, +1a (-8) when transitioning to SBT/DBT",
+    "Transition to DES r55 with 1+2 (+8/-17d)",
+    "Transition to SBT r53 with 3_4 (+10/-15d)",
+    "Transition to DBT r53 with f+3_f+4 (+10/-15d)",
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-H.2%2B3"
+  },
+  {
+   "id": "Alisa-H.d+1+2",
+   "input": "H.d+1+2",
+   "name": "Emergency Destructive Form",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cancel to r30 with db",
+    "Consumes 60F of remaining Heat time",
+    "75% damage reduction when absorbing attacks",
+    "Damage absorbed is recoverable",
+    "No hitstop during attack absorption",
+    "Automatic standing guard from frames 1 to 5",
+    "Can standing or crouching guard starting at frame 31"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-H.d%2B1%2B2"
+  },
+  {
+   "id": "Alisa-H.f+1+4",
+   "input": "H.f+1+4",
+   "name": "Emergency Dual Boot",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Consumes 150F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-H.f%2B1%2B4"
+  },
+  {
+   "id": "Alisa-hFC.1+2",
+   "input": "hFC.1+2",
+   "name": "Sad Hound",
+   "parentId": null,
+   "hitLevels": "L,L",
+   "lastHit": "L",
+   "startup": 21,
+   "block": {
+    "raw": "-11c",
+    "value": -11,
+    "crouch": true
+   },
+   "damage": 26,
+   "hit": "+5c",
+   "counterHit": null,
+   "notes": [
+    "Enter DES with n,1+2",
+    "Can be done from Crouch Level 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-hFC.1%2B2"
+  },
+  {
+   "id": "Alisa-Left throw",
+   "input": "Left throw",
+   "name": "Compression",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1",
+    "Opponent recovery on hit: FDFA",
+    "Can side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-Left%20throw"
+  },
+  {
+   "id": "Alisa-OTG.db+1+2",
+   "input": "OTG.db+1+2",
+   "name": "Ground Rocket Punch",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 25,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+4a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-OTG.db%2B1%2B2"
+  },
+  {
+   "id": "Alisa-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Radiant Pegasus Bomb",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-R.df%2B1%2B2"
+  },
+  {
+   "id": "Alisa-Right throw",
+   "input": "Right throw",
+   "name": "Hat Trick",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Throw break: 2",
+    "Opponent recovery on hit: FUFA perpendicular to Alisa"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-Right%20throw"
+  },
+  {
+   "id": "Alisa-SBT.1",
+   "input": "SBT.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-SBT.1"
+  },
+  {
+   "id": "Alisa-SBT.1+2",
+   "input": "SBT.1+2",
+   "name": "Wire Clipper",
+   "parentId": null,
+   "hitLevels": "h!",
+   "lastHit": "h!",
+   "startup": 27,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-SBT.1%2B2"
+  },
+  {
+   "id": "Alisa-SBT.1,2",
+   "input": "SBT.1,2",
+   "name": null,
+   "parentId": "Alisa-SBT.1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+2",
+   "counterHit": "+7c",
+   "notes": [
+    "Spike",
+    "Combo from 1st hit with 1f delay",
+    "Rest of the string is natural on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-SBT.1%2C2"
+  },
+  {
+   "id": "Alisa-SBT.1,2,1",
+   "input": "SBT.1,2,1",
+   "name": null,
+   "parentId": "Alisa-SBT.1,2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "-20",
+   "counterHit": "-12",
+   "notes": [
+    "Combo from 2nd CH",
+    "Less safe on hit than on block without CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-SBT.1%2C2%2C1"
+  },
+  {
+   "id": "Alisa-SBT.1,2,1,3+4",
+   "input": "SBT.1,2,1,3+4",
+   "name": "Hard Reset",
+   "parentId": "Alisa-SBT.1,2,1",
+   "hitLevels": "m,m,m,m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 65,
+   "hit": "+4a (-13)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 3rd hit",
+    "Combo from 2nd CH",
+    "Transition to DES with input SBT.1,2,1,3+4,1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-SBT.1%2C2%2C1%2C3%2B4"
+  },
+  {
+   "id": "Alisa-SBT.2",
+   "input": "SBT.2",
+   "name": "Linear Elbow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+6a (-4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Transition to DES with SBT.1+2",
+    "Hitstop 20f on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-SBT.2"
+  },
+  {
+   "id": "Alisa-SBT.3",
+   "input": "SBT.3",
+   "name": "Eject Slider",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4c~+8c",
+   "counterHit": "[[Alisa_combos#Staples|+28a]]",
+   "notes": [
+    "Frame advantage +8c~+12c on shallow hit, +32 on CH",
+    "fs9~20 on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-SBT.3"
+  },
+  {
+   "id": "Alisa-SBT.4",
+   "input": "SBT.4",
+   "name": "Upstream",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-27",
+    "value": -27,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "[[Alisa_combos#Staples|+68a]]",
+   "counterHit": null,
+   "notes": [
+    "Steel pedal"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-SBT.4"
+  },
+  {
+   "id": "Alisa-SBT.D",
+   "input": "SBT.D",
+   "name": "Abort",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to r32 BKP with B (Backswing)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-SBT.D"
+  },
+  {
+   "id": "Alisa-SS.4",
+   "input": "SS.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 24,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-SS.4"
+  },
+  {
+   "id": "Alisa-SS.4,1+2",
+   "input": "SS.4,1+2",
+   "name": "Happy Propeller",
+   "parentId": "Alisa-SS.4",
+   "hitLevels": "L,h,h,h,m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-SS.4%2C1%2B2"
+  },
+  {
+   "id": "Alisa-u+1+2",
+   "input": "u+1+2",
+   "name": "Gigabyte Hammer",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 33,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "[[Alisa_combos#Staples|+56a]]",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-u%2B1%2B2"
+  },
+  {
+   "id": "Alisa-ub+1",
+   "input": "ub+1",
+   "name": "Shortcut",
+   "parentId": null,
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+8c",
+   "counterHit": "+33d",
+   "notes": [
+    "Floor Break",
+    "Weapon",
+    "2 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ub%2B1"
+  },
+  {
+   "id": "Alisa-ub+2",
+   "input": "ub+2",
+   "name": "Overload",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+12c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "9 chip damage on block, +0 block advantage on attack absorption",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ub%2B2"
+  },
+  {
+   "id": "Alisa-ub+3+4",
+   "input": "ub+3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 37,
+   "block": {
+    "raw": "+2c~+4c",
+    "value": 4,
+    "crouch": true
+   },
+   "damage": 25,
+   "hit": "+25a",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ub%2B3%2B4"
+  },
+  {
+   "id": "Alisa-ub+3+4,1+2",
+   "input": "ub+3+4,1+2",
+   "name": "Docking Bay",
+   "parentId": "Alisa-ub+3+4",
+   "hitLevels": "M,m",
+   "lastHit": "m",
+   "startup": 37,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+32a (+22)",
+   "counterHit": null,
+   "notes": [
+    "Head"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ub%2B3%2B4%2C1%2B2"
+  },
+  {
+   "id": "Alisa-ub+4",
+   "input": "ub+4",
+   "name": "1st Hit",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ub%2B4"
+  },
+  {
+   "id": "Alisa-ub+4,1",
+   "input": "ub+4,1",
+   "name": "2nd Hit",
+   "parentId": "Alisa-ub+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-21",
+    "value": -21,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "-8",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ub%2B4%2C1"
+  },
+  {
+   "id": "Alisa-ub+4,1,1",
+   "input": "ub+4,1,1",
+   "name": "3rd Hit",
+   "parentId": "Alisa-ub+4,1",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-20",
+    "value": -20,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "-9",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "10-hit combo string",
+    "Combo from 1st CH or 2nd hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ub%2B4%2C1%2C1"
+  },
+  {
+   "id": "Alisa-ub+4,1,1,2",
+   "input": "ub+4,1,1,2",
+   "name": "4th Hit",
+   "parentId": "Alisa-ub+4,1,1",
+   "hitLevels": "m,m,m,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "Combo from 1st CH or 3rd hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ub%2B4%2C1%2C1%2C2"
+  },
+  {
+   "id": "Alisa-ub+4,1,1,2,1",
+   "input": "ub+4,1,1,2,1",
+   "name": "5th Hit",
+   "parentId": "Alisa-ub+4,1,1,2",
+   "hitLevels": "m,m,m,h,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ub%2B4%2C1%2C1%2C2%2C1"
+  },
+  {
+   "id": "Alisa-ub+4,1,1,2,1,1",
+   "input": "ub+4,1,1,2,1,1",
+   "name": "6th Hit",
+   "parentId": "Alisa-ub+4,1,1,2,1",
+   "hitLevels": "m,m,m,h,h,m,M,M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Weapon",
+    "10-hit combo string",
+    "Combo from 5th hit",
+    "1 chip damage on block",
+    "3 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ub%2B4%2C1%2C1%2C2%2C1%2C1"
+  },
+  {
+   "id": "Alisa-ub+4,1,1,2,1,1,3+4",
+   "input": "ub+4,1,1,2,1,1,3+4",
+   "name": "7th Hit",
+   "parentId": "Alisa-ub+4,1,1,2,1,1",
+   "hitLevels": "m,m,m,h,h,m,M,M,L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-29",
+    "value": -29,
+    "crouch": false
+   },
+   "damage": 57,
+   "hit": "+15a",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ub%2B4%2C1%2C1%2C2%2C1%2C1%2C3%2B4"
+  },
+  {
+   "id": "Alisa-ub+4,1,1,2,1,1,3+4,3",
+   "input": "ub+4,1,1,2,1,1,3+4,3",
+   "name": "8th Hit",
+   "parentId": "Alisa-ub+4,1,1,2,1,1,3+4",
+   "hitLevels": "m,m,m,h,h,m,M,M,L,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-65",
+    "value": -65,
+    "crouch": false
+   },
+   "damage": 72,
+   "hit": "-40",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "Combo from 7th hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ub%2B4%2C1%2C1%2C2%2C1%2C1%2C3%2B4%2C3"
+  },
+  {
+   "id": "Alisa-ub+4,1,1,2,1,1,3+4,3,2",
+   "input": "ub+4,1,1,2,1,1,3+4,3,2",
+   "name": "9th Hit",
+   "parentId": "Alisa-ub+4,1,1,2,1,1,3+4,3",
+   "hitLevels": "m,m,m,h,h,m,M,M,L,m,M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-30",
+    "value": -30,
+    "crouch": false
+   },
+   "damage": 92,
+   "hit": "-38a (-45)",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "Combo from 8th hit",
+    "Available only as combo from previous hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ub%2B4%2C1%2C1%2C2%2C1%2C1%2C3%2B4%2C3%2C2"
+  },
+  {
+   "id": "Alisa-ub+4,1,1,2,1,1,3+4,3,2,2",
+   "input": "ub+4,1,1,2,1,1,3+4,3,2,2",
+   "name": "10 Hit Combo",
+   "parentId": "Alisa-ub+4,1,1,2,1,1,3+4,3,2",
+   "hitLevels": "m,m,m,h,h,m,M,M,L,m,M,M,M,h,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 118,
+   "hit": "+3a (-15)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "10-hit combo string",
+    "Combo from 9th hit",
+    "Last chainsaw hit rarely connects because of its high hitbox, -17 if blocked",
+    "1 chip damage on block",
+    "3 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ub%2B4%2C1%2C1%2C2%2C1%2C1%2C3%2B4%2C3%2C2%2C2"
+  },
+  {
+   "id": "Alisa-ub,b",
+   "input": "ub,b",
+   "name": "Retro Rockets",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ub%2Cb"
+  },
+  {
+   "id": "Alisa-uf+1",
+   "input": "uf+1",
+   "name": "Brute Force Attack",
+   "parentId": null,
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 58,
+   "hit": "+68a (+52)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Transition to SBT on hit with 3_4",
+    "Transition to DBT on hit with f+3_f+4",
+    "2nd and 3rd hit available only as combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-uf%2B1"
+  },
+  {
+   "id": "Alisa-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Spam Bomb",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1+2",
+    "Opponent recovery on hit: FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-uf%2B1%2B2"
+  },
+  {
+   "id": "Alisa-uf+2",
+   "input": "uf+2",
+   "name": "Image Cutter",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+20a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Homing",
+    "Balcony Break",
+    "Weapon",
+    "6 chip damage on block",
+    "11 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-uf%2B2"
+  },
+  {
+   "id": "Alisa-uf+3",
+   "input": "uf+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-52",
+    "value": -52,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "-25",
+   "counterHit": null,
+   "notes": [
+    "Transition to SBT with input 3_4",
+    "Transition to DBT with input f+3_f+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-uf%2B3"
+  },
+  {
+   "id": "Alisa-uf+3,2",
+   "input": "uf+3,2",
+   "name": "Cradle Star",
+   "parentId": "Alisa-uf+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+6c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Combo from 1st hit",
+    "Available only as a combo from 1st hit",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-uf%2B3%2C2"
+  },
+  {
+   "id": "Alisa-uf+3+4",
+   "input": "uf+3+4",
+   "name": "Downstream",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 38,
+   "block": {
+    "raw": "+0~+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-uf%2B3%2B4"
+  },
+  {
+   "id": "Alisa-uf+4",
+   "input": "uf+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-uf%2B4"
+  },
+  {
+   "id": "Alisa-uf+4,4",
+   "input": "uf+4,4",
+   "name": "Inbound Kick",
+   "parentId": "Alisa-uf+4",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "[[Alisa_combos#Staples|+45a (+37)]]",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Jail from 1st block",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-uf%2B4%2C4"
+  },
+  {
+   "id": "Alisa-ws1",
+   "input": "ws1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ws1"
+  },
+  {
+   "id": "Alisa-ws1+2",
+   "input": "ws1+2",
+   "name": "Cute But Deadly",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+21",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Hold input to power up"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ws1%2B2"
+  },
+  {
+   "id": "Alisa-ws1+2*",
+   "input": "ws1+2*",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+21",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Hold input to power up"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ws1%2B2*"
+  },
+  {
+   "id": "Alisa-ws1+2**",
+   "input": "ws1+2**",
+   "name": "Cute But Deadly (Hold)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 39,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+33a",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "11 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ws1%2B2**"
+  },
+  {
+   "id": "Alisa-ws1,2",
+   "input": "ws1,2",
+   "name": null,
+   "parentId": "Alisa-ws1",
+   "hitLevels": "M,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Enter DES with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ws1%2C2"
+  },
+  {
+   "id": "Alisa-ws1,2,3",
+   "input": "ws1,2,3",
+   "name": "Spear Fishing",
+   "parentId": "Alisa-ws1,2",
+   "hitLevels": "M,h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+33a (+23)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH with 5f delay",
+    "Input can be delayed 10f",
+    "Enter DES with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ws1%2C2%2C3"
+  },
+  {
+   "id": "Alisa-ws2",
+   "input": "ws2",
+   "name": "Digital Lift",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "[[Alisa_combos#Staples|+33a (+23)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Transition to SBT 3_4",
+    "Transition to DBT f+3_f+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ws2"
+  },
+  {
+   "id": "Alisa-ws3",
+   "input": "ws3",
+   "name": "Clockwork (CLK)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+15",
+   "counterHit": null,
+   "notes": [
+    "Cancel with B",
+    "Actionable after 15 frames"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ws3"
+  },
+  {
+   "id": "Alisa-ws3,B",
+   "input": "CLK.B",
+   "name": "Clockwork Cancel",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Cancel with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ws3%2CB"
+  },
+  {
+   "id": "Alisa-ws4",
+   "input": "ws4",
+   "name": "Key Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Alisa_movelist#Alisa-ws4"
+  }
+ ]
+}

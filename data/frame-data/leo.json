@@ -1,0 +1,3196 @@
+{
+ "character": "Leo",
+ "slug": "leo",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Leo-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-1"
+  },
+  {
+   "id": "Leo-1+2",
+   "input": "1+2",
+   "name": "Dual Thunder Fists",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+11a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "-7 frame advantage and 10 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-1%2B2"
+  },
+  {
+   "id": "Leo-1,2",
+   "input": "1,2",
+   "name": "He Zi Shou",
+   "parentId": "Leo-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 1st hit",
+    "Enter KNK r28 with b (-9/+2)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-1%2C2"
+  },
+  {
+   "id": "Leo-1,2,1",
+   "input": "1,2,1",
+   "name": null,
+   "parentId": "Leo-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-5~-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+6",
+   "counterHit": "+9",
+   "notes": [
+    "Combo from 2nd CH with 9F delay",
+    "Interrupt with i1 from 1st block",
+    "Move can be delayed by 9F",
+    "Input can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-1%2C2%2C1"
+  },
+  {
+   "id": "Leo-1,2,1,1",
+   "input": "1,2,1,1",
+   "name": "Liang Yi Zhou",
+   "parentId": "Leo-1,2,1",
+   "hitLevels": "h,h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": "+12a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Combo from 2nd CH or 3rd hit",
+    "Move cannot be interrupted",
+    "Move is delayed 1F",
+    "Move cannot be delayed",
+    "Input cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-1%2C2%2C1%2C1"
+  },
+  {
+   "id": "Leo-1,2,1,4",
+   "input": "1,2,1,4",
+   "name": "Wai Bai Tui",
+   "parentId": "Leo-1,2,1",
+   "hitLevels": "h,h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-6~-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 61,
+   "hit": "+32a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH or 3rd hit",
+    "Interrupt with i2 from 3rd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-1%2C2%2C1%2C4"
+  },
+  {
+   "id": "Leo-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Gain LTG"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Leo-1,2,4",
+   "input": "1,2,4",
+   "name": "Ye Chui",
+   "parentId": "Leo-1,2",
+   "hitLevels": "h,h,L",
+   "lastHit": "L",
+   "startup": 10,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+3",
+   "counterHit": "+8a",
+   "notes": [
+    "Combo from 2nd CH with 6F delay",
+    "Interrupt with i4 from 1st block",
+    "Move can be delayed by 11F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-1%2C2%2C4"
+  },
+  {
+   "id": "Leo-1+3",
+   "input": "1+3",
+   "name": "Bao Hu Gui Shan",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-1%2B3"
+  },
+  {
+   "id": "Leo-1,4",
+   "input": "1,4",
+   "name": "Lian Tan Jin Ji Du Li",
+   "parentId": "Leo-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+11",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Jail from 1st block",
+    "Combo from 1st hit",
+    "Can be punished with an i14 mid or i16 high crush mid (when Heat Burst is not activated)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-1%2C4"
+  },
+  {
+   "id": "Leo-2",
+   "input": "2",
+   "name": "Right Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-2"
+  },
+  {
+   "id": "Leo-2,1",
+   "input": "2,1",
+   "name": "Xiang Long Shi Chong Tian Zhang",
+   "parentId": "Leo-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-7~-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-2%2C1"
+  },
+  {
+   "id": "Leo-2,2",
+   "input": "2,2",
+   "name": "Xiang Long Shi Ling Zhou",
+   "parentId": "Leo-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Combo from 1st hit",
+    "Interrupt with i2 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-2%2C2"
+  },
+  {
+   "id": "Leo-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-2%2B3"
+  },
+  {
+   "id": "Leo-2+4",
+   "input": "2+4",
+   "name": "Dan Yang Da",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "Side switch on hit",
+    "Deals 4 more damage at the wall"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-2%2B4"
+  },
+  {
+   "id": "Leo-3",
+   "input": "3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-3"
+  },
+  {
+   "id": "Leo-3,2",
+   "input": "3,2",
+   "name": null,
+   "parentId": "Leo-3",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Move cannot be interrupted",
+    "Enter BOK -6 +5 with d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-3%2C2"
+  },
+  {
+   "id": "Leo-3,2,3",
+   "input": "3,2,3",
+   "name": "Wu Dang Xuan Feng Jiao",
+   "parentId": "Leo-3,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-7~-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+13a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 2nd CH",
+    "Interrupt with i3 from 2nd block",
+    "Cancel to -15 -4 with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-3%2C2%2C3"
+  },
+  {
+   "id": "Leo-3,2,4",
+   "input": "3,2,4",
+   "name": "Wu Dang Jin Ji Du Li",
+   "parentId": "Leo-3,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "+9~+10",
+    "value": 10,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+15g",
+   "counterHit": "[[Leo combos#Mini-combos|+19]]",
+   "notes": [
+    "Knee",
+    "Combo from 2nd CH",
+    "Interrupt with i4 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-3%2C2%2C4"
+  },
+  {
+   "id": "Leo-4",
+   "input": "4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+6",
+   "counterHit": "[[Leo combos#Mini-combos|+31a]]",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-4"
+  },
+  {
+   "id": "Leo-b+1",
+   "input": "b+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B1"
+  },
+  {
+   "id": "Leo-b+1,1+2",
+   "input": "b+1,1+2",
+   "name": "Ding Zhou Meng Po Kao",
+   "parentId": "Leo-b+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-12~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Shoulder",
+    "Combo from 1st hit with 2F delay",
+    "Combo from 1st CH with 10F delay",
+    "Interrupt with i3 from 1st block",
+    "Transition to BOK r28? with d (-10/+11)",
+    "Move can be delayed by 16F",
+    "Input can be delayed by 18F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B1%2C1%2B2"
+  },
+  {
+   "id": "Leo-b+1+2",
+   "input": "b+1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-24~-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "-11",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B1%2B2"
+  },
+  {
+   "id": "Leo-b+1+2,1+2",
+   "input": "b+1+2,1+2",
+   "name": null,
+   "parentId": "Leo-b+1+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-14~-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "-3",
+   "counterHit": "+7",
+   "notes": [
+    "Shoulder",
+    "Combo from 1st hit",
+    "Jail from 1st block with ?F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Leo-b+1+2,1+2,2",
+   "input": "b+1+2,1+2,2",
+   "name": "Jin Gang Hua Shan Tuo Tian Zhang",
+   "parentId": "Leo-b+1+2,1+2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 83,
+   "hit": "+17d (+12)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH",
+    "Power up with motion input d,df,f+2",
+    "Interrupt with i2 from 1st block",
+    "12 chip damage on block with motion input",
+    "Deals 25 damage without motion input"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B1%2B2%2C1%2B2%2C2"
+  },
+  {
+   "id": "Leo-b+1+3",
+   "input": "b+1+3",
+   "name": "Shi Zi Xiao Zhang Kou",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Parries high and mid punches and kicks"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B1%2B3"
+  },
+  {
+   "id": "Leo-b+1+3,P.2",
+   "input": "b+1+3,P.2",
+   "name": "Shang Bu Zhuang Quan",
+   "parentId": "Leo-b+1+3",
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": null,
+   "block": {
+    "raw": "-9~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "-9a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from parry",
+    "Gain LTG on hit",
+    "+9a on hit during LTG"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B1%2B3%2CP.2"
+  },
+  {
+   "id": "Leo-b+1+4",
+   "input": "b+1+4",
+   "name": "Cuo Zhang",
+   "parentId": null,
+   "hitLevels": "h,l",
+   "lastHit": "l",
+   "startup": 19,
+   "block": {
+    "raw": "-12~-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+3",
+   "counterHit": "[[Leo combos#Mini-combos|+14]]",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B1%2B4"
+  },
+  {
+   "id": "Leo-b+1,4",
+   "input": "b+1,4",
+   "name": "Ding Zhou Jin Ji Du Li",
+   "parentId": "Leo-b+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+15g",
+   "counterHit": "[[Leo combos#Mini-combos|+19]]",
+   "notes": [
+    "Knee",
+    "Combo from 1st CH",
+    "Interrupt with i5 from 1st block",
+    "Whiffs vs SSL from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B1%2C4"
+  },
+  {
+   "id": "Leo-b+2",
+   "input": "b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B2"
+  },
+  {
+   "id": "Leo-b+2,1",
+   "input": "b+2,1",
+   "name": "Wu Hu Chu Dong",
+   "parentId": "Leo-b+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-4~-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B2%2C1"
+  },
+  {
+   "id": "Leo-b+2,1+2",
+   "input": "b+2,1+2",
+   "name": "Er Lang Dan Shan",
+   "parentId": "Leo-b+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-11c~-10c",
+    "value": -10,
+    "crouch": true
+   },
+   "damage": 32,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Combo from 1st hit",
+    "Interrupt with i5 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B2%2C1%2B2"
+  },
+  {
+   "id": "Leo-b+2+3",
+   "input": "b+2+3",
+   "name": "Ye Kua",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 30,
+   "block": {
+    "raw": "-8~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+23g",
+   "counterHit": "[[Leo combos#Staples|+28a]]",
+   "notes": [
+    "Parries high and mid punches",
+    "Hit after parry is the same as on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B2%2B3"
+  },
+  {
+   "id": "Leo-b+2+4",
+   "input": "b+2+4",
+   "name": "Shi Zi Zhou",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Parries high and mid punches and kicks",
+    "Side switch on punch parry (+5)",
+    "25 damage on kick parry (+1d), does not Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B2%2B4"
+  },
+  {
+   "id": "Leo-b+3",
+   "input": "b+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-7~-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B3"
+  },
+  {
+   "id": "Leo-b+3,1",
+   "input": "b+3,1",
+   "name": "Ying Mian Tui",
+   "parentId": "Leo-b+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st hit",
+    "Interrupt with i1 from 1st block",
+    "Enter BOK -8 +3 with d",
+    "Enter KNK -10 +1 with b"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B3%2C1"
+  },
+  {
+   "id": "Leo-b+3,1,LTG.2",
+   "input": "b+3,1,LTG.2",
+   "name": "Jue Zhao Ying Mian Tui",
+   "parentId": "Leo-b+3,1",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 67,
+   "hit": "+25a (+15)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "+10a on 2nd whiff and 3rd hit",
+    "42 damage from 1st hit with scaling",
+    "Interrupt with i1 from 1st block",
+    "10 chip damage on block",
+    "Consumes 210F of heat timer during heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B3%2C1%2CLTG.2"
+  },
+  {
+   "id": "Leo-b+3+4",
+   "input": "b+3+4",
+   "name": "Tui Bu Jin Ji Du Li",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Stance moves can be delayed by 14F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B3%2B4"
+  },
+  {
+   "id": "Leo-b+4",
+   "input": "b+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B4"
+  },
+  {
+   "id": "Leo-b+4,1",
+   "input": "b+4,1",
+   "name": "Dragon&#039;s Impact",
+   "parentId": "Leo-b+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-12~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+15a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Shoulder",
+    "Combo from 1st hit",
+    "Interrupt with i5 from 1st block",
+    "Cancel to FC -16 -3 with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B4%2C1"
+  },
+  {
+   "id": "Leo-b+4,1~4",
+   "input": "b+4,1~4",
+   "name": "Dragon&#039;s Impact > Jin Ji Du Li",
+   "parentId": "Leo-b+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "+9~+10",
+    "value": 10,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+15g",
+   "counterHit": "+19",
+   "notes": [
+    "Knee",
+    "Combo from 1st hit",
+    "Interrupt with i17 from 1st block",
+    "Whiffs vs SS, SW from 1st block",
+    "Enter CD -5 +1 +5 with df"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-b%2B4%2C1~4"
+  },
+  {
+   "id": "Leo-Back throw",
+   "input": "Back throw",
+   "name": "Yang Di Tou",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "Deals 10 more damage at the wall"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-Back%20throw"
+  },
+  {
+   "id": "Leo-BOK.1",
+   "input": "BOK.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "+9s on hit when performing BOK.1,2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-BOK.1"
+  },
+  {
+   "id": "Leo-BOK.1+2",
+   "input": "BOK.1+2",
+   "name": "Lao Pao Ba",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-12~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "[[Leo combos#Wall|+15a]]",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Balcony Break",
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-BOK.1%2B2"
+  },
+  {
+   "id": "Leo-BOK.1,2",
+   "input": "BOK.1,2",
+   "name": "Ya Sui Ying Quan",
+   "parentId": "Leo-BOK.1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-14~-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "[[Leo combos#Staples|+71a (+55)]]/[[Leo combos#Staples|+72a (+56)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Jail from 1st block",
+    "Airborne combo from 1st hit (+72a (+56))",
+    "Transition to LTG r47 on hit with 1+2 (+56a (+40)/+57a (+41))"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-BOK.1%2C2"
+  },
+  {
+   "id": "Leo-BOK.2",
+   "input": "BOK.2",
+   "name": "Fan Lan Chui",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-9~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "[[Leo combos#Staples|+41a (+31)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-BOK.2"
+  },
+  {
+   "id": "Leo-BOK.3",
+   "input": "BOK.3",
+   "name": "Startled Crane",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 21,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "[[Leo combos#Mini-combos|+15a]]",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-BOK.3"
+  },
+  {
+   "id": "Leo-BOK.3+4",
+   "input": "BOK.3+4",
+   "name": "Shuang Sao Tui",
+   "parentId": null,
+   "hitLevels": "L,l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "1st forces crouching against crouching opponents (opponents recover standing after 2nd hit)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-BOK.3%2B4"
+  },
+  {
+   "id": "Leo-BOK.4",
+   "input": "BOK.4",
+   "name": "Jin Ji Du Li",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+15g",
+   "counterHit": "[[Leo combos#Staples|+19]]",
+   "notes": [
+    "Stance moves may be delayed by 11F",
+    "4f timestop on CH",
+    "Enter CD r24 with df (-5/+1/+5)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-BOK.4"
+  },
+  {
+   "id": "Leo-BT.1+2",
+   "input": "BT.1+2",
+   "name": "Tui Bu Dan Yi",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-20",
+    "value": -20,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+1a (-8)",
+   "counterHit": "+22a (-14)",
+   "notes": [
+    "Balcony Break",
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-BT.1%2B2"
+  },
+  {
+   "id": "Leo-CD.1",
+   "input": "CD.1",
+   "name": "Lei Zhang",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-13~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "-1",
+   "counterHit": "[[Leo combos#Mini-combos|+11]]",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-CD.1"
+  },
+  {
+   "id": "Leo-CD.2",
+   "input": "CD.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Transition to KNK r28 with b (-9/+9)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-CD.2"
+  },
+  {
+   "id": "Leo-CD.2,1",
+   "input": "CD.2,1",
+   "name": "Lightning Spear",
+   "parentId": "Leo-CD.2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-6~-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+10g",
+   "counterHit": "[[Leo combos#Staples|+59a]]",
+   "notes": [
+    "Wall Crush on hit +22cg~23cg; 3 chip damage",
+    "Elbow",
+    "Combo from 1st hit with 8F delay",
+    "Interrupt with i2 from 1st block",
+    "Move can be delayed by 4F",
+    "Input can be delayed by 8F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-CD.2%2C1"
+  },
+  {
+   "id": "Leo-CD.2,4",
+   "input": "CD.2,4",
+   "name": "Lightning Skypiercer",
+   "parentId": "Leo-CD.2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-4~-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+10d (+0)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 8F delay",
+    "Interrupt with i9 from 1st block",
+    "Whiffs vs SS and SW from 1st block",
+    "Move can be delayed by 4F",
+    "Input can be delayed by 8F",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-CD.2%2C4"
+  },
+  {
+   "id": "Leo-CD.3+4",
+   "input": "CD.3+4",
+   "name": "Swallow Step",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-6~-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+13g",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-CD.3%2B4"
+  },
+  {
+   "id": "Leo-d+1",
+   "input": "d+1",
+   "name": "Fu Hu",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-2~-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+5c",
+   "counterHit": "[[Leo combos#Mini-combo|+13]]",
+   "notes": [
+    "Spike",
+    "Enter FC with d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-d%2B1"
+  },
+  {
+   "id": "Leo-d+1+2",
+   "input": "d+1+2",
+   "name": "Fo Bu",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Stance moves may be delayed by 8F",
+    "Transtiion to FC r34 with no input",
+    "Can buffer FC moves from frame 29",
+    "Cannot block in stance",
+    "i35 standing block (i37 from certain stance transitions)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-d%2B1%2B2"
+  },
+  {
+   "id": "Leo-d+2",
+   "input": "d+2",
+   "name": "Pi Zhong",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "+4c",
+    "value": 4,
+    "crouch": true
+   },
+   "damage": 23,
+   "hit": "+9c",
+   "counterHit": "[[Leo combos#Staples|+56a]]",
+   "notes": [
+    "Spike",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-d%2B2"
+  },
+  {
+   "id": "Leo-d+3",
+   "input": "d+3",
+   "name": "Crouch Spin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-d%2B3"
+  },
+  {
+   "id": "Leo-d+3+4",
+   "input": "d+3+4",
+   "name": "Crouch Shin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-d%2B3%2B4"
+  },
+  {
+   "id": "Leo-d+4",
+   "input": "d+4",
+   "name": "Sao Tang Ti",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-11~-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-d%2B4"
+  },
+  {
+   "id": "Leo-d+4,2",
+   "input": "d+4,2",
+   "name": "Sao Tang Ti > Shang Bu Zhuang Zhang",
+   "parentId": "Leo-d+4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-5~-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "-7d",
+   "counterHit": "+3d",
+   "notes": [
+    "Combo from 1st CH",
+    "Interrupt with i7 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block",
+    "Gain LTG -11d -1d on hit with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-d%2B4%2C2"
+  },
+  {
+   "id": "Leo-db+1",
+   "input": "db+1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-db%2B1"
+  },
+  {
+   "id": "Leo-db+1+2",
+   "input": "db+1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-9~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Enter BOK -12 +4 with d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-db%2B1%2B2"
+  },
+  {
+   "id": "Leo-db+1+2,1",
+   "input": "db+1+2,1",
+   "name": "Ba Wang Zhe Jiang",
+   "parentId": "Leo-db+1+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-12~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+22a (+17)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with delay",
+    "Interrupt with i4 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-db%2B1%2B2%2C1"
+  },
+  {
+   "id": "Leo-db+2",
+   "input": "db+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-db%2B2"
+  },
+  {
+   "id": "Leo-db+2,4",
+   "input": "db+2,4",
+   "name": "Bei Zhan Juan Long Jiao",
+   "parentId": "Leo-db+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-9~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+12a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +62a (+42)",
+    "Balcony Break",
+    "Combo from 1st hit with 14F delay",
+    "Interrupt with i1 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-db%2B2%2C4"
+  },
+  {
+   "id": "Leo-db+3",
+   "input": "db+3",
+   "name": "Lie Huo Fan Jiao",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 31,
+   "block": {
+    "raw": "-8~-9",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "[[Leo combos#Staples|+38a (+28)]]",
+   "counterHit": null,
+   "notes": [
+    "No crouching state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-db%2B3"
+  },
+  {
+   "id": "Leo-db+4",
+   "input": "db+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-31~-29",
+    "value": -29,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+2",
+   "counterHit": "[[Leo combos#Staples|+33a]]",
+   "notes": [
+    "Clean hit +2",
+    "Staggers on block",
+    "Causes float on hit if db+4,1 is input"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-db%2B4"
+  },
+  {
+   "id": "Leo-db+4,1",
+   "input": "db+4,1",
+   "name": "Qian Sao Lei Wang Quan",
+   "parentId": "Leo-db+4",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-16~-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+8a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "+14a (+7)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-db%2B4%2C1"
+  },
+  {
+   "id": "Leo-db+4,1,LTG.1+2",
+   "input": "db+4,1,LTG.1+2",
+   "name": "Jue Zhao Qian Sao Lei Wang Quan",
+   "parentId": "Leo-db+4,1",
+   "hitLevels": "L,m,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-15~-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 58,
+   "hit": "+6a (-3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Shoulder",
+    "Combo from 1st hit",
+    "+27a (+17)",
+    "Jail from 2nd block with ?F delay",
+    "8 chip damage on block",
+    "Partially consumes remaining heat time during heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-db%2B4%2C1%2CLTG.1%2B2"
+  },
+  {
+   "id": "Leo-d,df,f",
+   "input": "d,df,f",
+   "name": "Jin Bu",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cancel to SS with U",
+    "Stance moves can be delayed by 22F",
+    "Cannot be buffered",
+    "Stance moves can be buffered out of heat dash",
+    "Cannot block in stance",
+    "Transition to r6? hFC with alternate input d,DF",
+    "cs1~20",
+    "Cannot access stance moves"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-d%2Cdf%2Cf"
+  },
+  {
+   "id": "Leo-df+1",
+   "input": "df+1",
+   "name": "Quick Upper",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-1~0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-df%2B1"
+  },
+  {
+   "id": "Leo-df+1,2",
+   "input": "df+1,2",
+   "name": "Shuang Huan Da",
+   "parentId": "Leo-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+9d",
+   "counterHit": "[[Leo combos#Mini-combos|+34d (+26)]]",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 1st CH with 8F delay",
+    "Interrupt with i3 from 1st block",
+    "Move can be delayed 4F",
+    "Input can be delayed 8F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-df%2B1%2C2"
+  },
+  {
+   "id": "Leo-df+2",
+   "input": "df+2",
+   "name": "Sheng Pao",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "[[Leo combos#Staples|+28a (+18)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-df%2B2"
+  },
+  {
+   "id": "Leo-df+2+3",
+   "input": "df+2+3",
+   "name": "Gui Xi",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 21,
+   "block": {
+    "raw": "-12~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+5",
+   "counterHit": "[[Leo combos#Staples|+21a]]",
+   "notes": [
+    "Recovers 4F faster on hit (t48 r26)",
+    "2nd active frame is inactive when blocked on 1st active frame",
+    "Recovers 1F slower on block (t52 r31)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-df%2B2%2B3"
+  },
+  {
+   "id": "Leo-df+3",
+   "input": "df+3",
+   "name": "Chuan Pao",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+6a (-3)",
+   "counterHit": "+27a (-9)",
+   "notes": [
+    "Homing",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-df%2B3"
+  },
+  {
+   "id": "Leo-df+4",
+   "input": "df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-df%2B4"
+  },
+  {
+   "id": "Leo-f+1+2",
+   "input": "f+1+2",
+   "name": "Bei Zhe Kao",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-14~-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+10a (+1)",
+   "counterHit": "[[Leo combos#Staples|+56a]]",
+   "notes": [
+    "Balcony Break",
+    "Shoulder"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-f%2B1%2B2"
+  },
+  {
+   "id": "Leo-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "0~+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-f%2B2"
+  },
+  {
+   "id": "Leo-f+2,2",
+   "input": "f+2,2",
+   "name": "Heng Da Er Lang Dan Shan",
+   "parentId": "Leo-f+2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+8",
+   "counterHit": "+25d",
+   "notes": [
+    "Combo from 1st hit with 6F delay",
+    "Move cannot be interrupted",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 12F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-f%2B2%2C2"
+  },
+  {
+   "id": "Leo-f+2+3",
+   "input": "f+2+3",
+   "name": "Xiang Chui",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "-9~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+11a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Sidesteps to the right"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-f%2B2%2B3"
+  },
+  {
+   "id": "Leo-f+2,4",
+   "input": "f+2,4",
+   "name": "Heng Da Bai Tui",
+   "parentId": "Leo-f+2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-1~0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 7F delay",
+    "Jail from 1st block with no delay",
+    "Enter r20 CD -1 +7 with df",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 12F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-f%2B2%2C4"
+  },
+  {
+   "id": "Leo-f+2,4,LTG.3",
+   "input": "f+2,4,LTG.3",
+   "name": "Jue Zhao Heng Da Bai Tui",
+   "parentId": "Leo-f+2,4",
+   "hitLevels": "h,h,M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-3c~?",
+    "value": -3,
+    "crouch": true
+   },
+   "damage": 50,
+   "hit": "[[Leo combos#Mini-combos|+16d]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Combo from 1st hit",
+    "Jail from 1st block with ?F delay",
+    "Transition to BOK with D (±0c~?/+19d~+22d",
+    "8 chip damage on block",
+    "Consumes 240F of heat timer during heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-f%2B2%2C4%2CLTG.3"
+  },
+  {
+   "id": "Leo-f+3",
+   "input": "f+3",
+   "name": "Bai Tui",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "0~+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+4",
+   "counterHit": "[[Leo combos#Mini-combos|+27a]]",
+   "notes": [
+    "Enter BOK +2 +6 +29a with d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-f%2B3"
+  },
+  {
+   "id": "Leo-f+3+4",
+   "input": "f+3+4",
+   "name": "Yellow Crane",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "0~-1",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+8",
+   "counterHit": "[[Leo combos#Staples|+71a (+55)]]",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-f%2B3%2B4"
+  },
+  {
+   "id": "Leo-f+4",
+   "input": "f+4",
+   "name": "Jin Ji Du Li",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "+9~+10",
+    "value": 10,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+15g",
+   "counterHit": "[[Leo combos#Staples|+19]]",
+   "notes": [
+    "Knee",
+    "Stance moves may be delayed by 11F",
+    "4f timestop on CH",
+    "Enter CD r23 with df (-5/+1/+5)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-f%2B4"
+  },
+  {
+   "id": "Leo-FC.df+3",
+   "input": "FC.df+3",
+   "name": "Hou Sao Xuan",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 21,
+   "block": {
+    "raw": "-26~-24",
+    "value": -24,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Leo combos#Mini-combos|+37a]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-FC.df%2B3"
+  },
+  {
+   "id": "Leo-f,F+2",
+   "input": "f,F+2",
+   "name": "Shang Bu Zhuang Quan",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+8a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Gain LTG -9a on hit with 1+2",
+    "5 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-f%2CF%2B2"
+  },
+  {
+   "id": "Leo-f,F+3",
+   "input": "f,F+3",
+   "name": "Tiao Shan Fu Ren",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 26,
+   "block": {
+    "raw": "-7c~-4c",
+    "value": -4,
+    "crouch": true
+   },
+   "damage": 20,
+   "hit": "[[Leo combos#Mini-combos|+3d]]",
+   "counterHit": null,
+   "notes": [
+    "Enter BOK +0 +10d with d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-f%2CF%2B3"
+  },
+  {
+   "id": "Leo-f,F+4",
+   "input": "f,F+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "[[Leo combos#Staples|+28a (+18)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-f%2CF%2B4"
+  },
+  {
+   "id": "Leo-f,F+4,3",
+   "input": "f,F+4,3",
+   "name": null,
+   "parentId": "Leo-f,F+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+20 (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 1st block",
+    "Combo from 1st hit +28a (+21)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-f%2CF%2B4%2C3"
+  },
+  {
+   "id": "Leo-f,F+4,3,4",
+   "input": "f,F+4,3,4",
+   "name": "Tiao Shan Pu Bu",
+   "parentId": "Leo-f,F+4,3",
+   "hitLevels": "m,h,L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-12~-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": "-1",
+   "counterHit": "[[Leo combos#Staples|+30a]]",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-f%2CF%2B4%2C3%2C4"
+  },
+  {
+   "id": "Leo-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Tiao Shan Jiang Jiao",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "+6g~+11g",
+    "value": 11,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+17a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "9 chip damage on block",
+    "Alternate input wr3",
+    "Transition to BOK with D (+6/+17a (+7))"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Leo-H.2+3",
+   "input": "H.2+3",
+   "name": "Ultimate Feng Huo Lun Kick",
+   "parentId": null,
+   "hitLevels": "m,m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "+8~+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 100,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Balcony Break",
+    "Transition to attack throw on 1st hit",
+    "+8a(-1) on hit on first whiff",
+    "Enter CD +16g with df on block",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-H.2%2B3"
+  },
+  {
+   "id": "Leo-hFC.1",
+   "input": "hFC.1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r24 cs1~25 with f at frame 25",
+    "+6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-hFC.1"
+  },
+  {
+   "id": "Leo-hFC.1",
+   "input": "hFC.1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r24 with f at frame 25",
+    "+6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-hFC.1"
+  },
+  {
+   "id": "Leo-hFC.2",
+   "input": "hFC.2",
+   "name": "Crouch Straight",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-hFC.2"
+  },
+  {
+   "id": "Leo-hFC.3",
+   "input": "hFC.3",
+   "name": "Crouch Spin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-hFC.3"
+  },
+  {
+   "id": "Leo-hFC.4",
+   "input": "hFC.4",
+   "name": "Crouch Shin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-hFC.4"
+  },
+  {
+   "id": "Leo-KNK.1",
+   "input": "KNK.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Transition to BOK r25 with D (-7/+4)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-KNK.1"
+  },
+  {
+   "id": "Leo-KNK.1+2",
+   "input": "KNK.1+2",
+   "name": "Upper Rising Fist",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 22,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+21cg",
+   "counterHit": "[[Leo combos#Staples|+41a (+31)]]",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "On non-CH grounded connect",
+    "Opponent recovers crouching",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-KNK.1%2B2"
+  },
+  {
+   "id": "Leo-KNK.1,2",
+   "input": "KNK.1,2",
+   "name": "Bai She Tui Chuang",
+   "parentId": "Leo-KNK.1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+12a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +36a (+26)",
+    "Balcony Break",
+    "Combo from 1st hit with 11F delay",
+    "Move cannot be interrupted",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 11F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-KNK.1%2C2"
+  },
+  {
+   "id": "Leo-KNK.1,4",
+   "input": "KNK.1,4",
+   "name": "Bai She Luan Tui",
+   "parentId": "Leo-KNK.1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+32a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Combo from 1st hit with 7F delay",
+    "Interrupt with i4 from 1st block",
+    "Transition to BOK r32 with D (+8/+32a (+6))",
+    "4 chip damage on block",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 11F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-KNK.1%2C4"
+  },
+  {
+   "id": "Leo-KNK.2",
+   "input": "KNK.2",
+   "name": "Heng Quan",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+22a (+13)",
+   "counterHit": "[[Leo combos#Staples|+58a]]",
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-KNK.2"
+  },
+  {
+   "id": "Leo-KNK.3",
+   "input": "KNK.3",
+   "name": "Yi Qi Jiao",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "[[Leo combos#Staples|+28a (+18)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-KNK.3"
+  },
+  {
+   "id": "Leo-KNK.3+4",
+   "input": "KNK.3+4",
+   "name": "Tree Feller",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 24,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "[[Leo combos#Mini-combos|+19a]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-KNK.3%2B4"
+  },
+  {
+   "id": "Leo-KNK.3,4",
+   "input": "KNK.3,4",
+   "name": "Er Qi Jiao",
+   "parentId": "Leo-KNK.3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+28a (+18) / +80a (+64)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Jail from 1st block",
+    "Airborne combo from 1st hit (+80a (+64))",
+    "Recovers 2F faster on hit (t67 r30)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-KNK.3%2C4"
+  },
+  {
+   "id": "Leo-KNK.4",
+   "input": "KNK.4",
+   "name": "Cuo Ti Fu Ren",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+4c",
+   "counterHit": "[[Leo combos#Mini-combos|+17a]]",
+   "notes": [
+    "Spike",
+    "Transition to CD r28 with df (-10/+6c/+19d)",
+    "CD SS cancel is -12"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-KNK.4"
+  },
+  {
+   "id": "Leo-KNK.4,LTG.1+2",
+   "input": "KNK.4,LTG.1+2",
+   "name": "Ultimate Huo Jian Qiang Fist",
+   "parentId": "Leo-KNK.4",
+   "hitLevels": "L,m,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-14~-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 65,
+   "hit": "+31a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "35 damage with scaling from 1st hit",
+    "Combo from 1st hit",
+    "+15a (-2) on 2nd whiff and 3rd hit",
+    "Consumes 450F of heat timer during heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-KNK.4%2CLTG.1%2B2"
+  },
+  {
+   "id": "Leo-KNK.DF",
+   "input": "KNK.DF",
+   "name": "Jin Bu",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "i15 sidestep cancel or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-KNK.DF"
+  },
+  {
+   "id": "Leo-Left throw",
+   "input": "Left throw",
+   "name": "Chou Bie Zi",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1",
+    "Side switch on hit",
+    "Deals 4 more damage at the wall"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-Left%20throw"
+  },
+  {
+   "id": "Leo-OTG.d+3+4",
+   "input": "OTG.d+3+4",
+   "name": "Zhen Jiao",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 21,
+   "block": {
+    "raw": "-13~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "-2d (-10) on grounded hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-OTG.d%2B3%2B4"
+  },
+  {
+   "id": "Leo-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Transcendent Blow",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-R.df%2B1%2B2"
+  },
+  {
+   "id": "Leo-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Transcendent Blow",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation and on hit",
+    "Restores recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-R.df%2B1%2B2"
+  },
+  {
+   "id": "Leo-Right throw",
+   "input": "Right throw",
+   "name": "Da Zhe Jiang",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-Right%20throw"
+  },
+  {
+   "id": "Leo-SS.1+2",
+   "input": "SS.1+2",
+   "name": "Da Kai",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+14a (+5)",
+   "counterHit": "+58a",
+   "notes": [
+    "Balcony Break",
+    "Crumple stun on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-SS.1%2B2"
+  },
+  {
+   "id": "Leo-u+1",
+   "input": "u+1",
+   "name": "Xiang Quan",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-6~-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+2",
+   "counterHit": "[[Leo combos#Mini-combos|+22a (+5)]]",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "CH only",
+    "Doesn&#039;t Balcony Break on airborne"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-u%2B1"
+  },
+  {
+   "id": "Leo-ub+1",
+   "input": "ub+1",
+   "name": "Bao Zhou",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Parries high and mid kicks"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-ub%2B1"
+  },
+  {
+   "id": "Leo-ub+1+2",
+   "input": "ub+1+2",
+   "name": "Xiao Jia Er Lu Liang Yi Zhou",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 70,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+26a (-21)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-ub%2B1%2B2"
+  },
+  {
+   "id": "Leo-ub+1,P.4",
+   "input": "ub+1,P.4",
+   "name": "Bao Zhou Ji Tui",
+   "parentId": "Leo-ub+1",
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": null,
+   "block": {
+    "raw": "-16~-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "[[Leo combos#Mini-combos|+14c]]",
+   "counterHit": null,
+   "notes": [
+    "Combo from parry"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-ub%2B1%2CP.4"
+  },
+  {
+   "id": "Leo-ub+3",
+   "input": "ub+3",
+   "name": "Sky Vibration",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 24,
+   "block": {
+    "raw": "+0c~+3c",
+    "value": 3,
+    "crouch": true
+   },
+   "damage": 26,
+   "hit": "+6c",
+   "counterHit": "[[Leo combos#Staples|+53a]]",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-ub%2B3"
+  },
+  {
+   "id": "Leo-ub+4",
+   "input": "ub+4",
+   "name": "Yue Bu San Jing Ti",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+19a (+9)",
+   "counterHit": "[[Leo combos#Staples|+33a (+23)]]",
+   "notes": [
+    "Balcony Break",
+    "Same move as uf+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-ub%2B4"
+  },
+  {
+   "id": "Leo-uf+1",
+   "input": "uf+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-uf%2B1"
+  },
+  {
+   "id": "Leo-uf+1,1",
+   "input": "uf+1,1",
+   "name": "Li Xiang Quan",
+   "parentId": "Leo-uf+1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-6~-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+2",
+   "counterHit": "[[Leo combos#Mini-combos|+22a (+5)]]",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "CH only",
+    "Doesn&#039;t Balcony Break on airborne",
+    "Interrupt with i4 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-uf%2B1%2C1"
+  },
+  {
+   "id": "Leo-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Shuang Pai Shou",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+8d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Throw break 1+2",
+    "Side switch",
+    "KNK.uf+1+2: i15~17 (t42)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-uf%2B1%2B2"
+  },
+  {
+   "id": "Leo-uf+1,2",
+   "input": "uf+1,2",
+   "name": "Chuan Chong Quan",
+   "parentId": "Leo-uf+1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-14~-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+37d (-21)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Gain LTG +22g on hit with 1+2",
+    "Interrupt with i2 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-uf%2B1%2C2"
+  },
+  {
+   "id": "Leo-uf+2",
+   "input": "uf+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-14~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+18a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Enter BOK -11 +21a (+14) with d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-uf%2B2"
+  },
+  {
+   "id": "Leo-uf+2,1",
+   "input": "uf+2,1",
+   "name": "Yue Bu Si Quan",
+   "parentId": "Leo-uf+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-8~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+4",
+   "counterHit": "[[Leo combos#Mini-combos|+32d]]",
+   "notes": [
+    "Combo from 1st hit",
+    "+23a (+16)",
+    "Interrupt with i11 from 1st block",
+    "Whiffs vs SSR from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-uf%2B2%2C1"
+  },
+  {
+   "id": "Leo-uf+3",
+   "input": "uf+3",
+   "name": "Yi Qi Jiao",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9~-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+13a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Can input with u+3",
+    "Less forward movement and deals 20 damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-uf%2B3"
+  },
+  {
+   "id": "Leo-uf+4",
+   "input": "uf+4",
+   "name": "Yue Bu San Jing Ti",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "[[Leo combos#Staples|+33a (+23)]]",
+   "counterHit": null,
+   "notes": [
+    "Can input with u+4",
+    "Less forward movement"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-uf%2B4"
+  },
+  {
+   "id": "Leo-uf,n,4",
+   "input": "uf,n,4",
+   "name": "Delayed Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Leo combos#Staples|+32a (+22)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-uf%2Cn%2C4"
+  },
+  {
+   "id": "Leo-ws1",
+   "input": "ws1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-8~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-ws1"
+  },
+  {
+   "id": "Leo-ws1+2",
+   "input": "ws1+2",
+   "name": "Le Kua Kao",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-14~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+22g",
+   "counterHit": null,
+   "notes": [
+    "Shoulder",
+    "Gain LTG +3 on hit with 1+2",
+    "Alternate input CD.1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-ws1%2B2"
+  },
+  {
+   "id": "Leo-ws1,4",
+   "input": "ws1,4",
+   "name": null,
+   "parentId": "Leo-ws1",
+   "hitLevels": "m,L",
+   "lastHit": "L",
+   "startup": 14,
+   "block": {
+    "raw": "-12~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH",
+    "Interrupt with i1 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-ws1%2C4"
+  },
+  {
+   "id": "Leo-ws1,4,1",
+   "input": "ws1,4,1",
+   "name": "Huo Da Ding Zhou",
+   "parentId": "Leo-ws1,4",
+   "hitLevels": "m,L,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 49,
+   "hit": "+12a (+3)",
+   "counterHit": "+44a (-3)",
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Combo from 2nd CH",
+    "Interrupt with i3 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-ws1%2C4%2C1"
+  },
+  {
+   "id": "Leo-ws2",
+   "input": "ws2",
+   "name": "Shang Bu Gua Shan",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "[[Leo combos#Staples|+28a (+18)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-ws2"
+  },
+  {
+   "id": "Leo-ws3",
+   "input": "ws3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 13,
+   "block": {
+    "raw": "-6~-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Alternate input CD.3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-ws3"
+  },
+  {
+   "id": "Leo-ws3,1",
+   "input": "ws3,1",
+   "name": null,
+   "parentId": "Leo-ws3",
+   "hitLevels": "M,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Combo from 1st hit",
+    "Interrupt with i3 from 1st block",
+    "Enter BOK -4 +9 with d",
+    "Alternate input CD.3,1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-ws3%2C1"
+  },
+  {
+   "id": "Leo-ws3,1,2",
+   "input": "ws3,1,2",
+   "name": "Liang Yi Er Tui Ya Zhou",
+   "parentId": "Leo-ws3,1",
+   "hitLevels": "M,m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-9~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "[[Leo combos#Mini-combos|+6d]]",
+   "counterHit": "[[Leo combos#Mini-combos|+31d (+23)]]",
+   "notes": [
+    "Elbow",
+    "Combo from 1st CH or 2nd CH",
+    "Interrupt with i4 from 2nd block",
+    "Alternate input CD.3,1,2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-ws3%2C1%2C2"
+  },
+  {
+   "id": "Leo-ws4",
+   "input": "ws4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-9~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Alternate input CD.4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-ws4"
+  },
+  {
+   "id": "Leo-ws4,1+2",
+   "input": "ws4,1+2",
+   "name": "Rising Bei Zhe Kao",
+   "parentId": "Leo-ws4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-12~-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+4d",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Shoulder",
+    "Combo from 1st hit",
+    "Interrupt with i5 from 1st block",
+    "Alternate input CD.4,1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-ws4%2C1%2B2"
+  }
+ ]
+}

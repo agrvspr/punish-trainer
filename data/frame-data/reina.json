@@ -1,0 +1,3397 @@
+{
+ "character": "Reina",
+ "slug": "reina",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Reina-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-1"
+  },
+  {
+   "id": "Reina-1,1",
+   "input": "1,1",
+   "name": null,
+   "parentId": "Reina-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack with 2f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-1%2C1"
+  },
+  {
+   "id": "Reina-1,1,2",
+   "input": "1,1,2",
+   "name": "Flash Punch Combo",
+   "parentId": "Reina-1,1",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+11",
+   "counterHit": null,
+   "notes": [
+    "Wall Crush +23g on hit, +14g without transition",
+    "Combo from 1st hit with 11f delay",
+    "Transition to SEN r29 on hit only",
+    "Cancel to r38 on hit with B (+2)",
+    "+16a (+7) / +7a (-2) on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-1%2C1%2C2"
+  },
+  {
+   "id": "Reina-1+2",
+   "input": "1+2",
+   "name": "Demon Breath",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-10~-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+24a (+14)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-1%2B2"
+  },
+  {
+   "id": "Reina-1,2",
+   "input": "1,2",
+   "name": "One Two Strike",
+   "parentId": "Reina-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with 4F delay",
+    "Combo from 1st hit with 4F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-1%2C2"
+  },
+  {
+   "id": "Reina-1,2,2",
+   "input": "1,2,2",
+   "name": "Back Fist Combo",
+   "parentId": "Reina-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Jail from 2nd block with 2F delay",
+    "Combo from 2nd hit with 2F delay",
+    "Combo from 2nd CH with 3F delay",
+    "Move can be delayed by 1F",
+    "Input can be delayed by 3F",
+    "Transition to UNS r26 with u_d (-7/+7)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-1%2C2%2C2"
+  },
+  {
+   "id": "Reina-1,2,3",
+   "input": "1,2,3",
+   "name": null,
+   "parentId": "Reina-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Combo from 2nd CH with 3f delay",
+    "Input can be delayed 3f",
+    "Move can be delayed 2f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-1%2C2%2C3"
+  },
+  {
+   "id": "Reina-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Reina-1,2,3,4",
+   "input": "1,2,3,4",
+   "name": "Sting the Works",
+   "parentId": "Reina-1,2,3",
+   "hitLevels": "h,h,m,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+21a (+12)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "CH-confirmable from 2nd CH",
+    "Combo from 3rd hit with 5f delay",
+    "Input can be delayed 10f",
+    "Move can be delayed 8f",
+    "Interrupt with i5 from 3rd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-1%2C2%2C3%2C4"
+  },
+  {
+   "id": "Reina-1+3",
+   "input": "1+3",
+   "name": "Gekka Hyojin",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Homing",
+    "Throw break 1 or 2",
+    "Opponent recovery on hit: FUFA off-axis to the left"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-1%2B3"
+  },
+  {
+   "id": "Reina-1+4",
+   "input": "1+4",
+   "name": "Fukuteki",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to WGS with DF after 14 frames",
+    "Execute EWGF or EWGK by inputting 2 or 3 respectively exactly one frame after DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-1%2B4"
+  },
+  {
+   "id": "Reina-2",
+   "input": "2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-2"
+  },
+  {
+   "id": "Reina-2~1",
+   "input": "2~1",
+   "name": "Ondeko",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "[[Reina_combos#Mini-combos|+31d (+23)]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Just frame if 2 is held for exactly one frame and then 1 on the next frame. Hits for 26 damage.",
+    "5f input window",
+    "tracks to the left"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-2~1"
+  },
+  {
+   "id": "Reina-2,2",
+   "input": "2,2",
+   "name": null,
+   "parentId": "Reina-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with 1f delay",
+    "Combo from 1st hit with 1f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-2%2C2"
+  },
+  {
+   "id": "Reina-2,2,1",
+   "input": "2,2,1",
+   "name": "Ganzan Basara",
+   "parentId": "Reina-2,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+12a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Head",
+    "Hit-confirmable from 1st hit",
+    "Combo from 1st hit with 5f delay",
+    "Input can be delayed 10f",
+    "Move can be delayed 9f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-2%2C2%2C1"
+  },
+  {
+   "id": "Reina-2,2,2",
+   "input": "2,2,2",
+   "name": null,
+   "parentId": "Reina-2,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to WRA r30 with D (-6/+6)",
+    "Transition to WRA is safe (can be cancelled early enough with crouch dash)",
+    "Combo from 2nd hit only if the 2nd hit connects on i15, otherwise no combo",
+    "Input can be delayed 10f",
+    "Move can be delayed 9f",
+    "Interrupt with i11 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-2%2C2%2C2"
+  },
+  {
+   "id": "Reina-2,2,2,1",
+   "input": "2,2,2,1",
+   "name": "Bishamon Massacre",
+   "parentId": "Reina-2,2,2",
+   "hitLevels": "h,h,m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-15~13",
+    "value": 13,
+    "crouch": false
+   },
+   "damage": 51,
+   "hit": "+30a (+20)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 3rd hit with 1f delay",
+    "Input can be delayed 4f",
+    "Move can be delayed 3f",
+    "Evasive, can go under jabs"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-2%2C2%2C2%2C1"
+  },
+  {
+   "id": "Reina-2,2,2,2",
+   "input": "2,2,2,2",
+   "name": "Raging Bishamon",
+   "parentId": "Reina-2,2,2",
+   "hitLevels": "h,h,m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 56,
+   "hit": "+21a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 3rd hit with 4f delay",
+    "Move can be delayed 3f",
+    "Blue spark with input qcf+2 for 5 more damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-2%2C2%2C2%2C2"
+  },
+  {
+   "id": "Reina-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-2%2B3"
+  },
+  {
+   "id": "Reina-2+3+4",
+   "input": "2+3+4",
+   "name": "Taunt",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Input d+2+3+4 to get Heihachi&#039;s secret taunt"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-2%2B3%2B4"
+  },
+  {
+   "id": "Reina-2+4",
+   "input": "2+4",
+   "name": "Saijin Ikkoku",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break: 1 or 2",
+    "Opponent recovery on hit: FUFA",
+    "Side switch on Hit or Throw break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-2%2B4"
+  },
+  {
+   "id": "Reina-3",
+   "input": "3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Homing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-3"
+  },
+  {
+   "id": "Reina-3,2",
+   "input": "3,2",
+   "name": "Senjo-zuki",
+   "parentId": "Reina-3",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+8",
+   "counterHit": "[[Reina_combos#Staples|+66a (+50)]]",
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-3%2C2"
+  },
+  {
+   "id": "Reina-3+4",
+   "input": "3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+3c",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-3%2B4"
+  },
+  {
+   "id": "Reina-3,4",
+   "input": "3,4",
+   "name": "Senjo-manji",
+   "parentId": "Reina-3",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+50 (+19)",
+   "counterHit": "[[Reina_combos#Staples|+54a]]",
+   "notes": [
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-3%2C4"
+  },
+  {
+   "id": "Reina-3+4,4",
+   "input": "3+4,4",
+   "name": "Aerial Manji-geri",
+   "parentId": "Reina-3+4",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+50 (+19)",
+   "counterHit": "[[Reina_combos#Staples|+54a]]",
+   "notes": [
+    "Combo from 1st hit with 4f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-3%2B4%2C4"
+  },
+  {
+   "id": "Reina-3+4,4,H.4",
+   "input": "3+4,4,H.4",
+   "name": "Aerial Manji Lethal Fury",
+   "parentId": "Reina-3+4,4",
+   "hitLevels": "m,m,m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 63,
+   "hit": "+23a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd hit",
+    "Consumes 240F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-3%2B4%2C4%2CH.4"
+  },
+  {
+   "id": "Reina-3,4,H.4",
+   "input": "3,4,H.4",
+   "name": "Senjomanji Lethal Fury",
+   "parentId": "Reina-3,4",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+23a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Jail from 2nd block",
+    "Consumes 240F of remaining Heat time",
+    "11 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-3%2C4%2CH.4"
+  },
+  {
+   "id": "Reina-4",
+   "input": "4",
+   "name": "Nobility Hunter",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+11g",
+   "counterHit": "[[Reina_combos#Mini-combos|+35a]]",
+   "notes": [
+    "Balcony Break",
+    "Opponent is FUFA on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-4"
+  },
+  {
+   "id": "Reina-b+1",
+   "input": "b+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-b%2B1"
+  },
+  {
+   "id": "Reina-b+1,1",
+   "input": "b+1,1",
+   "name": null,
+   "parentId": "Reina-b+1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 8F delay",
+    "Interrupt with i3 from 1st block",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 12F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-b%2B1%2C1"
+  },
+  {
+   "id": "Reina-b+1,1,3",
+   "input": "b+1,1,3",
+   "name": null,
+   "parentId": "Reina-b+1,1",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Transition to SEN r18 with F (+0/+13)",
+    "Cannot block up to i14 on empty transition on block",
+    "Combo from 2nd CH",
+    "Jails from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-b%2B1%2C1%2C3"
+  },
+  {
+   "id": "Reina-b+1,1,3,3",
+   "input": "b+1,1,3,3",
+   "name": "Hen-in 4 Hit Combo",
+   "parentId": "Reina-b+1,1,3",
+   "hitLevels": "h,m,m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 62,
+   "hit": "+48 (+17)",
+   "counterHit": "[[Reina_combos#Staples|+53a]]",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-b%2B1%2C1%2C3%2C3"
+  },
+  {
+   "id": "Reina-b+1+2",
+   "input": "b+1+2",
+   "name": "Kugai Dachi",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+14cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "-8 frame advantage and 8 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-b%2B1%2B2"
+  },
+  {
+   "id": "Reina-b+1+3",
+   "input": "b+1+3",
+   "name": "Tatenashi",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Parry mids and highs",
+    "Converts incoming damage to recoverable health",
+    "Transitions to WRA on successful parry with +(recv - 17) where recv is the recovery of the parried move"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-b%2B1%2B3"
+  },
+  {
+   "id": "Reina-b+1+4",
+   "input": "b+1+4",
+   "name": "Clairvoyant Fatal Violet",
+   "parentId": null,
+   "hitLevels": "ub(m)",
+   "lastHit": "ub(m)",
+   "startup": 64,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+20d (-1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Cancel to r40 with b,b at frame 40"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-b%2B1%2B4"
+  },
+  {
+   "id": "Reina-b+2",
+   "input": "b+2",
+   "name": "Sin Smiter",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Homing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-b%2B2"
+  },
+  {
+   "id": "Reina-b+3",
+   "input": "b+3",
+   "name": "Unsoku Gen",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to UNS (Gen)",
+    "Transition to UNS (Kou) r18 with u+3_d+3",
+    "Transition to SEN r14 with f+3",
+    "Transition to WGS r1 with DF",
+    "Execute EWGF or EWGK by inputting 2 or 3 respectively exactly one frame after DF",
+    "See also Unsoku Cancel"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-b%2B3"
+  },
+  {
+   "id": "Reina-b+4",
+   "input": "b+4",
+   "name": "Ebi-geri",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Reina_combos#Mini-combos|+35a]]",
+   "counterHit": "[[Reina_combos#Staples|+71a (+55)]]",
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-b%2B4"
+  },
+  {
+   "id": "Reina-Back throw",
+   "input": "Back throw",
+   "name": "Trailokyavijaya",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Break: none",
+    "Opponent recovery on hit: FDFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-Back%20throw"
+  },
+  {
+   "id": "Reina-b,b,UB",
+   "input": "b,b,UB",
+   "name": "Wall Jump",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 39,
+   "block": {
+    "raw": "+4c",
+    "value": 4,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "[[Reina_combos#Staples|+22a]]",
+   "counterHit": null,
+   "notes": [
+    "Requires back close to wall to execute"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-b%2Cb%2CUB"
+  },
+  {
+   "id": "Reina-BT.4",
+   "input": "BT.4",
+   "name": "Rear Manji-geri",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Reina_combos#Staples|+54a]]",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-BT.4"
+  },
+  {
+   "id": "Reina-CH.df+3+4",
+   "input": "CH.df+3+4",
+   "name": "Nen Dougarami",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 16,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-CH.df%2B3%2B4"
+  },
+  {
+   "id": "Reina-d+1",
+   "input": "d+1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r24 cs1~25 with f at frame 25",
+    "+6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-d%2B1"
+  },
+  {
+   "id": "Reina-d+1+2",
+   "input": "d+1+2",
+   "name": "Heaven&#039;s Wrath",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to r14 SEN with f+3",
+    "Transition to r2 WGS with DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-d%2B1%2B2"
+  },
+  {
+   "id": "Reina-d+2",
+   "input": "d+2",
+   "name": "Tecchuu-ate",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+0c",
+    "value": 0,
+    "crouch": true
+   },
+   "damage": 17,
+   "hit": "+3c",
+   "counterHit": "[[Reina_combos#Mini-combos|+33d]]",
+   "notes": [
+    "Spike",
+    "Elbow",
+    "Does not knockdown on counter hit after inputting d+2,H.1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-d%2B2"
+  },
+  {
+   "id": "Reina-d+2,H.1+2",
+   "input": "d+2,H.1+2",
+   "name": "Demon&#039;s Lethal Fury",
+   "parentId": "Reina-d+2",
+   "hitLevels": "mm",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+5 UNS",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+33a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 1st block",
+    "Combo from 1st hit",
+    "Transition to UNS r34 on block (+5)",
+    "5 chip damage on block",
+    "Consumes 300F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-d%2B2%2CH.1%2B2"
+  },
+  {
+   "id": "Reina-d+3",
+   "input": "d+3",
+   "name": "Unsoku Kou",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to UNS (Kou, d)",
+    "Transition to UNS (Gou) r20 with b+3",
+    "Transition to UNS (Kou) r18 with u+3",
+    "Transition to SEN r14 with f+3",
+    "Transition to WGS r1 with DF",
+    "Execute EWGF or EWGK by inputting 2 or 3 respectively exactly one frame after DF",
+    "Punch parry, transitions to WGS on successful parry with +13"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-d%2B3"
+  },
+  {
+   "id": "Reina-d+4",
+   "input": "d+4",
+   "name": "Crouch Shin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "-4c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-d%2B4"
+  },
+  {
+   "id": "Reina-db+2",
+   "input": "db+2",
+   "name": "Eisaimon",
+   "parentId": null,
+   "hitLevels": "l,l",
+   "lastHit": "l",
+   "startup": 20,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "-3",
+   "counterHit": "+3c",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-db%2B2"
+  },
+  {
+   "id": "Reina-db+4",
+   "input": "db+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "-2",
+   "counterHit": "+2",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-db%2B4"
+  },
+  {
+   "id": "Reina-db+4,1+2",
+   "input": "db+4,1+2",
+   "name": "Un Oshi-kuzushi",
+   "parentId": "Reina-db+4",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+39d (-19)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH even with delay",
+    "Can be delayed",
+    "CH-confirmable from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-db%2B4%2C1%2B2"
+  },
+  {
+   "id": "Reina-df+1",
+   "input": "df+1",
+   "name": "Sentotsu",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Transition to SEN r18 with F (-3/+4)",
+    "Cannot block up to i15 on empty transition on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-df%2B1"
+  },
+  {
+   "id": "Reina-df+1,1",
+   "input": "df+1,1",
+   "name": "Muso Tensho",
+   "parentId": "Reina-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 4F delay",
+    "Move can be delayed by 5F",
+    "Input can be delayed by 7F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-df%2B1%2C1"
+  },
+  {
+   "id": "Reina-df+1,2",
+   "input": "df+1,2",
+   "name": "Muso Basara",
+   "parentId": "Reina-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+12a",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Head",
+    "Combo from 1st hit with 2F delay",
+    "Move can be delayed by 5F",
+    "Input can be delayed by 7F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-df%2B1%2C2"
+  },
+  {
+   "id": "Reina-df+2",
+   "input": "df+2",
+   "name": "Queen Bee Stinger",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "[[Reina_combos#Staples|+30a (+20)]]",
+   "counterHit": null,
+   "notes": [
+    "+2 on hit on crouching opp.",
+    "+30a (+20) on CH on crouching opp."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-df%2B2"
+  },
+  {
+   "id": "Reina-df+3",
+   "input": "df+3",
+   "name": "Wind God Step",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to SEN with f+3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-df%2B3"
+  },
+  {
+   "id": "Reina-df+3+4",
+   "input": "df+3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Transition to attack throw on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-df%2B3%2B4"
+  },
+  {
+   "id": "Reina-df+3+4,4",
+   "input": "df+3+4,4",
+   "name": "Kasho Maki-manji",
+   "parentId": "Reina-df+3+4",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+50 (+19)",
+   "counterHit": "[[Reina_combos#Staples|+54a]]",
+   "notes": [
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-df%2B3%2B4%2C4"
+  },
+  {
+   "id": "Reina-df+4",
+   "input": "df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-df%2B4"
+  },
+  {
+   "id": "Reina-df+4,2",
+   "input": "df+4,2",
+   "name": null,
+   "parentId": "Reina-df+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to WRA r28 with D (-6/+8)",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-df%2B4%2C2"
+  },
+  {
+   "id": "Reina-df+4,2,3",
+   "input": "df+4,2,3",
+   "name": "Gekirosatsu",
+   "parentId": "Reina-df+4,2",
+   "hitLevels": "m,m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "[[Reina_combos#Mini-combos|+35a]]",
+   "counterHit": "[[Reina_combos#Staples|+71a (+55)]]",
+   "notes": [
+    "Tornado",
+    "Combo from 2nd CH with 8F delay",
+    "Move can be delayed by 9F",
+    "Input can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-df%2B4%2C2%2C3"
+  },
+  {
+   "id": "Reina-f+1+2",
+   "input": "f+1+2",
+   "name": "Senshin-zuki",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 32,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Wall Crush +19g on hit",
+    "Transition to SSH r20 with 3_uf_uf+3_uf+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-f%2B1%2B2"
+  },
+  {
+   "id": "Reina-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [
+    "Transition to r16 UNS (+0/+6) with u_d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-f%2B2"
+  },
+  {
+   "id": "Reina-f+2,3",
+   "input": "f+2,3",
+   "name": "Sousoku Rengeki",
+   "parentId": "Reina-f+2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2",
+   "counterHit": "+6",
+   "notes": [
+    "Jails from 1st hit without delay",
+    "Combo from 1st hit with 6F delay",
+    "Transition to SEN (-2/+9/+13) with input F",
+    "Cannot block up to i12 on empty transition on block",
+    "Can be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-f%2B2%2C3"
+  },
+  {
+   "id": "Reina-f+3",
+   "input": "f+3",
+   "name": "Sentai",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-f%2B3"
+  },
+  {
+   "id": "Reina-f+3+4",
+   "input": "f+3+4",
+   "name": "Ouhen Manji-geri",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 43,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+50 (+19)",
+   "counterHit": "[[Reina_combos#Staples|+55a]]",
+   "notes": [
+    "Cancel to r24 FC at earliest with input DB/D/DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-f%2B3%2B4"
+  },
+  {
+   "id": "Reina-f+3+4*",
+   "input": "f+3+4*",
+   "name": "Ouhen Fubi Manji-geri",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 67,
+   "block": {
+    "raw": "[[Reina_combos#Mini-combos|+10]]",
+    "value": 10,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "[[Reina_combos#Staples|+52a]]",
+   "counterHit": null,
+   "notes": [
+    "Guard Break",
+    "Cancel to r24 FC at earliest with input DB/D/DF",
+    "9 chip damage in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-f%2B3%2B4*"
+  },
+  {
+   "id": "Reina-f+3+4,H.4",
+   "input": "f+3+4,H.4",
+   "name": "Ouhen Manji Lethal Fury",
+   "parentId": "Reina-f+3+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 43,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 53,
+   "hit": "+23a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-f%2B3%2B4%2CH.4"
+  },
+  {
+   "id": "Reina-f+3+4*,H.4",
+   "input": "f+3+4*,H.4",
+   "name": null,
+   "parentId": "Reina-f+3+4*",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 67,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 58,
+   "hit": "+23a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st block",
+    "Airborne combo from 1st hit",
+    "does 19 damage if 1st connect on block or hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-f%2B3%2B4*%2CH.4"
+  },
+  {
+   "id": "Reina-f+4",
+   "input": "f+4",
+   "name": "Kamadhatu Splits Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+2c",
+    "value": 2,
+    "crouch": true
+   },
+   "damage": 20,
+   "hit": "+5c",
+   "counterHit": "[[Reina_combos#Mini-combos|+29d]]",
+   "notes": [
+    "+13c on crouching hit",
+    "Opponent is FDFA on CH",
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-f%2B4"
+  },
+  {
+   "id": "Reina-FC.d+3",
+   "input": "FC.d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-FC.d%2B3"
+  },
+  {
+   "id": "Reina-FC.df+3",
+   "input": "FC.df+3",
+   "name": "Nen Hangetsu-ate",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "[[Reina_combos#Staples|+54a (+34)]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Can evade some mids"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-FC.df%2B3"
+  },
+  {
+   "id": "Reina-FC.df+4",
+   "input": "FC.df+4",
+   "name": "Manji-geri",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Reina_combos#Staples|+54a]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-FC.df%2B4"
+  },
+  {
+   "id": "Reina-f,F+2",
+   "input": "f,F+2",
+   "name": "Raiden",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Transition to SEN r22 with F (+2/+13)",
+    "Cannot block up to i12 on empty transition on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-f%2CF%2B2"
+  },
+  {
+   "id": "Reina-f,F+3",
+   "input": "f,F+3",
+   "name": "Trailokya Splits Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Reina_combos#Mini-combos|+20a]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Heat Engager",
+    "Heat Dash +5, +67a (+50)",
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-f%2CF%2B3"
+  },
+  {
+   "id": "Reina-f,F+3+4",
+   "input": "f,F+3+4",
+   "name": "Un Hien-geri",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+23c",
+   "counterHit": "[[Reina_combos#Staples|+49a]]",
+   "notes": [
+    "Balcony Break",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-f%2CF%2B3%2B4"
+  },
+  {
+   "id": "Reina-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Ten Chuten-geri",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+32a (+24)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Reina-f,f,F+4",
+   "input": "f,f,F+4",
+   "name": "Un Tobi Kaijo-geri",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 26,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+31a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Homing",
+    "Transition to WRA r29 with D (+8/+35a (+9))",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-f%2Cf%2CF%2B4"
+  },
+  {
+   "id": "Reina-f,n",
+   "input": "f,n",
+   "name": "Wind Step",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can transition to WGS with input DF",
+    "Punch parry, transitions to WGS on successful parry with +10",
+    "Stance moves are unbufferable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-f%2Cn"
+  },
+  {
+   "id": "Reina-f,n,d,df${justFrame}2",
+   "input": "f,n,d,df#2",
+   "name": "Electric Wind God Fist",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "[[Reina_combos#Staples|+35a (+25)]]",
+   "counterHit": null,
+   "notes": [
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-f%2Cn%2Cd%2Cdf%24%7BjustFrame%7D2"
+  },
+  {
+   "id": "Reina-f,n,d,df${justFrame}3",
+   "input": "f,n,d,df#3",
+   "name": "Electric War God Kick",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+13a (-4)",
+   "counterHit": "[[Reina_combos#Staples|+23a (+17)]]",
+   "notes": [
+    "Balcony Break",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-f%2Cn%2Cd%2Cdf%24%7BjustFrame%7D3"
+  },
+  {
+   "id": "Reina-H.2+3",
+   "input": "H.2+3",
+   "name": "Divine Dominance of Annihilation",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Balcony Break",
+    "Alternate inputs: H.R1, H.WRA.2+3, H.WRA.R1",
+    "Jails from 1st block",
+    "Transitions to attack throw on 1st hit for a total of 50 dmg",
+    "Transitions to r53 WRA on 2nd block, whiff or hit",
+    "+19a WRA if only second hit connects (25 dmg)",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-H.2%2B3"
+  },
+  {
+   "id": "Reina-H.WRA",
+   "input": "H.d+1+2",
+   "name": "Charging Hard",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Automatically parries limb-based, non-airborne mids and highs",
+    "Deals 40 damage on successful parry",
+    "+1d on successful parry",
+    "Consumes 240F of remaining Heat time",
+    "Throws received are unbreakable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-H.WRA"
+  },
+  {
+   "id": "Reina-H.WRA.d+3+4",
+   "input": "H.WRA.d+3+4",
+   "name": "Divine Wrath of Annihilation",
+   "parentId": null,
+   "hitLevels": "l,m,m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Floor Break",
+    "Alternate input: H.WRA.R1",
+    "Jails if any hit is blocked",
+    "Transitions to attack throw on 1st hit for a total of 35 dmg",
+    "+4a (-5) if any hit after the 1st connects",
+    "Consumes 600F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-H.WRA.d%2B3%2B4"
+  },
+  {
+   "id": "Reina-Left throw",
+   "input": "Left throw",
+   "name": "Gekka Hyojin",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1",
+    "Opponent recovery on hit: FUFA off-axis to the left"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-Left%20throw"
+  },
+  {
+   "id": "Reina-OTG.d+4",
+   "input": "OTG.d+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "-8 / -8a (-16)",
+   "counterHit": null,
+   "notes": [
+    "22 (17) dmg if done with input OTG.d+4 alone"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-OTG.d%2B4"
+  },
+  {
+   "id": "Reina-OTG.d+4,1",
+   "input": "OTG.d+4,1",
+   "name": "Totetsu Jyurin",
+   "parentId": "Reina-OTG.d+4",
+   "hitLevels": "L,L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 62,
+   "hit": "-10 / -15a (-23)",
+   "counterHit": null,
+   "notes": [
+    "Blue spark with input OTG.d+4:1 on frames 15-18 for 20 (16) dmg",
+    "Jails from 1st block",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-OTG.d%2B4%2C1"
+  },
+  {
+   "id": "Reina-qcb,f+2",
+   "input": "d,db,b,f+2",
+   "name": "Raidou Hitsumetsu",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Throw break: 2",
+    "Opponent recovery on hit: FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-qcb%2Cf%2B2"
+  },
+  {
+   "id": "Reina-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Sacred Dismantle Spark",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-R.df%2B1%2B2"
+  },
+  {
+   "id": "Reina-Right throw",
+   "input": "Right throw",
+   "name": "Saijin Ikkoku",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2",
+    "Opponent recovery on hit: FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-Right%20throw"
+  },
+  {
+   "id": "Reina-SEN.1",
+   "input": "SEN.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "-9 and 2 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-SEN.1"
+  },
+  {
+   "id": "Reina-SEN.1+2",
+   "input": "SEN.1+2",
+   "name": "Inverse Deva Laser",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-6 WRA",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "[[Reina_combos#Mini-combos|+31a (+23)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Transitions to r32? WRA after recovery"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-SEN.1%2B2"
+  },
+  {
+   "id": "Reina-SEN.1,2",
+   "input": "SEN.1,2",
+   "name": "Furin Kazan",
+   "parentId": "Reina-SEN.1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+21a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Blue spark with input qcf+2 for 5 extra damage",
+    "Hit-confirmable from 1st hit or if attack was absorbed",
+    "Combo from 1st hit even with 9?F delay",
+    "Can be delayed by 10?F",
+    "-9 and 7 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-SEN.1%2C2"
+  },
+  {
+   "id": "Reina-SEN.1+3",
+   "input": "SEN.1+3",
+   "name": "Haburi-kaze",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 16,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [
+    "Throw break: none",
+    "Opponent recovery on hit: FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-SEN.1%2B3"
+  },
+  {
+   "id": "Reina-SEN.2",
+   "input": "SEN.2",
+   "name": "Rashomon",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Transition to WRA (-6/+8) with D",
+    "Transition to WRA is safe (can cancel WRA with crouch dash early enough)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-SEN.2"
+  },
+  {
+   "id": "Reina-SEN.3",
+   "input": "SEN.3",
+   "name": "Sen Kaijo-geri",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Deals chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-SEN.3"
+  },
+  {
+   "id": "Reina-SEN.3+4",
+   "input": "SEN.3+4",
+   "name": "Yaksha Sweep",
+   "parentId": null,
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "-29/-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "-29 stagger block on 1st block",
+    "-11 on 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-SEN.3%2B4"
+  },
+  {
+   "id": "Reina-SEN.4",
+   "input": "SEN.4",
+   "name": "Kandachi-geri",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 26,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "[[Reina_combos#Mini-combos|+12d]]",
+   "counterHit": null,
+   "notes": [
+    "Deals chip damage on block",
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-SEN.4"
+  },
+  {
+   "id": "Reina-SS.4",
+   "input": "SS.4",
+   "name": "Jirin Sweep",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+0",
+   "counterHit": "+13g",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-SS.4"
+  },
+  {
+   "id": "Reina-SSH.3",
+   "input": "SSH.3",
+   "name": "Senshin Karami-ate",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 22,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "-4c",
+   "counterHit": null,
+   "notes": [
+    "i42 effective startup"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-SSH.3"
+  },
+  {
+   "id": "Reina-SSH.CH.3",
+   "input": "SSH.CH.3",
+   "name": "Nen Ashigarami",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 22,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 51,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-SSH.CH.3"
+  },
+  {
+   "id": "Reina-SSH.uf",
+   "input": "SSH.uf",
+   "name": "Senshin Hiei",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-SSH.uf"
+  },
+  {
+   "id": "Reina-SSH.uf+3",
+   "input": "SSH.uf+3",
+   "name": "Senshin Chuten-geri",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 30,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+32a (+24)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "i50~53 effective startup",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-SSH.uf%2B3"
+  },
+  {
+   "id": "Reina-SSH.uf+4",
+   "input": "SSH.uf+4",
+   "name": "Senshin Tobi Kaijo-geri",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 32,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+31a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Homing",
+    "i52~53 effective startup",
+    "5 chip damage on block",
+    "Transition to WRA r29 with D (+8/+35a (+9))"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-SSH.uf%2B4"
+  },
+  {
+   "id": "Reina-u+1+2",
+   "input": "u+1+2",
+   "name": "Swift Shadow",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to Wind God Step r36 with input DF",
+    "Execute EWGF or EWGK by inputting 2/3 exactly one frame after transition"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-u%2B1%2B2"
+  },
+  {
+   "id": "Reina-u+3",
+   "input": "u+3",
+   "name": "Unsoku Kou",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to UNS (Kou, u)",
+    "Transition to UNS (Gou) r20 with b+3",
+    "Transition to UNS (Kou) r18 with d+3",
+    "Transition to SEN r14 with f+3",
+    "Transition to WGS r1 with DF",
+    "Execute EWGF or EWGK by inputting 2 or 3 respectively exactly one frame after DF",
+    "Punch parry, transitions to WGS on successful parry with +13"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-u%2B3"
+  },
+  {
+   "id": "Reina-ub+1+2",
+   "input": "ub+1+2",
+   "name": "Fading Shadow",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to WGS r50 with DF",
+    "Execute EWGF or EWGK by inputting 2 or 3 respectively exactly one frame after transition"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-ub%2B1%2B2"
+  },
+  {
+   "id": "Reina-ub+4",
+   "input": "ub+4",
+   "name": "Silver Gleam",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+16a (-1)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-ub%2B4"
+  },
+  {
+   "id": "Reina-uf+1",
+   "input": "uf+1",
+   "name": "Seigan Ugachi",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+8",
+   "counterHit": "[[Reina_combos#Mini-combos|+17]]",
+   "notes": [
+    "Transitions to WRA (-/+8/+17) on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-uf%2B1"
+  },
+  {
+   "id": "Reina-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Stonehead",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+25 (+8)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Throw break: 1+2",
+    "Side switch on Throw break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-uf%2B1%2B2"
+  },
+  {
+   "id": "Reina-uf+2",
+   "input": "uf+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Normal hit offsets opponent slightly to the left of the axis and rotates them.",
+    "Counter hit pushes the opponent on axis like most moves and does not rotate the opponent."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-uf%2B2"
+  },
+  {
+   "id": "Reina-uf+3",
+   "input": "uf+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 21,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-uf%2B3"
+  },
+  {
+   "id": "Reina-uf+3,1",
+   "input": "uf+3,1",
+   "name": "Tobisenzuki",
+   "parentId": "Reina-uf+3",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "+13c on crouching hit",
+    "Jails on 1st block",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-uf%2B3%2C1"
+  },
+  {
+   "id": "Reina-uf+3+4",
+   "input": "uf+3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "mm",
+   "lastHit": "mm",
+   "startup": 20,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-uf%2B3%2B4"
+  },
+  {
+   "id": "Reina-uf+3+4,1+2",
+   "input": "uf+3+4,1+2",
+   "name": "Un Hiensatsu",
+   "parentId": "Reina-uf+3+4",
+   "hitLevels": "mm,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-uf%2B3%2B4%2C1%2B2"
+  },
+  {
+   "id": "Reina-uf+4",
+   "input": "uf+4",
+   "name": "Silver Gleam",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "[[Reina_combos#Staples|+70a (+54)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-uf%2B4"
+  },
+  {
+   "id": "Reina-UNS.2",
+   "input": "UNS.2",
+   "name": "Stone Cutter",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+8",
+   "counterHit": "+14c",
+   "notes": [
+    "Homing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-UNS.2"
+  },
+  {
+   "id": "Reina-UNS.4",
+   "input": "UNS.4",
+   "name": "Unpu Tobi-Manji",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+43a (-15)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Heat Engager",
+    "Heat Dash +5, +62a (+42)",
+    "6 chip damage on block",
+    "Can be cancelled into crouch with DB/D/DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-UNS.4"
+  },
+  {
+   "id": "Reina-UNS.d+4",
+   "input": "UNS.d+4",
+   "name": "Santei Gedan-Geri",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+3 SEN",
+   "counterHit": "[[Reina_combos#Mini-combos|+13 SEN]]",
+   "notes": [
+    "Transition to SEN on hit only",
+    "Transition to standing (+0/+10) on hit with B",
+    "WDS.4: Unbufferable. i22 effective startup"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-UNS.d%2B4"
+  },
+  {
+   "id": "Reina-WDS.3",
+   "input": "WDS.3",
+   "name": "Fusenkyaku",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4",
+   "counterHit": "[[Reina_combos#Staples|+58a]]",
+   "notes": [
+    "- WDS.3: Unbufferable. i18 effective startup"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WDS.3"
+  },
+  {
+   "id": "Reina-WGS.1",
+   "input": "WGS.1",
+   "name": "Thunder God Fist",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-22",
+    "value": -22,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+24a (+14)",
+   "counterHit": null,
+   "notes": [
+    "26 dmg if manual CD"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WGS.1"
+  },
+  {
+   "id": "Reina-WGS.1,3",
+   "input": "WGS.1,3",
+   "name": "Lightning Splits Kick",
+   "parentId": "Reina-WGS.1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 87,
+   "hit": "+14a / +18d (-17)",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Airborne combo from 1st hit (+18d (-17))",
+    "Interrupt with i9 from 1st block",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WGS.1%2C3"
+  },
+  {
+   "id": "Reina-WGS.1,4",
+   "input": "WGS.1,4",
+   "name": "Lightning Wheel",
+   "parentId": "Reina-WGS.1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 94,
+   "hit": "+13a (-13) / +1a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Wall Crush +0c on block",
+    "Airborne combo from 1st hit (+1a (+0))",
+    "Interrupt with i2 from 1st block",
+    "10 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WGS.1%2C4"
+  },
+  {
+   "id": "Reina-WGS.2",
+   "input": "WGS.2",
+   "name": "Wind God Fist",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "[[Reina_combos#Staples|+35a (+25)]]",
+   "counterHit": null,
+   "notes": [
+    "Becomes Electric Wind God Fist during Heat (partially uses remaining Heat Time)",
+    "4 chip damage on block",
+    "20dmg if manual CD"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WGS.2"
+  },
+  {
+   "id": "Reina-WGS.DF+3",
+   "input": "WGS.df+3",
+   "name": "War God Kick",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+13a (-4)",
+   "counterHit": "[[Reina_combos#Staples|+23a (+17)]]",
+   "notes": [
+    "Becomes 22dmg Electric War God Kick during Heat (partially uses remaining Heat Time)",
+    "4 chip damage on block",
+    "21dmg when performing f,n,d,DF+3/f,n,DF+3 without Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WGS.DF%2B3"
+  },
+  {
+   "id": "Reina-WGS.DF+4",
+   "input": "WGS.DF+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "8 dmg if manual CD"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WGS.DF%2B4"
+  },
+  {
+   "id": "Reina-WGS.DF+4,2",
+   "input": "WGS.DF+4,2",
+   "name": "Ruthless Demon",
+   "parentId": "Reina-WGS.DF+4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-22",
+    "value": -22,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Transition to WRA with D (-15/+6)",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WGS.DF%2B4%2C2"
+  },
+  {
+   "id": "Reina-WGS.DF+4,4",
+   "input": "WGS.DF+4,4",
+   "name": "Spinning Demon",
+   "parentId": "Reina-WGS.DF+4",
+   "hitLevels": "L,L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+2",
+   "counterHit": "[[Reina_combos#Staples|+23a]]",
+   "notes": [
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WGS.DF%2B4%2C4"
+  },
+  {
+   "id": "Reina-WRA.1",
+   "input": "WRA.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+8",
+   "counterHit": "[[Reina_combos#Mini-combos|+14c]]",
+   "notes": [
+    "Homing",
+    "Transition to SEN with F (+0/+12/+18c)",
+    "Cannot block up to i13 on empty transition on block",
+    "Transition to UNS with u_d (+0/+12/+18c)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WRA.1"
+  },
+  {
+   "id": "Reina-WRA.1+2",
+   "input": "WRA.1+2",
+   "name": "Demon Bolt",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+16g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Opponent recovers crouching on hit",
+    "-1 frame advantage and 12 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WRA.1%2B2"
+  },
+  {
+   "id": "Reina-WRA.1+3",
+   "input": "WRA.1+3",
+   "name": "Heaven&#039;s Roar",
+   "parentId": null,
+   "hitLevels": "t(h)",
+   "lastHit": "t(h)",
+   "startup": 16,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+10d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable",
+    "Opponent recovery on hit: FUFT",
+    "Does 35 damage on wall hit",
+    "+22d (-17?) on wall hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WRA.1%2B3"
+  },
+  {
+   "id": "Reina-WRA.1,4",
+   "input": "WRA.1,4",
+   "name": "Funkei Goma",
+   "parentId": "Reina-WRA.1",
+   "hitLevels": "h,M",
+   "lastHit": "M",
+   "startup": 12,
+   "block": {
+    "raw": "-9c",
+    "value": -9,
+    "crouch": true
+   },
+   "damage": 34,
+   "hit": "+9d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Combo from 1st hit with 6F delay",
+    "Interrupt with i6 from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 6F",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WRA.1%2C4"
+  },
+  {
+   "id": "Reina-WRA.2",
+   "input": "WRA.2",
+   "name": "Iron Hand",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+11a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Heat Engager",
+    "Heat Dash +5, +36a (+26)",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WRA.2"
+  },
+  {
+   "id": "Reina-WRA.3",
+   "input": "WRA.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+22a (+12)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "3 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WRA.3"
+  },
+  {
+   "id": "Reina-WRA.3+4",
+   "input": "WRA.3+4",
+   "name": "Goma-sai",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "+0c~+1c",
+    "value": 1,
+    "crouch": true
+   },
+   "damage": 26,
+   "hit": "[[Reina_combos#Mini-combos|+5d]]",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "7 chip damage on block",
+    "Opponent is FDFA on normal hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WRA.3%2B4"
+  },
+  {
+   "id": "Reina-WRA.3,4",
+   "input": "WRA.3,4",
+   "name": "Hell Axle",
+   "parentId": "Reina-WRA.3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+17a (+16)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jails from 1st block with 1F delay",
+    "Combo from 1st hit with 1F delay",
+    "8 chip damage on block (11 total)",
+    "Transition to WRA with D (+8/+19a (+18))",
+    "gives wallsplat at specific distances from the wall",
+    "can hard wall break if 1st hit connect close to the wall",
+    "Available only on 1st hit or block",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WRA.3%2C4"
+  },
+  {
+   "id": "Reina-WRA.4",
+   "input": "WRA.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "M,M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+7c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "on 2nd hit",
+    "Combo from 1st CH",
+    "Both hits jail on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WRA.4"
+  },
+  {
+   "id": "Reina-WRA.4,2",
+   "input": "WRA.4,2",
+   "name": null,
+   "parentId": "Reina-WRA.4",
+   "hitLevels": "M,M,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "-7",
+   "counterHit": null,
+   "notes": [
+    "Jails from 2nd block with 4F delay",
+    "Combo from 1st CH or 2nd hit with 14F delay",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 14F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WRA.4%2C2"
+  },
+  {
+   "id": "Reina-WRA.4,2,2",
+   "input": "WRA.4,2,2",
+   "name": null,
+   "parentId": "Reina-WRA.4,2",
+   "hitLevels": "M,M,m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Jails from 1st block with 4F delay",
+    "Combo from 1st CH or 2nd hit with 10F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WRA.4%2C2%2C2"
+  },
+  {
+   "id": "Reina-WRA.4,2,2,1+2",
+   "input": "WRA.4,2,2,1+2",
+   "name": "Kongo Gekimetsujin",
+   "parentId": "Reina-WRA.4,2,2",
+   "hitLevels": "M,M,m,h,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-20",
+    "value": -20,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+24a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Blue spark with input qcf+1+2 for 6 extra damage",
+    "Jail from 1st block with 1F delay",
+    "Combo from 1st CH or 2nd hit with 1F delay",
+    "Move can be delayed by 15F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WRA.4%2C2%2C2%2C1%2B2"
+  },
+  {
+   "id": "Reina-WRA.d+4",
+   "input": "WRA.d+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "-4",
+   "counterHit": "+2",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WRA.d%2B4"
+  },
+  {
+   "id": "Reina-WRA.d+4,3",
+   "input": "WRA.d+4,3",
+   "name": "Harai Kuzushi-manji",
+   "parentId": "Reina-WRA.d+4",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+48 (+17)",
+   "counterHit": "[[Reina_combos#Staples|+53a]]",
+   "notes": [
+    "Combo from 1st CH with 15F delay",
+    "Input can be delayed 16F",
+    "Move can be delayed 13F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-WRA.d%2B4%2C3"
+  },
+  {
+   "id": "Reina-ws1",
+   "input": "ws1",
+   "name": "Jewel Snatcher",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "[[Reina_combos#Mini-combos|+13 SEN]]",
+   "counterHit": null,
+   "notes": [
+    "Transition to SEN r39 on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-ws1"
+  },
+  {
+   "id": "Reina-ws2",
+   "input": "ws2",
+   "name": "Benten Thrust",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+9",
+   "counterHit": "[[Reina_combos#Mini-combos|+14c]]",
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-ws2"
+  },
+  {
+   "id": "Reina-ws3",
+   "input": "ws3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-ws3"
+  },
+  {
+   "id": "Reina-ws3+4",
+   "input": "ws3+4",
+   "name": "Hen Gyakujo-geri",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "[[Reina_combos#Mini-combos|+14]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-ws3%2B4"
+  },
+  {
+   "id": "Reina-ws3,4",
+   "input": "ws3,4",
+   "name": "Twin Stingers",
+   "parentId": "Reina-ws3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+21a (+12)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Combo from 1st hit with 8F delay",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 12F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-ws3%2C4"
+  },
+  {
+   "id": "Reina-ws4",
+   "input": "ws4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-ws4"
+  },
+  {
+   "id": "Reina-ws4,4",
+   "input": "ws4,4",
+   "name": "Seven Seas Splits Kick",
+   "parentId": "Reina-ws4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "-1c",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 7F delay",
+    "Jails from 1st block with 2F delay",
+    "Transition to WRA r29 with D (-10/+6)",
+    "Move can be delayed by 6F",
+    "Input can be delayed by 7F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-ws4%2C4"
+  }
+ ]
+}

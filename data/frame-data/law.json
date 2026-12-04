@@ -1,0 +1,3566 @@
+{
+ "character": "Law",
+ "slug": "law",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Law-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-1"
+  },
+  {
+   "id": "Law-10 String",
+   "input": "df+1,3,2,2,3,3,3,4,4,4",
+   "name": "10 Hit Combo",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "First 3 hits are a natural combo"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-10%20String"
+  },
+  {
+   "id": "Law-1,1",
+   "input": "1,1",
+   "name": null,
+   "parentId": "Law-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": "+6",
+   "notes": [
+    "CH frames also apply to combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-1%2C1"
+  },
+  {
+   "id": "Law-1,1,1",
+   "input": "1,1,1",
+   "name": "Furious Rush",
+   "parentId": "Law-1,1",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+15cg",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Combos from 1st or 2nd hit CH",
+    "Balcony Break",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-1%2C1%2C1"
+  },
+  {
+   "id": "Law-1,1,2",
+   "input": "1,1,2",
+   "name": "Knuckle Barrage Combo",
+   "parentId": "Law-1,1",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to DSS with F",
+    "(-6 oB, +6 oH)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-1%2C1%2C2"
+  },
+  {
+   "id": "Law-1+2",
+   "input": "1+2",
+   "name": "Tornado Claw",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 16,
+   "block": {
+    "raw": "-13~12",
+    "value": 12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+12a (+5)",
+   "counterHit": "+66a (+50)",
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Partially uses remaining Heat Time in heat",
+    "Instant Tornado on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-1%2B2"
+  },
+  {
+   "id": "Law-1,2",
+   "input": "1,2",
+   "name": "Left Right Combo",
+   "parentId": "Law-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+6",
+   "counterHit": "+6",
+   "notes": [
+    "Jails from 1st attack",
+    "Combos from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-1%2C2"
+  },
+  {
+   "id": "Law-1,2,2",
+   "input": "1,2,2",
+   "name": null,
+   "parentId": "Law-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+4",
+   "counterHit": "+4",
+   "notes": [
+    "Combos from 1st hit CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-1%2C2%2C2"
+  },
+  {
+   "id": "Law-1,2,2,1+2",
+   "input": "1,2,2,1+2",
+   "name": "Left Right Blazing Fist Combo",
+   "parentId": "Law-1,2,2",
+   "hitLevels": "h,h,m,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+5a (-4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-1%2C2%2C2%2C1%2B2"
+  },
+  {
+   "id": "Law-1,2,2,2",
+   "input": "1,2,2,2",
+   "name": "Left Right Dragon Fist Combo",
+   "parentId": "Law-1,2,2",
+   "hitLevels": "h,h,m,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+4",
+   "counterHit": "+9d",
+   "notes": [
+    "Combos from 1st or 3rd hit CH",
+    "Delay-able",
+    "Transition to DSS with F",
+    "(-4 oB, +9g oH, +14d CH)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-1%2C2%2C2%2C2"
+  },
+  {
+   "id": "Law-1,2,3",
+   "input": "1,2,3",
+   "name": "Left Right > Knee",
+   "parentId": "Law-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+13g",
+   "counterHit": null,
+   "notes": [
+    "Wall Crush +24g on hit",
+    "Knee",
+    "Combos from 1st hit CH",
+    "Jails from 1st attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-1%2C2%2C3"
+  },
+  {
+   "id": "Law-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Law-1+2+3+4~1",
+   "input": "1+2+3+4~1",
+   "name": "Blackout",
+   "parentId": "Law-1+2+3+4",
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": null,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Alternate input:",
+    "uf+1",
+    "b,B+2+3~1,3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-1%2B2%2B3%2B4~1"
+  },
+  {
+   "id": "Law-1+2+3+4,1+2*",
+   "input": "1+2+3+4",
+   "name": "Ki Charge (Hold)",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-1%2B2%2B3%2B4%2C1%2B2*"
+  },
+  {
+   "id": "Law-1+2+3+4,1+2*,2",
+   "input": "1+2+3+4,2",
+   "name": "Cloud Gates",
+   "parentId": "Law-1+2+3+4,1+2*",
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": null,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+15a",
+   "counterHit": "+50a",
+   "notes": [
+    "Balcony Break",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-1%2B2%2B3%2B4%2C1%2B2*%2C2"
+  },
+  {
+   "id": "Law-1+2+3+4~1,3",
+   "input": "1+2+3+4~1,3",
+   "name": "Blackout > Muggin&#039;",
+   "parentId": "Law-1+2+3+4~1",
+   "hitLevels": "h,l",
+   "lastHit": "l",
+   "startup": null,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit",
+    "Alternate input:",
+    "uf+1,3",
+    "b,B+2+3~1,3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-1%2B2%2B3%2B4~1%2C3"
+  },
+  {
+   "id": "Law-1,2,uf+3,4",
+   "input": "1,2,uf+3,4",
+   "name": "Left Right Combo > Somersault Feint",
+   "parentId": null,
+   "hitLevels": "h,h,Special,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+31a (+21)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-1%2C2%2Cuf%2B3%2C4"
+  },
+  {
+   "id": "Law-1+3",
+   "input": "1+3",
+   "name": "Dragon&#039;s Fire",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-1%2B3"
+  },
+  {
+   "id": "Law-2",
+   "input": "2",
+   "name": "Right Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-2"
+  },
+  {
+   "id": "Law-2,2",
+   "input": "2,2",
+   "name": null,
+   "parentId": "Law-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Delay-able"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-2%2C2"
+  },
+  {
+   "id": "Law-2,2,1+2",
+   "input": "2,2,1+2",
+   "name": "Blazing Fist Combo",
+   "parentId": "Law-2,2",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+5a (-4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combos from 2nd hit CH",
+    "Delay-able"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-2%2C2%2C1%2B2"
+  },
+  {
+   "id": "Law-2,2,2",
+   "input": "2,2,2",
+   "name": "Rave War Combo",
+   "parentId": "Law-2,2",
+   "hitLevels": "h,m,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+4",
+   "counterHit": "+9d",
+   "notes": [
+    "Combos from 2nd hit",
+    "Transition to DSS with F",
+    "(-4 oB, +9g oH, +14d)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-2%2C2%2C2"
+  },
+  {
+   "id": "Law-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-2%2B3"
+  },
+  {
+   "id": "Law-2+3+4",
+   "input": "2+3+4",
+   "name": "Taunt",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-2%2B3%2B4"
+  },
+  {
+   "id": "Law-2+4",
+   "input": "2+4",
+   "name": "Hopping Frog",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "Side swap",
+    "Transition to BT with D",
+    "(+5 BT)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-2%2B4"
+  },
+  {
+   "id": "Law-2,b+2",
+   "input": "2,b+2",
+   "name": null,
+   "parentId": "Law-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Combos from 1st hit",
+    "Delay-able"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-2%2Cb%2B2"
+  },
+  {
+   "id": "Law-2,b+2,1",
+   "input": "2,b+2,1",
+   "name": null,
+   "parentId": "Law-2,b+2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Combos from 2nd hit CH",
+    "Delay-able"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-2%2Cb%2B2%2C1"
+  },
+  {
+   "id": "Law-2,b+2,1,2",
+   "input": "2,b+2,1,2",
+   "name": "Rage Dragon Combo",
+   "parentId": "Law-2,b+2,1",
+   "hitLevels": "h,h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+20a",
+   "counterHit": "+55a",
+   "notes": [
+    "Combos from 3rd hit CH",
+    "Delay-able",
+    "Transition to FC with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-2%2Cb%2B2%2C1%2C2"
+  },
+  {
+   "id": "Law-3",
+   "input": "3",
+   "name": "High Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-3"
+  },
+  {
+   "id": "Law-3,3",
+   "input": "3,3",
+   "name": "Feint > Middle Kick",
+   "parentId": "Law-3",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "-3",
+   "counterHit": "+53a (+22)",
+   "notes": [
+    "Combos from 1st hit CH",
+    "Delay-able"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-3%2C3"
+  },
+  {
+   "id": "Law-3+4",
+   "input": "3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Alternate input DSS.3+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-3%2B4"
+  },
+  {
+   "id": "Law-3,4",
+   "input": "3,4",
+   "name": "High Kick > Bloody Cleaver",
+   "parentId": "Law-3",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+19a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-3%2C4"
+  },
+  {
+   "id": "Law-3+4,4",
+   "input": "3+4,4",
+   "name": "Wild Dragon&#039;s Flight",
+   "parentId": "Law-3+4",
+   "hitLevels": "m,m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+7",
+    "value": 7,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+5c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combos from 1st hit",
+    "5 chip damage on block",
+    "Forces tech backroll on hit",
+    "Alternate input DSS.3+4,4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-3%2B4%2C4"
+  },
+  {
+   "id": "Law-4",
+   "input": "4",
+   "name": "Right High Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+7",
+   "counterHit": "+7s",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-4"
+  },
+  {
+   "id": "Law-4,3",
+   "input": "4,3",
+   "name": null,
+   "parentId": "Law-4",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Airborne combo from 1st CH (+24a (+17))",
+    "Transition to DSS with F (+7/+16g/+39a (+32))"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-4%2C3"
+  },
+  {
+   "id": "Law-4,3,4",
+   "input": "4,3,4",
+   "name": "Shaolin Spin Kicks",
+   "parentId": "Law-4,3",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "-1",
+   "counterHit": "+31a (+24)",
+   "notes": [
+    "Airborne combo from 1st CH (+31a (+24)/+44a (+37))",
+    "Transition to DSS with F (+7/+12g/+43a (+33))"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-4%2C3%2C4"
+  },
+  {
+   "id": "Law-4,u+3",
+   "input": "4,u+3",
+   "name": "Crescent Kick Combo",
+   "parentId": "Law-4",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+30a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Move can be delayed by 4F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-4%2Cu%2B3"
+  },
+  {
+   "id": "Law-b+1",
+   "input": "b+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Transition to DSS with F",
+    "(-4 oB, +7 oH)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-b%2B1"
+  },
+  {
+   "id": "Law-b+1+2",
+   "input": "b+1+2",
+   "name": "Dragon Stinger",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+31a (+23)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-b%2B1%2B2"
+  },
+  {
+   "id": "Law-b+1,2",
+   "input": "b+1,2",
+   "name": null,
+   "parentId": "Law-b+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 11F delay",
+    "Move can be delayed by 14F",
+    "Transition to DSS with F",
+    "(-10 oB, +4 oH)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-b%2B1%2C2"
+  },
+  {
+   "id": "Law-b+1,2,2",
+   "input": "b+1,2,2",
+   "name": "Dragon Storm",
+   "parentId": "Law-b+1,2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+12a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Balcony Break",
+    "Combo from 1st or 2nd hit CH with 12F delay",
+    "Move can be delayed by 8F",
+    "Input can be delayed by 16F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-b%2B1%2C2%2C2"
+  },
+  {
+   "id": "Law-b+1+3",
+   "input": "b+1+3",
+   "name": "Parry",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Transition to DSS on successful parry with F to be +20g (i14? guaranteed followups)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-b%2B1%2B3"
+  },
+  {
+   "id": "Law-b+2",
+   "input": "b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-b%2B2"
+  },
+  {
+   "id": "Law-b+2,1",
+   "input": "b+2,1",
+   "name": "Vortex Rush",
+   "parentId": "Law-b+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+11a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combos from 1st hit CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-b%2B2%2C1"
+  },
+  {
+   "id": "Law-b+2,2",
+   "input": "b+2,2",
+   "name": "Knuckle Rush",
+   "parentId": "Law-b+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+4",
+   "counterHit": "+9d",
+   "notes": [
+    "Combos from 1st hit",
+    "Delay-able",
+    "Transition to DSS with F",
+    "(-4 oB, +9 oH, +14d CH)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-b%2B2%2C2"
+  },
+  {
+   "id": "Law-b+2,3",
+   "input": "b+2,3",
+   "name": null,
+   "parentId": "Law-b+2",
+   "hitLevels": "m,l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Delay-able"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-b%2B2%2C3"
+  },
+  {
+   "id": "Law-b+2,3,4",
+   "input": "b+2,3,4",
+   "name": "Junkyard Kick",
+   "parentId": "Law-b+2,3",
+   "hitLevels": "m,l,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+36a (+26)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combos from 2nd hit CH",
+    "Delay-able",
+    "Transition to DSS with F",
+    "(+5 oB, +48a (+38) oH)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-b%2B2%2C3%2C4"
+  },
+  {
+   "id": "Law-b+2,3,d+4",
+   "input": "b+2,3,d+4",
+   "name": "Dragon Rush Combo",
+   "parentId": "Law-b+2,3",
+   "hitLevels": "m,l,l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-37",
+    "value": -37,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+11a",
+   "counterHit": null,
+   "notes": [
+    "Delay-able"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-b%2B2%2C3%2Cd%2B4"
+  },
+  {
+   "id": "Law-b+2+4",
+   "input": "b+2+4",
+   "name": "Dragon Parry",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Punches only",
+    "Partially restores remaining Heat Time",
+    "Does 38 damage in Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-b%2B2%2B4"
+  },
+  {
+   "id": "Law-b+3",
+   "input": "b+3",
+   "name": "Dragon Spin Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+17a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Transition to BT with B",
+    "(-11 oB, +18a (+9) oH)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-b%2B3"
+  },
+  {
+   "id": "Law-b+3+4",
+   "input": "b+3+4",
+   "name": "Dragon Arrow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+16a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-b%2B3%2B4"
+  },
+  {
+   "id": "Law-b+4",
+   "input": "b+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Transition to BT with B",
+    "(-4 oB, +6 oH)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-b%2B4"
+  },
+  {
+   "id": "Law-b+4,3",
+   "input": "b+4,3",
+   "name": "Tiger Fang",
+   "parentId": "Law-b+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+24a (+15)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combos from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-b%2B4%2C3"
+  },
+  {
+   "id": "Law-Back throw",
+   "input": "Back Throw",
+   "name": "Dragon Bites",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-Back%20throw"
+  },
+  {
+   "id": "Law-(Back to wall).b,b,ub",
+   "input": "(Back to wall).b,b,UB",
+   "name": "Wall Jump Divekick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 29,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+19cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-(Back%20to%20wall).b%2Cb%2Cub"
+  },
+  {
+   "id": "Law-b,B+2+3",
+   "input": "b,B+2+3",
+   "name": "Charge Power Punch",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 78,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Can cancel and transition to DSS with b,b"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-b%2CB%2B2%2B3"
+  },
+  {
+   "id": "Law-BT.1",
+   "input": "BT.1",
+   "name": "Turning Knuckles",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Can route into the same strings as his normal 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-BT.1"
+  },
+  {
+   "id": "Law-BT.1+2",
+   "input": "BT.1+2",
+   "name": "Dragon Back Blow",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+16g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Homing",
+    "Jab evasion"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-BT.1%2B2"
+  },
+  {
+   "id": "Law-BT.2",
+   "input": "BT.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "-1",
+   "counterHit": "+52a",
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-BT.2"
+  },
+  {
+   "id": "Law-BT.2,2",
+   "input": "BT.2,2",
+   "name": "Blind Elbow Combo",
+   "parentId": "Law-BT.2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+5c",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Combos from 1st hit",
+    "Delay-able",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-BT.2%2C2"
+  },
+  {
+   "id": "Law-BT.3",
+   "input": "BT.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-BT.3"
+  },
+  {
+   "id": "Law-BT.4",
+   "input": "BT.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-BT.4"
+  },
+  {
+   "id": "Law-BT.4,3",
+   "input": "BT.4,3",
+   "name": "Wolf Fang",
+   "parentId": "Law-BT.4",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+12a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combos from 1st hit CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-BT.4%2C3"
+  },
+  {
+   "id": "Law-BT.d+3",
+   "input": "BT.d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-BT.d%2B3"
+  },
+  {
+   "id": "Law-BT.d+3+4",
+   "input": "BT.d+3+4",
+   "name": "Frogman",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 26,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Transition to FUFA with D",
+    "(-2 oB, +13d oH)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-BT.d%2B3%2B4"
+  },
+  {
+   "id": "Law-BT.d+4",
+   "input": "BT.d+4",
+   "name": "Reverse Low",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 23,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+6c",
+   "counterHit": "+26d",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-BT.d%2B4"
+  },
+  {
+   "id": "Law-d+1",
+   "input": "d+1",
+   "name": "Low Backhand",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 19,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Transition to Slide Step with DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-d%2B1"
+  },
+  {
+   "id": "Law-d+1+2",
+   "input": "d+1+2",
+   "name": "Dragon Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to DSS",
+    "Stance moves can be delayed by 51F",
+    "Transition to Slide Step r15 with DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-d%2B1%2B2"
+  },
+  {
+   "id": "Law-d+1,3",
+   "input": "d+1,3",
+   "name": "Low Backhand > High Kick",
+   "parentId": "Law-d+1",
+   "hitLevels": "l,h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+20a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-d%2B1%2C3"
+  },
+  {
+   "id": "Law-d+2",
+   "input": "d+2",
+   "name": "Body Blow",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Alternate input hFC.d+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-d%2B2"
+  },
+  {
+   "id": "Law-d+2,3",
+   "input": "d+2,3",
+   "name": "Body Blow > Dragon Lift",
+   "parentId": "Law-d+2",
+   "hitLevels": "sl,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+30a (+20)",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit CH",
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-d%2B2%2C3"
+  },
+  {
+   "id": "Law-d+3",
+   "input": "d+3",
+   "name": "Dragon Low",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [
+    "Transition to FC with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-d%2B3"
+  },
+  {
+   "id": "Law-d+3,3",
+   "input": "d+3,3",
+   "name": "Dragon Low > Hook Kick",
+   "parentId": "Law-d+3",
+   "hitLevels": "l,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+20a",
+   "counterHit": "+46CS",
+   "notes": [
+    "Combos from 1st hit CH",
+    "-30 on block from 1st block",
+    "Delay-able"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-d%2B3%2C3"
+  },
+  {
+   "id": "Law-d+3+4",
+   "input": "d+3+4",
+   "name": "Low Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Alternate input hFC.4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-d%2B3%2B4"
+  },
+  {
+   "id": "Law-d+3+4,3",
+   "input": "d+3+4,3",
+   "name": "Low Kick > Somersault",
+   "parentId": "Law-d+3+4",
+   "hitLevels": "l,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+14a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combos from 1st hit CH",
+    "Alternate input hFC.4,3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-d%2B3%2B4%2C3"
+  },
+  {
+   "id": "Law-d+4",
+   "input": "d+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-d%2B4"
+  },
+  {
+   "id": "Law-d+4,3",
+   "input": "d+4,3",
+   "name": "Construct Kick",
+   "parentId": "Law-d+4",
+   "hitLevels": "l,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+0",
+   "counterHit": "+5",
+   "notes": [
+    "Combos from 1st hit",
+    "-26 on 1st block",
+    "Nosebleed stun"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-d%2B4%2C3"
+  },
+  {
+   "id": "Law-db+1",
+   "input": "db+1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-db%2B1"
+  },
+  {
+   "id": "Law-db+1+2",
+   "input": "db+1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Transition to DSS",
+    "Reduced input window for blue spark moves (input f+1_3_4 on frame 2 of DSS only)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-db%2B1%2B2"
+  },
+  {
+   "id": "Law-db+1+2,1",
+   "input": "db+1+2,1",
+   "name": "Dragon Judgment",
+   "parentId": "Law-db+1+2",
+   "hitLevels": "m,h,m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": "+16d (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 3rd CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-db%2B1%2B2%2C1"
+  },
+  {
+   "id": "Law-db+2",
+   "input": "db+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-db%2B2"
+  },
+  {
+   "id": "Law-db+2,4",
+   "input": "db+2,4",
+   "name": "Elbow Spring Kick",
+   "parentId": "Law-db+2",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Transition to FUFA with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-db%2B2%2C4"
+  },
+  {
+   "id": "Law-db+3",
+   "input": "db+3",
+   "name": "Shin Crusher",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+3c",
+   "counterHit": "+13g",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-db%2B3"
+  },
+  {
+   "id": "Law-db+4",
+   "input": "db+4",
+   "name": "Dragon&#039;s Tail",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 26,
+   "block": {
+    "raw": "-37",
+    "value": -37,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+15a",
+   "counterHit": null,
+   "notes": [
+    "Homing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-db%2B4"
+  },
+  {
+   "id": "Law-db+4,4",
+   "input": "db+4,4",
+   "name": "Dragon&#039;s Tail > Somersault Kick",
+   "parentId": "Law-db+4",
+   "hitLevels": "l,m",
+   "lastHit": "m",
+   "startup": 26,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+30a (+12)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-db%2B4%2C4"
+  },
+  {
+   "id": "Law-df+1",
+   "input": "df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "First hit of Law&#039;s 10 String"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-df%2B1"
+  },
+  {
+   "id": "Law-df+1,2",
+   "input": "df+1,2",
+   "name": "Blast Claw",
+   "parentId": "Law-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Balcony Break",
+    "Strong Aerial Tailspin",
+    "Combo from 1st hit with 2F delay",
+    "Interrupt wiht i2",
+    "Powered up in Heat",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-df%2B1%2C2"
+  },
+  {
+   "id": "Law-df+1,3",
+   "input": "df+1,3",
+   "name": null,
+   "parentId": "Law-df+1",
+   "hitLevels": "m,l",
+   "lastHit": "l",
+   "startup": 13,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "-5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 2F delay",
+    "Interrupt with i2",
+    "Move cannot be delayed",
+    "Links to 10-hit combo"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-df%2B1%2C3"
+  },
+  {
+   "id": "Law-df+1,3,2",
+   "input": "df+1,3,2",
+   "name": null,
+   "parentId": "Law-df+1,3",
+   "hitLevels": "m,l,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i8"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-df%2B1%2C3%2C2"
+  },
+  {
+   "id": "Law-df+1,H.2",
+   "input": "df+1,H.2",
+   "name": "Blast Claw",
+   "parentId": "Law-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+16a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Balcony Break",
+    "Strong Aerial Tailspin",
+    "Combo from 1st hit with 2F delay",
+    "Interrupt with i2",
+    "Consumes 120F of remaining Heat Time",
+    "Move cannot be delayed",
+    "5 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-df%2B1%2CH.2"
+  },
+  {
+   "id": "Law-df+2",
+   "input": "df+2",
+   "name": "Dragon Raise",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+34a (+24)",
+   "counterHit": null,
+   "notes": [
+    "+4s on crouching normal hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-df%2B2"
+  },
+  {
+   "id": "Law-df+3",
+   "input": "df+3",
+   "name": "Dragon Lance",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+52a (+21)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-df%2B3"
+  },
+  {
+   "id": "Law-df+3+4",
+   "input": "df+3+4",
+   "name": "Banana Peel",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 18,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+4c",
+   "counterHit": "+6a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-df%2B3%2B4"
+  },
+  {
+   "id": "Law-df+4",
+   "input": "df+4",
+   "name": "Right Middle Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-df%2B4"
+  },
+  {
+   "id": "Law-df+4,3",
+   "input": "df+4,3",
+   "name": "Right Middle Kick > Somersault Kick",
+   "parentId": "Law-df+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+68a (+52)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Instant tornado",
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-df%2B4%2C3"
+  },
+  {
+   "id": "Law-DSS.1",
+   "input": "DSS.1",
+   "name": "Dragon Knuckle",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+7",
+   "counterHit": "+17c",
+   "notes": [
+    "4 chip damage on block",
+    "Transition to DSS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-DSS.1"
+  },
+  {
+   "id": "Law-DSS.2",
+   "input": "DSS.2",
+   "name": "Cloud Gates",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+15a",
+   "counterHit": "+50a",
+   "notes": [
+    "Balcony Break",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-DSS.2"
+  },
+  {
+   "id": "Law-DSS.3",
+   "input": "DSS.3",
+   "name": "Dragon Charge Spin Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+40a",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "5 Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-DSS.3"
+  },
+  {
+   "id": "Law-DSS.4",
+   "input": "DSS.4",
+   "name": "Dragon Charge Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 21,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+6c",
+   "counterHit": "+38a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-DSS.4"
+  },
+  {
+   "id": "Law-DSS.f+1",
+   "input": "DSS.f+1",
+   "name": "Dragon Roar",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+12c",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Balcony Break",
+    "4 chip damage on block",
+    "7 chip damage on block (Just Frame)",
+    "Forces tech backroll on hit",
+    "While transitioning to DSS from other moves, it is possible to input DSS.f+1 on frame 1 or 2 of DSS (ex; 4,3~F:DSS.f+1) for 4 more damage on hit, 3 more chip damage on block, and startup becomes i13~14 with increased pushback on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-DSS.f%2B1"
+  },
+  {
+   "id": "Law-DSS.f+3",
+   "input": "DSS.f+3",
+   "name": "Dragon Cannon",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 59,
+   "hit": "+22d (+12)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a (+26)",
+    "Balcony Break",
+    "8 chip damage on block",
+    "9 chip damage on block (Just Frame)",
+    "While transitioning to DSS from other moves, it is possible to input DSS.f+3 on frame 1 or 2 of DSS (ex; 4,3~F:DSS.f+3) for 5 more damage with increased pushback on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-DSS.f%2B3"
+  },
+  {
+   "id": "Law-DSS.f+4",
+   "input": "DSS.f+4",
+   "name": "Dragon&#039;s Flight",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": "+7",
+    "value": 7,
+    "crouch": false
+   },
+   "damage": 76,
+   "hit": "+5c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "7 chip damage on block",
+    "12 chip damage on block (Just Frame)",
+    "Forces tech backroll on hit",
+    "While transitioning to DSS from other moves, it is possible to input DSS.f+4 on frame 1 or 2 of DSS (ex; 4,3~F:DSS.f+4) for 4 more damage."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-DSS.f%2B4"
+  },
+  {
+   "id": "Law-DSS.uf+1+2",
+   "input": "DSS.uf+1+2",
+   "name": "Facelift",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-DSS.uf%2B1%2B2"
+  },
+  {
+   "id": "Law-f+1+2",
+   "input": "f+1+2",
+   "name": "Dragon Hammer",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+3c",
+    "value": 3,
+    "crouch": true
+   },
+   "damage": 20,
+   "hit": "+8c",
+   "counterHit": "+55a",
+   "notes": [
+    "Transition to FC with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-f%2B1%2B2"
+  },
+  {
+   "id": "Law-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Can route into:",
+    "Rave War Combo (f+2,2,2), or",
+    "Blazing Fist Combo (f+2,2,1+2)",
+    "Alternate input DSS.f+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-f%2B2"
+  },
+  {
+   "id": "Law-f+2~1",
+   "input": "f+2~1",
+   "name": "Poison Arrow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+30a (+4)",
+   "counterHit": "+54a",
+   "notes": [
+    "Balcony Break",
+    "4 chip damage on block",
+    "Transition to DSS with F (+6/+32a (+6)/+56a)",
+    "Alternate input DSS.f+2~1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-f%2B2~1"
+  },
+  {
+   "id": "Law-f+2+3",
+   "input": "f+2+3",
+   "name": "Run Up > Drop",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+6d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-f%2B2%2B3"
+  },
+  {
+   "id": "Law-f+3",
+   "input": "f+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-f%2B3"
+  },
+  {
+   "id": "Law-f+3,1",
+   "input": "f+3,1",
+   "name": "Plunging Knock",
+   "parentId": "Law-f+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Transition to DSS with F",
+    "(+3 oB, +13g)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-f%2B3%2C1"
+  },
+  {
+   "id": "Law-f+3+4",
+   "input": "f+3+4",
+   "name": "Dragon Killer",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 25,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+7c",
+   "counterHit": "+49a",
+   "notes": [
+    "Alternate input DSS.f+3+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-f%2B3%2B4"
+  },
+  {
+   "id": "Law-FC.df,d,df+3",
+   "input": "FC.df,d,df+3",
+   "name": "Slide Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+13",
+   "counterHit": null,
+   "notes": [
+    "Alternate input df+3 in Slide Step"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-FC.df%2Cd%2Cdf%2B3"
+  },
+  {
+   "id": "Law-FC.UF+3+4",
+   "input": "FC.UF+3+4",
+   "name": "Rainbow Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 46,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+17a (+7)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-FC.UF%2B3%2B4"
+  },
+  {
+   "id": "Law-f,F+2",
+   "input": "f,F+2",
+   "name": "Dragon&#039;s Poke",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+2",
+   "counterHit": "+7",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-f%2CF%2B2"
+  },
+  {
+   "id": "Law-f,F+2,1",
+   "input": "f,F+2,1",
+   "name": null,
+   "parentId": "Law-f,F+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 8F delay",
+    "Combo from 1st CH with 13F delay",
+    "Move can be delayed by 17F",
+    "Input can be delayed by 19F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-f%2CF%2B2%2C1"
+  },
+  {
+   "id": "Law-f,F+2,1,3",
+   "input": "f,F+2,1,3",
+   "name": "Dragon Strike Combo",
+   "parentId": "Law-f,F+2,1",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+11a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd hit CH with 1F delay",
+    "Move can be delayed by 17F",
+    "Input can be delayed by 18F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-f%2CF%2B2%2C1%2C3"
+  },
+  {
+   "id": "Law-f,F+2,3",
+   "input": "f,F+2,3",
+   "name": "Dragon Dagger",
+   "parentId": "Law-f,F+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+11c",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Jail from 1st block with 6F delay",
+    "Combo from 1st hit with 13F delay",
+    "Move can be delayed by 11F",
+    "Input can be delayed by 13F",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-f%2CF%2B2%2C3"
+  },
+  {
+   "id": "Law-f,F+2,f+1+2",
+   "input": "f,F+2,f+1+2",
+   "name": "Dragon&#039;s Poke > Poison Arrow",
+   "parentId": "Law-f,F+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+30a (+4)",
+   "counterHit": "+54a",
+   "notes": [
+    "Combo from 1st CH with 4F delay",
+    "Transition to DSS with F (+6/+32a (+6)/+56a)",
+    "4 chip damage on block",
+    "Move can be delayed by 17F",
+    "Input can be delayed by 19F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-f%2CF%2B2%2Cf%2B1%2B2"
+  },
+  {
+   "id": "Law-f,F+3",
+   "input": "f,F+3",
+   "name": "Dragon Divide",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 23,
+   "block": {
+    "raw": "+0c",
+    "value": 0,
+    "crouch": true
+   },
+   "damage": 30,
+   "hit": "+7d",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "6 chip damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-f%2CF%2B3"
+  },
+  {
+   "id": "Law-f,F+3+4",
+   "input": "f,F+3+4",
+   "name": "Knee Lift",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 14,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+55a (+28)",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-f%2CF%2B3%2B4"
+  },
+  {
+   "id": "Law-f,F+4",
+   "input": "f,F+4",
+   "name": "Dragon&#039;s Leap Shot",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+19cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-f%2CF%2B4"
+  },
+  {
+   "id": "Law-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Running Side Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+9c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "6 chip damage on block",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Law-H.1+2",
+   "input": "H.1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": "-8~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+30a",
+   "counterHit": "+66a (+50)",
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Consumes 240F of remaining Heat Time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-H.1%2B2"
+  },
+  {
+   "id": "Law-H.2+3",
+   "input": "H.2+3",
+   "name": "Heavenly Dragon",
+   "parentId": null,
+   "hitLevels": "m,M,t",
+   "lastHit": "t",
+   "startup": 14,
+   "block": {
+    "raw": "+11g",
+    "value": 11,
+    "crouch": false
+   },
+   "damage": 97,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Balcony Break",
+    "Shift to attack throw on 1st hit (50dmg)",
+    "Transition to DSS r36 on 1st block",
+    "-8 on 2nd block",
+    "+12a (-5) on 2nd hit",
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-H.2%2B3"
+  },
+  {
+   "id": "Law-H.DSS,P",
+   "input": "H.DSS,P",
+   "name": "Dragon Parry",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Punches only",
+    "Heat only",
+    "Consumes 240F? of remaining Heat Time on successful parry",
+    "Throws are unbreakable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-H.DSS%2CP"
+  },
+  {
+   "id": "Law-hFC.1",
+   "input": "hFC.1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-hFC.1"
+  },
+  {
+   "id": "Law-hFC.2",
+   "input": "hFC.2",
+   "name": "Body Blow",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Alternate input d+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-hFC.2"
+  },
+  {
+   "id": "Law-hFC.3",
+   "input": "hFC.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-hFC.3"
+  },
+  {
+   "id": "Law-hFC.3,4",
+   "input": "hFC.3,4",
+   "name": "Double Impact",
+   "parentId": "Law-hFC.3",
+   "hitLevels": "l,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+14a (-3)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-hFC.3%2C4"
+  },
+  {
+   "id": "Law-hFC.4",
+   "input": "hFC.4",
+   "name": "Low Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Alternate input d+3+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-hFC.4"
+  },
+  {
+   "id": "Law-hFC.4,3",
+   "input": "hFC.4,3",
+   "name": "Low Kick > Somersault",
+   "parentId": "Law-hFC.4",
+   "hitLevels": "l,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+14a",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit CH",
+    "Alternate input d+3+4,3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-hFC.4%2C3"
+  },
+  {
+   "id": "Law-H.uf+2",
+   "input": "H.uf+2",
+   "name": "Gale Claw",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+21d",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Consumes 120F of remaining Heat Time",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-H.uf%2B2"
+  },
+  {
+   "id": "Law-Left throw",
+   "input": "Left Throw",
+   "name": "Headlock Kick",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-Left%20throw"
+  },
+  {
+   "id": "Law-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Fate of the Dragon",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-R.df%2B1%2B2"
+  },
+  {
+   "id": "Law-Right throw",
+   "input": "Right Throw",
+   "name": "Ball Breaker",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-Right%20throw"
+  },
+  {
+   "id": "Law-ss2",
+   "input": "ss2",
+   "name": "Spinning Dragon Blow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+16d (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-ss2"
+  },
+  {
+   "id": "Law-ss3",
+   "input": "ss3",
+   "name": "Low Crush",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+7",
+   "counterHit": "+16c",
+   "notes": [
+    "Transition to DSS on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-ss3"
+  },
+  {
+   "id": "Law-ss3+4",
+   "input": "ss3+4",
+   "name": "Double Dragon",
+   "parentId": null,
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+63a (+43)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-ss3%2B4"
+  },
+  {
+   "id": "Law-u+4",
+   "input": "u+4",
+   "name": "Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+19a (+9)",
+   "counterHit": "+33a (+23)",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-u%2B4"
+  },
+  {
+   "id": "Law-ub+1,1+2,2",
+   "input": "ub+1,1+2,2",
+   "name": "Fury Fist Rush",
+   "parentId": null,
+   "hitLevels": "h,h,h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+28a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st CH",
+    "Jails from 1st to 4st attack",
+    "Last hit delay-able",
+    "Frame data for 1st, 2nd and 3rd hits:",
+    "(-9 oB, -3 oH)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-ub%2B1%2C1%2B2%2C2"
+  },
+  {
+   "id": "Law-ub+1+2",
+   "input": "ub+1+2",
+   "name": "Dragon Back Blow",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+16g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Homing",
+    "Jab evasion"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-ub%2B1%2B2"
+  },
+  {
+   "id": "Law-ub+2",
+   "input": "ub+2",
+   "name": "generic hook",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-ub%2B2"
+  },
+  {
+   "id": "Law-ub+3",
+   "input": "ub+3",
+   "name": "Somersault",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to Slide Step with DF",
+    "Alternate input u+3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-ub%2B3"
+  },
+  {
+   "id": "Law-ub+3,4",
+   "input": "ub+3,4",
+   "name": "Somersault Fake",
+   "parentId": "Law-ub+3",
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": null,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+31a (+21)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-ub%2B3%2C4"
+  },
+  {
+   "id": "Law-uf+1",
+   "input": "uf+1",
+   "name": "Blackout",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Alternate input:",
+    "Ki Charge~1",
+    "b,B+2+3~1,3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-uf%2B1"
+  },
+  {
+   "id": "Law-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Headlock Punch",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-uf%2B1%2B2"
+  },
+  {
+   "id": "Law-uf+1+2,1,2,1+2",
+   "input": "uf+1+2,1,2,1+2",
+   "name": "Headlock Drop",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-6d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2",
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-uf%2B1%2B2%2C1%2C2%2C1%2B2"
+  },
+  {
+   "id": "Law-uf+1,3",
+   "input": "uf+1,3",
+   "name": "Blackout > Muggin&#039;",
+   "parentId": "Law-uf+1",
+   "hitLevels": "h,l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit",
+    "Alternate input:",
+    "Ki Charge~1,3",
+    "b,B+2+3~1,3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-uf%2B1%2C3"
+  },
+  {
+   "id": "Law-uf+2",
+   "input": "uf+2",
+   "name": "Gale Claw",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+9",
+   "counterHit": "+21d",
+   "notes": [
+    "Weapon",
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-uf%2B2"
+  },
+  {
+   "id": "Law-uf+3",
+   "input": "uf+3",
+   "name": "Dragon&#039;s Fury",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+16c",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36d (+26)",
+    "Balcony Break",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-uf%2B3"
+  },
+  {
+   "id": "Law-uf+3+4",
+   "input": "uf+3+4",
+   "name": "Dragon&#039;s Descent",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 29,
+   "block": {
+    "raw": "-24",
+    "value": -24,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Alternate input DSS.uf+3+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-uf%2B3%2B4"
+  },
+  {
+   "id": "Law-uf+4",
+   "input": "uf+4",
+   "name": "Dragon&#039;s Rising Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+33a (+23)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-uf%2B4"
+  },
+  {
+   "id": "Law-UF+4",
+   "input": "UF+4",
+   "name": "Somersault Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+28a (+18)",
+   "counterHit": null,
+   "notes": [
+    "Alternate input",
+    "UB+4, U+4, FC.ub+4, FC.u+4, FC.uf+4",
+    "18 dmg when performed with UB+4 or FC.ub+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-UF%2B4"
+  },
+  {
+   "id": "Law-UF+4,3",
+   "input": "UF+4,3",
+   "name": "Backflipper",
+   "parentId": "Law-UF+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+78a (+62)",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit",
+    "Tornado",
+    "2nd hit Instant Tornado",
+    "(+68a (+52) oH)",
+    "Alternate input",
+    "UB+4,3 U+4,3",
+    "FC.ub+4,3 FC.u+4,3 FC.uf+4,3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-UF%2B4%2C3"
+  },
+  {
+   "id": "Law-uf,n,4",
+   "input": "uf,n,4",
+   "name": "Dragon&#039;s Rising Cannon",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+30a (+20)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-uf%2Cn%2C4"
+  },
+  {
+   "id": "Law-(While down, facing up).1+2+3+4",
+   "input": "(While down, facing up) 1+2+3+4",
+   "name": "Taunt",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-(While%20down%2C%20facing%20up).1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Law-ws1",
+   "input": "ws1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Transition to DSS with F",
+    "(-5 oB, +1 oH)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-ws1"
+  },
+  {
+   "id": "Law-ws1,2",
+   "input": "ws1,2",
+   "name": "Flash Fist",
+   "parentId": "Law-ws1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+14c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Delayable",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-ws1%2C2"
+  },
+  {
+   "id": "Law-ws2",
+   "input": "ws2",
+   "name": "Dragon Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+31a (+21)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-ws2"
+  },
+  {
+   "id": "Law-ws3",
+   "input": "ws3",
+   "name": "Side Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "+16g",
+    "value": 16,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+18",
+   "counterHit": null,
+   "notes": [
+    "Transition to DSS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-ws3"
+  },
+  {
+   "id": "Law-ws3+4",
+   "input": "ws3+4",
+   "name": "Catapult Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-21",
+    "value": -21,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+0a (-17)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-ws3%2B4"
+  },
+  {
+   "id": "Law-ws4",
+   "input": "ws4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+4",
+   "counterHit": "+5",
+   "notes": [
+    "Transition to +4, +12, +13 DSS with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-ws4"
+  },
+  {
+   "id": "Law-ws4,3",
+   "input": "ws4,3",
+   "name": "Front Kick Somersault Variation",
+   "parentId": "Law-ws4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+68a (+52)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combos from 1st hit CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-ws4%2C3"
+  }
+ ]
+}

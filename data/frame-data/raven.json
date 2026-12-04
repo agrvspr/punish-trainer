@@ -1,0 +1,3941 @@
+{
+ "character": "Raven",
+ "slug": "raven",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Raven-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-1"
+  },
+  {
+   "id": "Raven-1+2",
+   "input": "1+2",
+   "name": "Crusader",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+15a",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-1%2B2"
+  },
+  {
+   "id": "Raven-1,2",
+   "input": "1,2",
+   "name": "Left Right Combo",
+   "parentId": "Raven-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack with 2f delay",
+    "Transition to r22 SZN with 3+4 or D (-4/+6)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-1%2C2"
+  },
+  {
+   "id": "Raven-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "CH state for 5 seconds",
+    "Can&#039;t block for 5 seconds"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Raven-1+2+3+4,b,f,1+2",
+   "input": "1+2+3+4,b,f,1+2",
+   "name": "Dead End",
+   "parentId": "Raven-1+2+3+4",
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+21a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break Cannot be blocked"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-1%2B2%2B3%2B4%2Cb%2Cf%2C1%2B2"
+  },
+  {
+   "id": "Raven-1,2,4",
+   "input": "1,2,4",
+   "name": "Left Right Combo > Black Hole",
+   "parentId": "Raven-1,2",
+   "hitLevels": "h,h,M",
+   "lastHit": "M",
+   "startup": 10,
+   "block": {
+    "raw": "-14~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+15a (-2)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 1st or 2nd CH",
+    "Interrupt with i4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-1%2C2%2C4"
+  },
+  {
+   "id": "Raven-1+3",
+   "input": "1+3",
+   "name": "Grave Digger",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-1%2B3"
+  },
+  {
+   "id": "Raven-2",
+   "input": "2",
+   "name": "Right Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-2"
+  },
+  {
+   "id": "Raven-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-2%2B3"
+  },
+  {
+   "id": "Raven-2,3",
+   "input": "2,3",
+   "name": "PDK Combo",
+   "parentId": "Raven-2",
+   "hitLevels": "h,l",
+   "lastHit": "l",
+   "startup": 10,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-2%2C3"
+  },
+  {
+   "id": "Raven-2+4",
+   "input": "2+4",
+   "name": "Salamander",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "Side switch"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-2%2B4"
+  },
+  {
+   "id": "Raven-2,4",
+   "input": "2,4",
+   "name": "PK Combo",
+   "parentId": "Raven-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-8~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Wall Crush +16g on hit, +18g on hit when transitioning into CD",
+    "Transition to +8 BT on hit with B",
+    "Transition to +8 FC on hit with D",
+    "Transition to +10 CD on hit with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-2%2C4"
+  },
+  {
+   "id": "Raven-3",
+   "input": "3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-8~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+3~+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-3"
+  },
+  {
+   "id": "Raven-3,3",
+   "input": "3,3",
+   "name": null,
+   "parentId": "Raven-3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-8~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+5~+6",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Jail from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-3%2C3"
+  },
+  {
+   "id": "Raven-3,3,4",
+   "input": "3,3,4",
+   "name": "Valkyrie Lance Combo",
+   "parentId": "Raven-3,3",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+13c",
+   "counterHit": "+66a (+50)",
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH",
+    "Interrupt with i8",
+    "Cancel to r18 BT at -16~-15/-3~-2 with B",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-3%2C3%2C4"
+  },
+  {
+   "id": "Raven-3+4",
+   "input": "3+4",
+   "name": "Soulzone",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to CD (Shadow Sprint) with F",
+    "Alternate input: d+3+4 or hFC.3+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-3%2B4"
+  },
+  {
+   "id": "Raven-3~4",
+   "input": "3~4",
+   "name": "Chariot",
+   "parentId": null,
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 25,
+   "block": {
+    "raw": "-9~-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+19a",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-3~4"
+  },
+  {
+   "id": "Raven-3~4,F",
+   "input": "3~4,F",
+   "name": "Chariot to Blind Roll",
+   "parentId": "Raven-3~4",
+   "hitLevels": "m,M",
+   "lastHit": null,
+   "startup": 25,
+   "block": {
+    "raw": "-39~-36",
+    "value": -36,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "-8",
+   "counterHit": null,
+   "notes": [
+    "Will phase through opponent up-close"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-3~4%2CF"
+  },
+  {
+   "id": "Raven-4",
+   "input": "4",
+   "name": "High Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-7~-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+3~+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-4"
+  },
+  {
+   "id": "Raven-4,1",
+   "input": "4,1",
+   "name": "Brocken Connect",
+   "parentId": "Raven-4",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-3~-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+7~+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Jail from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-4%2C1"
+  },
+  {
+   "id": "Raven-4~3",
+   "input": "4~3",
+   "name": "Hydra Bite",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-16~-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+31a (+21)",
+   "counterHit": null,
+   "notes": [
+    "Recovery listed is for the second hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-4~3"
+  },
+  {
+   "id": "Raven-4~3,1",
+   "input": "4~3,1",
+   "name": "Hydra Bite Low",
+   "parentId": "Raven-4~3",
+   "hitLevels": "m,m,l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-13~-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+4~+5",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i15",
+    "Can be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-4~3%2C1"
+  },
+  {
+   "id": "Raven-4~3,3",
+   "input": "4~3,3",
+   "name": "Hydra Bite High",
+   "parentId": "Raven-4~3",
+   "hitLevels": "m,m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-3~+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+14a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i7",
+    "Can be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-4~3%2C3"
+  },
+  {
+   "id": "Raven-4~3,4",
+   "input": "4~3,4",
+   "name": "Hydra Bite Mid",
+   "parentId": "Raven-4~3",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-14~-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+15a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i14",
+    "Can be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-4~3%2C4"
+  },
+  {
+   "id": "Raven-b+1",
+   "input": "b+1",
+   "name": "Elbow Strike",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "+7c~+8c",
+    "value": 8,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "+10c~+11c",
+   "counterHit": "+33d",
+   "notes": [
+    "Spike",
+    "Elbow",
+    "6 chip damage on block",
+    "Transitions to r26 SZN on hit or block only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2B1"
+  },
+  {
+   "id": "Raven-b+1+2",
+   "input": "b+1+2",
+   "name": "Alternating Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "-15~-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+20a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Backswing blow",
+    "Evades on 6f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2B1%2B2"
+  },
+  {
+   "id": "Raven-b+1+3",
+   "input": "b+1+3",
+   "name": "Utsusemi Escape",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Parries all attacks except for Rage Arts"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2B1%2B3"
+  },
+  {
+   "id": "Raven-b+1+3,P",
+   "input": "b+1+3,P",
+   "name": "Utsusemi Escape",
+   "parentId": "Raven-b+1+3",
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "-31",
+   "counterHit": null,
+   "notes": [
+    "Deals recoverable self-damage on a successful parry",
+    "Raven will teleport back a safe distance",
+    "Can input b+1+3/b+2+4 again at frame 40 before recovering in FC"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2B1%2B3%2CP"
+  },
+  {
+   "id": "Raven-b+2",
+   "input": "b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-14~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-3~-1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2B2"
+  },
+  {
+   "id": "Raven-b+2,2",
+   "input": "b+2,2",
+   "name": null,
+   "parentId": "Raven-b+2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+6",
+   "counterHit": "+8",
+   "notes": [
+    "Elbow",
+    "Combo from 1st hit with 6F delay",
+    "-16 on whiff after 1st hit",
+    "Interrupt with i4",
+    "Input can be delayed 13f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2B2%2C2"
+  },
+  {
+   "id": "Raven-b+2,2,1+2",
+   "input": "b+2,2,1+2",
+   "name": "Deadly Talon",
+   "parentId": "Raven-b+2,2",
+   "hitLevels": "h,m,L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-30~-29",
+    "value": -29,
+    "crouch": false
+   },
+   "damage": 49,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH",
+    "Interrupt with i6 from 1st block",
+    "Move is delayed 6F",
+    "Move cannot be delayed",
+    "Input cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2B2%2C2%2C1%2B2"
+  },
+  {
+   "id": "Raven-b+2,2,3",
+   "input": "b+2,2,3",
+   "name": "Unicorn&#039;s Tail",
+   "parentId": "Raven-b+2,2",
+   "hitLevels": "h,m,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-19~-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 49,
+   "hit": "+12a (-5)",
+   "counterHit": "+26a (+16)",
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH",
+    "Interrupt with i1 from 2nd block",
+    "Grounded hit can be inconsistent"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2B2%2C2%2C3"
+  },
+  {
+   "id": "Raven-b+2,4",
+   "input": "b+2,4",
+   "name": "Missing Worm",
+   "parentId": "Raven-b+2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-7~-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+4~+5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 4F delay",
+    "-22 on whiff after 1st hit",
+    "Interrupt with i6 from 1st block",
+    "Whiffs vs SS, SWL from 1st block",
+    "Input can be delayed 13f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2B2%2C4"
+  },
+  {
+   "id": "Raven-b+2,4,2",
+   "input": "b+2,4,2",
+   "name": "Missing Worm > Phantom Halberd",
+   "parentId": "Raven-b+2,4",
+   "hitLevels": "h,h,sm",
+   "lastHit": "sm",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+24a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Projectile",
+    "Combo from 2nd CH",
+    "Interrupt with i5",
+    "Available only on hit or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2B2%2C4%2C2"
+  },
+  {
+   "id": "Raven-b+2,4,H.2",
+   "input": "b+2,4,H.2",
+   "name": "Missing Worm > Phantom Halberd",
+   "parentId": "Raven-b+2,4",
+   "hitLevels": "h,h,sm,sm",
+   "lastHit": "sm",
+   "startup": 15,
+   "block": {
+    "raw": "-3~-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 76,
+   "hit": "+24a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 2nd CH with 9F delay",
+    "Interrupt with i5 from 2nd block",
+    "Available only on hit or block",
+    "2nd hit only available on block (jailing)",
+    "20F timestop on hit",
+    "t106 r39 on hit",
+    "Consumes 240F of remaining Heat time on block",
+    "10 chip damage on block",
+    "Move can be delayed by 4F",
+    "Input can be delayed by 9F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2B2%2C4%2CH.2"
+  },
+  {
+   "id": "Raven-b+3",
+   "input": "b+3",
+   "name": "Hades Heel",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 27,
+   "block": {
+    "raw": "+4~+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+15a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2B3"
+  },
+  {
+   "id": "Raven-b+3+4",
+   "input": "b+3+4",
+   "name": "Labyrinth",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2B3%2B4"
+  },
+  {
+   "id": "Raven-b+4",
+   "input": "b+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "-1~+0",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2B4"
+  },
+  {
+   "id": "Raven-b+4,4",
+   "input": "b+4,4",
+   "name": "Skull Smasher",
+   "parentId": "Raven-b+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-8~-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+6c~+8c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st hit",
+    "Jail from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2B4%2C4"
+  },
+  {
+   "id": "Raven-b+4,B+4",
+   "input": "b+4,B+4",
+   "name": "Skull Smasher Feint",
+   "parentId": "Raven-b+4",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "+1c~+6c",
+    "value": 6,
+    "crouch": true
+   },
+   "damage": 37,
+   "hit": "+2c~+7c",
+   "counterHit": "+12a",
+   "notes": [
+    "Spike",
+    "Interrupt with i15"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2B4%2CB%2B4"
+  },
+  {
+   "id": "Raven-b+4,B+4~3",
+   "input": "b+4,B+4~3",
+   "name": "Skull Smasher Feint Low",
+   "parentId": "Raven-b+4",
+   "hitLevels": "m,L",
+   "lastHit": "L",
+   "startup": 14,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i29"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2B4%2CB%2B4~3"
+  },
+  {
+   "id": "Raven-b+4,B+4~3,3+4",
+   "input": "b+4,B+4~3,3+4",
+   "name": "Skull Spin",
+   "parentId": "Raven-b+4,B+4~3",
+   "hitLevels": "m,L,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-25~-21",
+    "value": -21,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+6a",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd hit with 4f delay",
+    "Interrupt with i6",
+    "Input can be delayed 7f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2B4%2CB%2B4~3%2C3%2B4"
+  },
+  {
+   "id": "Raven-Back throw",
+   "input": "Back throw",
+   "name": "Dark Matter",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "-4d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Unbreakable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-Back%20throw"
+  },
+  {
+   "id": "Raven-(Back to wall).b,b,UB",
+   "input": "(Back to wall).b,b,UB",
+   "name": "Wall Jump Attack",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 40,
+   "block": {
+    "raw": "+6~+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+28a (+19)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-(Back%20to%20wall).b%2Cb%2CUB"
+  },
+  {
+   "id": "Raven-b,B+2",
+   "input": "b,B+2",
+   "name": "War Hound",
+   "parentId": null,
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-10~-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+5~+6",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 1st attack",
+    "Parries high or mid punches or kicks"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2CB%2B2"
+  },
+  {
+   "id": "Raven-b,B+2,P",
+   "input": "b,B+2,P",
+   "name": "Blind Ghost",
+   "parentId": "Raven-b,B+2",
+   "hitLevels": "m,h,t",
+   "lastHit": "t",
+   "startup": 17,
+   "block": {
+    "raw": "-8~+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 71,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-b%2CB%2B2%2CP"
+  },
+  {
+   "id": "Raven-BT.1",
+   "input": "BT.1",
+   "name": "Blind Axe",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 8,
+   "block": {
+    "raw": "-1~+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "+5~+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.1"
+  },
+  {
+   "id": "Raven-BT.1+2",
+   "input": "BT.1+2",
+   "name": "Crusader",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+30a (+22)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "-7 and 9 chip damage on block on attack absorption"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.1%2B2"
+  },
+  {
+   "id": "Raven-BT.1,4",
+   "input": "BT.1,4",
+   "name": "Blind Lance",
+   "parentId": "Raven-BT.1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 8,
+   "block": {
+    "raw": "-8~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+14c",
+   "counterHit": "+67a (+51)",
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Interrupt with i1",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.1%2C4"
+  },
+  {
+   "id": "Raven-BT.2",
+   "input": "BT.2",
+   "name": "Backfist",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.2"
+  },
+  {
+   "id": "Raven-BT.2,1",
+   "input": "BT.2,1",
+   "name": "Backfist > Straight",
+   "parentId": "Raven-BT.2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Elbow ?",
+    "Combo from 1st hit",
+    "Jails",
+    "Transition to r36 BT with B",
+    "Transition to t31 r18 +3/+7 CD with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.2%2C1"
+  },
+  {
+   "id": "Raven-BT.2,2",
+   "input": "BT.2,2",
+   "name": "Blinding Knife",
+   "parentId": "Raven-BT.2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-9~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+2~+3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH",
+    "Interrupt with i2",
+    "Transition to t45 r25 SZN with 3+4 or D (-7~-6/+8~+9)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.2%2C2"
+  },
+  {
+   "id": "Raven-BT.2,2,1",
+   "input": "BT.2,2,1",
+   "name": "Blinding Knife > Phantom Javelin",
+   "parentId": "Raven-BT.2,2",
+   "hitLevels": "h,m,sm",
+   "lastHit": "sm",
+   "startup": 10,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+2a (-7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Projectile",
+    "Available only on hit or block",
+    "Combo from 2nd hit",
+    "Combo from 1st CH",
+    "Interrupt with i3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.2%2C2%2C1"
+  },
+  {
+   "id": "Raven-BT.2,2,H.1",
+   "input": "BT.2,2,H.1",
+   "name": "Blinding Knife ＞ Phantom Javelin",
+   "parentId": "Raven-BT.2,2",
+   "hitLevels": "h,m,sm,sm",
+   "lastHit": "sm",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 75,
+   "hit": "+2a (-7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Available only on hit or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.2%2C2%2CH.1"
+  },
+  {
+   "id": "Raven-BT.3",
+   "input": "BT.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.3"
+  },
+  {
+   "id": "Raven-BT.3+4",
+   "input": "BT.3+4",
+   "name": "Spiral Cannon",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+34a (+24)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.3%2B4"
+  },
+  {
+   "id": "Raven-BT.3,4",
+   "input": "BT.3,4",
+   "name": null,
+   "parentId": "Raven-BT.3",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "+0~+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+1~+3",
+   "counterHit": "+11g~+13g",
+   "notes": [
+    "Combo from 1st hit with 2f delay",
+    "Interrupt with i9",
+    "Input can be delayed 6f",
+    "Move can be delayed 5f",
+    "Forces crouch on CH",
+    "i10 attacks guaranteed on CH (1st active frame)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.3%2C4"
+  },
+  {
+   "id": "Raven-BT.3,4,3",
+   "input": "BT.3,4,3",
+   "name": "Crescent Mirage",
+   "parentId": "Raven-BT.3,4",
+   "hitLevels": "h,m,M",
+   "lastHit": "M",
+   "startup": 10,
+   "block": {
+    "raw": "-6~-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 49,
+   "hit": "+18a",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i24",
+    "Same move as (df+4,4),3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.3%2C4%2C3"
+  },
+  {
+   "id": "Raven-BT.3,4,4",
+   "input": "BT.3,4,4",
+   "name": "Fafnir",
+   "parentId": "Raven-BT.3,4",
+   "hitLevels": "h,m,M",
+   "lastHit": "M",
+   "startup": 10,
+   "block": {
+    "raw": "-9~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+5a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 2nd CH",
+    "Interrupt with i5"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.3%2C4%2C4"
+  },
+  {
+   "id": "Raven-BT.3,4,4,F",
+   "input": "BT.3,4,4,F",
+   "name": "Fafnir to Blind Roll",
+   "parentId": "Raven-BT.3,4,4",
+   "hitLevels": "h,m,M",
+   "lastHit": null,
+   "startup": 10,
+   "block": {
+    "raw": "-36",
+    "value": -36,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Will phase through opponent up-close",
+    "While vanished, Raven has no hurtbox"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.3%2C4%2C4%2CF"
+  },
+  {
+   "id": "Raven-BT.4",
+   "input": "BT.4",
+   "name": "Chronos Lathe",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-5~-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+18c",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +36a (+26) on hit, +5 on block",
+    "Balcony Break",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.4"
+  },
+  {
+   "id": "Raven-BT.b+2",
+   "input": "BT.b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-2~-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+6~+7",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.b%2B2"
+  },
+  {
+   "id": "Raven-BT.b+2,3",
+   "input": "BT.b+2,3",
+   "name": "Abyss Cannon",
+   "parentId": "Raven-BT.b+2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+34a (+24)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH",
+    "Interrupt with i1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.b%2B2%2C3"
+  },
+  {
+   "id": "Raven-BT.b+2,4",
+   "input": "BT.b+2,4",
+   "name": "Abyss Spear",
+   "parentId": "Raven-BT.b+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Transition to BT (+0/+5) with B",
+    "Transition to FC (+0/+5) with D",
+    "Combos from 1st hit CH",
+    "Jail from 1st attack with 3f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.b%2B2%2C4"
+  },
+  {
+   "id": "Raven-BT.b+3",
+   "input": "BT.b+3",
+   "name": "Cannon Tail",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "+4~+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+41a",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Strong Aerial Tailspin",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.b%2B3"
+  },
+  {
+   "id": "Raven-BT.b+3+4",
+   "input": "BT.b+3+4",
+   "name": "Labyrinth to Front",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can block mid or high attacks after 5f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.b%2B3%2B4"
+  },
+  {
+   "id": "Raven-BT.d+1",
+   "input": "BT.d+1",
+   "name": "Crouch Spin Knuckle",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.d%2B1"
+  },
+  {
+   "id": "Raven-BT.d+2",
+   "input": "BT.d+2",
+   "name": "Revenant Stab",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+4",
+   "counterHit": "+13g",
+   "notes": [
+    "Transition to Blind Fall (standing) on hit",
+    "Transition to +4 BT (Blind Labyrinth) with B on hit",
+    "Transition to +4 FC (Blind Fall) with D on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.d%2B2"
+  },
+  {
+   "id": "Raven-BT.d+3",
+   "input": "BT.d+3",
+   "name": "Shinobi Cyclone",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 25,
+   "block": {
+    "raw": "-26~-24",
+    "value": -24,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+0~+2",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "on Clean hit only",
+    "Clean hit +74a (+58), 20 damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.d%2B3"
+  },
+  {
+   "id": "Raven-BT.d+4",
+   "input": "BT.d+4",
+   "name": "Crouch Spin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.d%2B4"
+  },
+  {
+   "id": "Raven-BT.f+1",
+   "input": "BT.f+1",
+   "name": "Soul Steal",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Transitions to throw on hit only",
+    "Opponent recovers BT on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.f%2B1"
+  },
+  {
+   "id": "Raven-BT.f+1+2",
+   "input": "BT.f+1+2",
+   "name": "Sixth Sense",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Parries mid or high punches or kicks"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.f%2B1%2B2"
+  },
+  {
+   "id": "Raven-BT.f+1+2,P",
+   "input": "BT.f+1+2,P",
+   "name": null,
+   "parentId": "Raven-BT.f+1+2",
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+5d",
+   "counterHit": null,
+   "notes": [
+    "Opponent recovers FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.f%2B1%2B2%2CP"
+  },
+  {
+   "id": "Raven-BT.f+2",
+   "input": "BT.f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-5~-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+6~+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.f%2B2"
+  },
+  {
+   "id": "Raven-BT.f+2,3",
+   "input": "BT.f+2,3",
+   "name": "Cold Massacre",
+   "parentId": "Raven-BT.f+2",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-7~-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+14c~+15c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st CH with 5f delay",
+    "Interrupt with i5",
+    "Input can be delayed 12f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.f%2B2%2C3"
+  },
+  {
+   "id": "Raven-BT.f+2,4",
+   "input": "BT.f+2,4",
+   "name": "Cold Worm",
+   "parentId": "Raven-BT.f+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-7~-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+4~+5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 1f delay",
+    "Interrupt with i1",
+    "Input can be delayed 12f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.f%2B2%2C4"
+  },
+  {
+   "id": "Raven-BT.f+2,4,2",
+   "input": "BT.f+2,4,2",
+   "name": "Cold Worm > Phantom Halberd",
+   "parentId": "Raven-BT.f+2,4",
+   "hitLevels": "m,h,sm",
+   "lastHit": "sm",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 51,
+   "hit": "+24a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Projectile",
+    "Combo from 2nd CH",
+    "Interrupt with i5",
+    "Available only on hit or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.f%2B2%2C4%2C2"
+  },
+  {
+   "id": "Raven-BT.f+2,4,H.2",
+   "input": "BT.f+2,4,H.2",
+   "name": "Cold Worm > Phantom Halberd",
+   "parentId": "Raven-BT.f+2,4",
+   "hitLevels": "m,h,sm,sm",
+   "lastHit": "sm",
+   "startup": 17,
+   "block": {
+    "raw": "-3~-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 81,
+   "hit": "+24a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 2nd CH",
+    "Available only on hit or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.f%2B2%2C4%2CH.2"
+  },
+  {
+   "id": "Raven-BT.f+3",
+   "input": "BT.f+3",
+   "name": "Demon Knee",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-5~-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+6",
+   "counterHit": "+14",
+   "notes": [
+    "Knee",
+    "Transition to r45 BT at -8/+3/+11 with input B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.f%2B3"
+  },
+  {
+   "id": "Raven-BT.f+3+4",
+   "input": "BT.f+3+4",
+   "name": "Reverse Chakram",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 25,
+   "block": {
+    "raw": "-9~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+5a",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.f%2B3%2B4"
+  },
+  {
+   "id": "Raven-BT.f+3+4,F",
+   "input": "BT.f+3+4,F",
+   "name": "Reverse Chakram to Blind Roll",
+   "parentId": "Raven-BT.f+3+4",
+   "hitLevels": "M",
+   "lastHit": null,
+   "startup": 25,
+   "block": {
+    "raw": "-36",
+    "value": -36,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "-22",
+   "counterHit": null,
+   "notes": [
+    "Will phase through opponent up-close",
+    "While vanished, Raven has no hurtbox"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.f%2B3%2B4%2CF"
+  },
+  {
+   "id": "Raven-BT.f+4",
+   "input": "BT.f+4",
+   "name": "Kama Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.f%2B4"
+  },
+  {
+   "id": "Raven-BT.f+4,1",
+   "input": "BT.f+4,1",
+   "name": "Trick Bang",
+   "parentId": "Raven-BT.f+4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-9~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+5~+6",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit",
+    "Interrupt with i2",
+    "Transition to r26 t36 SZN with 3+4 or D (-6~-5/+8~+9)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.f%2B4%2C1"
+  },
+  {
+   "id": "Raven-BT.f,F+3",
+   "input": "BT.f,F+3",
+   "name": "Gremlin Smasher",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-9~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+8a",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.f%2CF%2B3"
+  },
+  {
+   "id": "Raven-BT.f,F+3+4",
+   "input": "BT.f,F+3+4",
+   "name": "Vermillion",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 23,
+   "block": {
+    "raw": "-18~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+24a",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.f%2CF%2B3%2B4"
+  },
+  {
+   "id": "Raven-BT.f,f,f",
+   "input": "BT.f,f,f",
+   "name": "Blind Roll",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Will phase through opponent up-close",
+    "While vanished, Raven has no hurtbox"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-BT.f%2Cf%2Cf"
+  },
+  {
+   "id": "Raven-d+1",
+   "input": "d+1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Can recover standing with f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-d%2B1"
+  },
+  {
+   "id": "Raven-d+2",
+   "input": "d+2",
+   "name": "Crouch Straight",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-d%2B2"
+  },
+  {
+   "id": "Raven-d+3",
+   "input": "d+3",
+   "name": "Stinging Low",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-d%2B3"
+  },
+  {
+   "id": "Raven-d+4",
+   "input": "d+4",
+   "name": "Basilisk Fang",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 21,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "-2",
+   "counterHit": "+13g",
+   "notes": [
+    "-2c on crouching opponents"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-d%2B4"
+  },
+  {
+   "id": "Raven-db+2",
+   "input": "db+2",
+   "name": "Assassin&#039;s Sting",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-4~-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+5~+6",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-db%2B2"
+  },
+  {
+   "id": "Raven-db+2,1",
+   "input": "db+2,1",
+   "name": "Assassin&#039;s Sting Combo",
+   "parentId": "Raven-db+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-1~+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+8~+9",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Transition to r22 SZN (-4/+5) with 3+4 or D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-db%2B2%2C1"
+  },
+  {
+   "id": "Raven-db+2,1,1",
+   "input": "db+2,1,1",
+   "name": "Assassin&#039;s Sting > Phantom Javelin",
+   "parentId": "Raven-db+2,1",
+   "hitLevels": "m,h,sm",
+   "lastHit": "sm",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": "+2a (-7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Projectile",
+    "Combo from 2nd CH",
+    "Interrupt with i3",
+    "Available only on hit or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-db%2B2%2C1%2C1"
+  },
+  {
+   "id": "Raven-db+2,1,H.1",
+   "input": "db+2,1,H.1",
+   "name": "Assassin&#039;s Sting > Phantom Javelin",
+   "parentId": "Raven-db+2,1",
+   "hitLevels": "m,h,sm,sm",
+   "lastHit": "sm",
+   "startup": 13,
+   "block": {
+    "raw": "-3~+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 82,
+   "hit": "+2a (-7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 9F delay",
+    "Available only on hit or block",
+    "2nd hit only available on block (jailing)",
+    "Interrupt with i3 from 2nd block",
+    "20F timestop on hit",
+    "t102 r41 on hit",
+    "Consumes 240F of remaining Heat time on block",
+    "10 chip damage on block",
+    "Move can be delayed by 5F",
+    "Input can be delayed by 9F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-db%2B2%2C1%2CH.1"
+  },
+  {
+   "id": "Raven-db+3",
+   "input": "db+3",
+   "name": "Killer Bee",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 28,
+   "block": {
+    "raw": "-12~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+5~+6",
+   "counterHit": "+39d",
+   "notes": [
+    "Cannot be low parried (bug?)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-db%2B3"
+  },
+  {
+   "id": "Raven-db+4",
+   "input": "db+4",
+   "name": "Shinobi Cyclone",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 24,
+   "block": {
+    "raw": "-14~-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+4c~+5c",
+   "counterHit": "+37a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-db%2B4"
+  },
+  {
+   "id": "Raven-df+1",
+   "input": "df+1",
+   "name": "Body Blow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-2~-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+8~+9",
+   "counterHit": null,
+   "notes": [
+    "Pseudo-homing. Can only be sidewalked left at range"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-df%2B1"
+  },
+  {
+   "id": "Raven-df+1+4",
+   "input": "df+1+4",
+   "name": "Orbiting Moon",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Throw break 1",
+    "Alternate input: qcf,df+1+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-df%2B1%2B4"
+  },
+  {
+   "id": "Raven-df+1,4",
+   "input": "df+1,4",
+   "name": "Body Blow > Phantom Mace",
+   "parentId": "Raven-df+1",
+   "hitLevels": "m,sm",
+   "lastHit": "sm",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+6c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Weapon",
+    "Projectile",
+    "Combo from 1st hit",
+    "Interrupt with i1",
+    "Available only on hit or block",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-df%2B1%2C4"
+  },
+  {
+   "id": "Raven-df+1,H.4",
+   "input": "df+1,H.4",
+   "name": "Body Blow > Phantom Mace",
+   "parentId": "Raven-df+1",
+   "hitLevels": "m,sm,sm",
+   "lastHit": "sm",
+   "startup": 14,
+   "block": {
+    "raw": "-3~-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 68,
+   "hit": "+6cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Combo from 1st hit with 5F delay",
+    "Interrupt with i1 from 1st block",
+    "Available only on hit or block",
+    "2nd hit only available on block (jailing)",
+    "20F timestop on hit",
+    "t78 r32 on hit",
+    "11 chip damage on block",
+    "Consumes 240F of remaining Heat time on block",
+    "Forces tech backroll on hit",
+    "Move can be delayed by 1F",
+    "Input can be delayed by 5F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-df%2B1%2CH.4"
+  },
+  {
+   "id": "Raven-df+2",
+   "input": "df+2",
+   "name": "Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+30a (+20)",
+   "counterHit": null,
+   "notes": [
+    "Elbow ?",
+    "Launches crouching opponents",
+    "Unparryable by standard parries (bug?)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-df%2B2"
+  },
+  {
+   "id": "Raven-df+2,3",
+   "input": "df+2,3",
+   "name": "Meat Hook",
+   "parentId": "Raven-df+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-8~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+28a (+19)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-df%2B2%2C3"
+  },
+  {
+   "id": "Raven-df+2,4",
+   "input": "df+2,4",
+   "name": "Bolt Stunner",
+   "parentId": "Raven-df+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-15~-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+11a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-df%2B2%2C4"
+  },
+  {
+   "id": "Raven-df+3",
+   "input": "df+3",
+   "name": "Shadow Snap Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-9~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+12a",
+   "counterHit": "+46a (+36)",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-df%2B3"
+  },
+  {
+   "id": "Raven-df+3+4",
+   "input": "df+3+4",
+   "name": "Crouch Step",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transitions to Crouch Step"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-df%2B3%2B4"
+  },
+  {
+   "id": "Raven-df+4",
+   "input": "df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+2~+3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-df%2B4"
+  },
+  {
+   "id": "Raven-df+4,4",
+   "input": "df+4,4",
+   "name": "Pendulum Kick",
+   "parentId": "Raven-df+4",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-14~-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+6a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 7f delay",
+    "Input can be delayed 9f",
+    "Move can be delayed 8f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-df%2B4%2C4"
+  },
+  {
+   "id": "Raven-df+4,4,3",
+   "input": "df+4,4,3",
+   "name": "Pendulum Shadow",
+   "parentId": "Raven-df+4,4",
+   "hitLevels": "m,M,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-6~-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 53,
+   "hit": "+18a",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-df%2B4%2C4%2C3"
+  },
+  {
+   "id": "Raven-f+1+2",
+   "input": "f+1+2",
+   "name": "Minos Typhoon",
+   "parentId": null,
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+30a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "-9 and 12 chip damage after attack absorption"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-f%2B1%2B2"
+  },
+  {
+   "id": "Raven-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-1~+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-f%2B2"
+  },
+  {
+   "id": "Raven-f+2,3",
+   "input": "f+2,3",
+   "name": "Tartaros",
+   "parentId": "Raven-f+2",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-9~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+6c~+7c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st hit with 8F delay",
+    "Interrupt with i6",
+    "Transition to r27 SZN with 3+4_D (-9~-8/+6c~+7c)",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 14F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-f%2B2%2C3"
+  },
+  {
+   "id": "Raven-f+3",
+   "input": "f+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Transition to r30 BT with B (-6/+6)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-f%2B3"
+  },
+  {
+   "id": "Raven-f+3,2",
+   "input": "f+3,2",
+   "name": "Circling Winds",
+   "parentId": "Raven-f+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+10a (+1)",
+   "counterHit": "+30a (+22)",
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Interrupt with i5"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-f%2B3%2C2"
+  },
+  {
+   "id": "Raven-f+4",
+   "input": "f+4",
+   "name": "Lance Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+67a (+51)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Instant Tornado on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-f%2B4"
+  },
+  {
+   "id": "Raven-FC.1",
+   "input": "FC.1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Can recover standing with f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-FC.1"
+  },
+  {
+   "id": "Raven-FC.2",
+   "input": "FC.2",
+   "name": "Crouch Straight",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-FC.2"
+  },
+  {
+   "id": "Raven-FC.3",
+   "input": "FC.3",
+   "name": "Crouch Spin Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-FC.3"
+  },
+  {
+   "id": "Raven-FC.4",
+   "input": "FC.4",
+   "name": "Crouch Chin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-FC.4"
+  },
+  {
+   "id": "Raven-FC.df+3",
+   "input": "FC.df+3",
+   "name": "Aqua Spider",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-9~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+2~+4",
+   "counterHit": "+30d",
+   "notes": [
+    "Alternate input: d,DF+3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-FC.df%2B3"
+  },
+  {
+   "id": "Raven-FC.df+3+4",
+   "input": "FC.df+3+4",
+   "name": "Tornado Destruction",
+   "parentId": null,
+   "hitLevels": "L,sm",
+   "lastHit": "sm",
+   "startup": 18,
+   "block": {
+    "raw": "-23~-21",
+    "value": -21,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "-5a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Transition to r20 SZN on hit only",
+    "Second hit available on hit only",
+    "Airborne spike on 1st and 2nd hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-FC.df%2B3%2B4"
+  },
+  {
+   "id": "Raven-FC.df,d,DF",
+   "input": "FC.df,d,DF",
+   "name": "Crouch Step",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-FC.df%2Cd%2CDF"
+  },
+  {
+   "id": "Raven-FC.df,d,df,f",
+   "input": "FC.df,d,DF,f",
+   "name": "Crouch Step to Shadow Sprint",
+   "parentId": "Raven-FC.df,d,DF",
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-FC.df%2Cd%2Cdf%2Cf"
+  },
+  {
+   "id": "Raven-f,F+2",
+   "input": "f,F+2",
+   "name": "Shadow Spear",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+15a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +36a (+26)",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-f%2CF%2B2"
+  },
+  {
+   "id": "Raven-f,F+3",
+   "input": "f,F+3",
+   "name": "Sudden Strike",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-14~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+43a (+29)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-f%2CF%2B3"
+  },
+  {
+   "id": "Raven-f,F+4",
+   "input": "f,F+4",
+   "name": "Iron Maul",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-10~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+21a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-f%2CF%2B4"
+  },
+  {
+   "id": "Raven-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Typhon Fang",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+4~+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+6a",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Raven-f,f,F+3,H.4",
+   "input": "f,f,F+3,H.4",
+   "name": "Typhon Fang Phantom",
+   "parentId": "Raven-f,f,F+3",
+   "hitLevels": "m,sm",
+   "lastHit": "sm",
+   "startup": 22,
+   "block": {
+    "raw": "+7~+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+72a (+56)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Instant Tornado on hit",
+    "Consumes 600F of remaining Heat time",
+    "Available only on hit or block",
+    "20f timestop on hit",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-f%2Cf%2CF%2B3%2CH.4"
+  },
+  {
+   "id": "Raven-H.2+3",
+   "input": "H.2+3",
+   "name": "Pandemonium",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 18,
+   "block": {
+    "raw": "+14g",
+    "value": 14,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+3a",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Balcony Break",
+    "Transition to r20 SZN on block",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-H.2%2B3"
+  },
+  {
+   "id": "Raven-Left throw",
+   "input": "Left throw",
+   "name": "Neck Ringer",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Throw break 1",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-Left%20throw"
+  },
+  {
+   "id": "Raven-qcf",
+   "input": "qcf",
+   "name": "Shadow Sprint",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cancel to t30 r1? FC with d,DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-qcf"
+  },
+  {
+   "id": "Raven-qcf+1",
+   "input": "qcf+1",
+   "name": "Fatal Elbow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+9",
+   "counterHit": "+13",
+   "notes": [
+    "Elbow",
+    "Transition to -2/+13g/+18 t44 r24 SZN with 3+4 or D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-qcf%2B1"
+  },
+  {
+   "id": "Raven-qcf+1+2",
+   "input": "qcf+1+2",
+   "name": "Hellhound",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "±0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+11a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-qcf%2B1%2B2"
+  },
+  {
+   "id": "Raven-qcf+1,2",
+   "input": "qcf+1,2",
+   "name": "Fatal Elbow > Phantom Halberd",
+   "parentId": "Raven-qcf+1",
+   "hitLevels": "m,sm",
+   "lastHit": "sm",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+24a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Projectile",
+    "Combo from 1st hit with 7F delay",
+    "Interrupt with i1",
+    "Available only on hit or block",
+    "Move can be delayed by 2F",
+    "Input can be delayed by 7F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-qcf%2B1%2C2"
+  },
+  {
+   "id": "Raven-qcf+1,H.2",
+   "input": "qcf+1,H.2",
+   "name": "Fatal Elbow > Phantom Halberd",
+   "parentId": "Raven-qcf+1",
+   "hitLevels": "m,sm,sm",
+   "lastHit": "sm",
+   "startup": 16,
+   "block": {
+    "raw": "-3~-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 66,
+   "hit": "+24a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit",
+    "Available only on hit or block",
+    "Consumes 240F of remaining Heat time on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-qcf%2B1%2CH.2"
+  },
+  {
+   "id": "Raven-qcf+2",
+   "input": "qcf+2",
+   "name": "Buzzsaw",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 22,
+   "block": {
+    "raw": "-12~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+5~+6",
+   "counterHit": "+14~+15",
+   "notes": [
+    "Cancel to r41? BT with qcf+2~B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-qcf%2B2"
+  },
+  {
+   "id": "Raven-qcf+2~1",
+   "input": "qcf+2~1",
+   "name": "Laevateinn",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-9~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+24a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "7 chip damage on block",
+    "Actual startup is i40~41"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-qcf%2B2~1"
+  },
+  {
+   "id": "Raven-qcf+3",
+   "input": "qcf+3",
+   "name": "Poison Needle > Nightmare",
+   "parentId": null,
+   "hitLevels": "h,t",
+   "lastHit": "t",
+   "startup": 16,
+   "block": {
+    "raw": "-7~-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "-4d",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Transitions to attack throw on front hit only, otherwise launch +33a (+23)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-qcf%2B3"
+  },
+  {
+   "id": "Raven-qcf+4",
+   "input": "qcf+4",
+   "name": "Black Hole",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-14~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+32a (+22)",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-qcf%2B4"
+  },
+  {
+   "id": "Raven-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Wild Hunt X-ecutor",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation and on hit",
+    "Restores recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-R.df%2B1%2B2"
+  },
+  {
+   "id": "Raven-Right throw",
+   "input": "Right throw",
+   "name": "Swift Assassin",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-4d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Throw break 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-Right%20throw"
+  },
+  {
+   "id": "Raven-SZN.1",
+   "input": "SZN.1",
+   "name": "Swift Blade",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+8~+9",
+   "counterHit": "+13",
+   "notes": [
+    "Transition to t30 r2? CD at +5~+6/+12~+13g/+17 with input F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-SZN.1"
+  },
+  {
+   "id": "Raven-SZN.1+2",
+   "input": "SZN.1+2",
+   "name": "Oceanus Fissure",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+0~+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+23a",
+   "counterHit": "+69a (+53)",
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Strong Aerial Tailspin",
+    "Tornado on CH",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-SZN.1%2B2"
+  },
+  {
+   "id": "Raven-SZN.1,4",
+   "input": "SZN.1,4",
+   "name": "Swift Blade > Phantom Mace",
+   "parentId": "Raven-SZN.1",
+   "hitLevels": "h,sm",
+   "lastHit": "sm",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+6c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Available only on hit or block",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-SZN.1%2C4"
+  },
+  {
+   "id": "Raven-SZN.1,H.4",
+   "input": "SZN.1,H.4",
+   "name": "Swift Blade > Phantom Mace",
+   "parentId": "Raven-SZN.1",
+   "hitLevels": "h,sm,sm",
+   "lastHit": "sm",
+   "startup": 14,
+   "block": {
+    "raw": "-3~-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 67,
+   "hit": "+6c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Combo from 1st hit",
+    "Available only on hit or block",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-SZN.1%2CH.4"
+  },
+  {
+   "id": "Raven-SZN.2",
+   "input": "SZN.2",
+   "name": "Dual Thanatos",
+   "parentId": null,
+   "hitLevels": "m,sm",
+   "lastHit": "sm",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+7a (-2)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +36a (+26) on hit",
+    "Balcony Break",
+    "Transition to second hit on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-SZN.2"
+  },
+  {
+   "id": "Raven-SZN.3",
+   "input": "SZN.3",
+   "name": "Radius Flail",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+5~+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to BT (-1/+5) with B",
+    "Transition to FC (-1/+5) with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-SZN.3"
+  },
+  {
+   "id": "Raven-SZN.3,2",
+   "input": "SZN.3,2",
+   "name": "Radius Flail > Phantom Halberd",
+   "parentId": "Raven-SZN.3",
+   "hitLevels": "m,sm",
+   "lastHit": "sm",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+24a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit",
+    "Available only on hit or block",
+    "Power up during Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-SZN.3%2C2"
+  },
+  {
+   "id": "Raven-SZN.3+4",
+   "input": "SZN.3+4",
+   "name": "Blind Strike",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 27,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+18a",
+   "counterHit": null,
+   "notes": [
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-SZN.3%2B4"
+  },
+  {
+   "id": "Raven-SZN.3,H.2",
+   "input": "SZN.3,H.2",
+   "name": "Radius Flail > Phantom Halberd",
+   "parentId": "Raven-SZN.3",
+   "hitLevels": "m,sm,sm",
+   "lastHit": "sm",
+   "startup": 16,
+   "block": {
+    "raw": "-3~-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 67,
+   "hit": "+24a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit",
+    "Available only on hit or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-SZN.3%2CH.2"
+  },
+  {
+   "id": "Raven-SZN.4",
+   "input": "SZN.4",
+   "name": "Cocytus Glide",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 17,
+   "block": {
+    "raw": "-14~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+4~+11g",
+   "counterHit": "+13a~+20a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-SZN.4"
+  },
+  {
+   "id": "Raven-SZN.B",
+   "input": "SZN.B",
+   "name": "Blind Labyrinth",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-SZN.B"
+  },
+  {
+   "id": "Raven-SZN.D",
+   "input": "SZN.D",
+   "name": "Blind Fall to Crouching State",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-SZN.D"
+  },
+  {
+   "id": "Raven-SZN.F",
+   "input": "SZN.F",
+   "name": "Shadow Sprint",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-SZN.F"
+  },
+  {
+   "id": "Raven-SZN.U",
+   "input": "SZN.U",
+   "name": "Blind Fall",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-SZN.U"
+  },
+  {
+   "id": "Raven-u+3",
+   "input": "u+3",
+   "name": "Deathbringer",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 27,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+6~+7",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "9 chip damage on block",
+    "Alternate input: ub+3",
+    "Can be performed during CD (Shadow Sprint)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-u%2B3"
+  },
+  {
+   "id": "Raven-u+3,3",
+   "input": "u+3,3",
+   "name": "Deathbringer Low",
+   "parentId": "Raven-u+3",
+   "hitLevels": "h,L",
+   "lastHit": "L",
+   "startup": 27,
+   "block": {
+    "raw": "-16~-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+16a",
+   "counterHit": null,
+   "notes": [
+    "Transitions to r76 Ki Charge on hit only",
+    "Alternate input: ub+3,3",
+    "Interrupt with i4",
+    "Hit cancels 1st hit&#039;s 2nd active frame",
+    "Can be performed during CD (Shadow Sprint)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-u%2B3%2C3"
+  },
+  {
+   "id": "Raven-u+3,3,3",
+   "input": "u+3,3,3",
+   "name": "Deathbringer Low > Shadow",
+   "parentId": "Raven-u+3,3",
+   "hitLevels": "h,L,M",
+   "lastHit": "M",
+   "startup": 27,
+   "block": {
+    "raw": "-6~-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 63,
+   "hit": "+18a",
+   "counterHit": null,
+   "notes": [
+    "Alternate input: ub+3,3,3",
+    "Interrupt with i36",
+    "Can be performed during CD (Shadow Sprint)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-u%2B3%2C3%2C3"
+  },
+  {
+   "id": "Raven-ub+1",
+   "input": "ub+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Can be performed during CD (Shadow Sprint)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-ub%2B1"
+  },
+  {
+   "id": "Raven-ub+1,2",
+   "input": "ub+1,2",
+   "name": "Gate Keeper",
+   "parentId": "Raven-ub+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "-2c~-1c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st hit with 7f delay",
+    "Interrupt with i5",
+    "Can be performed during CD (Shadow Sprint)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-ub%2B1%2C2"
+  },
+  {
+   "id": "Raven-UB,b",
+   "input": "UB,b",
+   "name": "Back Handspring",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-UB%2Cb"
+  },
+  {
+   "id": "Raven-UB,b,3+4",
+   "input": "UB,b,3+4",
+   "name": "Pandora Spin",
+   "parentId": "Raven-UB,b",
+   "hitLevels": "m!,m!,M!",
+   "lastHit": "M!",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "-19a",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-UB%2Cb%2C3%2B4"
+  },
+  {
+   "id": "Raven-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Undertaker",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2",
+    "Can side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-uf%2B1%2B2"
+  },
+  {
+   "id": "Raven-uf+3",
+   "input": "uf+3",
+   "name": "Shadow Scythe",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 29,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+20a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Can be performed during CD (Shadow Sprint)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-uf%2B3"
+  },
+  {
+   "id": "Raven-uf+3+4",
+   "input": "uf+3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+17a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Can be performed during CD (Shadow Sprint)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-uf%2B3%2B4"
+  },
+  {
+   "id": "Raven-uf+3+4,3+4",
+   "input": "uf+3+4,3+4",
+   "name": "Spinning Chakram",
+   "parentId": "Raven-uf+3+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-25~-21",
+    "value": -21,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+6a",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i3",
+    "Can be performed during CD (Shadow Sprint)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-uf%2B3%2B4%2C3%2B4"
+  },
+  {
+   "id": "Raven-uf+3+4,4",
+   "input": "uf+3+4,4",
+   "name": null,
+   "parentId": "Raven-uf+3+4",
+   "hitLevels": "m,L",
+   "lastHit": "L",
+   "startup": 23,
+   "block": {
+    "raw": "-11~-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+0~+1",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i2",
+    "Can be performed during CD (Shadow Sprint)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-uf%2B3%2B4%2C4"
+  },
+  {
+   "id": "Raven-uf+3+4,4,2",
+   "input": "uf+3+4,4,2",
+   "name": "Chakram",
+   "parentId": "Raven-uf+3+4,4",
+   "hitLevels": "m,L,m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+10a",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i12",
+    "Can be performed during CD (Shadow Sprint)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-uf%2B3%2B4%2C4%2C2"
+  },
+  {
+   "id": "Raven-uf+4",
+   "input": "uf+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-9~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+22a (+12)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Can be performed during CD (Shadow Sprint)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-uf%2B4"
+  },
+  {
+   "id": "Raven-uf+4,4",
+   "input": "uf+4,4",
+   "name": "Stormbringer",
+   "parentId": "Raven-uf+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+9g~12g",
+   "counterHit": "+21a",
+   "notes": [
+    "Balcony Break",
+    "Alternate input: ub+4,4 or u+4,4",
+    "Interrupt with i6",
+    "Can cancel to r19 BT at -16~-15/+15a (+5) with B",
+    "Can be performed during CD (Shadow Sprint)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-uf%2B4%2C4"
+  },
+  {
+   "id": "Raven-uf,n,4",
+   "input": "uf,n,4",
+   "name": "Delayed Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+32a (+22)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-uf%2Cn%2C4"
+  },
+  {
+   "id": "Raven-ws1",
+   "input": "ws1",
+   "name": "Rising Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-14~-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+35a (+25)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-ws1"
+  },
+  {
+   "id": "Raven-ws2",
+   "input": "ws2",
+   "name": "Jackknife Elbow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-8~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+8~+9",
+   "counterHit": "+37a (+27)",
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-ws2"
+  },
+  {
+   "id": "Raven-ws3",
+   "input": "ws3",
+   "name": "Trident Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-8~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+0s",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-ws3"
+  },
+  {
+   "id": "Raven-ws3,2",
+   "input": "ws3,2",
+   "name": "Trident Kick > Phantom Halberd",
+   "parentId": "Raven-ws3",
+   "hitLevels": "m,sm",
+   "lastHit": "sm",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 53,
+   "hit": "+65a (+49)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Projectile",
+    "Combo from 1st hit",
+    "Interrupt with i1",
+    "14 damage with scaling from 1st",
+    "Available only on hit or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-ws3%2C2"
+  },
+  {
+   "id": "Raven-ws3+4",
+   "input": "ws3+4",
+   "name": "Spinning Middle Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+7~+9",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Homing",
+    "Balcony Break",
+    "Heat Dash +5, +43d (+35)",
+    "Cancel to r19 BT with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-ws3%2B4"
+  },
+  {
+   "id": "Raven-ws3,H.2",
+   "input": "ws3,H.2",
+   "name": "Trident Kick > Phantom Halberd",
+   "parentId": "Raven-ws3",
+   "hitLevels": "m,sm,sm",
+   "lastHit": "sm",
+   "startup": 16,
+   "block": {
+    "raw": "-3~-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 83,
+   "hit": "+65a (+49)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Airborne combo from 1st hit",
+    "Available only on hit or block",
+    "2nd hit only available on block (jailing)",
+    "Interrupt with i1 from 1st block",
+    "t80 r39 on hit",
+    "Consumes 600F of remaining Heat time on block",
+    "10 chip damage on block",
+    "Move is delayed by 4F",
+    "Input cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-ws3%2CH.2"
+  },
+  {
+   "id": "Raven-ws4",
+   "input": "ws4",
+   "name": "Shadow Snap Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-7~-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+7~+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-ws4"
+  }
+ ]
+}

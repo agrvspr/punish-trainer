@@ -1,0 +1,3351 @@
+{
+ "character": "Eddy",
+ "slug": "eddy",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Eddy-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-1"
+  },
+  {
+   "id": "Eddy-1+2",
+   "input": "1+2",
+   "name": "Faisão",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+3c",
+    "value": 3,
+    "crouch": true
+   },
+   "damage": 17,
+   "hit": "+5c",
+   "counterHit": "[[Eddy combos#Mini-combos|+14c]]",
+   "notes": [
+    "Spike",
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-1%2B2"
+  },
+  {
+   "id": "Eddy-1,2",
+   "input": "1,2",
+   "name": "One Two Galopantes",
+   "parentId": "Eddy-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with 4f delay",
+    "Combo from 1st hit with 4f delay",
+    "Enter HSP -5 +6 r24 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-1%2C2"
+  },
+  {
+   "id": "Eddy-1,2,3",
+   "input": "1,2,3",
+   "name": "One Two Lunging Brush Fire",
+   "parentId": "Eddy-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+21a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st or 2nd CH with 4F delay",
+    "Interrupt from 2nd block with i5"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-1%2C2%2C3"
+  },
+  {
+   "id": "Eddy-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Eddy-1,2,4",
+   "input": "1,2,4",
+   "name": null,
+   "parentId": "Eddy-1,2",
+   "hitLevels": "h,h",
+   "lastHit": null,
+   "startup": 10,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+17",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-1%2C2%2C4"
+  },
+  {
+   "id": "Eddy-1,2,4~3",
+   "input": "1,2,4~3",
+   "name": "One Two Galopantes > Chute Baixo",
+   "parentId": "Eddy-1,2",
+   "hitLevels": "h,h,L",
+   "lastHit": "L",
+   "startup": 10,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 37,
+   "hit": "[[Eddy combos#Mini-combos|+18a]]",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i25",
+    "Whiffs vs SWL and SWR from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-1%2C2%2C4~3"
+  },
+  {
+   "id": "Eddy-1,2,4~4",
+   "input": "1,2,4~4",
+   "name": "One Two Galopantes > Chute Alto",
+   "parentId": "Eddy-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+8~+10",
+    "value": 10,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+42d (-16)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i11",
+    "Whiffs vs SSL, SSR, SWR from 1st block",
+    "Tech roll to r45 FC on frames 30~31"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-1%2C2%2C4~4"
+  },
+  {
+   "id": "Eddy-1+3",
+   "input": "1+3",
+   "name": "Rio Deal",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "-7d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Homing",
+    "Throw break: 1 or 2",
+    "Opponent recovers in FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-1%2B3"
+  },
+  {
+   "id": "Eddy-1,3",
+   "input": "1,3",
+   "name": "Céu Gafanhoto",
+   "parentId": "Eddy-1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+7c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Combo from 1st hit with 2f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-1%2C3"
+  },
+  {
+   "id": "Eddy-2",
+   "input": "2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-2"
+  },
+  {
+   "id": "Eddy-2,1",
+   "input": "2,1",
+   "name": null,
+   "parentId": "Eddy-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-2%2C1"
+  },
+  {
+   "id": "Eddy-2,1,4",
+   "input": "2,1,4",
+   "name": "Combo Furacão",
+   "parentId": "Eddy-2,1",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-12~-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+17a (+8)",
+   "counterHit": "[[Eddy combos#Staples|+56a]]",
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd Ch with 10f delay",
+    "Input can be delayed 14f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-2%2C1%2C4"
+  },
+  {
+   "id": "Eddy-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "Cancel to r45 with b,b on frame 42",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-2%2B3"
+  },
+  {
+   "id": "Eddy-2,3",
+   "input": "2,3",
+   "name": "Batida de Compasso",
+   "parentId": "Eddy-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+8s",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-2%2C3"
+  },
+  {
+   "id": "Eddy-2+4",
+   "input": "2+4",
+   "name": "Rio Special",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "-9d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Homing",
+    "Throw break: 1 or 2",
+    "Sideswitch on break",
+    "Opponent recovers in FDFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-2%2B4"
+  },
+  {
+   "id": "Eddy-3",
+   "input": "3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-3"
+  },
+  {
+   "id": "Eddy-3,3",
+   "input": "3,3",
+   "name": "Sincelo",
+   "parentId": "Eddy-3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+8s",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH",
+    "Transition to HSP"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-3%2C3"
+  },
+  {
+   "id": "Eddy-4",
+   "input": "4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-4"
+  },
+  {
+   "id": "Eddy-4,4",
+   "input": "4,4",
+   "name": "Lufada",
+   "parentId": "Eddy-4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+12g",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Combo from 1st CH with 4f delay",
+    "Input can be delayed 7f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-4%2C4"
+  },
+  {
+   "id": "Eddy-b+1",
+   "input": "b+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Transition to FC"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-b%2B1"
+  },
+  {
+   "id": "Eddy-b+1+2",
+   "input": "b+1+2",
+   "name": "Back Bananeira",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Auto low parry ps8?~ at Mandinga Level 1",
+    "Transition to Ogum Mandinga on successful parry",
+    "Transition to HSP"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-b%2B1%2B2"
+  },
+  {
+   "id": "Eddy-b+1,4",
+   "input": "b+1,4",
+   "name": null,
+   "parentId": "Eddy-b+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+8c",
+   "counterHit": null,
+   "notes": [
+    "Transition to HSP",
+    "Combo from 1st CH with 8F delay",
+    "Interrupt with i10 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-b%2B1%2C4"
+  },
+  {
+   "id": "Eddy-b+1,4,3",
+   "input": "b+1,4,3",
+   "name": null,
+   "parentId": "Eddy-b+1,4",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "-1c",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH or 2nd hit with 10F delay",
+    "Interrupt with i3 from 1st block",
+    "Move can be delayed by 7F",
+    "Input can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-b%2B1%2C4%2C3"
+  },
+  {
+   "id": "Eddy-b+1,4,3,3+4",
+   "input": "b+1,4,3,3+4",
+   "name": "Gato > Aú do Sol",
+   "parentId": "Eddy-b+1,4,3",
+   "hitLevels": "m,m,m,M,M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+8a",
+   "counterHit": null,
+   "notes": [
+    "Combo from 3rd CH with 5F delay",
+    "Interrupt with i8 from 3rd block",
+    "Move can be delayed by 8F",
+    "Input can be delayed by 11F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-b%2B1%2C4%2C3%2C3%2B4"
+  },
+  {
+   "id": "Eddy-b+1,4,3+4",
+   "input": "b+1,4,3+4",
+   "name": "Gato > Aú da Lua",
+   "parentId": "Eddy-b+1,4",
+   "hitLevels": "m,m,L",
+   "lastHit": "L",
+   "startup": 14,
+   "block": {
+    "raw": "-24c",
+    "value": -24,
+    "crouch": true
+   },
+   "damage": 39,
+   "hit": "+12",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH or 2nd hit with 3F delay",
+    "Interrupt with i2 from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 3F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-b%2B1%2C4%2C3%2B4"
+  },
+  {
+   "id": "Eddy-b+2",
+   "input": "b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-b%2B2"
+  },
+  {
+   "id": "Eddy-b+2,3",
+   "input": "b+2,3",
+   "name": null,
+   "parentId": "Eddy-b+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 7F delay",
+    "Interrupt with i1 from 1st block",
+    "Move can be delayed by 6F",
+    "Input can be delayed by 7F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-b%2B2%2C3"
+  },
+  {
+   "id": "Eddy-b+2,3,3",
+   "input": "b+2,3,3",
+   "name": "Godeme > Combo Martelo",
+   "parentId": "Eddy-b+2,3",
+   "hitLevels": "m,m,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+13a(-4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 1F delay",
+    "Interrupt with i12 from 2nd block",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-b%2B2%2C3%2C3"
+  },
+  {
+   "id": "Eddy-b+2,4",
+   "input": "b+2,4",
+   "name": "Godeme > Calcanheira",
+   "parentId": "Eddy-b+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+14a(+5)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 7F delay",
+    "Interrupt with i4 from 1st block",
+    "Move can be delayed by 6F",
+    "Input can be delayed by 7F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-b%2B2%2C4"
+  },
+  {
+   "id": "Eddy-b+3",
+   "input": "b+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-b%2B3"
+  },
+  {
+   "id": "Eddy-b+3,3",
+   "input": "b+3,3",
+   "name": "Knee Thruster > Relâmpago",
+   "parentId": "Eddy-b+3",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 13,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "[[Eddy_combos#Staples|+33a(+23)]]",
+   "counterHit": null,
+   "notes": [
+    "Transition to RLX",
+    "Combo from 1st CH with 7F delay",
+    "Interrupt with i6 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-b%2B3%2C3"
+  },
+  {
+   "id": "Eddy-b+3+4",
+   "input": "b+3+4",
+   "name": "Lunging Brush Fire",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+21a(+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "+0 and 10 chip damage on block after attack absorption"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-b%2B3%2B4"
+  },
+  {
+   "id": "Eddy-b+4",
+   "input": "b+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 21,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-b%2B4"
+  },
+  {
+   "id": "Eddy-b+4,4",
+   "input": "b+4,4",
+   "name": null,
+   "parentId": "Eddy-b+4",
+   "hitLevels": "h,M,M",
+   "lastHit": "M",
+   "startup": 21,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+8c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH with 3F delay",
+    "Cancel to HSP with F (-26/-18)",
+    "Move cannot be delayed",
+    "Input can be delayed by 3F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-b%2B4%2C4"
+  },
+  {
+   "id": "Eddy-b+4,4,3",
+   "input": "b+4,4,3",
+   "name": "Leg Whip Mars Attack Flip",
+   "parentId": "Eddy-b+4,4",
+   "hitLevels": "h,M,M,M",
+   "lastHit": "M",
+   "startup": 21,
+   "block": {
+    "raw": "+4c",
+    "value": 4,
+    "crouch": true
+   },
+   "damage": 36,
+   "hit": "+14a",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH or 3rd hit with",
+    "3 Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-b%2B4%2C4%2C3"
+  },
+  {
+   "id": "Eddy-Back throw",
+   "input": "Back throw",
+   "name": "Back Rodeo Spin",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break: none",
+    "Opponent recovers in FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-Back%20throw"
+  },
+  {
+   "id": "Eddy-(back to wall).b,b,UB",
+   "input": "(back to wall).b,b,UB",
+   "name": "Wall Jump Backflip",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 35,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+34d",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-(back%20to%20wall).b%2Cb%2CUB"
+  },
+  {
+   "id": "Eddy-b,B+2+3",
+   "input": "b,B+2+3",
+   "name": "Fruit Picker",
+   "parentId": null,
+   "hitLevels": "h!, h!",
+   "lastHit": "h!",
+   "startup": 77,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "-37a(-46)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Cancel to r78 standing with input b,B+2+3,b,b at frame 48",
+    "20f timestop on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-b%2CB%2B2%2B3"
+  },
+  {
+   "id": "Eddy-b,ub",
+   "input": "b,ub",
+   "name": "Flic Flac",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to r66 RLX",
+    "Can perform Trovão with 3 (i69~71 effective startup)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-b%2Cub"
+  },
+  {
+   "id": "Eddy-d+1+3",
+   "input": "d+1+3",
+   "name": "Vingativa Zanga",
+   "parentId": null,
+   "hitLevels": "th(m)",
+   "lastHit": "th(m)",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "-5",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Throw break: none"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-d%2B1%2B3"
+  },
+  {
+   "id": "Eddy-d+2",
+   "input": "d+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-d%2B2"
+  },
+  {
+   "id": "Eddy-d+2,3",
+   "input": "d+2,3",
+   "name": "Palmares Giro",
+   "parentId": "Eddy-d+2",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-4c",
+    "value": -4,
+    "crouch": true
+   },
+   "damage": 30,
+   "hit": "+5c",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st CH",
+    "Transition to RLX"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-d%2B2%2C3"
+  },
+  {
+   "id": "Eddy-d+2+4",
+   "input": "d+2+4",
+   "name": "Vingativa Funeral",
+   "parentId": null,
+   "hitLevels": "th(m)",
+   "lastHit": "th(m)",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Throw break: none"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-d%2B2%2B4"
+  },
+  {
+   "id": "Eddy-d+3",
+   "input": "d+3",
+   "name": "Sismo",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 21,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 17,
+   "hit": "+4c",
+   "counterHit": "+27g",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-d%2B3"
+  },
+  {
+   "id": "Eddy-d+3+4",
+   "input": "d+3+4",
+   "name": "Negativa",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can block at frame 20? with B or DB",
+    "Stance moves can be delayed by 19F",
+    "Transition to FC r55 with no input"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-d%2B3%2B4"
+  },
+  {
+   "id": "Eddy-d+4",
+   "input": "d+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-16c",
+    "value": -16,
+    "crouch": true
+   },
+   "damage": 10,
+   "hit": "-5",
+   "counterHit": null,
+   "notes": [
+    "Transition to FC"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-d%2B4"
+  },
+  {
+   "id": "Eddy-d+4,3",
+   "input": "d+4,3",
+   "name": "Aú de Bico",
+   "parentId": "Eddy-d+4",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13c",
+    "value": -13,
+    "crouch": true
+   },
+   "damage": 30,
+   "hit": "[[Eddy combos#Mini-combos|+12c]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-d%2B4%2C3"
+  },
+  {
+   "id": "Eddy-db+1+2",
+   "input": "db+1+2",
+   "name": "Double Arm Stinger",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 30,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Eddy combos#Mini-combos|+14c]]",
+   "counterHit": null,
+   "notes": [
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-db%2B1%2B2"
+  },
+  {
+   "id": "Eddy-db+2",
+   "input": "db+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-18c",
+    "value": -18,
+    "crouch": true
+   },
+   "damage": 10,
+   "hit": "-7",
+   "counterHit": "-2",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-db%2B2"
+  },
+  {
+   "id": "Eddy-db+2,3",
+   "input": "db+2,3",
+   "name": "Twister Mirage",
+   "parentId": "Eddy-db+2",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "[[Eddy combos#Staples|+65a (+49)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st CH with 7F delay",
+    "Interrupt with i8"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-db%2B2%2C3"
+  },
+  {
+   "id": "Eddy-db+3",
+   "input": "db+3",
+   "name": "Rasteira Forte",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 28,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "+5c",
+   "counterHit": "[[Eddy combos#Mini-combos|+21a]]",
+   "notes": [
+    "Has good right sidestep tracking"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-db%2B3"
+  },
+  {
+   "id": "Eddy-db+3+4",
+   "input": "db+3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Transition to FC"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-db%2B3%2B4"
+  },
+  {
+   "id": "Eddy-db+3+4,4",
+   "input": "db+3+4,4",
+   "name": null,
+   "parentId": "Eddy-db+3+4",
+   "hitLevels": "m,M,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH with 7F delay",
+    "Interrupt with i3",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 14F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-db%2B3%2B4%2C4"
+  },
+  {
+   "id": "Eddy-db+3+4,4,3",
+   "input": "db+3+4,4,3",
+   "name": "Meia-Lua de Compasso",
+   "parentId": "Eddy-db+3+4,4",
+   "hitLevels": "m,M,m,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+15a(+6)",
+   "counterHit": "+32a",
+   "notes": [
+    "Combo from 3rd CH with 12F delay",
+    "Move can be delayed by 13F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-db%2B3%2B4%2C4%2C3"
+  },
+  {
+   "id": "Eddy-db+4",
+   "input": "db+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-db%2B4"
+  },
+  {
+   "id": "Eddy-db+4,4",
+   "input": "db+4,4",
+   "name": "Rabo de Arraia",
+   "parentId": "Eddy-db+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+35a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Interrupt with i8",
+    "Mandinga level increases by 1 on hit",
+    "Becomes +19a(-7) on hit when gaining Mandinga",
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-db%2B4%2C4"
+  },
+  {
+   "id": "Eddy-df+1",
+   "input": "df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-df%2B1"
+  },
+  {
+   "id": "Eddy-df+1,3",
+   "input": "df+1,3",
+   "name": "Gêiser",
+   "parentId": "Eddy-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+22a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 1st hit with 2f delay",
+    "Input can be delayed 10f",
+    "Move can be delayed 9f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-df%2B1%2C3"
+  },
+  {
+   "id": "Eddy-df+2",
+   "input": "df+2",
+   "name": "Elbow Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+6",
+   "counterHit": "+21a (+4)",
+   "notes": [
+    "Balcony Break",
+    "on CH",
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-df%2B2"
+  },
+  {
+   "id": "Eddy-df+3",
+   "input": "df+3",
+   "name": "Mirage",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-18~-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "[[Eddy combos#Staples|+31a (+21)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-df%2B3"
+  },
+  {
+   "id": "Eddy-df+3+4",
+   "input": "df+3+4",
+   "name": "Aú Reversão",
+   "parentId": null,
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-3~+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+1a",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "+23a if only the 2nd hit connects"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-df%2B3%2B4"
+  },
+  {
+   "id": "Eddy-df+4",
+   "input": "df+4",
+   "name": "Kneecap Crusher",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+0",
+   "counterHit": "+14g",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-df%2B4"
+  },
+  {
+   "id": "Eddy-f+1+2",
+   "input": "f+1+2",
+   "name": "Bananeira",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Auto low parry ps20~79? at Mandinga Level 1",
+    "Transition to Ogum Mandinga on successful parry",
+    "Transition to HSP",
+    "Cannot block in stance",
+    "Must transition to r25 RLX with HSP.d_u to block in 25 frames"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-f%2B1%2B2"
+  },
+  {
+   "id": "Eddy-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-f%2B2"
+  },
+  {
+   "id": "Eddy-f+2,4",
+   "input": "f+2,4",
+   "name": "Ventania",
+   "parentId": "Eddy-f+2",
+   "hitLevels": "m,l",
+   "lastHit": "l",
+   "startup": 18,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 32,
+   "hit": "+2",
+   "counterHit": "[[Eddy combos#Staples|+71a(+55)]]",
+   "notes": [
+    "Combo from 1st CH with with 12f delay",
+    "Input can be delayed 17f",
+    "Move can be delayed 15f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-f%2B2%2C4"
+  },
+  {
+   "id": "Eddy-f+3",
+   "input": "f+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Homing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-f%2B3"
+  },
+  {
+   "id": "Eddy-f+3+4",
+   "input": "f+3+4",
+   "name": "Xangô",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+18a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a (+26)",
+    "Balcony Break",
+    "5 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-f%2B3%2B4"
+  },
+  {
+   "id": "Eddy-f+3,4",
+   "input": "f+3,4",
+   "name": "Combo do Funâmbolo",
+   "parentId": "Eddy-f+3",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-11~-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+15a (+6)",
+   "counterHit": "[[Eddy combos#Mini-combos|+32a]]",
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Cancel to HSP -14 -2 r40 with F on frame 20"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-f%2B3%2C4"
+  },
+  {
+   "id": "Eddy-f+4",
+   "input": "f+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+8c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-f%2B4"
+  },
+  {
+   "id": "Eddy-f+4,3",
+   "input": "f+4,3",
+   "name": null,
+   "parentId": "Eddy-f+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "-2c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Combo from 1st hit with 10f delay",
+    "Move can be delayed 7f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-f%2B4%2C3"
+  },
+  {
+   "id": "Eddy-f+4,3,3+4",
+   "input": "f+4,3,3+4",
+   "name": "Aú do Sol",
+   "parentId": "Eddy-f+4,3",
+   "hitLevels": "m,m,M,M",
+   "lastHit": "M",
+   "startup": 23,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+8a",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Combo from 2nd CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-f%2B4%2C3%2C3%2B4"
+  },
+  {
+   "id": "Eddy-f+4,3+4",
+   "input": "f+4,3+4",
+   "name": "Aú da Lua",
+   "parentId": "Eddy-f+4",
+   "hitLevels": "m,L,L",
+   "lastHit": "L",
+   "startup": 23,
+   "block": {
+    "raw": "-24c",
+    "value": -24,
+    "crouch": true
+   },
+   "damage": 27,
+   "hit": "+12a",
+   "counterHit": null,
+   "notes": [
+    "Transition to RLX on hit or whiff",
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-f%2B4%2C3%2B4"
+  },
+  {
+   "id": "Eddy-FC.4",
+   "input": "FC.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 13,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "Hits grounded up-close"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-FC.4"
+  },
+  {
+   "id": "Eddy-FC.df+3",
+   "input": "FC.df+3",
+   "name": "Gafanhoto",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+9c",
+   "counterHit": "[[Eddy combos#Staples|+41a]]",
+   "notes": [
+    "Transition to RLX",
+    "6 Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-FC.df%2B3"
+  },
+  {
+   "id": "Eddy-FC.df+4",
+   "input": "FC.df+4",
+   "name": "Tornada",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 24,
+   "block": {
+    "raw": "-21c",
+    "value": -21,
+    "crouch": true
+   },
+   "damage": 25,
+   "hit": "+9",
+   "counterHit": "[[Eddy combos#Mini-combos|+30a]]",
+   "notes": [
+    "Transition to HSP"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-FC.df%2B4"
+  },
+  {
+   "id": "Eddy-f,F+3",
+   "input": "f,F+3",
+   "name": "Terremoto",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 21,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 20,
+   "hit": "+6c",
+   "counterHit": "[[Eddy combos#Mini-combos|+15c]]",
+   "notes": [
+    "Transition to RLX r33 on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-f%2CF%2B3"
+  },
+  {
+   "id": "Eddy-f,F+3+4",
+   "input": "f,F+3+4",
+   "name": "Roda Gigante",
+   "parentId": null,
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 23,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+17a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Cancel to r35 HSP with n,f at frame 17",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-f%2CF%2B3%2B4"
+  },
+  {
+   "id": "Eddy-f,F+4",
+   "input": "f,F+4",
+   "name": "Folha Ataque",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "[[Eddy combos#Staples|+37a (+27)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Transition to HSP"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-f%2CF%2B4"
+  },
+  {
+   "id": "Eddy-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Trovão",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 25,
+   "block": {
+    "raw": "+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+14a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Transition to HSP r38 on block",
+    "ub,b+3: i69~71 effective startup",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Eddy-FUFT.b+3+4",
+   "input": "FUFT.b+3+4",
+   "name": "Whirling Spring Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-15~-27",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+2a(-10~)+18a(+6)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-FUFT.b%2B3%2B4"
+  },
+  {
+   "id": "Eddy-H.2+3",
+   "input": "H.2+3",
+   "name": "Caveirinha Zangada",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Balcony Break",
+    "Transition to RLX on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-H.2%2B3"
+  },
+  {
+   "id": "Eddy-H.3+4",
+   "input": "H.3+4",
+   "name": "Guerreiro Explosivo",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Eddy combos#Heat|+66a(+50)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Transition to HSP",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-H.3%2B4"
+  },
+  {
+   "id": "Eddy-H.qcf+4",
+   "input": "H.qcf+4",
+   "name": "Rabo de Arraia Liberado",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 22,
+   "block": {
+    "raw": "+7",
+    "value": 7,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+34a(+8)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "7 chip damage on block",
+    "Transition to RLX"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-H.qcf%2B4"
+  },
+  {
+   "id": "Eddy-HSP.1",
+   "input": "HSP.1",
+   "name": "Godeme Trovoada",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 23,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+8c",
+   "counterHit": "[[Eddy combos#Mini-combos|+19d]]",
+   "notes": [
+    "Elbow",
+    "Transition to RLX",
+    "6 Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-HSP.1"
+  },
+  {
+   "id": "Eddy-HSP.1+2",
+   "input": "HSP.1+2",
+   "name": "Cabeçada Direta",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+14c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Head",
+    "-9 frame advantage and 8 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-HSP.1%2B2"
+  },
+  {
+   "id": "Eddy-HSP.1+3",
+   "input": "HSP.1+3",
+   "name": "Batucada",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 23,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Throw break: none",
+    "Transition to RLX on hit",
+    "higher frame advantage when wall splatted from a further distance"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-HSP.1%2B3"
+  },
+  {
+   "id": "Eddy-HSP.2",
+   "input": "HSP.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-HSP.2"
+  },
+  {
+   "id": "Eddy-HSP.2,3",
+   "input": "HSP.2,3",
+   "name": "Combo Escorão",
+   "parentId": "Eddy-HSP.2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+10a (+1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 10F delay",
+    "Mandinga level increases by 1 on hit",
+    "Becomes -2(-11) on hit when gaining Mandinga",
+    "Cancel to r25 HSP with F at frame 18 (-24/-8)",
+    "Move can be delayed by 9F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-HSP.2%2C3"
+  },
+  {
+   "id": "Eddy-HSP.3",
+   "input": "HSP.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-HSP.3"
+  },
+  {
+   "id": "Eddy-HSP.3,3",
+   "input": "HSP.3,3",
+   "name": null,
+   "parentId": "Eddy-HSP.3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-HSP.3%2C3"
+  },
+  {
+   "id": "Eddy-HSP.3,3,3",
+   "input": "HSP.3,3,3",
+   "name": "Enxurrada",
+   "parentId": "Eddy-HSP.3,3",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+13cg",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Transition to RLX",
+    "Combo from 1st CH with 4F delay",
+    "Move can be delayed by 7F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-HSP.3%2C3%2C3"
+  },
+  {
+   "id": "Eddy-HSP.4",
+   "input": "HSP.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+10",
+   "counterHit": "[[Eddy combos#Staples|+31a]]",
+   "notes": [
+    "Transition to HSP"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-HSP.4"
+  },
+  {
+   "id": "Eddy-HSP.4,2",
+   "input": "HSP.4,2",
+   "name": "Lança de Braço",
+   "parentId": "Eddy-HSP.4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+12a(+3)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-HSP.4%2C2"
+  },
+  {
+   "id": "Eddy-HSP.4,2~3",
+   "input": "HSP.4,2~3",
+   "name": "Salto Yotori",
+   "parentId": "Eddy-HSP.4",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 12,
+   "block": {
+    "raw": "+4c",
+    "value": 4,
+    "crouch": true
+   },
+   "damage": 30,
+   "hit": "+14d",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-HSP.4%2C2~3"
+  },
+  {
+   "id": "Eddy-HSP.b+3",
+   "input": "HSP.b+3",
+   "name": "Chapa Esquivando",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 36,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+13a",
+   "counterHit": "[[Eddy combos#Staples|+58a]]",
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-HSP.b%2B3"
+  },
+  {
+   "id": "Eddy-HSP.n,d",
+   "input": "HSP.n,d",
+   "name": "Bananeira > Negativa",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to RLX"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-HSP.n%2Cd"
+  },
+  {
+   "id": "Eddy-HSP.n,f",
+   "input": "HSP.n,f",
+   "name": "Bananeira > Move Forward",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to HSP"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-HSP.n%2Cf"
+  },
+  {
+   "id": "Eddy-Left throw",
+   "input": "Left throw",
+   "name": "Missile Launcher",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1",
+    "Opponent recovers FUFR"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-Left%20throw"
+  },
+  {
+   "id": "Eddy-MD1.HSP.3+4",
+   "input": "MD1.HSP.3+4",
+   "name": "Yansan Mandinga",
+   "parentId": null,
+   "hitLevels": "L,m,m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+4c",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-MD1.HSP.3%2B4"
+  },
+  {
+   "id": "Eddy-MD1.HSP.b+4",
+   "input": "MD1.HSP.b+4",
+   "name": "Ogum Mandinga",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 23,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+15d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Transition to RLX r37 with D (cs50~62)",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-MD1.HSP.b%2B4"
+  },
+  {
+   "id": "Eddy-MD2.HSP.3+4",
+   "input": "MD2.HSP.3+4",
+   "name": "Yansan Mandinga",
+   "parentId": null,
+   "hitLevels": "L,m,m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 62,
+   "hit": "+18a(-17)",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "+17d on 2nd/3rd hit",
+    "32dmg (10) from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-MD2.HSP.3%2B4"
+  },
+  {
+   "id": "Eddy-MD2.HSP.b+4",
+   "input": "MD2.HSP.b+4",
+   "name": "Ogum Mandinga",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 23,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+36a",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Transition to RLX r37 with D (cs50~62)",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-MD2.HSP.b%2B4"
+  },
+  {
+   "id": "Eddy-qcb+4",
+   "input": "qcb+4",
+   "name": "Voragem",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 21,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+34a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Mandinga level increases on hit",
+    "Becomes +19a (-7) r45 on hit when Mandinga level increases",
+    "10f timestop on hit",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-qcb%2B4"
+  },
+  {
+   "id": "Eddy-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Enchente de Axé",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation and on hit",
+    "Restores recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-R.df%2B1%2B2"
+  },
+  {
+   "id": "Eddy-Right throw",
+   "input": "Right throw",
+   "name": "Shadow Dancer",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-6d",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 2",
+    "Opponent recovers in FDFL"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-Right%20throw"
+  },
+  {
+   "id": "Eddy-RLX.1",
+   "input": "RLX.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 14,
+   "block": {
+    "raw": "-11c",
+    "value": -11,
+    "crouch": true
+   },
+   "damage": 11,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Transition to FC with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-RLX.1"
+  },
+  {
+   "id": "Eddy-RLX.1+2",
+   "input": "RLX.1+2",
+   "name": "Cabeçada Fixa",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+25a(+20)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Head",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-RLX.1%2B2"
+  },
+  {
+   "id": "Eddy-RLX.1,3",
+   "input": "RLX.1,3",
+   "name": "Terra Gafanhoto",
+   "parentId": "Eddy-RLX.1",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+5c",
+   "counterHit": "+7a",
+   "notes": [
+    "Transition to RLX",
+    "Combo from 1st CH with 5F delay",
+    "Interrupt with i6 from 1st block",
+    "Move can be delayed by 9F",
+    "Input can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-RLX.1%2C3"
+  },
+  {
+   "id": "Eddy-RLX.2",
+   "input": "RLX.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-RLX.2"
+  },
+  {
+   "id": "Eddy-RLX.2,4",
+   "input": "RLX.2,4",
+   "name": null,
+   "parentId": "Eddy-RLX.2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SWR from 1st block",
+    "Transition to RLX r24 with D (+3/+10)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-RLX.2%2C4"
+  },
+  {
+   "id": "Eddy-RLX.2,4,4",
+   "input": "RLX.2,4,4",
+   "name": "Maré Cheia",
+   "parentId": "Eddy-RLX.2,4",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 58,
+   "hit": "+15a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH",
+    "Interrupt with i4 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-RLX.2%2C4%2C4"
+  },
+  {
+   "id": "Eddy-RLX.3",
+   "input": "RLX.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-26c",
+    "value": -26,
+    "crouch": true
+   },
+   "damage": 12,
+   "hit": "-4",
+   "counterHit": "[[Eddy combos#Staples|+27a]]",
+   "notes": [
+    "Transition to FC",
+    "Stagger low"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-RLX.3"
+  },
+  {
+   "id": "Eddy-RLX.3,3",
+   "input": "RLX.3,3",
+   "name": "Iemanjá",
+   "parentId": "Eddy-RLX.3",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+12a (+3) / +7a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st clean hit",
+    "Jails from 1st hit",
+    "+7a (+6) from 1st clean hit",
+    "Mandinga level increases by 1 on hit",
+    "Becomes -3a (-6) on 2nd hit when gaining Mandinga",
+    "Clean hit less consistent vs SSR?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-RLX.3%2C3"
+  },
+  {
+   "id": "Eddy-RLX.3+4",
+   "input": "RLX.3+4",
+   "name": "Troca e Ataque",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "[[Eddy combos#Staples|+29a(+19)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-RLX.3%2B4"
+  },
+  {
+   "id": "Eddy-RLX.4",
+   "input": "RLX.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Transition to FC"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-RLX.4"
+  },
+  {
+   "id": "Eddy-RLX.4,3",
+   "input": "RLX.4,3",
+   "name": "Chibata Ardente",
+   "parentId": "Eddy-RLX.4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+16a",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +67a (+50)",
+    "Balcony Break",
+    "Combo from 1st hit with 9F delay",
+    "Move can be delayed by 8F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-RLX.4%2C3"
+  },
+  {
+   "id": "Eddy-RLX.4,3+4",
+   "input": "RLX.4,3+4",
+   "name": "Chibata Avalanche",
+   "parentId": "Eddy-RLX.4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+22a (+12)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 5f delay",
+    "Move can be delayed by 8f",
+    "Cancel to HSP -21 -5 r23 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-RLX.4%2C3%2B4"
+  },
+  {
+   "id": "Eddy-RLX.n,d",
+   "input": "RLX.n,d",
+   "name": "Negativa > Bananeira",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to HSP"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-RLX.n%2Cd"
+  },
+  {
+   "id": "Eddy-RLX.n,f",
+   "input": "RLX.n,f",
+   "name": "Negativa > Move Forward",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to RLX",
+    "Recover in FC after 48F?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-RLX.n%2Cf"
+  },
+  {
+   "id": "Eddy-RLX.uf+1+2",
+   "input": "RLX.uf+1+2",
+   "name": "Rodeo Spin",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 17,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1+2",
+    "Sideswitch on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-RLX.uf%2B1%2B2"
+  },
+  {
+   "id": "Eddy-SS.3",
+   "input": "SS.3",
+   "name": "Hot Plate Special",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 25,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+8",
+   "counterHit": "+15c",
+   "notes": [
+    "Transition to RLX",
+    "Cancel to RLX with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-SS.3"
+  },
+  {
+   "id": "Eddy-SS.3+4",
+   "input": "SS.3+4",
+   "name": "Faísca",
+   "parentId": null,
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "[[Eddy combos#Staples|+31a(+24)]]",
+   "counterHit": null,
+   "notes": [
+    "Transition to FC"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-SS.3%2B4"
+  },
+  {
+   "id": "Eddy-SS.4",
+   "input": "SS.4",
+   "name": "Troca Baixa",
+   "parentId": null,
+   "hitLevels": "L,L",
+   "lastHit": "L",
+   "startup": 21,
+   "block": {
+    "raw": "-13c",
+    "value": -13,
+    "crouch": true
+   },
+   "damage": 17,
+   "hit": "+3c",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-SS.4"
+  },
+  {
+   "id": "Eddy-u+1+2",
+   "input": "u+1+2",
+   "name": "Vassoura",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Eddy combos#Staples|+18d]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-u%2B1%2B2"
+  },
+  {
+   "id": "Eddy-u+3",
+   "input": "u+3",
+   "name": "Acrobacia",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 38,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+5a(-5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-u%2B3"
+  },
+  {
+   "id": "Eddy-u+4",
+   "input": "u+4",
+   "name": "Back Summy",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to FC"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-u%2B4"
+  },
+  {
+   "id": "Eddy-u+4~3",
+   "input": "u+4~3",
+   "name": "Back Summy > Chute Baixo",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 32,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 20,
+   "hit": "[[Eddy combos#Staples|+18]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Transition to RLX"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-u%2B4~3"
+  },
+  {
+   "id": "Eddy-u+4~4",
+   "input": "u+4~4",
+   "name": "Back Summy > Chute Alto",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+42d(-16)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-u%2B4~4"
+  },
+  {
+   "id": "Eddy-ub+3",
+   "input": "ub+3",
+   "name": "Perna da Lua",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 31,
+   "block": {
+    "raw": "+4c",
+    "value": 4,
+    "crouch": true
+   },
+   "damage": 25,
+   "hit": "+13a",
+   "counterHit": null,
+   "notes": [
+    "7 Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-ub%2B3"
+  },
+  {
+   "id": "Eddy-ub+4",
+   "input": "ub+4",
+   "name": "Satellite Moon",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-ub%2B4"
+  },
+  {
+   "id": "Eddy-uf+1",
+   "input": "uf+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-uf%2B1"
+  },
+  {
+   "id": "Eddy-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Cabra Macaco Throw",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-4a (-34)",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1+2",
+    "Opponent recovers in FUFA",
+    "45dmg on wall splat (Opponent recovers in FDFT)",
+    "-4d? minimum hit frames on wall splat (higher frame advantage when wall splatted from a further distance)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-uf%2B1%2B2"
+  },
+  {
+   "id": "Eddy-uf+1,3",
+   "input": "uf+1,3",
+   "name": "Oxóssi",
+   "parentId": "Eddy-uf+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+10a (+1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Mandinga level increases by 1 on hit",
+    "becomes -2a (-11) on hit when Mandinga level increases",
+    "Cancel and transition to -12, -22 HSP with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-uf%2B1%2C3"
+  },
+  {
+   "id": "Eddy-uf+1,4",
+   "input": "uf+1,4",
+   "name": "Oxum",
+   "parentId": "Eddy-uf+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+11g",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Balcony Break",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-uf%2B1%2C4"
+  },
+  {
+   "id": "Eddy-uf+2",
+   "input": "uf+2",
+   "name": "Asfixiante",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "[[Eddy combos#Mini-combos|+32a(+24)]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-uf%2B2"
+  },
+  {
+   "id": "Eddy-uf+3",
+   "input": "uf+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 26,
+   "block": {
+    "raw": "-10c",
+    "value": -10,
+    "crouch": true
+   },
+   "damage": 15,
+   "hit": "-8c",
+   "counterHit": "+12a",
+   "notes": [
+    "Transition to HSP with input F (-14/-12/+8a)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-uf%2B3"
+  },
+  {
+   "id": "Eddy-uf+3,3",
+   "input": "uf+3,3",
+   "name": "Jumping Jacks Mirage",
+   "parentId": "Eddy-uf+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 26,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+31a(+21)",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-uf%2B3%2C3"
+  },
+  {
+   "id": "Eddy-uf+3+4",
+   "input": "uf+3+4",
+   "name": "Meia-Lua Pulando",
+   "parentId": null,
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+32a (+25)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Strong Aerial Tailspin",
+    "+20a if only the 2nd hit connects"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-uf%2B3%2B4"
+  },
+  {
+   "id": "Eddy-uf+3,4",
+   "input": "uf+3,4",
+   "name": "Armada Pulada > Baixo",
+   "parentId": "Eddy-uf+3",
+   "hitLevels": "m,L",
+   "lastHit": "L",
+   "startup": 26,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 25,
+   "hit": "+7",
+   "counterHit": "[[Eddy combos#Staples|+73a(+57)]]",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-uf%2B3%2C4"
+  },
+  {
+   "id": "Eddy-uf+4",
+   "input": "uf+4",
+   "name": "Chapa Giratória",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+12",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Homing",
+    "Balcony Break",
+    "Transition to RLX on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-uf%2B4"
+  },
+  {
+   "id": "Eddy-uf,n,4",
+   "input": "uf,n,4",
+   "name": "Delayed Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Eddy combos#Staples|+32a(+22)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-uf%2Cn%2C4"
+  },
+  {
+   "id": "Eddy-ws1",
+   "input": "ws1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-ws1"
+  },
+  {
+   "id": "Eddy-ws1,3",
+   "input": "ws1,3",
+   "name": "Fuzilação",
+   "parentId": "Eddy-ws1",
+   "hitLevels": "h,M",
+   "lastHit": "M",
+   "startup": 13,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Eddy combos#Staples|+38a(+20)]]",
+   "counterHit": null,
+   "notes": [
+    "Transition to RLX",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-ws1%2C3"
+  },
+  {
+   "id": "Eddy-ws1,4",
+   "input": "ws1,4",
+   "name": "Chapeu de Couro",
+   "parentId": "Eddy-ws1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Strong Aerial Tailspin",
+    "Combos from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-ws1%2C4"
+  },
+  {
+   "id": "Eddy-ws2",
+   "input": "ws2",
+   "name": "Machado",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Eddy combos#Staples|+51]]",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-ws2"
+  },
+  {
+   "id": "Eddy-ws3",
+   "input": "ws3",
+   "name": "Martelo",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Eddy combos#Staples|+72a(+56)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-ws3"
+  },
+  {
+   "id": "Eddy-ws3+4",
+   "input": "ws3+4",
+   "name": "Front Stinger",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 25,
+   "block": {
+    "raw": "+5c",
+    "value": 5,
+    "crouch": true
+   },
+   "damage": 20,
+   "hit": "+14d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Transition to RLX",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-ws3%2B4"
+  },
+  {
+   "id": "Eddy-ws4",
+   "input": "ws4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-ws4"
+  },
+  {
+   "id": "Eddy-ws4,4",
+   "input": "ws4,4",
+   "name": null,
+   "parentId": "Eddy-ws4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-ws4%2C4"
+  },
+  {
+   "id": "Eddy-ws4,4,4",
+   "input": "ws4,4,4",
+   "name": null,
+   "parentId": "Eddy-ws4,4",
+   "hitLevels": "m,h,M,M",
+   "lastHit": "M",
+   "startup": 11,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+8c",
+   "counterHit": null,
+   "notes": [
+    "Cancel to HSP with F (-28/-16)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-ws4%2C4%2C4"
+  },
+  {
+   "id": "Eddy-ws4,4,4,3",
+   "input": "ws4,4,4,3",
+   "name": "Tempestade",
+   "parentId": "Eddy-ws4,4,4",
+   "hitLevels": "m,h,M,M,M",
+   "lastHit": "M",
+   "startup": 11,
+   "block": {
+    "raw": "+4c",
+    "value": 4,
+    "crouch": true
+   },
+   "damage": 45,
+   "hit": "+14a",
+   "counterHit": null,
+   "notes": [
+    "Combos from 3rd hit",
+    "3 Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Eddy_movelist#Eddy-ws4%2C4%2C4%2C3"
+  }
+ ]
+}

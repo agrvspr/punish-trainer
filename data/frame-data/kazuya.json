@@ -1,0 +1,3050 @@
+{
+ "character": "Kazuya",
+ "slug": "kazuya",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Kazuya-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-1"
+  },
+  {
+   "id": "Kazuya-1,1",
+   "input": "1,1",
+   "name": null,
+   "parentId": "Kazuya-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with 3f delay",
+    "Combo from 1st hit with 3f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-1%2C1"
+  },
+  {
+   "id": "Kazuya-1,1,2",
+   "input": "1,1,2",
+   "name": "Flash Punch Combo",
+   "parentId": "Kazuya-1,1",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+20a (+15)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Combo from 1st hit",
+    "Combo from 2nd hit with 11f delay",
+    "Move can be delayed 11f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-1%2C1%2C2"
+  },
+  {
+   "id": "Kazuya-1,1,2,DVK.D",
+   "input": "1,1,2,DVK.D",
+   "name": "Devil Inferno",
+   "parentId": "Kazuya-1,1,2",
+   "hitLevels": "h,h,m,t",
+   "lastHit": "t",
+   "startup": 10,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Consumes 150F of remaining Heat time",
+    "Opponent recovers FUFT",
+    "Available only on 3rd hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-1%2C1%2C2%2CDVK.D"
+  },
+  {
+   "id": "Kazuya-1,1,2,DVK.F",
+   "input": "1,1,2,DVK.F",
+   "name": "Devil Break",
+   "parentId": "Kazuya-1,1,2",
+   "hitLevels": "h,h,m,t",
+   "lastHit": "t",
+   "startup": 10,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+5d BT",
+   "counterHit": null,
+   "notes": [
+    "Consumes 120F of remaining Heat time",
+    "Opponent recovers FDFT",
+    "Available only on 3rd hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-1%2C1%2C2%2CDVK.F"
+  },
+  {
+   "id": "Kazuya-1+2",
+   "input": "1+2",
+   "name": "Acute Pain",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+13a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-1%2B2"
+  },
+  {
+   "id": "Kazuya-1,2",
+   "input": "1,2",
+   "name": "One Two Strike",
+   "parentId": "Kazuya-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with 4f delay",
+    "Combo from 1st hit with 4f delay",
+    "Move can be delayed 4f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-1%2C2"
+  },
+  {
+   "id": "Kazuya-1,2,2",
+   "input": "1,2,2",
+   "name": "Back Fist Combo",
+   "parentId": "Kazuya-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Combo from 2nd hit with 2f delay",
+    "Jail from 1st block with 2f delay",
+    "Input can be delayed 2f",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-1%2C2%2C2"
+  },
+  {
+   "id": "Kazuya-1,2,2~3",
+   "input": "1,2,2~3",
+   "name": "Twin Fang Shattered Spine",
+   "parentId": "Kazuya-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Input 3 at frame 16",
+    "Interrupt with i21 from 2nd block",
+    "Interrupt with i10 from 2nd hit",
+    "Whiffs vs SS from 2nd block",
+    "Whiffs vs SSL, SWL from 2nd hit",
+    "i39 effective startup"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-1%2C2%2C2~3"
+  },
+  {
+   "id": "Kazuya-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Shift to charging"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Kazuya-1,2,4",
+   "input": "1,2,4",
+   "name": "Twin Fang Stature Smash",
+   "parentId": "Kazuya-1,2",
+   "hitLevels": "h,h,L",
+   "lastHit": "L",
+   "startup": 10,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 31,
+   "hit": "-3",
+   "counterHit": "+0c",
+   "notes": [
+    "Combo from 2nd CH with 7f delay",
+    "Interrupt with i3 from 1st block",
+    "-3c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-1%2C2%2C4"
+  },
+  {
+   "id": "Kazuya-1,2,4,3",
+   "input": "1,2,4,3",
+   "name": "Twin Fang Double Kick",
+   "parentId": "Kazuya-1,2,4",
+   "hitLevels": "h,h,L,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 56,
+   "hit": "+24a (+15)",
+   "counterHit": "[[Kazuya combos#Staples|+69a]]",
+   "notes": [
+    "Balcony Break",
+    "Combo from 3rd CH with no delay",
+    "Interrupt with i13 from 3rd block",
+    "Interrupt with i2 from 3rd hit",
+    "Whiffs vs SSL from 3rd block",
+    "Move can be delayed 11f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-1%2C2%2C4%2C3"
+  },
+  {
+   "id": "Kazuya-1+3",
+   "input": "1+3",
+   "name": "Double High Sweep",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "+0 BT",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+2d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break: 1 or 2",
+    "Recovers BT on break",
+    "Opponent recovers FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-1%2B3"
+  },
+  {
+   "id": "Kazuya-2",
+   "input": "2",
+   "name": "Right Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-2"
+  },
+  {
+   "id": "Kazuya-2,2",
+   "input": "2,2",
+   "name": "Double Back Fist",
+   "parentId": "Kazuya-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+7",
+   "counterHit": "[[Kazuya combos#Staples|+50a]]",
+   "notes": [
+    "Balcony Break (airborne)",
+    "Combo from 1st CH",
+    "Interrupt with i4 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-2%2C2"
+  },
+  {
+   "id": "Kazuya-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-2%2B3"
+  },
+  {
+   "id": "Kazuya-2+4",
+   "input": "2+4",
+   "name": "Lightning Crash",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "+0 BT",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break: 1 or 2",
+    "Side switch",
+    "Recovers BT on break",
+    "Opponent recovers FUFR"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-2%2B4"
+  },
+  {
+   "id": "Kazuya-3",
+   "input": "3",
+   "name": "Face Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-3"
+  },
+  {
+   "id": "Kazuya-3,1",
+   "input": "3,1",
+   "name": "Face Kick to Jab",
+   "parentId": "Kazuya-3",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Move cannot be interrupted",
+    "Transition to CD r16?~r25? with df (+2 +10)",
+    "CD recovery depends on input",
+    "r24 forward dash with df,n,f,n,f",
+    "r17: cd3, cd1+2",
+    "r19: cd1 (i22~24), ws3 (i23~25)",
+    "r25: cd2 (i19~20), cd4 (i24), ws4 (i19~20)",
+    "Cannot buffer attack inputs or sidewalks during forward dash transition"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-3%2C1"
+  },
+  {
+   "id": "Kazuya-3,1,4",
+   "input": "3,1,4",
+   "name": "Agony Spear",
+   "parentId": "Kazuya-3,1",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+8",
+   "counterHit": "[[Kazuya combos#Mini-combos|+40d (+32)]]",
+   "notes": [
+    "Knee",
+    "Balcony Break on CH",
+    "Combo from 2nd CH with 6f delay",
+    "Interrupt with i1 from 2nd block",
+    "Move can be delayed 14f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-3%2C1%2C4"
+  },
+  {
+   "id": "Kazuya-4",
+   "input": "4",
+   "name": "Roundhouse",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+2",
+   "counterHit": "[[Kazuya combos#Mini-combos|+27a]]",
+   "notes": [
+    "Balcony Break (CH)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-4"
+  },
+  {
+   "id": "Kazuya-4~3",
+   "input": "4~3",
+   "name": "Demon Scissors",
+   "parentId": null,
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 31,
+   "block": {
+    "raw": "-11a",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "-1a",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Airborne combo from 1st hit",
+    "+21a on hit if the 1st hit whiffs"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-4~3"
+  },
+  {
+   "id": "Kazuya-b+1",
+   "input": "b+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-b%2B1"
+  },
+  {
+   "id": "Kazuya-b+1+2",
+   "input": "b+1+2",
+   "name": "Kumo Kiri",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-b%2B1%2B2"
+  },
+  {
+   "id": "Kazuya-b+1,2",
+   "input": "b+1,2",
+   "name": "Sokushitsu Goda",
+   "parentId": "Kazuya-b+1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+9a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 9F delay",
+    "Interrupt with i6 from 1st block",
+    "Move can be delayed by 8F",
+    "Input can be delayed by 13F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-b%2B1%2C2"
+  },
+  {
+   "id": "Kazuya-b+1+4",
+   "input": "b+1+4",
+   "name": "Lightning Screw Uppercut",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 63,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+20a (+10)",
+   "counterHit": null,
+   "notes": [
+    "20f timestop on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-b%2B1%2B4"
+  },
+  {
+   "id": "Kazuya-b+2",
+   "input": "b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "i14 when buffering b+2,4 or b+2,1 with no delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-b%2B2"
+  },
+  {
+   "id": "Kazuya-b+2,2",
+   "input": "b+2,2",
+   "name": null,
+   "parentId": "Kazuya-b+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH with 6F delay",
+    "Interrupt with i4 from 1st block",
+    "Move can be delayed by 9F",
+    "Recovers 1F faster on hit (t67 r27)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-b%2B2%2C2"
+  },
+  {
+   "id": "Kazuya-b+2,2,1+2",
+   "input": "b+2,2,1+2",
+   "name": "Danzui Raizanba",
+   "parentId": "Kazuya-b+2,2",
+   "hitLevels": "m,m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+20cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH",
+    "Interrupt with i9 from 2nd block",
+    "Whiffs vs SS, SW from 2nd block",
+    "Forces tech back roll on hit",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-b%2B2%2C2%2C1%2B2"
+  },
+  {
+   "id": "Kazuya-b+2,4",
+   "input": "b+2,4",
+   "name": null,
+   "parentId": "Kazuya-b+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with no delay",
+    "Combo from 1st CH with 9F delay",
+    "Interrupt with i1 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-b%2B2%2C4"
+  },
+  {
+   "id": "Kazuya-b+2,4,1",
+   "input": "b+2,4,1",
+   "name": "Rampaging Demon",
+   "parentId": "Kazuya-b+2,4",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+11a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH",
+    "Interrupt with i8 from 2nd block",
+    "Move is delayed 9F",
+    "Move cannot be delayed",
+    "Input cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-b%2B2%2C4%2C1"
+  },
+  {
+   "id": "Kazuya-b+3",
+   "input": "b+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-b%2B3"
+  },
+  {
+   "id": "Kazuya-b+3,1",
+   "input": "b+3,1",
+   "name": null,
+   "parentId": "Kazuya-b+3",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-b%2B3%2C1"
+  },
+  {
+   "id": "Kazuya-b+3,1,4",
+   "input": "b+3,1,4",
+   "name": null,
+   "parentId": "Kazuya-b+3,1",
+   "hitLevels": "h,h,l",
+   "lastHit": "l",
+   "startup": 18,
+   "block": {
+    "raw": "-10c",
+    "value": -10,
+    "crouch": true
+   },
+   "damage": 35,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH",
+    "Move cannot be interrupted",
+    "Cannot be low parried from 2nd normal hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-b%2B3%2C1%2C4"
+  },
+  {
+   "id": "Kazuya-b+3,1,4,1",
+   "input": "b+3,1,4,1",
+   "name": "Demon&#039;s Wrath",
+   "parentId": "Kazuya-b+3,1,4",
+   "hitLevels": "h,h,l,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+15a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 3rd CH",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-b%2B3%2C1%2C4%2C1"
+  },
+  {
+   "id": "Kazuya-b+3,1,4,3",
+   "input": "b+3,1,4,3",
+   "name": "Reign of Terror",
+   "parentId": "Kazuya-b+3,1,4",
+   "hitLevels": "h,h,l,l",
+   "lastHit": "l",
+   "startup": 18,
+   "block": {
+    "raw": "-13c",
+    "value": -13,
+    "crouch": true
+   },
+   "damage": 47,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 3rd CH",
+    "Interrupt with i2 from 3rd block",
+    "Cannot be low parried from 3rd hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-b%2B3%2C1%2C4%2C3"
+  },
+  {
+   "id": "Kazuya-b+4",
+   "input": "b+4",
+   "name": "Flash Tornado",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+16g",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Homing",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-b%2B4"
+  },
+  {
+   "id": "Kazuya-Back throw",
+   "input": "Back throw",
+   "name": "Reverse Neck Throw",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "Throw Break: none",
+    "Side switch",
+    "Opponent recovers FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-Back%20throw"
+  },
+  {
+   "id": "Kazuya-(back to wall).b,b,ub",
+   "input": "(back to wall).b,b,ub",
+   "name": "Wall Jumping Attack",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 29,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+45d (-13)",
+   "counterHit": null,
+   "notes": [
+    "Air Status 5F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-(back%20to%20wall).b%2Cb%2Cub"
+  },
+  {
+   "id": "Kazuya-BT.1",
+   "input": "BT.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 8,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-BT.1"
+  },
+  {
+   "id": "Kazuya-BT.3",
+   "input": "BT.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-BT.3"
+  },
+  {
+   "id": "Kazuya-BT.d+1",
+   "input": "BT.d+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-BT.d%2B1"
+  },
+  {
+   "id": "Kazuya-BT.d+3",
+   "input": "BT.d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-BT.d%2B3"
+  },
+  {
+   "id": "Kazuya-BT.u+3",
+   "input": "BT.u+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 9,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+19a (+9)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-BT.u%2B3"
+  },
+  {
+   "id": "Kazuya-d+1",
+   "input": "d+1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r24 cs1~25 with f at frame 25",
+    "+6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-d%2B1"
+  },
+  {
+   "id": "Kazuya-d+1+2",
+   "input": "d+1+2",
+   "name": "Nejiri Uraken",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 23,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 20,
+   "hit": "+3c",
+   "counterHit": "[[Kazuya combos#Staples|+27a]]",
+   "notes": [
+    "Cancel to r36 FC at frame 21 with B",
+    "4f timestop on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-d%2B1%2B2"
+  },
+  {
+   "id": "Kazuya-d+2",
+   "input": "d+2",
+   "name": "Crouch Straight",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "+7c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-d%2B2"
+  },
+  {
+   "id": "Kazuya-d+3",
+   "input": "d+3",
+   "name": "Crouch Spin Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [
+    "-6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-d%2B3"
+  },
+  {
+   "id": "Kazuya-d+4",
+   "input": "d+4",
+   "name": "Crouch Shin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "-4c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-d%2B4"
+  },
+  {
+   "id": "Kazuya-db+1",
+   "input": "db+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-db%2B1"
+  },
+  {
+   "id": "Kazuya-db+1,2",
+   "input": "db+1,2",
+   "name": "Goutsuiken",
+   "parentId": "Kazuya-db+1",
+   "hitLevels": "m,M,M",
+   "lastHit": "M",
+   "startup": 13,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+9a (-8)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Balcony Break",
+    "Combo from 1st hit with 1F delay",
+    "Jail from 1st block with 1F delay",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-db%2B1%2C2"
+  },
+  {
+   "id": "Kazuya-db+2",
+   "input": "db+2",
+   "name": "Lion Slayer",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+7c",
+   "counterHit": "[[Kazuya combos#Mini-combos|+27d]]",
+   "notes": [
+    "Spike",
+    "Floor Break on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-db%2B2"
+  },
+  {
+   "id": "Kazuya-db+3",
+   "input": "db+3",
+   "name": "Sliding Low Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "-1",
+   "counterHit": "+7c",
+   "notes": [
+    "-1c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-db%2B3"
+  },
+  {
+   "id": "Kazuya-db+4",
+   "input": "db+4",
+   "name": "Stature Smash",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+4",
+   "counterHit": "+17g",
+   "notes": [
+    "Flips over on grounded hit",
+    "Recovers 3F faster on hit (t48 r27)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-db%2B4"
+  },
+  {
+   "id": "Kazuya-df+1",
+   "input": "df+1",
+   "name": "Entrails Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-df%2B1"
+  },
+  {
+   "id": "Kazuya-df+1,2",
+   "input": "df+1,2",
+   "name": "Slaughter Hook",
+   "parentId": "Kazuya-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+0c",
+    "value": 0,
+    "crouch": true
+   },
+   "damage": 31,
+   "hit": "+9c",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +67a (+50a)",
+    "Combo from 1st hit with 4F delay",
+    "Interrupt with i3 from 1st block",
+    "Move is delayed 4F",
+    "Move cannot be delayed",
+    "Input can be delayed by 4F",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-df%2B1%2C2"
+  },
+  {
+   "id": "Kazuya-df+1,4",
+   "input": "df+1,4",
+   "name": "Slaughter High Kick",
+   "parentId": "Kazuya-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+42a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 4F delay",
+    "Interrupt with i1 from 1st block",
+    "Move is delayed 4F",
+    "Move cannot be delayed",
+    "Input can be delayed by 4F",
+    "Recovers 6F faster on hit (t61 r24)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-df%2B1%2C4"
+  },
+  {
+   "id": "Kazuya-df+1,df+2",
+   "input": "df+1,df+2",
+   "name": "Slaughter Uppercut",
+   "parentId": "Kazuya-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+18cg",
+   "counterHit": "+32a (+22)",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 1st CH with 4F delay",
+    "Interrupt with i5 from 1st block",
+    "Move is delayed 2F",
+    "Move can be delayed by 2F",
+    "Input can be delayed by 4F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-df%2B1%2Cdf%2B2"
+  },
+  {
+   "id": "Kazuya-df+2",
+   "input": "df+2",
+   "name": "Abolishing Fist",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+5",
+   "counterHit": "[[Kazuya combos#Staples|+59a]]",
+   "notes": [
+    "Homing",
+    "Balcony Break on air hit",
+    "Crumple stun +13F after CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-df%2B2"
+  },
+  {
+   "id": "Kazuya-df+3",
+   "input": "df+3",
+   "name": "Impaling Knee",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-df%2B3"
+  },
+  {
+   "id": "Kazuya-df+3,1",
+   "input": "df+3,1",
+   "name": "Impaling Knee Elbow Slash",
+   "parentId": "Kazuya-df+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+15g",
+   "counterHit": "+13c",
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Combo from 1st hit with 7F delay",
+    "Interrupt with i2 from 1st block",
+    "4f timestop on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-df%2B3%2C1"
+  },
+  {
+   "id": "Kazuya-df+3,2",
+   "input": "df+3,2",
+   "name": null,
+   "parentId": "Kazuya-df+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 9F delay",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-df%2B3%2C2"
+  },
+  {
+   "id": "Kazuya-df+3,2,1",
+   "input": "df+3,2,1",
+   "name": "Impaling Knee Twin Thrust",
+   "parentId": "Kazuya-df+3,2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+8a (-1)",
+   "counterHit": "[[Kazuya combos#Mini-combos|+25]]",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 2nd CH with 10F delay or 23F charge (i34)",
+    "Interrupt with i6 from 2nd block",
+    "i14 initial charge; can be charged up to 30F (i41)",
+    "Move can be delayed by 15F",
+    "Input can be delayed by 16F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-df%2B3%2C2%2C1"
+  },
+  {
+   "id": "Kazuya-df+3,2,1*",
+   "input": "df+3,2,1*",
+   "name": "Impaling Knee Twin Skewer",
+   "parentId": "Kazuya-df+3,2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "+11g",
+    "value": 11,
+    "crouch": false
+   },
+   "damage": 51,
+   "hit": "+10a (+1)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "31F minimum charge",
+    "Interrupt with i27 from 2nd block",
+    "Interrupt with i11 from 2nd hit",
+    "Whiffs vs SSL, SW from 2nd block",
+    "Whiffs vs SSL, SWL from 2nd hit",
+    "20f timestop on hit",
+    "10 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-df%2B3%2C2%2C1*"
+  },
+  {
+   "id": "Kazuya-df+3+4",
+   "input": "df+3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Does not jail on block",
+    "Duckable on 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-df%2B3%2B4"
+  },
+  {
+   "id": "Kazuya-df+3+4,1",
+   "input": "df+3+4,1",
+   "name": null,
+   "parentId": "Kazuya-df+3+4",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Input can be delayed by 19F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-df%2B3%2B4%2C1"
+  },
+  {
+   "id": "Kazuya-df+3+4,1,2",
+   "input": "df+3+4,1,2",
+   "name": "Kyogeki Goutsuiken",
+   "parentId": "Kazuya-df+3+4,1",
+   "hitLevels": "m,h,m,M,M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 70,
+   "hit": "+7a (-10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Projectile",
+    "Combo from 3rd hit",
+    "Interrupt with i1 from 2nd block",
+    "7 chip damage on block",
+    "+5a (-4) on wall hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-df%2B3%2B4%2C1%2C2"
+  },
+  {
+   "id": "Kazuya-df+4",
+   "input": "df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-df%2B4"
+  },
+  {
+   "id": "Kazuya-df+4,4",
+   "input": "df+4,4",
+   "name": "Tsunami Kick",
+   "parentId": "Kazuya-df+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+0c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st hit with 10f delay",
+    "Jail from 1st block with 3f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-df%2B4%2C4"
+  },
+  {
+   "id": "Kazuya-DVK.1+4",
+   "input": "DVK.1+4",
+   "name": "Roar of the Devil",
+   "parentId": null,
+   "hitLevels": "SM",
+   "lastHit": "SM",
+   "startup": 21,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+3a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Reversal Break",
+    "Balcony Break if an attack is absorbed",
+    "Consumes 450F of remaining Heat time",
+    "-7 and 10 chip damage on block or +8a (-1) on hit after attack absorption",
+    "More evasive when performed from crouching state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-DVK.1%2B4"
+  },
+  {
+   "id": "Kazuya-DVK.3+4",
+   "input": "DVK.3+4",
+   "name": "Devil Blaster",
+   "parentId": null,
+   "hitLevels": "M!",
+   "lastHit": "M!",
+   "startup": 60,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "-49cg~-19cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "-45c~-41c on average",
+    "Consumes 150F of remaining Heat time",
+    "Forces tech back roll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-DVK.3%2B4"
+  },
+  {
+   "id": "Kazuya-DVK.db+3+4",
+   "input": "DVK.db+3+4",
+   "name": "Devil Impact",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 24,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Projectile",
+    "Deals 10 recoverable damage on hit - Cannot K.O",
+    "Consumes 150F of remaining Heat time",
+    "Transition to r29 CD with DF (-10/+11)",
+    "cannot guard i23 moves",
+    "Transition to r39 forward dash with f,n,f (-21?/+0)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-DVK.db%2B3%2B4"
+  },
+  {
+   "id": "Kazuya-DVK.f,F+2",
+   "input": "DVK.f,F+2",
+   "name": "Chaos Inferno",
+   "parentId": null,
+   "hitLevels": "m,th",
+   "lastHit": "th",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Transition to throw on hit",
+    "Consumes 150F? of remaining Heat time on throw hit",
+    "Increased realign tracking to left sidesteps during Heat",
+    "Throw can be canceled with B",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-DVK.f%2CF%2B2"
+  },
+  {
+   "id": "Kazuya-DVK.f,n,d,df+1",
+   "input": "DVK.f,n,d,df+1",
+   "name": "Damnation",
+   "parentId": null,
+   "hitLevels": "m,th",
+   "lastHit": "th",
+   "startup": 20,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Consumes 120F of remaining Heat time on throw hit",
+    "Throw can be canceled with B",
+    "Opponent recovers FDFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-DVK.f%2Cn%2Cd%2Cdf%2B1"
+  },
+  {
+   "id": "Kazuya-DVK.f,n,d,df+3",
+   "input": "DVK.f,n,d,df+3",
+   "name": "Tempest Blaster",
+   "parentId": null,
+   "hitLevels": "h,t",
+   "lastHit": "t",
+   "startup": 18,
+   "block": {
+    "raw": "-2~+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Consumes 180F of remaining Heat time",
+    "Extension available only on hit or block",
+    "Extension can be canceled with b",
+    "16 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-DVK.f%2Cn%2Cd%2Cdf%2B3"
+  },
+  {
+   "id": "Kazuya-DVK.OTG.db+1+2",
+   "input": "DVK.OTG.db+1+2",
+   "name": "Grand Inferno",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 24,
+   "block": {
+    "raw": "-13~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+13a (+1)",
+   "counterHit": "+16d",
+   "notes": [
+    "Balcony Break on airborne hit",
+    "+6c on standing normal hit",
+    "Consumes 90F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-DVK.OTG.db%2B1%2B2"
+  },
+  {
+   "id": "Kazuya-DVK.SS.2",
+   "input": "DVK.SS.2",
+   "name": "Devil Twister",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "[[Kazuya combos#Heat|+76a]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Sidestep adds 9f, effective move startup: i26",
+    "Consumes 150F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-DVK.SS.2"
+  },
+  {
+   "id": "Kazuya-DVK.u+1+2",
+   "input": "DVK.u+1+2",
+   "name": "Air Inferno",
+   "parentId": null,
+   "hitLevels": "h!",
+   "lastHit": "h!",
+   "startup": 18,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Hits airborne opponents only",
+    "Consumes 60F? of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-DVK.u%2B1%2B2"
+  },
+  {
+   "id": "Kazuya-DVK.ub+1+2",
+   "input": "DVK.ub+1+2",
+   "name": "Inferno",
+   "parentId": null,
+   "hitLevels": "h!",
+   "lastHit": "h!",
+   "startup": 41,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-12c~+3c",
+   "counterHit": null,
+   "notes": [
+    "Consumes 150F? of remaining Heat time",
+    "-12c~-7c on average",
+    "Forces backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-DVK.ub%2B1%2B2"
+  },
+  {
+   "id": "Kazuya-DVK.uf+1,3",
+   "input": "uf+1,DVK.3",
+   "name": "Devil Trample",
+   "parentId": "Kazuya-uf+1",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+17a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Consumes 180F? of remaining Heat time",
+    "Jail from 1st block",
+    "Combo from 1st hit",
+    "Available only on 1st hit or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-DVK.uf%2B1%2C3"
+  },
+  {
+   "id": "Kazuya-f+1+2",
+   "input": "f+1+2",
+   "name": "Glorious Demon God Fist",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 25,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+11a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Parries high and mid punches",
+    "25 damage, +38d (+17) on successful parry"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2B1%2B2"
+  },
+  {
+   "id": "Kazuya-f+2",
+   "input": "f+2",
+   "name": "Soul Thrust",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+13a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "-8 block advantage and 9 chip damage on block after attack absorption"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2B2"
+  },
+  {
+   "id": "Kazuya-f+3",
+   "input": "f+3",
+   "name": "Oni Front Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+5",
+   "counterHit": "+54a (+23)",
+   "notes": [
+    "Balcony Break on air hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2B3"
+  },
+  {
+   "id": "Kazuya-f+4",
+   "input": "f+4",
+   "name": "Right Splits Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+4c",
+    "value": 4,
+    "crouch": true
+   },
+   "damage": 20,
+   "hit": "+7c",
+   "counterHit": "[[Kazuya combos#Mini-combos|+31d]]",
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2B4"
+  },
+  {
+   "id": "Kazuya-FC.1",
+   "input": "hFC.1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r24 cs1~25 with f at frame 25",
+    "+6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-FC.1"
+  },
+  {
+   "id": "Kazuya-FC.2",
+   "input": "hFC.2",
+   "name": "Crouch Straight",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "+7c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-FC.2"
+  },
+  {
+   "id": "Kazuya-FC.3",
+   "input": "hFC.3",
+   "name": "Crouch Spin Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [
+    "-6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-FC.3"
+  },
+  {
+   "id": "Kazuya-FC.4",
+   "input": "hFC.4",
+   "name": "Crouch Shin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "-4c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-FC.4"
+  },
+  {
+   "id": "Kazuya-FC.db+1+2",
+   "input": "FC.db+1+2",
+   "name": "Gates of Hell",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1+2",
+    "Side switch",
+    "Opponent recovers in FDFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-FC.db%2B1%2B2"
+  },
+  {
+   "id": "Kazuya-FC.df+3+4",
+   "input": "FC.df+3+4",
+   "name": "Tombstone Crusher",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-11c",
+    "value": -11,
+    "crouch": true
+   },
+   "damage": 24,
+   "hit": "+11a",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-FC.df%2B3%2B4"
+  },
+  {
+   "id": "Kazuya-f,(even numbers frames).n",
+   "input": "f,(even numbers frames).n",
+   "name": "Mist Step (Right Side)",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Sidesteps right"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2C(even%20numbers%20frames).n"
+  },
+  {
+   "id": "Kazuya-f,F+2",
+   "input": "f,F+2",
+   "name": "Devil Fist",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+13cg",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +36a (+26a)",
+    "Balcony Break",
+    "6 chip damage on block",
+    "Forces tech back roll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2CF%2B2"
+  },
+  {
+   "id": "Kazuya-f,F+3",
+   "input": "f,F+3",
+   "name": "Left Splits Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-3c",
+    "value": -3,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "[[Kazuya combos#Staples|+46a]]",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2CF%2B3"
+  },
+  {
+   "id": "Kazuya-f,F+4",
+   "input": "f,F+4",
+   "name": "Devil&#039;s Steel Pedal",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+5",
+   "counterHit": "[[Kazuya combos#Staples|+29a(+23)]]",
+   "notes": [
+    "4f timestop on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2CF%2B4"
+  },
+  {
+   "id": "Kazuya-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Leaping Side Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+13a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Kazuya-f,n,d,DF",
+   "input": "f,n,d,DF",
+   "name": "Wind God Step",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cannot be buffered",
+    "Stance moves can be buffered out of heat engager or heat dash",
+    "Recovers in FC at frame 20",
+    "Cancel to sidestep with u",
+    "Cancel to block with b from frames 1 to 6",
+    "Cancel to t1~t3 hFC with b from frames 7 to 9"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2Cn%2Cd%2CDF"
+  },
+  {
+   "id": "Kazuya-f,n,d,df${justFrame}2",
+   "input": "f,n,d,df#2",
+   "name": "Electric Wind God Fist",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "[[Kazuya combos#Staples|+39a (+29)]]",
+   "counterHit": null,
+   "notes": [
+    "5 chip damage on block",
+    "Actual startup i14 (i13 if done from Mist Step)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2Cn%2Cd%2Cdf%24%7BjustFrame%7D2"
+  },
+  {
+   "id": "Kazuya-f,n,d,df+1",
+   "input": "f,n,d,df+1",
+   "name": "Thunder God Fist",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+29a (+19)",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2Cn%2Cd%2Cdf%2B1"
+  },
+  {
+   "id": "Kazuya-f,n,d,df+1+2",
+   "input": "f,n,d,df+1+2",
+   "name": "Parricide Fist",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+25a (+15)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "20f timestop on hit",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2Cn%2Cd%2Cdf%2B1%2B2"
+  },
+  {
+   "id": "Kazuya-f,n,d,df+2",
+   "input": "f,n,d,df+2",
+   "name": "Wind God Fist",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Kazuya combos#Staples|+39a (+29)]]",
+   "counterHit": null,
+   "notes": [
+    "Becomes Electric Wind God Fist during Heat (Consumes 60F of remaining Heat Time)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2Cn%2Cd%2Cdf%2B2"
+  },
+  {
+   "id": "Kazuya-f,n,d,df+3",
+   "input": "f,n,d,df+3",
+   "name": "Hell Lancer",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+12a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "12 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2Cn%2Cd%2Cdf%2B3"
+  },
+  {
+   "id": "Kazuya-f,n,d,DF+4",
+   "input": "f,n,d,DF+4",
+   "name": "Spinning Demon",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "-3c",
+   "counterHit": "+20a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2Cn%2Cd%2CDF%2B4"
+  },
+  {
+   "id": "Kazuya-f,n,d,DF+4,1",
+   "input": "f,n,d,DF+4,1",
+   "name": "Spinning Demon > Left Hook",
+   "parentId": "Kazuya-f,n,d,DF+4",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+16a (+7) / +17a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Airborne combo from first hit (+17a (+10))"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2Cn%2Cd%2CDF%2B4%2C1"
+  },
+  {
+   "id": "Kazuya-f,n,d,DF+4,1,DVK.1",
+   "input": "f,n,d,DF+4,1,DVK.1",
+   "name": "Abyss Damnation",
+   "parentId": "Kazuya-f,n,d,DF+4,1",
+   "hitLevels": "L,m,m,th",
+   "lastHit": "th",
+   "startup": 16,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 87,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Consumes 600F of remaining Heat time on throw hit",
+    "Combo from 1st hit with 9F delay",
+    "Move can be delayed by 7F",
+    "Input can be delayed by 9F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2Cn%2Cd%2CDF%2B4%2C1%2CDVK.1"
+  },
+  {
+   "id": "Kazuya-f,n,d,DF+4,1,DVK.1,B",
+   "input": "f,n,d,DF+4,1,DVK.1,B",
+   "name": "Spinning Demon to Left Hook > Thunder God Fist",
+   "parentId": "Kazuya-f,n,d,DF+4,1",
+   "hitLevels": "L,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 72,
+   "hit": "+26a (+16)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2Cn%2Cd%2CDF%2B4%2C1%2CDVK.1%2CB"
+  },
+  {
+   "id": "Kazuya-f,n,d,DF+4,4",
+   "input": "f,n,d,DF+4,4",
+   "name": "Illusive Demon",
+   "parentId": "Kazuya-f,n,d,DF+4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+17a (+8) / +10a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Airborne combo from first hit (+10a (+9))"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2Cn%2Cd%2CDF%2B4%2C4"
+  },
+  {
+   "id": "Kazuya-f,n,DF",
+   "input": "f,n,DF",
+   "name": "Mist Step to Wind God Step",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cannot be buffered",
+    "Connect to Wind God Step",
+    "Cost: 2F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2Cn%2CDF"
+  },
+  {
+   "id": "Kazuya-f,(odd numbers frames).n",
+   "input": "f,(odd numbers frames).n",
+   "name": "Mist Step (Left Side)",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Sidesteps left"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-f%2C(odd%20numbers%20frames).n"
+  },
+  {
+   "id": "Kazuya-H.2+3",
+   "input": "H.2+3",
+   "name": "Omega Crash",
+   "parentId": null,
+   "hitLevels": "L,m,th",
+   "lastHit": "th",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 94,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Balcony Break",
+    "8 chip damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-H.2%2B3"
+  },
+  {
+   "id": "Kazuya-Left throw",
+   "input": "Left throw",
+   "name": "Steel Pedal Drop",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Throw break: 1",
+    "Opponent recovers FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-Left%20throw"
+  },
+  {
+   "id": "Kazuya-OTG.d+3+4",
+   "input": "OTG.d+3+4",
+   "name": "Oni Stomp",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 23,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-OTG.d%2B3%2B4"
+  },
+  {
+   "id": "Kazuya-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Demonic Catastrophe",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-R.df%2B1%2B2"
+  },
+  {
+   "id": "Kazuya-Right throw",
+   "input": "Right throw",
+   "name": "Skull Smash",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-4d",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 2",
+    "Opponent recovers FDFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-Right%20throw"
+  },
+  {
+   "id": "Kazuya-SS.1+2",
+   "input": "SS.1+2",
+   "name": "Elkeid",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+26g",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "7 chip damage on block",
+    "Transition to r18 CD with DF",
+    "Transition to r19? forward dash with f,n,f (+4?/+25g?)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-SS.1%2B2"
+  },
+  {
+   "id": "Kazuya-SS.3",
+   "input": "SS.3",
+   "name": "Shattered Spine",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+16a (+7)",
+   "counterHit": "[[Kazuya combos#Mini-combos|+50a]]",
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-SS.3"
+  },
+  {
+   "id": "Kazuya-SS.4",
+   "input": "SS.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-SS.4"
+  },
+  {
+   "id": "Kazuya-SS.4,1",
+   "input": "SS.4,1",
+   "name": "Hanetoguro",
+   "parentId": "Kazuya-SS.4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+21a (+12)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Elbow",
+    "Combo from 1st hit with 9f delay",
+    "Move can be delayed 9F",
+    "Recovers 5F faster on hit (t65 r28)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-SS.4%2C1"
+  },
+  {
+   "id": "Kazuya-ub+1",
+   "input": "ub+1",
+   "name": "Jumping Knuckle",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-ub%2B1"
+  },
+  {
+   "id": "Kazuya-ub+1+2",
+   "input": "ub+1+2",
+   "name": "Inferno",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 41,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "-7c~+8c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "9 chip damage on block",
+    "Forces tech backroll on hit",
+    "Opponent recovers crouching"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-ub%2B1%2B2"
+  },
+  {
+   "id": "Kazuya-uf+1",
+   "input": "uf+1",
+   "name": "Raijen Uraken",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+3",
+   "counterHit": "+3",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-uf%2B1"
+  },
+  {
+   "id": "Kazuya-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Stonehead",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+26d (+8)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Throw break: 1+2",
+    "Side switch on break",
+    "15 damage on wall hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-uf%2B1%2B2"
+  },
+  {
+   "id": "Kazuya-uf+2",
+   "input": "uf+2",
+   "name": "Hook",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+9g~10g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Normal hit offsets opponent slightly to the left of the axis and rotates them.",
+    "Counter hit pushes the opponent on axis like most moves and does not rotate the opponent."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-uf%2B2"
+  },
+  {
+   "id": "Kazuya-uf+3",
+   "input": "uf+3",
+   "name": "Searing Edge",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+17(+9)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-uf%2B3"
+  },
+  {
+   "id": "Kazuya-uf+4",
+   "input": "uf+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 25,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break on air hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-uf%2B4"
+  },
+  {
+   "id": "Kazuya-uf+4,4",
+   "input": "uf+4,4",
+   "name": null,
+   "parentId": "Kazuya-uf+4",
+   "hitLevels": "m,l",
+   "lastHit": "l",
+   "startup": 25,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+29a",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-uf%2B4%2C4"
+  },
+  {
+   "id": "Kazuya-uf+4,4,4",
+   "input": "uf+4,4,4",
+   "name": null,
+   "parentId": "Kazuya-uf+4,4",
+   "hitLevels": "m,l,l",
+   "lastHit": "l",
+   "startup": 25,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+17a (+10)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-uf%2B4%2C4%2C4"
+  },
+  {
+   "id": "Kazuya-uf+4,4,4,4",
+   "input": "uf+4,4,4,4",
+   "name": "Roundhouse > Triple Spin Kick",
+   "parentId": "Kazuya-uf+4,4,4",
+   "hitLevels": "m,l,l,m",
+   "lastHit": "m",
+   "startup": 25,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 58,
+   "hit": "+19a (+12)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-uf%2B4%2C4%2C4%2C4"
+  },
+  {
+   "id": "Kazuya-uf,n,4",
+   "input": "uf,n,4",
+   "name": "Delayed Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+32a(+22)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-uf%2Cn%2C4"
+  },
+  {
+   "id": "Kazuya-ws1",
+   "input": "ws1",
+   "name": "Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-ws1"
+  },
+  {
+   "id": "Kazuya-ws1+2",
+   "input": "ws1+2",
+   "name": "Fujin Uraken",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+8",
+   "counterHit": "[[Kazuya combos#Mini-combos|+24a]]",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-ws1%2B2"
+  },
+  {
+   "id": "Kazuya-ws1,2",
+   "input": "ws1,2",
+   "name": "Twin Pistons",
+   "parentId": "Kazuya-ws1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "[[Kazuya combos#Staples|+73a(+57)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit",
+    "Interrupt with i2 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-ws1%2C2"
+  },
+  {
+   "id": "Kazuya-ws2",
+   "input": "ws2",
+   "name": "Demon God Fist",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "[[Kazuya combos#Staples|+57a]]",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Crumple stun",
+    "Recovers 5f faster on hit (t49 r32)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-ws2"
+  },
+  {
+   "id": "Kazuya-ws3",
+   "input": "ws3",
+   "name": "Engetsusen",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+20a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-ws3"
+  },
+  {
+   "id": "Kazuya-ws4",
+   "input": "ws4",
+   "name": "Toe Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-ws4"
+  },
+  {
+   "id": "Kazuya-ws4,4",
+   "input": "ws4,4",
+   "name": "Tsunami Kick",
+   "parentId": "Kazuya-ws4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+0c",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kazuya_movelist#Kazuya-ws4%2C4"
+  }
+ ]
+}

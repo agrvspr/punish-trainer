@@ -1,0 +1,3419 @@
+{
+ "character": "Paul",
+ "slug": "paul",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Paul-1",
+   "input": "1",
+   "name": "Left Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-1"
+  },
+  {
+   "id": "Paul-1+2",
+   "input": "1+2",
+   "name": "Half-Step Phoenix Smasher",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+20d (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "H.1+2 with Heat",
+    "Move can be delayed 11f (i39)",
+    "Charge begins on frame 1",
+    "Requires 1~27f charge",
+    "Delayed startup from 17~27f charge",
+    "Cancel to t27 r1 CS from 17~35f with f",
+    "Cancel can be delayed 8f",
+    "Sidestep u can be buffered 2f after cancel",
+    "CS attacks can be buffered from 26f",
+    "Decaying 13f delay on CS attacks",
+    "Decays to 0 delay 24f after cancel",
+    "Cancel to t41 r12 SWA from 17~35f with b",
+    "Cancel can be delayed 8f",
+    "Sidestep u can be buffered from 27f",
+    "SWA attacks can be buffered from 26f",
+    "1+2",
+    "from 28~55f charge",
+    "Burning Fist at 56f charge"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-1%2B2"
+  },
+  {
+   "id": "Paul-1+2*",
+   "input": "1+2*",
+   "name": "Half-Step Phoenix Smasher (Hold)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 46,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+20d (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "H.1+2",
+    "with Heat",
+    "Chip damage (10)",
+    "Move can be delayed 21f (i67)",
+    "Charge begins on frame 1",
+    "Requires 28~55f charge",
+    "Delayed startup from 35~55f charge",
+    "Cancel to t27 r1 CS from 17~35f with f",
+    "Cancel can be delayed 8f",
+    "Sidestep u can be buffered 2f after cancel",
+    "CS attacks can be buffered from 26f",
+    "Decaying 13f delay on CS attacks",
+    "Decays to 0 delay 24f after cancel",
+    "Cancel to t41 r12 SWA from 17~35f with b",
+    "Cancel can be delayed 8f",
+    "Sidestep u can be buffered from 27f",
+    "SWA attacks can be buffered from 26f",
+    "1+2 from 1~27f charge",
+    "Burning Fist at 56f charge"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-1%2B2*"
+  },
+  {
+   "id": "Paul-1+2**",
+   "input": "1+2**",
+   "name": "Burning Fist",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 71,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+20d (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "H.1+2",
+    "with Heat",
+    "Charge begins on frame 1",
+    "Requires 56f charge",
+    "1+2 from 1~27f charge",
+    "1+2",
+    "from 28~55f charge"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-1%2B2**"
+  },
+  {
+   "id": "Paul-1,2",
+   "input": "1,2",
+   "name": "Left Right Combo",
+   "parentId": "Paul-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Move can be delayed 3f",
+    "Input can be delayed 3f",
+    "Combo from 1st hit with 3f delay",
+    "Jail from 1st attack with 3f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-1%2C2"
+  },
+  {
+   "id": "Paul-1,2,3",
+   "input": "1,2,3",
+   "name": null,
+   "parentId": "Paul-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-25",
+    "value": -25,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "-14",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Jail from 1st hit",
+    "Cancel to 10 strings"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-1%2C2%2C3"
+  },
+  {
+   "id": "Paul-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Paul-1+3",
+   "input": "1+3",
+   "name": "Over The Shoulder",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+1d FUFA",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "Side switch"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-1%2B3"
+  },
+  {
+   "id": "Paul-1,4",
+   "input": "1,4",
+   "name": "Reverse PDK Combo",
+   "parentId": "Paul-1",
+   "hitLevels": "h,L",
+   "lastHit": "L",
+   "startup": 10,
+   "block": {
+    "raw": "-11c",
+    "value": -11,
+    "crouch": true
+   },
+   "damage": 13,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH",
+    "Interrupt with i4 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-1%2C4"
+  },
+  {
+   "id": "Paul-2",
+   "input": "2",
+   "name": "Right Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-2"
+  },
+  {
+   "id": "Paul-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "Consumes Heat",
+    "t92 on whiff",
+    "Cinematic freeze on frame 15",
+    "Cancel to t42 r26 standing with b,b"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-2%2B3"
+  },
+  {
+   "id": "Paul-2,3",
+   "input": "2,3",
+   "name": "Goodnight",
+   "parentId": "Paul-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Combo from 1st hit with 6F delay",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-2%2C3"
+  },
+  {
+   "id": "Paul-2+4",
+   "input": "2+4",
+   "name": "Shoulder Pop",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+1d FUFA",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "Side switch",
+    "Transition to FUFT on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-2%2B4"
+  },
+  {
+   "id": "Paul-2+4~b",
+   "input": "2+4~b",
+   "name": "Chest Crusher",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-2%2B4~b"
+  },
+  {
+   "id": "Paul-3",
+   "input": "3",
+   "name": "Left Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-3"
+  },
+  {
+   "id": "Paul-3,2",
+   "input": "3,2",
+   "name": "Piston Fire",
+   "parentId": "Paul-3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+7",
+   "counterHit": "[[Paul_combos#Counterhit|+50a]]",
+   "notes": [
+    "Move can be delayed 4f",
+    "Input can be delayed 5f",
+    "Combo from 1st hit with 5f delay",
+    "Interrupt with i5 from 1st block",
+    "Transition to t60 r19 SWA +4 +14g +57a at 43f with b"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-3%2C2"
+  },
+  {
+   "id": "Paul-3,2~b",
+   "input": "3,2~b",
+   "name": null,
+   "parentId": "Paul-3,2",
+   "hitLevels": "m,h",
+   "lastHit": null,
+   "startup": 15,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+14g",
+   "counterHit": "[[Paul_combos#Counterhit|+57a]]",
+   "notes": [
+    "Sidestep u can be buffered from 45f",
+    "SWA attacks can be buffered from 54f",
+    "Transition to cs1~ r9 -13 +4 +47a DPD from 61f with df"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-3%2C2~b"
+  },
+  {
+   "id": "Paul-4",
+   "input": "4",
+   "name": "Right Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+7",
+   "counterHit": "[[Paul_combos#Mini-combos|+32d]]",
+   "notes": [
+    "Balcony Break (CH only)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-4"
+  },
+  {
+   "id": "Paul-b+1",
+   "input": "b+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-b%2B1"
+  },
+  {
+   "id": "Paul-b+1+2",
+   "input": "b+1+2",
+   "name": "Hassou Strike",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 24,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+21d (+16)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Chip damage (11) if attack is absorbed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-b%2B1%2B2"
+  },
+  {
+   "id": "Paul-b+1,2",
+   "input": "b+1,2",
+   "name": "Double Wing",
+   "parentId": "Paul-b+1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+16d (-1) FDFA",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Move can be delayed 5f",
+    "Input can be delayed 5f",
+    "Combo from 1st hit with 5f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-b%2B1%2C2"
+  },
+  {
+   "id": "Paul-b+1+3",
+   "input": "b+1+3",
+   "name": "Attack Reversal",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+1d FUFA",
+   "counterHit": null,
+   "notes": [
+    "Parry"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-b%2B1%2B3"
+  },
+  {
+   "id": "Paul-b+1+4",
+   "input": "b+1+4",
+   "name": "Foot Launch",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+6d FUFA",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1",
+    "Side switch",
+    "Transition to BT on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-b%2B1%2B4"
+  },
+  {
+   "id": "Paul-b+2",
+   "input": "b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-5c",
+    "value": -5,
+    "crouch": true
+   },
+   "damage": 22,
+   "hit": "+4c",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-b%2B2"
+  },
+  {
+   "id": "Paul-b+2,1",
+   "input": "b+2,1",
+   "name": "Crushing Wind",
+   "parentId": "Paul-b+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "0c",
+   "counterHit": "+16d",
+   "notes": [
+    "Move can be delayed 20f (i56)",
+    "Charge begins on frame 18",
+    "Requires 0~41f charge",
+    "Delayed startup from 22~41f charge",
+    "Combo from 1st CH with 0~23f charge",
+    "b+2,1",
+    "/ H.b+2,1",
+    "at 42f charge"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-b%2B2%2C1"
+  },
+  {
+   "id": "Paul-b+2,1*",
+   "input": "b+2,1*",
+   "name": "Crushing Wind (Hold)",
+   "parentId": "Paul-b+2",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 49,
+   "hit": "+20d",
+   "counterHit": "[[Paul_combos#Counterhit|+56a]]",
+   "notes": [
+    "Balcony Break",
+    "H.b+2,1",
+    "with Heat",
+    "Chip damage (7)",
+    "Charge begins on frame 18",
+    "Requires 42f charge",
+    "b+2,1 from 0~41f charge"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-b%2B2%2C1*"
+  },
+  {
+   "id": "Paul-b+3",
+   "input": "b+3",
+   "name": "Lights Out",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "[[Paul_combos#Staples|+31a (+25)]]",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-b%2B3"
+  },
+  {
+   "id": "Paul-b+3+4",
+   "input": "b+3+4",
+   "name": "Sway",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transitions to SWA",
+    "SWA.1+2 can be performed immediately (i17~18 effective startup)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-b%2B3%2B4"
+  },
+  {
+   "id": "Paul-b+4",
+   "input": "b+4",
+   "name": "Leg Sweep",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-12c",
+    "value": -12,
+    "crouch": true
+   },
+   "damage": 14,
+   "hit": "+4",
+   "counterHit": "+17g",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-b%2B4"
+  },
+  {
+   "id": "Paul-Back Throw.1+3",
+   "input": "Back Throw.1+3",
+   "name": "Reverse Neck Throw",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "-14d FUFA",
+   "counterHit": null,
+   "notes": [
+    "Throw cannot be broken"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-Back%20Throw.1%2B3"
+  },
+  {
+   "id": "Paul-Back Throw.2+4",
+   "input": "Back Throw.2+4",
+   "name": "Piggyback Throw",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+1d FDFA",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Throw cannot be broken"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-Back%20Throw.2%2B4"
+  },
+  {
+   "id": "Paul-cd",
+   "input": "d,df",
+   "name": "Crouch Dash",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cannot be buffered",
+    "1.12 movement over 20f",
+    "Transition to CS from 2f with f",
+    "Transition to r9 DPD from 3~19f with df",
+    "Transition to r6? hFC with alternate input d,DF",
+    "Cannot access stance moves",
+    "Cancel to r1 block from 2f with b",
+    "Cancel to r1 sidestep from 2f with u"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-cd"
+  },
+  {
+   "id": "Paul-CS.1",
+   "input": "CS.1",
+   "name": "Thruster",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "[[Paul_combos#Staples|+33a (+26)]]",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Chip damage (4)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-CS.1"
+  },
+  {
+   "id": "Paul-CS.1+2",
+   "input": "CS.1+2",
+   "name": "Gunba",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 32,
+   "block": {
+    "raw": "-12c",
+    "value": -12,
+    "crouch": true
+   },
+   "damage": 20,
+   "hit": "[[Paul_combos#Staples|+71a (+55)]] T!",
+   "counterHit": null,
+   "notes": [
+    "Cancel to t41 FC with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-CS.1%2B2"
+  },
+  {
+   "id": "Paul-CS.2",
+   "input": "CS.2",
+   "name": "Phoenix Smasher",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+26a (-10) FDFA",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Balcony Break",
+    "H.CS.2 with Heat",
+    "Clean Hit range 2.3",
+    "30 damage without Clean Hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-CS.2"
+  },
+  {
+   "id": "Paul-CS.3",
+   "input": "CS.3",
+   "name": "Gengetsu",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 18,
+   "hit": "+0",
+   "counterHit": "[[Paul_combos#Mini-combos|+20a]] FUFA",
+   "notes": [
+    "Clean hit range 2.0",
+    "17 damage on hit without Clean Hit",
+    "+7 on CH without Clean Hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-CS.3"
+  },
+  {
+   "id": "Paul-CS.3+4",
+   "input": "CS.3+4",
+   "name": "Mountain Raze",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "[[Paul_combos#Mini-combos|+35a (+27)]]",
+   "counterHit": "[[Paul_combos#Counterhit|+74a (+58)]] T!",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Knee",
+    "High Evasion (brief)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-CS.3%2B4"
+  },
+  {
+   "id": "Paul-d+1",
+   "input": "d+1",
+   "name": "Hammer Punch",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+2",
+   "counterHit": "+3c",
+   "notes": [
+    "Spike",
+    "Transition to r27 FC with d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-d%2B1"
+  },
+  {
+   "id": "Paul-d+1+2",
+   "input": "d+1+2",
+   "name": "Shoulder Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+16d (+11)",
+   "counterHit": "+24d (+16)",
+   "notes": [
+    "Balcony Break",
+    "Shoulder"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-d%2B1%2B2"
+  },
+  {
+   "id": "Paul-d+1,2",
+   "input": "d+1,2",
+   "name": "Phoenix Smasher",
+   "parentId": "Paul-d+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+20d (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "H.d+1,2 with Heat",
+    "Move can be delayed 14f (i43)",
+    "Charge begins on frame 16",
+    "Requires 0~26f charge",
+    "Delayed startup from 1~26f charge",
+    "Combo from 1st CH with 0~6f charge (i30)",
+    "d+1,2",
+    "at 27f charge",
+    "Interrupt with i10 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-d%2B1%2C2"
+  },
+  {
+   "id": "Paul-d+1,2*",
+   "input": "d+1,2*",
+   "name": "Phoenix Smasher (Hold)",
+   "parentId": "Paul-d+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+20d (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "H.d+1,2",
+    "with Heat",
+    "Chip damage (11)",
+    "Charge begins on frame 16",
+    "Requires 27f charge",
+    "d+1,2 from 0~26f charge",
+    "Interrupt with i24 from 1st block",
+    "Interrupt with i13 from 1st hit",
+    "Interrupt with i9 from 1st CH",
+    "Whiffs vs SS, SW from 1st block",
+    "Whiffs vs SSR, SWR from 1st hit or CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-d%2B1%2C2*"
+  },
+  {
+   "id": "Paul-d+1,4",
+   "input": "d+1,4",
+   "name": null,
+   "parentId": "Paul-d+1",
+   "hitLevels": "m,L",
+   "lastHit": "L",
+   "startup": 14,
+   "block": {
+    "raw": "-31c",
+    "value": -31,
+    "crouch": true
+   },
+   "damage": 31,
+   "hit": "-17",
+   "counterHit": "+14a FUFA",
+   "notes": [
+    "Move cannot be delayed",
+    "Input can be delayed 5f",
+    "Combo from 1st CH with 5f delay",
+    "Interrupt with i6 from 1st block",
+    "Stagger low"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-d%2B1%2C4"
+  },
+  {
+   "id": "Paul-d+1,4,2",
+   "input": "d+1,4,2",
+   "name": "Hang Over",
+   "parentId": "Paul-d+1,4",
+   "hitLevels": "m,L,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 66,
+   "hit": "+3d (-6)",
+   "counterHit": "+35a (-12)",
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Airborne combo from 2nd CH +11d (+4)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-d%2B1%2C4%2C2"
+  },
+  {
+   "id": "Paul-d+2",
+   "input": "d+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "cs1~ from 6f d/db/df input hold",
+    "OTG.d+2 when opponent is downed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-d%2B2"
+  },
+  {
+   "id": "Paul-d+4",
+   "input": "d+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-31c",
+    "value": -31,
+    "crouch": true
+   },
+   "damage": 9,
+   "hit": "+14a FUFA",
+   "counterHit": "+14a",
+   "notes": [
+    "Clean Hit range 1.59",
+    "8 damage, -17 on hit without Clean Hit",
+    "Stagger state on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-d%2B4"
+  },
+  {
+   "id": "Paul-d+4,2",
+   "input": "d+4,2",
+   "name": "Bone Breaker",
+   "parentId": "Paul-d+4",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "-9",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Move can be delayed 3f",
+    "Input can be delayed 4f",
+    "Combo from 1st CL with 3f delay +5d (-2)",
+    "Combo from 1st CH with 3f delay +5d (-2)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-d%2B4%2C2"
+  },
+  {
+   "id": "Paul-d+4,2,1+2",
+   "input": "d+4,2,1+2",
+   "name": "Demolition Man",
+   "parentId": "Paul-d+4,2",
+   "hitLevels": "L,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 58,
+   "hit": "+3d (-6)",
+   "counterHit": "+35a (-12)",
+   "notes": [
+    "Balcony Break",
+    "Move can be delayed 4f",
+    "Input can be delayed 4f",
+    "Combo from 1st CL with 4f delay +13d (+6)",
+    "Combo from 1st CH with 4f delay +13d (+6)",
+    "Combo from 2nd hit with 4f delay +13d (+6)",
+    "Perfect input window 21~22f after 2 input",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-d%2B4%2C2%2C1%2B2"
+  },
+  {
+   "id": "Paul-d+4,2:1+2",
+   "input": "d+4,2&#58;1+2",
+   "name": "Demolition Man (Perfect Input)",
+   "parentId": "Paul-d+4,2",
+   "hitLevels": "L,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 62,
+   "hit": "+3d (-6)",
+   "counterHit": "+35a (-12)",
+   "notes": [
+    "Balcony Break",
+    "Move can be delayed 1f",
+    "Input can be delayed 1f",
+    "Combo from 1st CL with 1f delay +13d (+6)",
+    "Combo from 1st CH with 1f delay +13d (+6)",
+    "Combo from 2nd hit with 1f delay +13d (+6)",
+    "Perfect input window 21~22f after 2 input",
+    "Perfect input increases damage, wall carry",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-d%2B4%2C2%3A1%2B2"
+  },
+  {
+   "id": "Paul-db+1",
+   "input": "db+1",
+   "name": "Dickjab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to r24 standing with f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-db%2B1"
+  },
+  {
+   "id": "Paul-db+1+2",
+   "input": "db+1+2",
+   "name": "Chain Breaker",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "[[Paul_combos#Mini-combos|+30a (+22)]]",
+   "counterHit": null,
+   "notes": [
+    "Shoulder",
+    "-9 block advantage and 8 chip damage on block after attack absorption"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-db%2B1%2B2"
+  },
+  {
+   "id": "Paul-db+2",
+   "input": "db+2",
+   "name": "Shoot the Moon",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+14d (-3) FDFA",
+   "counterHit": "[[Paul_combos#Counterhit|+28a (+18)]]",
+   "notes": [
+    "Tornado",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-db%2B2"
+  },
+  {
+   "id": "Paul-db+3",
+   "input": "db+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-18c",
+    "value": -18,
+    "crouch": true
+   },
+   "damage": 12,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "-4c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-db%2B3"
+  },
+  {
+   "id": "Paul-db+4",
+   "input": "db+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 12,
+   "block": {
+    "raw": "-15c",
+    "value": -15,
+    "crouch": true
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-db%2B4"
+  },
+  {
+   "id": "Paul-d,db,b",
+   "input": "d,db,b",
+   "name": "Sway",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cannot be buffered",
+    "Moves backward up to 1.04",
+    "Less movement against distant opponent",
+    "cs1~10 against distant opponent",
+    "Less movement from attack transition",
+    "No crouching state from attack transition",
+    "High evasion from attack transition",
+    "Transition to r9 DPD from 2f with df",
+    "Minimum 3f needed to enter (one for each directional)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-d%2Cdb%2Cb"
+  },
+  {
+   "id": "Paul-df+1",
+   "input": "df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Transition to r15 SWA +3 +9 from 2~14f, 16f with b"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-df%2B1"
+  },
+  {
+   "id": "Paul-df+1,1",
+   "input": "df+1,1",
+   "name": null,
+   "parentId": "Paul-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+5",
+   "counterHit": "+8",
+   "notes": [
+    "Combo from 1st hit with 4f delay",
+    "Interrupt with i1 from 1st block",
+    "Move can be delayed 10f",
+    "Input can be delayed 11f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-df%2B1%2C1"
+  },
+  {
+   "id": "Paul-df+1,1,2",
+   "input": "df+1,1,2",
+   "name": "Lion&#039;s Roar",
+   "parentId": "Paul-df+1,1",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "[[Paul_combos#Mini-combos|+32a (+24)]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH",
+    "Interrupt with i3 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-df%2B1%2C1%2C2"
+  },
+  {
+   "id": "Paul-df+1+3",
+   "input": "df+1+3",
+   "name": "Kongo Blast",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-df%2B1%2B3"
+  },
+  {
+   "id": "Paul-df+1+3,qcf+2",
+   "input": "df+1+3,qcf+2",
+   "name": "Kongo Blast > Phoenix Smasher",
+   "parentId": "Paul-df+1+3",
+   "hitLevels": "t,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+16d (-20) FDFA",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "H.df+1+3,qcf+2 with Heat",
+    "Strict qcf input required (d,F does not work)",
+    "Perfect input window 55-56f",
+    "Perfect input increases damage, wall carry"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-df%2B1%2B3%2Cqcf%2B2"
+  },
+  {
+   "id": "Paul-df+1+3:qcf+2",
+   "input": "df+1+3&#58;qcf+2",
+   "name": "Phoenix Smasher (Perfect Input)",
+   "parentId": "Paul-df+1+3",
+   "hitLevels": "t,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+16d (-20) FDFA",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "H.df+1+3:qcf+2 with Heat",
+    "Strict qcf input required (d,F does not work)",
+    "Perfect input window 55-56f",
+    "Perfect input increases damage, wall carry"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-df%2B1%2B3%3Aqcf%2B2"
+  },
+  {
+   "id": "Paul-df+1~b",
+   "input": "df+1~b",
+   "name": null,
+   "parentId": "Paul-df+1",
+   "hitLevels": "m",
+   "lastHit": null,
+   "startup": 14,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Sidestep u can be buffered from 16f",
+    "SWA attacks can be buffered from 24f",
+    "Transition to cs1~ r9 -1 -12 DPD from 32f with df"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-df%2B1~b"
+  },
+  {
+   "id": "Paul-df+2",
+   "input": "df+2",
+   "name": "Kurenai",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "[[Paul_combos#Staples|+33a (+23)]]",
+   "counterHit": null,
+   "notes": [
+    "High evasion",
+    "+4s on crouching normal hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-df%2B2"
+  },
+  {
+   "id": "Paul-df+3",
+   "input": "df+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-df%2B3"
+  },
+  {
+   "id": "Paul-df+3+4",
+   "input": "df+3+4",
+   "name": "Deep Dive",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to DPD"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-df%2B3%2B4"
+  },
+  {
+   "id": "Paul-df+3,4",
+   "input": "df+3,4",
+   "name": "Phoenix Wings",
+   "parentId": "Paul-df+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+6",
+   "counterHit": "[[Paul_combos#Counterhit|+59a]]",
+   "notes": [
+    "Move can be delayed 10f",
+    "Input can be delayed 13f",
+    "Combo from 1st hit with 9f delay",
+    "Interrupt with i4 from 1st block",
+    "Whiffs vs SSR from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-df%2B3%2C4"
+  },
+  {
+   "id": "Paul-df+4",
+   "input": "df+4",
+   "name": "Tiger Claw",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+8",
+   "counterHit": "[[Paul_combos#Mini-combos|+14]]",
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-df%2B4"
+  },
+  {
+   "id": "Paul-DPD",
+   "input": "CD.df",
+   "name": "Deep Dive",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Buffer window 2~9f (3~9f from SWA)",
+    "Sidestep can be buffered with u",
+    "DPD attacks can be buffered",
+    "While standing attacks can be buffered",
+    "Cancel to r1 block from 10f with b"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-DPD"
+  },
+  {
+   "id": "Paul-DPD.df+1",
+   "input": "DPD.df+1",
+   "name": "Phoenix Axe",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "[[Paul_combos#Counterhit|+59a]] FUFA",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Homing",
+    "Effective minimum startup 29f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-DPD.df%2B1"
+  },
+  {
+   "id": "Paul-DPD.df+2",
+   "input": "DPD.df+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Effective minimum startup 24f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-DPD.df%2B2"
+  },
+  {
+   "id": "Paul-DPD.df+2,1",
+   "input": "DPD.df+2,1",
+   "name": "Quick Petal Strike",
+   "parentId": "Paul-DPD.df+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "[[Paul_combos#Mini-combos|+23d]] FUFA",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Move can be delayed 10f",
+    "Input can be delayed 17f",
+    "Combo from 1st hit with 10f delay",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-DPD.df%2B2%2C1"
+  },
+  {
+   "id": "Paul-DPD.df+2,3",
+   "input": "DPD.df+2,3",
+   "name": "Quick Lightning Breaker",
+   "parentId": "Paul-DPD.df+2",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-13c",
+    "value": -13,
+    "crouch": true
+   },
+   "damage": 32,
+   "hit": "+10d FDFA",
+   "counterHit": "[[Paul_combos#Counterhit|+46a]]",
+   "notes": [
+    "Spike",
+    "Move can be delayed 10f",
+    "Input can be delayed 17f",
+    "Combo from 1st hit with 6f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-DPD.df%2B2%2C3"
+  },
+  {
+   "id": "Paul-DPD.df+3+4",
+   "input": "DPD.df+3+4",
+   "name": "Incomplete Somersault",
+   "parentId": null,
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-49d",
+    "value": -49,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "-9d (-24)",
+   "counterHit": null,
+   "notes": [
+    "Effective minimum startup 28f",
+    "t112 on hit",
+    "Deals recoverable damage to self"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-DPD.df%2B3%2B4"
+  },
+  {
+   "id": "Paul-DPD.df+4",
+   "input": "DPD.df+4",
+   "name": "Eigetsu",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+3",
+   "counterHit": "+24d",
+   "notes": [
+    "Effective minimum startup 27f",
+    "Clean Hit range 1",
+    "Damage without clean hit 20"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-DPD.df%2B4"
+  },
+  {
+   "id": "Paul-f+1+2",
+   "input": "f+1+2",
+   "name": "Hammer of the Gods",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+3c",
+    "value": 3,
+    "crouch": true
+   },
+   "damage": 22,
+   "hit": "+8c",
+   "counterHit": "[[Paul_combos#Mini-combos|+35d (+27)]]",
+   "notes": [
+    "Balcony Break (CH only)",
+    "Chip damage (4)",
+    "Move can be delayed 9f (i29~30)",
+    "Delayed startup from 5~23f charge",
+    "f+1+2",
+    "at 24f charge",
+    "H.f+1+2",
+    "at 24f charge",
+    "Transition to ±0, +5c DPD with DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2B1%2B2"
+  },
+  {
+   "id": "Paul-f+1+2*",
+   "input": "f+1+2*",
+   "name": "Hammer of the Gods (Hold)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 29,
+   "block": {
+    "raw": "+7c",
+    "value": 7,
+    "crouch": true
+   },
+   "damage": 26,
+   "hit": "+20d FDFA",
+   "counterHit": "[[Paul_combos#Counterhit|+55a]]",
+   "notes": [
+    "Balcony Break",
+    "H.f+1+2",
+    "with Heat",
+    "Chip damage (10)",
+    "Requires 24f charge",
+    "f+1+2 from 0~23f charge",
+    "Transition to +4c, +17d DPD with DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2B1%2B2*"
+  },
+  {
+   "id": "Paul-f+1+4",
+   "input": "f+1+4",
+   "name": "Shoulder Tackle",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+15cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Shoulder",
+    "Sharp leftward movement w/ i5? startup",
+    "Forces tech back roll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2B1%2B4"
+  },
+  {
+   "id": "Paul-f+2",
+   "input": "f+2",
+   "name": "Phoenix Hook, Tiger Claw",
+   "parentId": null,
+   "hitLevels": "h,t",
+   "lastHit": "t",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager +9",
+    "Heat Dash +5, +43d (+35)",
+    "Transition to throw on front hit",
+    "Transition to +7 DPD r27 on hit with DF at frame 93",
+    "+32a without throw transition"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2B2"
+  },
+  {
+   "id": "Paul-f+3",
+   "input": "f+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Homing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2B3"
+  },
+  {
+   "id": "Paul-f+3,1",
+   "input": "f+3,1",
+   "name": "Lion&#039;s Tempest",
+   "parentId": "Paul-f+3",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+12a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Combo from 1st hit",
+    "Interrupt with i1 from 1st block",
+    "Move is delayed by 5F",
+    "Move cannot be delayed",
+    "Input cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2B3%2C1"
+  },
+  {
+   "id": "Paul-f+3,2",
+   "input": "f+3,2",
+   "name": "Lion&#039;s Claw",
+   "parentId": "Paul-f+3",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+17a (+8)",
+   "counterHit": "+32a (+24)",
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Interrupt with i2 from 1st block",
+    "Move is delayed by 5F",
+    "Move cannot be delayed",
+    "Input cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2B3%2C2"
+  },
+  {
+   "id": "Paul-f+3+4",
+   "input": "f+3+4",
+   "name": "Cormorant Step",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to CS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2B3%2B4"
+  },
+  {
+   "id": "Paul-f+4",
+   "input": "f+4",
+   "name": "Stone Lion",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Homing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2B4"
+  },
+  {
+   "id": "Paul-FC.D",
+   "input": "FC.D",
+   "name": "Somersault Kick Warm-Up Moves",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-FC.D"
+  },
+  {
+   "id": "Paul-FC.D,U+4",
+   "input": "FC.D,U+4",
+   "name": "Incomplete Somersault",
+   "parentId": "Paul-FC.D",
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": null,
+   "block": {
+    "raw": "-49d",
+    "value": -49,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-9d (-24)",
+   "counterHit": null,
+   "notes": [
+    "Deals recoverable damage to self"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-FC.D%2CU%2B4"
+  },
+  {
+   "id": "Paul-f,F+1+2",
+   "input": "f,F+1+2",
+   "name": "Push Away",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "+0 BT/+0 FUFA",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+20d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Throw break 1+2",
+    "Side switch if broken",
+    "+0 FUFA if broken at wall"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2CF%2B1%2B2"
+  },
+  {
+   "id": "Paul-f,F+2",
+   "input": "f,F+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "-7",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Alternate input FC.df+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2CF%2B2"
+  },
+  {
+   "id": "Paul-f,F+2,1",
+   "input": "f,F+2,1",
+   "name": "Juggernaut",
+   "parentId": "Paul-f,F+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+14a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SWR from 1st block (SSL, SSR and SWL inconsistent depending on character)",
+    "Cancel to -21 -11 standing r40 with B at frame 20",
+    "Alternate input FC.df+2,1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2CF%2B2%2C1"
+  },
+  {
+   "id": "Paul-f,F+2:1",
+   "input": "f,F+2&#58;1",
+   "name": "Phoenix Bone Breaker",
+   "parentId": "Paul-f,F+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+37d (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Chip damage (7)",
+    "Combo from 1st hit",
+    "Input 1 on frames 14 to 19",
+    "Jails attack inputs from 1st block (movement buffering prioritized)",
+    "Duckable",
+    "Alternate input FC.df+2:1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2CF%2B2%3A1"
+  },
+  {
+   "id": "Paul-f,F+2,2",
+   "input": "f,F+2,2",
+   "name": "Bulldozer",
+   "parentId": "Paul-f,F+2",
+   "hitLevels": "m,L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-19c",
+    "value": -19,
+    "crouch": true
+   },
+   "damage": 35,
+   "hit": "[[Paul_combos#Staples|+27a]]",
+   "counterHit": null,
+   "notes": [
+    "Cancel to -28 -18 FC with B",
+    "Interrupt with i18 from 1st block",
+    "Whiffs vs SSL, SW from 1st block",
+    "Alternate input FC.df+2,2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2CF%2B2%2C2"
+  },
+  {
+   "id": "Paul-f,F+2,H.1+2",
+   "input": "f,F+2,H.1+2",
+   "name": "Phoenix Demolisher",
+   "parentId": "Paul-f,F+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+25a (-1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Consumes 270F of Heat",
+    "Combos from 1st hit",
+    "Jails from 1st hit",
+    "7 chip damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2CF%2B2%2CH.1%2B2"
+  },
+  {
+   "id": "Paul-f,F+3",
+   "input": "f,F+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "[[Paul_combos#Mini-combos|+24a (+14)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2CF%2B3"
+  },
+  {
+   "id": "Paul-f,F+3,4",
+   "input": "f,F+3,4",
+   "name": null,
+   "parentId": "Paul-f,F+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "[[Paul_combos#Staples|+30a (+20)]]",
+   "counterHit": null,
+   "notes": [
+    "Airborne combo from 1st hit with 2F delay +27a (+10)",
+    "Jail from 1st block with 2F delay",
+    "Move cannot be delayed",
+    "Input can be delayed by 2F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2CF%2B3%2C4"
+  },
+  {
+   "id": "Paul-f,F+3,4,4",
+   "input": "f,F+3,4,4",
+   "name": "Double Hop Kick High",
+   "parentId": "Paul-f,F+3,4",
+   "hitLevels": "m,m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": "+62a (+42)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i11 from 1st block",
+    "Whiffs vs SSR, SWR (inconsistent?)",
+    "Move cannot be delayed",
+    "Input can be delayed by 6F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2CF%2B3%2C4%2C4"
+  },
+  {
+   "id": "Paul-f,F+3,4,d+4",
+   "input": "f,F+3,4,d+4",
+   "name": "Double Hop Kick Low",
+   "parentId": "Paul-f,F+3,4",
+   "hitLevels": "m,m,L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-17c",
+    "value": -17,
+    "crouch": true
+   },
+   "damage": 42,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i15 from 1st block",
+    "Whiffs vs SWL from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 6F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2CF%2B3%2C4%2Cd%2B4"
+  },
+  {
+   "id": "Paul-f,F+3,4,f+4",
+   "input": "f,F+3,4,f+4",
+   "name": "Triple Kick Combo",
+   "parentId": "Paul-f,F+3,4",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+12d (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i15 from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 6F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2CF%2B3%2C4%2Cf%2B4"
+  },
+  {
+   "id": "Paul-f,F+4",
+   "input": "f,F+4",
+   "name": "Neutron Bomb",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 27,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Paul_combos#Staples|+18a]]",
+   "counterHit": null,
+   "notes": [
+    "Chip damage (8)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2CF%2B4"
+  },
+  {
+   "id": "Paul-f,f,F+2",
+   "input": "f,f,F+2",
+   "name": "Turbulent Hammer",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+0d FDFA",
+   "counterHit": "[[Paul_combos#Mini-combos|+35a]] FUFA",
+   "notes": [
+    "Spike on 2nd hit",
+    "Elbow",
+    "Transition to throw on airborne hit",
+    "+17d FDFA without throw transition"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-f%2Cf%2CF%2B2"
+  },
+  {
+   "id": "Paul-H.1+2",
+   "input": "H.1+2",
+   "name": "Half-Step Phoenix Smasher",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+30d (-6) FDFA",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Reversal Break",
+    "Consumes Heat unless canceled",
+    "Chip damage (10)",
+    "Move can be delayed 11f (i39)",
+    "Charge begins on frame 1",
+    "Requires 1~27f charge",
+    "Delayed startup from 17~27f charge",
+    "Cancel to t27~35 r1 CS from 17~35f with f",
+    "Sidestep u can be buffered 2f after cancel",
+    "CS attacks can be buffered from 26f",
+    "Decaying 13f delay on CS attacks",
+    "Decays to 0 delay 24f after cancel",
+    "Cancel to t41~49 r12 SWA from 17~35f with b",
+    "Sidestep u can be buffered from 27f",
+    "SWA attacks can be buffered from 26f",
+    "H.1+2",
+    "from 28~55f charge",
+    "Burning Fist at 56f charge"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-H.1%2B2"
+  },
+  {
+   "id": "Paul-H.1+2*",
+   "input": "H.1+2*",
+   "name": "Half-Step Phoenix Smasher (Hold)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 46,
+   "block": {
+    "raw": "+13g",
+    "value": 13,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+30d (-6) FDFA",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Reversal Break",
+    "Consumes Heat unless canceled",
+    "Chip damage (16)",
+    "Move can be delayed 21f (i67)",
+    "Charge begins on frame 1",
+    "Requires 28~55f charge",
+    "Delayed startup from 35~55f charge",
+    "Cancel to t27~35 r1 CS from 17~35f with f",
+    "Sidestep u can be buffered 2f after cancel",
+    "CS attacks can be buffered from 26f",
+    "Decaying 13f delay on CS attacks",
+    "Decays to 0 delay 24f after cancel",
+    "Cancel to t41~49 r12 SWA from 17~35f with b",
+    "Sidestep u can be buffered from 27f",
+    "SWA attacks can be buffered from 26f",
+    "H.1+2 from 1~27f charge",
+    "Burning Fist at 56f charge"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-H.1%2B2*"
+  },
+  {
+   "id": "Paul-H.1+2**",
+   "input": "H.1+2**",
+   "name": "Burning Fist",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 71,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+30d (-6) FDFA",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Reversal Break",
+    "Consumes Heat",
+    "Charge begins on frame 1",
+    "Requires 56f charge",
+    "H.1+2 from 1~27f charge",
+    "H.1+2",
+    "from 28~55f charge"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-H.1%2B2**"
+  },
+  {
+   "id": "Paul-H.2+3",
+   "input": "H.2+3",
+   "name": "Demolition Ball",
+   "parentId": null,
+   "hitLevels": "L,m,t",
+   "lastHit": "t",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 57,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Balcony Break",
+    "Fully consumes Heat",
+    "Chip damage (8)",
+    "Transition to throw on 1st hit only",
+    "40 damage with throw transition",
+    "53 damage on 2nd + 3rd hit",
+    "t134 r49 on block",
+    "t124 on whiff"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-H.2%2B3"
+  },
+  {
+   "id": "Paul-H.b+2,1*",
+   "input": "b+2,H.1*",
+   "name": "Crushing Wind (Hold)",
+   "parentId": "Paul-b+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "[[Paul combos#Mini-combos|+12]]",
+    "value": 12,
+    "crouch": false
+   },
+   "damage": 57,
+   "hit": "[[Paul_combos#Staples|+56a]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Guard Break",
+    "Consumes Heat",
+    "Chip damage (13)",
+    "Charge begins on frame 18",
+    "Requires 42f charge",
+    "Interrupt with i29 WS from 1st block",
+    "Interrupt with i20 WS from 1st hit",
+    "Whiffs vs SSR, SW from 1st block or hit",
+    "b+2,1 from 0~41f charge"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-H.b%2B2%2C1*"
+  },
+  {
+   "id": "Paul-H.CS.2",
+   "input": "H.CS.2",
+   "name": "Phoenix Smasher",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 51,
+   "hit": "+26a (-10) FDFA",
+   "counterHit": null,
+   "notes": [
+    "Heat Dash +5, +36a (+26)",
+    "Balcony Break",
+    "Reversal Break",
+    "Consumes Heat",
+    "Chip damage (11)",
+    "Clean Hit range 2.3",
+    "Heat Dash disables Clean Hit",
+    "34 damage without Clean Hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-H.CS.2"
+  },
+  {
+   "id": "Paul-H.d+1,2",
+   "input": "d+1,H.2",
+   "name": "Phoenix Smasher",
+   "parentId": "Paul-d+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+29d (-7) FDFA",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Reversal Break",
+    "Consumes Heat",
+    "Move can be delayed 14f (i43)",
+    "Charge begins on frame 16",
+    "Requires 0~26f charge",
+    "Delayed startup from 1~26f charge",
+    "Combo from 1st CH with 0~6f charge",
+    "Interrupt with i10 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block",
+    "H.d+1,2",
+    "at 27f charge"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-H.d%2B1%2C2"
+  },
+  {
+   "id": "Paul-H.d+1,2*",
+   "input": "d+1,H.2*",
+   "name": "Phoenix Smasher (Hold)",
+   "parentId": "Paul-d+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "[[Paul combos#Mini-combos|+12]]",
+    "value": 12,
+    "crouch": false
+   },
+   "damage": 61,
+   "hit": "+30d (-6) FDFA",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Guard Break",
+    "Reversal Break",
+    "Consumes Heat",
+    "Chip damage (13)",
+    "Charge begins on frame 16",
+    "Requires 27f charge",
+    "Interrupt with i24 from 1st block",
+    "Interrupt with i13 from 1st hit",
+    "Interrupt with i9 from 1st CH",
+    "Whiffs vs SS, SW from 1st block",
+    "Whiffs vs SSR, SWR from 1st hit or CH",
+    "H.d+1,2 from 0~26f charge"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-H.d%2B1%2C2*"
+  },
+  {
+   "id": "Paul-H.df+1+3,qcf+2",
+   "input": "df+1+3,H.qcf+2",
+   "name": "Phoenix Smasher",
+   "parentId": "Paul-df+1+3",
+   "hitLevels": "t,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+16d (-20) FDFA",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Consumes Heat",
+    "Strict qcf input required (d,F does not work)",
+    "Perfect input window 55-56f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-H.df%2B1%2B3%2Cqcf%2B2"
+  },
+  {
+   "id": "Paul-H.df+1+3:qcf+2",
+   "input": "df+1+3&#58;H.qcf+2",
+   "name": "Phoenix Smasher (Perfect Input)",
+   "parentId": "Paul-df+1+3",
+   "hitLevels": "t,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+16d (-20) FDFA",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Consumes Heat",
+    "Strict qcf input required (d,F does not work)",
+    "Perfect input window 55-56f",
+    "Perfect input increases damage, wall carry"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-H.df%2B1%2B3%3Aqcf%2B2"
+  },
+  {
+   "id": "Paul-H.f+1+2*",
+   "input": "H.f+1+2*",
+   "name": "Hammer of the Gods (Hold)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 29,
+   "block": {
+    "raw": "+5c",
+    "value": 5,
+    "crouch": true
+   },
+   "damage": 30,
+   "hit": "[[Paul_combos#Staples|+55a]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Consumes Heat",
+    "Chip damage (13)",
+    "Requires 24f charge",
+    "f+1+2 from 0~23f charge"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-H.f%2B1%2B2*"
+  },
+  {
+   "id": "Paul-hFC.1+2",
+   "input": "hFC.1+2",
+   "name": "Ultimate Tackle",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 26,
+   "block": {
+    "raw": "-5 BT",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2",
+    "Transition to Takedown on hit",
+    "Can be done from Crouch Level 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-hFC.1%2B2"
+  },
+  {
+   "id": "Paul-Left Throw",
+   "input": "Left Throw",
+   "name": "Dragon Screw",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+1d FUFA",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-Left%20Throw"
+  },
+  {
+   "id": "Paul-OTG.d+2",
+   "input": "OTG.d+2",
+   "name": "Down Strike",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-12c",
+    "value": -12,
+    "crouch": true
+   },
+   "damage": 16,
+   "hit": "-1d (-9)",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "+4 on hit against standing opponent"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-OTG.d%2B2"
+  },
+  {
+   "id": "Paul-qcf",
+   "input": "d,df,f",
+   "name": "Cormorant Step",
+   "parentId": "Paul-cd",
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cannot be buffered",
+    "t35 from 1+2~f",
+    "Exits crouching state on frame 1",
+    "1.63 movement over 25f (includes CD)",
+    "1.98 movement over 35f from 1+2 cancel",
+    "Transition to r9 DPD from 2f with df",
+    "Cancel to r1 sidestep from 2f with u",
+    "Cancel to r1 block from 24f with b"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-qcf"
+  },
+  {
+   "id": "Paul-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Big Bang Phoenix Smasher",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Restores recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage",
+    "114f cinematic freeze on frame 8",
+    "t193 r56 on block",
+    "t134 on whiff"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-R.df%2B1%2B2"
+  },
+  {
+   "id": "Paul-Right Throw",
+   "input": "Right Throw",
+   "name": "Fall Away",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-2d FUFA",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2",
+    "Side switch"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-Right%20Throw"
+  },
+  {
+   "id": "Paul-SS.1",
+   "input": "SS.1",
+   "name": "Turn Thruster",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "[[Paul_combos#Mini-combos|+35a (+27)]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Chip damage (6)",
+    "Effective minimum startup 30f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-SS.1"
+  },
+  {
+   "id": "Paul-SS.3",
+   "input": "SS.3",
+   "name": "Pump In Pedal",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-12c",
+    "value": -12,
+    "crouch": true
+   },
+   "damage": 17,
+   "hit": "+4",
+   "counterHit": "[[Paul_combos#Mini-combos|+12c]]",
+   "notes": [
+    "Effective minimum startup 28f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-SS.3"
+  },
+  {
+   "id": "Paul-SWA.1",
+   "input": "SWA.1",
+   "name": "God Hammer Punch",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 21,
+   "block": {
+    "raw": "+0c",
+    "value": 0,
+    "crouch": true
+   },
+   "damage": 24,
+   "hit": "+27d FDFA",
+   "counterHit": "[[Paul_combos#Counterhit|+53a]]",
+   "notes": [
+    "Floor Break",
+    "Floor Breaks even on a standing or crouching opponent",
+    "Chip damage (7)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-SWA.1"
+  },
+  {
+   "id": "Paul-SWA.1+2",
+   "input": "SWA.1+2",
+   "name": "Unseen Gust",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "[[Paul_combos#Staples|+37a (+27)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Elbow",
+    "High evasion"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-SWA.1%2B2"
+  },
+  {
+   "id": "Paul-SWA.2",
+   "input": "SWA.2",
+   "name": "Rubber Band Attack",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+39d (-19)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a (+26)",
+    "Clean Hit range 2.45",
+    "Heat Dash disables Clean Hit",
+    "21 damage without Clean Hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-SWA.2"
+  },
+  {
+   "id": "Paul-SWA.3",
+   "input": "SWA.3",
+   "name": "Rapid Fire",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-21c",
+    "value": -21,
+    "crouch": true
+   },
+   "damage": 14,
+   "hit": "-10g",
+   "counterHit": "[[Paul_combos#Counterhit|+21a]]",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-SWA.3"
+  },
+  {
+   "id": "Paul-SWA.3,2",
+   "input": "SWA.3,2",
+   "name": null,
+   "parentId": "Paul-SWA.3",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH +20d (+13)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-SWA.3%2C2"
+  },
+  {
+   "id": "Paul-SWA.3,2,1",
+   "input": "SWA.3,2,1",
+   "name": "Petal Strike",
+   "parentId": "Paul-SWA.3,2",
+   "hitLevels": "L,m,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 59,
+   "hit": "+21d (-5)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st CH +63a (+47) T!"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-SWA.3%2C2%2C1"
+  },
+  {
+   "id": "Paul-SWA.3,2,3",
+   "input": "SWA.3,2,3",
+   "name": "Lightning Breaker",
+   "parentId": "Paul-SWA.3,2",
+   "hitLevels": "L,m,M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-13c",
+    "value": -13,
+    "crouch": true
+   },
+   "damage": 56,
+   "hit": "+10d FDFA",
+   "counterHit": "[[Paul_combos#Counterhit|+46a]]",
+   "notes": [
+    "Spike",
+    "Combo from 1st CH +15d (-20) FDFA",
+    "Move can be delayed 10f",
+    "Input can be delayed 17f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-SWA.3%2C2%2C3"
+  },
+  {
+   "id": "Paul-SWA.4",
+   "input": "SWA.4",
+   "name": "Kawaragoma",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+23d (+14)",
+   "counterHit": "[[Paul_combos#Counterhit|+59a]]",
+   "notes": [
+    "Homing",
+    "Chip damage (6)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-SWA.4"
+  },
+  {
+   "id": "Paul-Takedown.1+2,1+2",
+   "input": "hFC.1+2,1+2,1+2",
+   "name": "Arm Breaker",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 26,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-Takedown.1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Paul-Takedown.1+2,2,1,2,1",
+   "input": "hFC.1+2,2,1,2,1",
+   "name": "Ultimate Punch",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 26,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1 or 2",
+    "Alternate input 1,2,1,2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-Takedown.1%2B2%2C2%2C1%2C2%2C1"
+  },
+  {
+   "id": "Paul-Takedown.1+2,2,d+1,1,1+2",
+   "input": "hFC.1+2,2,d+1,1,1+2",
+   "name": "Ultimate Punishment",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 26,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+0d FDFA",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1",
+    "Transition to Arm Breaker with 1+2 after third hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-Takedown.1%2B2%2C2%2Cd%2B1%2C1%2C1%2B2"
+  },
+  {
+   "id": "Paul-ub+2",
+   "input": "ub+2",
+   "name": "Wrecking Ball",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+16d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "+21d (+14) on airborne opponent",
+    "Can be charged to power up",
+    "Has good left sidestep tracking"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-ub%2B2"
+  },
+  {
+   "id": "Paul-ub+2*",
+   "input": "ub+2*",
+   "name": "Wrecking Ball (charged)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 27,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+17a",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "9 chip damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-ub%2B2*"
+  },
+  {
+   "id": "Paul-uf+1",
+   "input": "uf+1",
+   "name": "Burning Spear",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 28,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+24a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "High Evasion",
+    ".73 backward movement over first 14f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-uf%2B1"
+  },
+  {
+   "id": "Paul-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Twist and Shout",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Throw break 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-uf%2B1%2B2"
+  },
+  {
+   "id": "Paul-uf+2",
+   "input": "uf+2",
+   "name": "Moonfall",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 22,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+17a",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +67a (+50)",
+    "Balcony Break",
+    "Chip damage (6)",
+    "Transition to +2, +14a r35 DPD with DF (cs25~58)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-uf%2B2"
+  },
+  {
+   "id": "Paul-uf+3",
+   "input": "uf+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "[[Paul_combos#Staples|+25a (+15)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-uf%2B3"
+  },
+  {
+   "id": "Paul-uf+3,4",
+   "input": "uf+3,4",
+   "name": "Shredder",
+   "parentId": "Paul-uf+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "[[Paul_combos#Staples|+32a (+22)]]",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 1st hit +28a (+21)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-uf%2B3%2C4"
+  },
+  {
+   "id": "Paul-uf+4",
+   "input": "uf+4",
+   "name": "Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "[[Paul_combos#Staples|+33a (+23)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-uf%2B4"
+  },
+  {
+   "id": "Paul-uf,n,4",
+   "input": "uf,n,4",
+   "name": "Delayed Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Paul_combos#Staples|+32a (+22)]]",
+   "counterHit": null,
+   "notes": [
+    "Can be delayed 12f after jump",
+    "Additional range with delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-uf%2Cn%2C4"
+  },
+  {
+   "id": "Paul-ws1",
+   "input": "ws1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "-7",
+   "counterHit": "+1",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-ws1"
+  },
+  {
+   "id": "Paul-ws1,2",
+   "input": "ws1,2",
+   "name": "Enfolding Dragon",
+   "parentId": "Paul-ws1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+2",
+   "counterHit": "[[Paul_combos#Mini-combos|+3]]",
+   "notes": [
+    "Move can be delayed 10f",
+    "Input can be delayed 10f",
+    "Combo from 1st CH with 10f delay",
+    "Transition to t59 r19 SWA +1 +14g +15 from 39~44f with b"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-ws1%2C2"
+  },
+  {
+   "id": "Paul-ws1,2~b",
+   "input": "ws1,2~b",
+   "name": null,
+   "parentId": "Paul-ws1,2",
+   "hitLevels": "m,m",
+   "lastHit": null,
+   "startup": 15,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+14g",
+   "counterHit": "[[Paul_combos#Mini-combos|+15]]",
+   "notes": [
+    "Sidestep u can be buffered from 44f",
+    "SWA attacks can be buffered from 51f",
+    "Transition to cs1~ r9 -10 +4 +5 DPD from 60f with df"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-ws1%2C2~b"
+  },
+  {
+   "id": "Paul-ws2",
+   "input": "ws2",
+   "name": "Thunder Palm",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Paul_combos#Staples|+27a (+17)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-ws2"
+  },
+  {
+   "id": "Paul-ws3",
+   "input": "ws3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 13,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-ws3"
+  },
+  {
+   "id": "Paul-ws3,2",
+   "input": "ws3,2",
+   "name": "Shioh",
+   "parentId": "Paul-ws3",
+   "hitLevels": "M,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+17d (+8)",
+   "counterHit": "[[Paul_combos#Counterhit|+46a]]",
+   "notes": [
+    "Balcony Break",
+    "Move can be delayed 12f",
+    "Input can be delayed 12f",
+    "Combo from 1st hit with 12f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-ws3%2C2"
+  },
+  {
+   "id": "Paul-ws4",
+   "input": "ws4",
+   "name": "Toe Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Paul_movelist#Paul-ws4"
+  }
+ ]
+}

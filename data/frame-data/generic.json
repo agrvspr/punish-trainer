@@ -1,0 +1,1229 @@
+{
+ "character": "Generic",
+ "slug": "generic",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "BT.1",
+   "input": "BT.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 8,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#BT.1"
+  },
+  {
+   "id": "BT.3",
+   "input": "BT.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#BT.3"
+  },
+  {
+   "id": "BT.d+1",
+   "input": "BT.d+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#BT.d%2B1"
+  },
+  {
+   "id": "BT.d+3",
+   "input": "BT.d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#BT.d%2B3"
+  },
+  {
+   "id": "BT.u+3",
+   "input": "BT.u+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 9,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+19a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Effective minimum startup i17"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#BT.u%2B3"
+  },
+  {
+   "id": "FUFT.f,1+2",
+   "input": "FUFT.f,1+2",
+   "name": "Flying Cross Chop",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+2~+7",
+    "value": 7,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+2a~+7a (-8~-3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "i50~55 effective startup (front roll takes i31)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#FUFT.f%2C1%2B2"
+  },
+  {
+   "id": "Generic-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-1"
+  },
+  {
+   "id": "Generic-1,2",
+   "input": "1,2",
+   "name": "One Two Punch",
+   "parentId": "Generic-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with 4F delay",
+    "Combo from 1st hit with 4F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-1%2C2"
+  },
+  {
+   "id": "Generic-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can&#039;t block for 5 seconds",
+    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
+    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Attacks taken will be CH for 5 seconds"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Generic-1+3",
+   "input": "1+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-1%2B3"
+  },
+  {
+   "id": "Generic-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-2%2B3"
+  },
+  {
+   "id": "Generic-2+4",
+   "input": "2+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-2%2B4"
+  },
+  {
+   "id": "Generic-Back throw",
+   "input": "Back throw",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Unbreakable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-Back%20throw"
+  },
+  {
+   "id": "Generic-(Back to wall).b,b,UB(1)",
+   "input": "(Back to wall).b,b,UB",
+   "name": "Wall Jump Punch",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 39,
+   "block": {
+    "raw": "+4c~+6c",
+    "value": 6,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "+22a",
+   "counterHit": null,
+   "notes": [
+    "Asuka",
+    "Feng",
+    "Jack-8",
+    "Jun",
+    "Kuma/Panda",
+    "Leo",
+    "Reina",
+    "Steve",
+    "Victor",
+    "Zafina"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-(Back%20to%20wall).b%2Cb%2CUB(1)"
+  },
+  {
+   "id": "Generic-(back to wall).b,b,UB(2)",
+   "input": "(back to wall).b,b,UB",
+   "name": "Wall Jump Sidekick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 36,
+   "block": {
+    "raw": "+0c",
+    "value": 0,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "+8a",
+   "counterHit": null,
+   "notes": [
+    "Claudio",
+    "Devil Jin",
+    "Dragunov",
+    "Hwoarang",
+    "Jin",
+    "Lidia",
+    "Paul"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-(back%20to%20wall).b%2Cb%2CUB(2)"
+  },
+  {
+   "id": "Generic-(back to wall).b,b,UB(3)",
+   "input": "(back to wall).b,b,UB",
+   "name": "Wall Jump Backflip",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 35,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+34d",
+   "counterHit": null,
+   "notes": [
+    "Anna",
+    "Armor King (similar properties)",
+    "Bob",
+    "Eddy",
+    "Lee",
+    "Leroy",
+    "Lili",
+    "Miary Zo",
+    "Nina",
+    "Raven (similar properties)",
+    "Shaheen",
+    "Xiaoyu",
+    "Yoshimitsu"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-(back%20to%20wall).b%2Cb%2CUB(3)"
+  },
+  {
+   "id": "Generic-(Back to wall).b,b,UB(4)",
+   "input": "(Back to wall).b,b,UB",
+   "name": "Wall Jump Divekick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 29,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+19cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Bryan",
+    "Fahkumram",
+    "Heihachi",
+    "Kazuya",
+    "Lars",
+    "Law",
+    "Forces tech back roll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-(Back%20to%20wall).b%2Cb%2CUB(4)"
+  },
+  {
+   "id": "Generic-df+1",
+   "input": "df+1",
+   "name": "Mid Check",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-df%2B1"
+  },
+  {
+   "id": "Generic-df+2",
+   "input": "df+2",
+   "name": "Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+34a (+24)",
+   "counterHit": null,
+   "notes": [
+    "+4s on crouching normal hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-df%2B2"
+  },
+  {
+   "id": "Generic-df+4",
+   "input": "df+4",
+   "name": "Front Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-df%2B4"
+  },
+  {
+   "id": "Generic-FDFA.3",
+   "input": "FDFA.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 26,
+   "block": {
+    "raw": "-9c",
+    "value": -9,
+    "crouch": true
+   },
+   "damage": 8,
+   "hit": "+7c",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-FDFA.3"
+  },
+  {
+   "id": "Generic-FDFA.4",
+   "input": "FDFA.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 26,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-FDFA.4"
+  },
+  {
+   "id": "Generic-FDFT.3",
+   "input": "FDFT.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-9c",
+    "value": -9,
+    "crouch": true
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-FDFT.3"
+  },
+  {
+   "id": "Generic-FDFT.4",
+   "input": "FDFT.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-FDFT.4"
+  },
+  {
+   "id": "Generic-FUFA.3",
+   "input": "FUFA.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-9c~-7c",
+    "value": -7,
+    "crouch": true
+   },
+   "damage": 8,
+   "hit": "+7~+9",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-FUFA.3"
+  },
+  {
+   "id": "Generic-FUFA.4",
+   "input": "FUFA.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-FUFA.4"
+  },
+  {
+   "id": "Generic-FUFT.3",
+   "input": "FUFT.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 22,
+   "block": {
+    "raw": "-9c",
+    "value": -9,
+    "crouch": true
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Inconsistent grounded hit vs small bodies"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-FUFT.3"
+  },
+  {
+   "id": "Generic-FUFT.3+4",
+   "input": "FUFT.3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-24~-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+2~+13",
+   "counterHit": null,
+   "notes": [
+    "Recovers 5F faster on hit (t57 r27 js12~34, fs35~47)",
+    "Jumping state is replaced with floating state on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-FUFT.3%2B4"
+  },
+  {
+   "id": "Generic-FUFT.4",
+   "input": "FUFT.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-FUFT.4"
+  },
+  {
+   "id": "Generic-FUFT.d+3",
+   "input": "FUFT.d+3",
+   "name": "Toe Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 13,
+   "block": {
+    "raw": "-18c",
+    "value": -18,
+    "crouch": true
+   },
+   "damage": 5,
+   "hit": "-3c",
+   "counterHit": null,
+   "notes": [
+    "Inconsistent grounded hit vs small bodies",
+    "FC r43 cs42~43 on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-FUFT.d%2B3"
+  },
+  {
+   "id": "Generic-hFC.1",
+   "input": "hFC.1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r24 cs1~25 with f at frame 25",
+    "+6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-hFC.1"
+  },
+  {
+   "id": "Generic-hFC.2",
+   "input": "hFC.2",
+   "name": "Crouch Straight",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "+7c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-hFC.2"
+  },
+  {
+   "id": "Generic-hFC.3",
+   "input": "hFC.3",
+   "name": "Crouch Spin Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [
+    "-6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-hFC.3"
+  },
+  {
+   "id": "Generic-hFC.4",
+   "input": "hFC.4",
+   "name": "Crouch Shin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "-4c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-hFC.4"
+  },
+  {
+   "id": "Generic-Left throw",
+   "input": "Left throw",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Throw break 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-Left%20throw"
+  },
+  {
+   "id": "Generic-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-R.df%2B1%2B2"
+  },
+  {
+   "id": "Generic-Right throw",
+   "input": "Right throw",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Throw break 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-Right%20throw"
+  },
+  {
+   "id": "Generic-(Techable recovery).F",
+   "input": "(Techable recovery).F",
+   "name": "Quick Recovery",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "-7~-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 4,
+   "hit": "-2~+1",
+   "counterHit": null,
+   "notes": [
+    "Can only be done from FUFA techable knockdowns."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-(Techable%20recovery).F"
+  },
+  {
+   "id": "Generic-uf+1",
+   "input": "uf+1",
+   "name": "Jumping Knuckle",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-uf%2B1"
+  },
+  {
+   "id": "Generic-UF+1",
+   "input": "UF+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "High hitbox, might be evaded by crouching",
+    "Must hold jump input for 14-20F",
+    "i9 (i37) 15dmg r28 t37 lower hitbox when holding jump for 21-28F",
+    "i7 (i43) 18dmg r28 t35 lower hitbox when holding jump for 29-36F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-UF%2B1"
+  },
+  {
+   "id": "Generic-uf+2",
+   "input": "uf+2",
+   "name": "Hook",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+9g~10g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Normal hit offsets opponent slightly to the left of the axis and rotates them.",
+    "Counter hit pushes the opponent on axis like most moves and does not rotate the opponent."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-uf%2B2"
+  },
+  {
+   "id": "Generic-UF+2",
+   "input": "UF+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 11,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "-12c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Must hold jump input for 14-36F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-UF%2B2"
+  },
+  {
+   "id": "Generic-UF+3",
+   "input": "UF+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-20",
+    "value": -20,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "-9",
+   "counterHit": null,
+   "notes": [
+    "High hitbox, could be evaded by crouching",
+    "Must hold jump input for 14-20F",
+    "i14 (i42) -19 -1 +12a (+2) r38 t52 lower hitbox when holding jump for 21-28F",
+    "Balcony Break (CH)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-UF%2B3"
+  },
+  {
+   "id": "Generic-UF+4",
+   "input": "UF+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 8,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Must hold jump input for 14-20F",
+    "i9~10 (i37~38) t36 js14~40 fs41~43 lower hitbox when holding jump for 21-28F",
+    "i9~10 (i45~46) -10 +1 r28 t38 js14~40 fs41~43 lower hitbox when holding jump for 29-36F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-UF%2B4"
+  },
+  {
+   "id": "Generic-uf,n,1",
+   "input": "uf,n,1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "High hitbox, could be evaded by crouching",
+    "1 can be delayed by 13F",
+    "i27 -3 +8 t49 r22 when delayed by 14-19F",
+    "i32 -6 +5 t57 r25 lower hitbox when delayed by 20-25F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-uf%2Cn%2C1"
+  },
+  {
+   "id": "Generic-uf,n,2",
+   "input": "uf,n,2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 39,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-4c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "2 can be delayed by 25F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-uf%2Cn%2C2"
+  },
+  {
+   "id": "Generic-uf,n,3",
+   "input": "uf,n,3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 29,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+15a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "i34 lower hitbox when delayed by 14-19F",
+    "i40 -19 +12a (+2) t78 r38 lower hitbox when delayed by 20-25F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-uf%2Cn%2C3"
+  },
+  {
+   "id": "Generic-uf,n,4",
+   "input": "uf,n,4",
+   "name": "Delayed Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+32a (+22a)",
+   "counterHit": null,
+   "notes": [
+    "i29~31 lower hitbox when delayed by 14-19F",
+    "i35~37 lower hitbox when delayed by 20-25F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-uf%2Cn%2C4"
+  },
+  {
+   "id": "Generic-While landing 3",
+   "input": "While landing 3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Must hold jump input for 29-36F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-While%20landing%203"
+  },
+  {
+   "id": "Generic-WR.1+2",
+   "input": "WR.1+2",
+   "name": "Running Cross Arm",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "+0g~+18g",
+    "value": 18,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "-14a (-23)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Run at opponent from 5.00? distance for at least 32 frames and up to 49 frames",
+    "-13d (-21)? on grounded hit",
+    "Cannot be performed by",
+    "Alisa (WR1+2)",
+    "Anna",
+    "Asuka",
+    "Claudio",
+    "Clive",
+    "Heihachi",
+    "Jack-8",
+    "Kuma",
+    "Lili",
+    "Nina",
+    "Victor",
+    "Zafina"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-WR.1%2B2"
+  },
+  {
+   "id": "Generic-WR.4",
+   "input": "WR.4",
+   "name": "Sliding Dash",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 14,
+   "block": {
+    "raw": "-40~-24",
+    "value": -24,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+5a~+21a",
+   "counterHit": null,
+   "notes": [
+    "Run at opponent from 5.00? distance for at least 32 frames and up to 49 frames",
+    "Sideswitch on hit",
+    "Low parryable",
+    "Cannot be performed by:",
+    "Anna",
+    "Armor King (WR.f+4)",
+    "Dragunov (WR.f+3)",
+    "Hwoarang",
+    "King (WR.f+4)",
+    "Reina",
+    "Steve (WR.f+1)",
+    "Zafina (WR.f+4)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-WR.4"
+  },
+  {
+   "id": "Generic-WR.F",
+   "input": "WR.F",
+   "name": "Shoulder Tackle",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 8,
+   "block": {
+    "raw": "+13g~+25g",
+    "value": 25,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+3a (-6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Shoulder",
+    "Run at opponent from 7.50? distance for at least 49 frames"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-WR.F"
+  },
+  {
+   "id": "Generic-WR.OTG.F",
+   "input": "WR.OTG.F",
+   "name": "Trample Attack",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 12,
+   "block": {
+    "raw": "+6c",
+    "value": 6,
+    "crouch": true
+   },
+   "damage": 18,
+   "hit": "+7a (-3)/+13d (+21)",
+   "counterHit": null,
+   "notes": [
+    "+13d (+21) on grounded hit; switches sides",
+    "Recovers 30F slower on hit (t55 r43)",
+    "Can be siderolled (weaker to side roll left?)",
+    "Run at opponent from 5.45? distance while they are downed for at least 32 frames",
+    "Virtually un-lowparryable? (Move cannot be performed when quickstand animation exits grounded state)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-WR.OTG.F"
+  },
+  {
+   "id": "Generic-ws4",
+   "input": "ws4",
+   "name": "Toe Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-ws4"
+  }
+ ]
+}

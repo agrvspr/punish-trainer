@@ -1,0 +1,2912 @@
+{
+ "character": "Jin",
+ "slug": "jin",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Jin-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-1"
+  },
+  {
+   "id": "Jin-1+2",
+   "input": "1+2",
+   "name": "Median Line Destruction",
+   "parentId": null,
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+12a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-1%2B2"
+  },
+  {
+   "id": "Jin-1,2",
+   "input": "1,2",
+   "name": "Left Right Combo",
+   "parentId": "Jin-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack with 4f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-1%2C2"
+  },
+  {
+   "id": "Jin-1,2,1",
+   "input": "1,2,1",
+   "name": "Left Right > Black Wing Rondo",
+   "parentId": "Jin-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+31a (+21)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 2nd CH with 7f delay",
+    "Interrupt with i6 from 1st block",
+    "Input can be delayed 9f",
+    "Move can be delayed 4f",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-1%2C2%2C1"
+  },
+  {
+   "id": "Jin-1,2,3",
+   "input": "1,2,3",
+   "name": "Left Right > Axe Kick",
+   "parentId": "Jin-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+31d",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Interrupt with i10 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block",
+    "Input can be delayed 9f",
+    "Move can be delayed 4f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-1%2C2%2C3"
+  },
+  {
+   "id": "Jin-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can&#039;t block for 5 seconds",
+    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
+    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Attacks taken will be CH for 5 seconds"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Jin-1,2,4",
+   "input": "1,2,4",
+   "name": "Left Right > Spinning Hook Kick",
+   "parentId": "Jin-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+23a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 3rd hit with 7f delay",
+    "Interrupt with i6 from 1st block",
+    "Input can be delayed 9f",
+    "Move can be delayed 4f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-1%2C2%2C4"
+  },
+  {
+   "id": "Jin-1+3",
+   "input": "1+3",
+   "name": "Double Face Kick",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+2d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "Jin recovers BT on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-1%2B3"
+  },
+  {
+   "id": "Jin-1,3",
+   "input": "1,3",
+   "name": "Left Jab > Single Low",
+   "parentId": "Jin-1",
+   "hitLevels": "h,L",
+   "lastHit": "L",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 4f delay",
+    "Grounded hit can be inconsistent"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-1%2C3"
+  },
+  {
+   "id": "Jin-1+3+4",
+   "input": "1+3+4",
+   "name": "<div class=\"dotlist\">\n\n* State of Zanshin\n* Mental Alertness\n</div>",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-1%2B3%2B4"
+  },
+  {
+   "id": "Jin-1,3,4",
+   "input": "1,3,4",
+   "name": "Left Jab > Double Low",
+   "parentId": "Jin-1,3",
+   "hitLevels": "h,L,l",
+   "lastHit": "l",
+   "startup": 10,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+3",
+   "counterHit": "+29a",
+   "notes": [
+    "Combo from 2nd CH with 7f delay",
+    "Cannot low parry on 2nd hit",
+    "Interrupt with i3 from 2nd block",
+    "Input can be delayed 12f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-1%2C3%2C4"
+  },
+  {
+   "id": "Jin-2",
+   "input": "2",
+   "name": "Right Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-2"
+  },
+  {
+   "id": "Jin-2,1",
+   "input": "2,1",
+   "name": "Double Thrust",
+   "parentId": "Jin-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with 2f delay",
+    "Combo from 1st hit with 2f delay",
+    "Same animation as df+1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-2%2C1"
+  },
+  {
+   "id": "Jin-2,1,4",
+   "input": "2,1,4",
+   "name": "Double Thrust > Roundhouse",
+   "parentId": "Jin-2,1",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+3",
+   "counterHit": "+16a (+7)",
+   "notes": [
+    "Balcony Break on CH",
+    "Combo from 2nd CH with 8f delay",
+    "Move cannot be interrupted",
+    "Input can be delayed 10f",
+    "Forces tech backroll on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-2%2C1%2C4"
+  },
+  {
+   "id": "Jin-2,1,4~4",
+   "input": "2,1,4~4",
+   "name": "Double Thrust > Low Trick Kick",
+   "parentId": "Jin-2,1",
+   "hitLevels": "h,m,l",
+   "lastHit": "l",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+4c",
+   "counterHit": "+14d",
+   "notes": [
+    "Interrupt with i16 from 2nd block",
+    "Whiffs vs"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-2%2C1%2C4~4"
+  },
+  {
+   "id": "Jin-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "Cancel to r45 with b,b on frame 42",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-2%2B3"
+  },
+  {
+   "id": "Jin-2+4",
+   "input": "2+4",
+   "name": "Over the Shoulder Reverse",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-2%2B4"
+  },
+  {
+   "id": "Jin-2,4",
+   "input": "2,4",
+   "name": "Switchblade",
+   "parentId": "Jin-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 2f delay",
+    "Interrupt with i4 from 1st block",
+    "Whiffs vs SSR from 1st block",
+    "Enter ZEN -6, +14g r26 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-2%2C4"
+  },
+  {
+   "id": "Jin-3",
+   "input": "3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-3"
+  },
+  {
+   "id": "Jin-3,1",
+   "input": "3,1",
+   "name": null,
+   "parentId": "Jin-3",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Move cannot be interrupted",
+    "Enter ZEN +4 +12 r15 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-3%2C1"
+  },
+  {
+   "id": "Jin-3,1,4",
+   "input": "3,1,4",
+   "name": "Kishin Rekko",
+   "parentId": "Jin-3,1",
+   "hitLevels": "h,h,l",
+   "lastHit": "l",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+3",
+   "counterHit": "+29a",
+   "notes": [
+    "Combo from 2nd CH with 9f delay",
+    "Move cannot be interrupted",
+    "Input can be delayed 14f",
+    "Move can be delayed 12f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-3%2C1%2C4"
+  },
+  {
+   "id": "Jin-4",
+   "input": "4",
+   "name": "High Right Roundhouse",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+10g",
+   "counterHit": "+13c",
+   "notes": [
+    "Homing",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-4"
+  },
+  {
+   "id": "Jin-4~3",
+   "input": "4~3",
+   "name": "Spinning Flare Kick",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 24,
+   "block": {
+    "raw": "-11~-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+2a~+12a",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-4~3"
+  },
+  {
+   "id": "Jin-b+1",
+   "input": "b+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-b%2B1"
+  },
+  {
+   "id": "Jin-b+1+2",
+   "input": "b+1+2",
+   "name": "Suigetsu Strike",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Punch sabaki: balcony break and +34d (+26) on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-b%2B1%2B2"
+  },
+  {
+   "id": "Jin-b+1,2",
+   "input": "b+1,2",
+   "name": "Shun Maten",
+   "parentId": "Jin-b+1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+32a (+17)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit with 8f delay",
+    "Interrupt with i2 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-b%2B1%2C2"
+  },
+  {
+   "id": "Jin-b+1+3",
+   "input": "b+1+3",
+   "name": "Parry",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Strong parry: parries all highs or mids except throws, unblockables and charge moves",
+    "r14 after parrying",
+    "Plus frames after parrying depend on the recovery of the parried move"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-b%2B1%2B3"
+  },
+  {
+   "id": "Jin-b+2",
+   "input": "b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-b%2B2"
+  },
+  {
+   "id": "Jin-b+2,1",
+   "input": "b+2,1",
+   "name": "Shun Masatsu",
+   "parentId": "Jin-b+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with 5F delay",
+    "Combo from 1st hit with 1F delay",
+    "Combo from 1st CH with 13f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-b%2B2%2C1"
+  },
+  {
+   "id": "Jin-b+3",
+   "input": "b+3",
+   "name": "Left Knee",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "i15~16 when performing b+3,2 or transitioning into ZEN",
+    "Enter ZEN -2 +9 r20 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-b%2B3"
+  },
+  {
+   "id": "Jin-b+3,2",
+   "input": "b+3,2",
+   "name": "Left Knee > Right Thrust",
+   "parentId": "Jin-b+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+9g +21w",
+   "counterHit": null,
+   "notes": [
+    "Wall Crush +21g on hit",
+    "Combo from 1st CH with 9F delay",
+    "Move cannot be interrupted",
+    "Balcony break on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-b%2B3%2C2"
+  },
+  {
+   "id": "Jin-b+3+4",
+   "input": "b+3+4",
+   "name": "<div class=\"dotlist\">\n\n* Zanshin\n* Crouching Demon Stance (CDS)\n* Mental Alertness (2)\n</div>",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can perform all attacks from ZEN Stance",
+    "Enter Breaking Step with DF",
+    "Cancel on any frame with f",
+    "Transition to dash with f",
+    "Steps backward",
+    "Actionable after 5f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-b%2B3%2B4"
+  },
+  {
+   "id": "Jin-b+4",
+   "input": "b+4",
+   "name": "Spinning Sidekick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+15a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-b%2B4"
+  },
+  {
+   "id": "Jin-Back throw",
+   "input": "Back throw",
+   "name": "Pivoting Hip Throw",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-Back%20throw"
+  },
+  {
+   "id": "Jin-b,f+2",
+   "input": "b,f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Has good left sidestep tracking"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-b%2Cf%2B2"
+  },
+  {
+   "id": "Jin-b,f+2,1",
+   "input": "b,f+2,1",
+   "name": null,
+   "parentId": "Jin-b,f+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+6",
+   "counterHit": "+9",
+   "notes": [
+    "Combo from 1st hit with 8f delay",
+    "Interrupt with i2 from 1st block",
+    "Input can be delayed 12f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-b%2Cf%2B2%2C1"
+  },
+  {
+   "id": "Jin-b,f+2,1,2",
+   "input": "b,f+2,1,2",
+   "name": "Evil Intent",
+   "parentId": "Jin-b,f+2,1",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 49,
+   "hit": "+18a (+9)",
+   "counterHit": "+50a (+3)",
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 15f",
+    "Interrupt with i4 from 1st block",
+    "Input can be delayed 16f",
+    "Move can be delayed 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-b%2Cf%2B2%2C1%2C2"
+  },
+  {
+   "id": "Jin-b,f+2,1,df+2",
+   "input": "b,f+2,1,df+2",
+   "name": "Geyser",
+   "parentId": "Jin-b,f+2,1",
+   "hitLevels": "m,h,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 51,
+   "hit": "+37a (+27)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 2nd CH",
+    "Interrupt with i13 from 2nd block",
+    "Whiffs vs SSR, SWL from 2nd block",
+    "Input can be delayed 16f",
+    "Move can be delayed 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-b%2Cf%2B2%2C1%2Cdf%2B2"
+  },
+  {
+   "id": "Jin-b,f+2,3",
+   "input": "b,f+2,3",
+   "name": "Keito",
+   "parentId": "Jin-b,f+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+6",
+   "counterHit": "+59a",
+   "notes": [
+    "Combo from 1st hit with 4f delay",
+    "Interrupt with i6 from 1st block",
+    "Input can be delayed 9f",
+    "Enter ZEN +2 +17g +71a r20 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-b%2Cf%2B2%2C3"
+  },
+  {
+   "id": "Jin-CD.df${justFrame}1",
+   "input": "CD.df#1",
+   "name": "Electric Thrusting Uppercut",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "[[Jin_combos#Staples|+36a (+26)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "4 chip damage on block",
+    "Jab evasion",
+    "Recovers 4F faster on hit (t44 r27)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-CD.df%24%7BjustFrame%7D1"
+  },
+  {
+   "id": "Jin-CD.df${justFrame}2",
+   "input": "CD.df#2",
+   "name": "Electric Wind Hook Fist",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "+5~+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "[[Jin_combos#Staples|+76a (+60)]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Recovers 3f faster on hit or block (t36 r24)",
+    "5 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-CD.df%24%7BjustFrame%7D2"
+  },
+  {
+   "id": "Jin-CD.df+1",
+   "input": "CD.df+1",
+   "name": "Thrusting Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Jin_combos#Staples|+32a (+22)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Turns into CD.df#1 while in heat",
+    "Jab evasion"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-CD.df%2B1"
+  },
+  {
+   "id": "Jin-CD.df+2",
+   "input": "CD.df+2",
+   "name": "Wind Hook Fist",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Jin_combos#Staples|+76a (+60)]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Turns into EWHF (CD.df#2) while in heat",
+    "Recovers 4F faster on hit (t36 r24)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-CD.df%2B2"
+  },
+  {
+   "id": "Jin-CD.DF+4",
+   "input": "CD.DF+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 20,
+   "block": {
+    "raw": "-31",
+    "value": -31,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+8c",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-CD.DF%2B4"
+  },
+  {
+   "id": "Jin-CD.DF+4,2",
+   "input": "CD.DF+4,2",
+   "name": "Depraved Savagery",
+   "parentId": "Jin-CD.DF+4",
+   "hitLevels": "l,M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+21a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Airborne combo from 1st hit (-2d)",
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-CD.DF%2B4%2C2"
+  },
+  {
+   "id": "Jin-d+1",
+   "input": "d+1",
+   "name": "Corpse Thrust > Black Wing Flash",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 21,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Balcony break on airborne hit",
+    "Transition to attack throw on standing hit",
+    "-9 on block after absorbing an attack and 8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-d%2B1"
+  },
+  {
+   "id": "Jin-d+2",
+   "input": "d+2",
+   "name": "Scourge",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 22,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+4c",
+   "counterHit": "+25d",
+   "notes": [
+    "Balcony break on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-d%2B2"
+  },
+  {
+   "id": "Jin-d+3",
+   "input": "d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-d%2B3"
+  },
+  {
+   "id": "Jin-d+3+4",
+   "input": "d+3+4",
+   "name": "Double Lift Kick",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Jin_combos#Staples|+32a (+22)]]",
+   "counterHit": null,
+   "notes": [
+    "Can be performed in reverse during backturn (Fox Step)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-d%2B3%2B4"
+  },
+  {
+   "id": "Jin-d+3,4",
+   "input": "d+3,4",
+   "name": null,
+   "parentId": "Jin-d+3",
+   "hitLevels": "l,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH",
+    "Interrupt with i1 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-d%2B3%2C4"
+  },
+  {
+   "id": "Jin-d+3,4,3",
+   "input": "d+3,4,3",
+   "name": "Kazama Style Three-Quarter Kick",
+   "parentId": "Jin-d+3,4",
+   "hitLevels": "l,h,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+31d (+23)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 2nd CH with 2f delay",
+    "Interrupt with i5 from 1st block",
+    "Input can be delayed 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-d%2B3%2C4%2C3"
+  },
+  {
+   "id": "Jin-d+3,4~4",
+   "input": "d+3,4~4",
+   "name": "Knee Popper > Mid Sidekick",
+   "parentId": "Jin-d+3",
+   "hitLevels": "l,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+10a (+1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i19 from 1st block",
+    "Interrupt with i8 from 1st hit",
+    "Whiffs vs SSR, SW from 1st block",
+    "Whiffs vs SS, SW from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-d%2B3%2C4~4"
+  },
+  {
+   "id": "Jin-d+4",
+   "input": "d+4",
+   "name": "Right Sweep",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Flips over on grounded hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-d%2B4"
+  },
+  {
+   "id": "Jin-db+1",
+   "input": "db+1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r24 with f at frame 25",
+    "+6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-db%2B1"
+  },
+  {
+   "id": "Jin-db+1+2",
+   "input": "db+1+2",
+   "name": "Power Stance",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-11~+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+17g~+32g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "+4a (-5) on BT hit",
+    "Unparryable by traditional parries, Asuka, Nina, etc",
+    "Opponent recovers crouching",
+    "Power up in Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-db%2B1%2B2"
+  },
+  {
+   "id": "Jin-db+2",
+   "input": "db+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-db%2B2"
+  },
+  {
+   "id": "Jin-db+2,2",
+   "input": "db+2,2",
+   "name": null,
+   "parentId": "Jin-db+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "-7",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 1st hit",
+    "+43a from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-db%2B2%2C2"
+  },
+  {
+   "id": "Jin-db+2,2,3",
+   "input": "db+2,2,3",
+   "name": "Savage Sword",
+   "parentId": "Jin-db+2,2",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+20a",
+   "counterHit": null,
+   "notes": [
+    "Airborne combo from 1st CH (+22a (+15))",
+    "Balcony break on airborne hit",
+    "Interrupt with i9 from 1st block",
+    "Interrupt with i4 from 1st hit",
+    "Whiffs vs SSL, SWL from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-db%2B2%2C2%2C3"
+  },
+  {
+   "id": "Jin-db+2,3",
+   "input": "db+2,3",
+   "name": "Punch > Cascade Kick",
+   "parentId": "Jin-db+2",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 16,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+7a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Interrupt with i7 from 1st block",
+    "Whiffs vs SSR from 1st block (inconsistent?)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-db%2B2%2C3"
+  },
+  {
+   "id": "Jin-db+3",
+   "input": "db+3",
+   "name": "Left Spinning Back Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": "-10~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+17a",
+   "counterHit": null,
+   "notes": [
+    "Balcony break on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-db%2B3"
+  },
+  {
+   "id": "Jin-db+4",
+   "input": "db+4",
+   "name": "Right Low Roundhouse",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+3",
+   "counterHit": "+13g",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-db%2B4"
+  },
+  {
+   "id": "Jin-df+1",
+   "input": "df+1",
+   "name": "Mid Left Punch",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+4",
+   "counterHit": "+6",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-df%2B1"
+  },
+  {
+   "id": "Jin-df+1,4",
+   "input": "df+1,4",
+   "name": "Mid Left Punch > High Roundhouse Kick",
+   "parentId": "Jin-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+10g",
+   "counterHit": "+17a (+8)",
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 6f delay",
+    "Interrupt with i1 from 1st block",
+    "Input can be delayed 10f",
+    "Move can be delayed 9f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-df%2B1%2C4"
+  },
+  {
+   "id": "Jin-df+1,4~4",
+   "input": "df+1,4~4",
+   "name": "Mid Left Punch > Mid Sidekick",
+   "parentId": "Jin-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+10a (+1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i17 from 1st block",
+    "Interrupt with i10 from 1st hit",
+    "Whiffs vs SSR, SW from 1st block",
+    "Whiffs vs SS, SW from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-df%2B1%2C4~4"
+  },
+  {
+   "id": "Jin-df+2",
+   "input": "df+2",
+   "name": "Fiendish Rend",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Enter Breaking Step -2 +13g r23 with df",
+    "3 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-df%2B2"
+  },
+  {
+   "id": "Jin-df+2+4",
+   "input": "df+2+4",
+   "name": "Shun Ren Dan",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-4d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-df%2B2%2B4"
+  },
+  {
+   "id": "Jin-df+2,4",
+   "input": "df+2,4",
+   "name": "Fiendish Talon Rend",
+   "parentId": "Jin-df+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Strong Aerial Tailspin",
+    "Combo from 1st hit with 1F delay",
+    "Interrupt with i5 from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F",
+    "3 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-df%2B2%2C4"
+  },
+  {
+   "id": "Jin-df+2,H.1+2",
+   "input": "df+2,H.1+2",
+   "name": "Awakened Fiendish Claw",
+   "parentId": "Jin-df+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+30a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Jail from 1st block",
+    "Consumes 240F of remaining Heat time",
+    "5 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-df%2B2%2CH.1%2B2"
+  },
+  {
+   "id": "Jin-df+3",
+   "input": "df+3",
+   "name": "Left Roundhouse",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-df%2B3"
+  },
+  {
+   "id": "Jin-df+3~3",
+   "input": "df+3~3",
+   "name": "Brazilian Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "+6c",
+    "value": 6,
+    "crouch": true
+   },
+   "damage": 20,
+   "hit": "+13c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Enter Breaking Step +2c +9c r27 with df",
+    "i32~33 effective startup (cancel takes 9f)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-df%2B3~3"
+  },
+  {
+   "id": "Jin-df+4",
+   "input": "df+4",
+   "name": "Right Spinning Axe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+8c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Heat Engager",
+    "Heat Dash +67a (+50)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-df%2B4"
+  },
+  {
+   "id": "Jin-DVS.1",
+   "input": "DVS.1",
+   "name": "Awakened Thunder God Fist",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+36d",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Jab evasion",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-DVS.1"
+  },
+  {
+   "id": "Jin-DVS.2",
+   "input": "DVS.2",
+   "name": "Awakened Wind God Fist",
+   "parentId": null,
+   "hitLevels": "sm",
+   "lastHit": "sm",
+   "startup": 11,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+38a (+28)",
+   "counterHit": null,
+   "notes": [
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-DVS.2"
+  },
+  {
+   "id": "Jin-DVS.3",
+   "input": "DVS.3",
+   "name": "Awakened Demon&#039;s Hoof",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 26,
+   "block": {
+    "raw": "+2c",
+    "value": 2,
+    "crouch": true
+   },
+   "damage": 25,
+   "hit": "+22a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-DVS.3"
+  },
+  {
+   "id": "Jin-DVS.4",
+   "input": "DVS.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-2c",
+   "counterHit": null,
+   "notes": [
+    "3 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-DVS.4"
+  },
+  {
+   "id": "Jin-DVS.4,4",
+   "input": "DVS.4,4",
+   "name": "Awakened Spinning Demon",
+   "parentId": "Jin-DVS.4",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+3c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Jail from 1st block",
+    "5 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-DVS.4%2C4"
+  },
+  {
+   "id": "Jin-DVS.DF+3",
+   "input": "DVS.DF+3",
+   "name": "Awakened Demon&#039;s Tail",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 33,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "-2a",
+   "counterHit": null,
+   "notes": [
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-DVS.DF%2B3"
+  },
+  {
+   "id": "Jin-f+1+2",
+   "input": "f+1+2",
+   "name": "Double Chamber Punch",
+   "parentId": null,
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+21a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 1st attack",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-f%2B1%2B2"
+  },
+  {
+   "id": "Jin-f+3",
+   "input": "f+3",
+   "name": "Left Sidekick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-f%2B3"
+  },
+  {
+   "id": "Jin-f+3,1",
+   "input": "f+3,1",
+   "name": "Tanden Nidan-uchi",
+   "parentId": "Jin-f+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Combo from 1st hit with 8F delay",
+    "Interrupt with i3 from 1st block",
+    "Move can be delayed by 7F",
+    "Input can be delayed by 8F",
+    "Balcony break on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-f%2B3%2C1"
+  },
+  {
+   "id": "Jin-f+3,3",
+   "input": "f+3,3",
+   "name": "Left Sidekick > Stinger",
+   "parentId": "Jin-f+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 8F delay",
+    "Interrupt with i1 from 1st block",
+    "Move can be delayed by 7F",
+    "Input can be delayed by 8F",
+    "Enter ZEN -7 +9 r26 with F",
+    "Transition to Special Move backdash with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-f%2B3%2C3"
+  },
+  {
+   "id": "Jin-f+3+4",
+   "input": "f+3+4",
+   "name": "Zenshin",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Enter Breaking Step r20 with DF",
+    "Steps forward",
+    "Actionable after 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-f%2B3%2B4"
+  },
+  {
+   "id": "Jin-f+4",
+   "input": "f+4",
+   "name": "Front Thrust Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+4",
+   "counterHit": "[[Jin_combos#Staples|+42a]]",
+   "notes": [
+    "Enter ZEN -1 +11 +49a r26 with F",
+    "Balcony break on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-f%2B4"
+  },
+  {
+   "id": "Jin-FC.df+4",
+   "input": "FC.df+4",
+   "name": "Right Sweep (2)",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 21,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+2c",
+   "counterHit": "+69a (+53)",
+   "notes": [
+    "Transition to +12cg ZEN with F on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-FC.df%2B4"
+  },
+  {
+   "id": "Jin-f,F+2",
+   "input": "f,F+2",
+   "name": "Demon&#039;s Paw",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+15a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +36a (+26)",
+    "Balcony Break",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-f%2CF%2B2"
+  },
+  {
+   "id": "Jin-f,F+3",
+   "input": "f,F+3",
+   "name": "Left Axe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+24a",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-f%2CF%2B3"
+  },
+  {
+   "id": "Jin-f,F+3,1",
+   "input": "f,F+3,1",
+   "name": "Left Axe Kick > Left Jab",
+   "parentId": "Jin-f,F+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 23,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Airborne combo from 1st hit (+33a (+26))",
+    "Links to 1 jab extensions (e.g. f,F+3,1,2,4)",
+    "Jails attack inputs (crouch assist bufferable)",
+    "Duckable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-f%2CF%2B3%2C1"
+  },
+  {
+   "id": "Jin-f,F+4",
+   "input": "f,F+4",
+   "name": "Battery Sidekick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+22a (+12)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-f%2CF%2B4"
+  },
+  {
+   "id": "Jin-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Leaping Side Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+13a~+14a (+3~+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Transition to +6 +13a ZEN with F",
+    "9 Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Jin-f,n,d,df",
+   "input": "f,n,d,df",
+   "name": "<div class=\"plainlist\">\n* Crouch Dash\n* Breaking Step\n</div>",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cannot be buffered",
+    "Stance moves can be buffered out of heat dash",
+    "Cancel to sidestep with u",
+    "Cancel to block with b"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-f%2Cn%2Cd%2Cdf"
+  },
+  {
+   "id": "Jin-f,n,d,df,UF",
+   "input": "f,n,d,df,UF",
+   "name": null,
+   "parentId": "Jin-f,n,d,df",
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can access wr3 by inputting 3 on frames 1~2",
+    "Can access uf1+2 by inputting 1+2 on frames 1~2",
+    "Unable to act from frames 3~26"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-f%2Cn%2Cd%2Cdf%2CUF"
+  },
+  {
+   "id": "Jin-H.2+3",
+   "input": "H.2+3",
+   "name": "Hellfire Trespass Slayer",
+   "parentId": null,
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 57,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Reversal Break",
+    "Balcony Break",
+    "Transition to attack throw after 1st hit",
+    "Transition to CD automatically on block",
+    "Transition to standing on block with B",
+    "6 chip damage on block",
+    "Jail from 1st attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-H.2%2B3"
+  },
+  {
+   "id": "Jin-H.2+3,4",
+   "input": "H.2+3,4",
+   "name": "Hellfire Darkside Slayer",
+   "parentId": null,
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+32a (-4)",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Reversal Break",
+    "Balcony Break",
+    "7 chip damage on block",
+    "Jail from 1st attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-H.2%2B3%2C4"
+  },
+  {
+   "id": "Jin-H.db+1+2",
+   "input": "H.db+1+2",
+   "name": "Awakened Power Stance",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+23g~+38g",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Weapon ?",
+    "Transition to DVS r34 on hit or block",
+    "Stance moves can be delayed by 9F",
+    "Transition to r44 FC with no input",
+    "Unparryable by traditional parries, Asuka, Nina, etc",
+    "Consumes 300F of remaining Heat time",
+    "Opponent recovers crouching"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-H.db%2B1%2B2"
+  },
+  {
+   "id": "Jin-H.f,F+1+2",
+   "input": "H.f,F+1+2",
+   "name": "Awakened Black Wing",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+24cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Strong Aerial Tailspin",
+    "Transition to DVS r32 on hit or block",
+    "Stance moves can be delayed by 9F",
+    "Transition to r42 FC with no input",
+    "Consumes 240f of Heat time",
+    "Cancel transition and recover Standing with B (-1/+18cg)",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-H.f%2CF%2B1%2B2"
+  },
+  {
+   "id": "Jin-Left throw",
+   "input": "Left throw",
+   "name": "Shoulder Flip",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-Left%20throw"
+  },
+  {
+   "id": "Jin-OTG.d+1+2",
+   "input": "OTG.d+1+2",
+   "name": "Black Out",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "-2 (-10)",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-OTG.d%2B1%2B2"
+  },
+  {
+   "id": "Jin-qcb+1+3",
+   "input": "qcb+1+3",
+   "name": "Complicated Wire",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "0",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1",
+    "Opponent recovers FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-qcb%2B1%2B3"
+  },
+  {
+   "id": "Jin-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Polar Demon Gouge",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation and on hit",
+    "Restores recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-R.df%2B1%2B2"
+  },
+  {
+   "id": "Jin-Right throw",
+   "input": "Right throw",
+   "name": "Over the Limit",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-Right%20throw"
+  },
+  {
+   "id": "Jin-ub+1+2",
+   "input": "ub+1+2",
+   "name": "<div class=\"dotlist\">\n\n* Avenger\n* Konshin Seikenzuki\n</div>",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 75,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+9a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Cancel to r50 with b,b"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ub%2B1%2B2"
+  },
+  {
+   "id": "Jin-ub+4",
+   "input": "ub+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+19a (+9)",
+   "counterHit": "+33a (+23a)",
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ub%2B4"
+  },
+  {
+   "id": "Jin-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Tidal Wave",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Throw break 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-uf%2B1%2B2"
+  },
+  {
+   "id": "Jin-uf+2",
+   "input": "uf+2",
+   "name": "Evading Middle Strike",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-10~-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+6~+7",
+   "counterHit": "+19a (+10)",
+   "notes": [
+    "Balcony break on CH",
+    "Evasive, can avoid some attacks due to built-in sidestep"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-uf%2B2"
+  },
+  {
+   "id": "Jin-uf+3",
+   "input": "uf+3",
+   "name": "Left Spinning Jump Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+6",
+   "counterHit": "+59a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-uf%2B3"
+  },
+  {
+   "id": "Jin-uf+4",
+   "input": "uf+4",
+   "name": "Front Jump Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "[[Jin_combos#Staples|+33a (+23a)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-uf%2B4"
+  },
+  {
+   "id": "Jin-uf,n,4",
+   "input": "uf,n,4",
+   "name": "Delayed Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+32a (+22a)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-uf%2Cn%2C4"
+  },
+  {
+   "id": "Jin-ws1",
+   "input": "ws1",
+   "name": "Solar Plexus Strike",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ws1"
+  },
+  {
+   "id": "Jin-ws1,2",
+   "input": "ws1,2",
+   "name": "Twin Lancer",
+   "parentId": "Jin-ws1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+3c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st hit with 1f delay",
+    "Combo from 1st CH with 10f delay",
+    "Move cannot be interrupted",
+    "Input can be delayed 13f",
+    "Enter ZEN -9 +2c r27 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ws1%2C2"
+  },
+  {
+   "id": "Jin-ws1,3",
+   "input": "ws1,3",
+   "name": null,
+   "parentId": "Jin-ws1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Transition to r26 backdash with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ws1%2C3"
+  },
+  {
+   "id": "Jin-ws1,3,2",
+   "input": "ws1,3,2",
+   "name": null,
+   "parentId": "Jin-ws1,3",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Jail from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ws1%2C3%2C2"
+  },
+  {
+   "id": "Jin-ws1,3,2,1",
+   "input": "ws1,3,2,1",
+   "name": null,
+   "parentId": "Jin-ws1,3,2",
+   "hitLevels": "m,h,m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Jail from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ws1%2C3%2C2%2C1"
+  },
+  {
+   "id": "Jin-ws1,3,2,1,4",
+   "input": "ws1,3,2,1,4",
+   "name": null,
+   "parentId": "Jin-ws1,3,2,1",
+   "hitLevels": "m,h,m,m,l",
+   "lastHit": "l",
+   "startup": 13,
+   "block": {
+    "raw": "-31",
+    "value": -31,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i3 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ws1%2C3%2C2%2C1%2C4"
+  },
+  {
+   "id": "Jin-ws1,3,2,1,4,2",
+   "input": "ws1,3,2,1,4,2",
+   "name": "Kazama Style 6 Hit Combo Redux",
+   "parentId": "Jin-ws1,3,2,1,4",
+   "hitLevels": "m,h,m,m,l,M",
+   "lastHit": "M",
+   "startup": 13,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+15a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Airborne combo from 1st hit (-8d)",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ws1%2C3%2C2%2C1%2C4%2C2"
+  },
+  {
+   "id": "Jin-ws1,3~3",
+   "input": "ws1,3~3",
+   "name": "Solar Plexus Strike > Brazilian Kick",
+   "parentId": "Jin-ws1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+13c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Interrupt with i15 from 1st block",
+    "Interrupt with i4 from 1st hit",
+    "Whiffs vs SSL, SW from 1st block",
+    "Enter Breaking Step +2 +9c with DF",
+    "+16a on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ws1%2C3~3"
+  },
+  {
+   "id": "Jin-ws2",
+   "input": "ws2",
+   "name": "Crouching Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "[[Jin_combos#Staples|+39a (+29)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ws2"
+  },
+  {
+   "id": "Jin-ws3",
+   "input": "ws3",
+   "name": "Bamboo Splitter",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+10g",
+   "counterHit": "+22a",
+   "notes": [
+    "Homing",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ws3"
+  },
+  {
+   "id": "Jin-ws4",
+   "input": "ws4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ws4"
+  },
+  {
+   "id": "Jin-ws4,4",
+   "input": "ws4,4",
+   "name": "Double Cross Kicks",
+   "parentId": "Jin-ws4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 1f delay",
+    "Interrupt with i1 from 1st block",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ws4%2C4"
+  },
+  {
+   "id": "Jin-ZEN.1",
+   "input": "ZEN.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ZEN.1"
+  },
+  {
+   "id": "Jin-ZEN.1+2",
+   "input": "ZEN.1+2",
+   "name": "Low Chop > Karmic Epicenter",
+   "parentId": null,
+   "hitLevels": "L,t",
+   "lastHit": "t",
+   "startup": 21,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Wall Crush +8 on hit",
+    "Transition to attack throw on standing hit from the front",
+    "Transition to +5 CD with DF after throw"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ZEN.1%2B2"
+  },
+  {
+   "id": "Jin-ZEN.1,2",
+   "input": "ZEN.1,2",
+   "name": "Brimstone Bite",
+   "parentId": "Jin-ZEN.1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+32a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +36a (+26)",
+    "Balcony Break",
+    "Combo from 1st hit with 6f delay",
+    "Interrupt with i5 from 1st block",
+    "Input can be delayed 12f",
+    "Move can be delayed 11f",
+    "Cancel to Breaking Step -22 -11 r40 with DF on frame 20"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ZEN.1%2C2"
+  },
+  {
+   "id": "Jin-ZEN.1,3",
+   "input": "ZEN.1,3",
+   "name": "Kazama Style Leg Strike Flurry",
+   "parentId": "Jin-ZEN.1",
+   "hitLevels": "m,h,t",
+   "lastHit": "t",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i6 from 1st block",
+    "Whiffs vs SSR from 1st block",
+    "Transition to attack throw on standing or airborne hit",
+    "+33a (+18) on side hit",
+    "+18a (+11) and balcony break on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ZEN.1%2C3"
+  },
+  {
+   "id": "Jin-ZEN.2",
+   "input": "ZEN.2",
+   "name": "Fiendish Claw",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+17a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Strong Aerial Tailspin",
+    "6 chip damage on block",
+    "+0 on block and 8 chip damage after absorbing an attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ZEN.2"
+  },
+  {
+   "id": "Jin-ZEN.3",
+   "input": "ZEN.3",
+   "name": "Halberd Heel",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+10g",
+   "counterHit": "+22a",
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "+17a (+8) on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ZEN.3"
+  },
+  {
+   "id": "Jin-ZEN.3+4",
+   "input": "ZEN.3+4",
+   "name": "Black Wing Bolt",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 21,
+   "block": {
+    "raw": "+9g~+15g",
+    "value": 15,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+19a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Enter Breaking Step +8 +18a (+8) r32 with DF on frame 40",
+    "10 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ZEN.3%2B4"
+  },
+  {
+   "id": "Jin-ZEN.4",
+   "input": "ZEN.4",
+   "name": "Corpse Crusher",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 27,
+   "block": {
+    "raw": "+2~+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+17d~+23d",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ZEN.4"
+  },
+  {
+   "id": "Jin-ZEN.u+1",
+   "input": "ZEN.u+1",
+   "name": "Black Wing Rondo",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+31a (+21)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-ZEN.u%2B1"
+  }
+ ]
+}

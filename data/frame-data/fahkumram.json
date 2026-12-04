@@ -1,0 +1,3739 @@
+{
+ "character": "Fahkumram",
+ "slug": "fahkumram",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Fahkumram-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-1"
+  },
+  {
+   "id": "Fahkumram-1,1",
+   "input": "1,1",
+   "name": "Jab > Elbow Scythe",
+   "parentId": "Fahkumram-1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+8c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Elbow",
+    "Combo from 1st CH with 2F delay",
+    "Interrupt with i3 from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 2F",
+    "+10a on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-1%2C1"
+  },
+  {
+   "id": "Fahkumram-1,2",
+   "input": "1,2",
+   "name": "Left Right Combo",
+   "parentId": "Fahkumram-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with 2f delay",
+    "Combo from 1st hit with 2F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-1%2C2"
+  },
+  {
+   "id": "Fahkumram-1,2,1",
+   "input": "1,2,1",
+   "name": null,
+   "parentId": "Fahkumram-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Move cannot be interrupted",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 12F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-1%2C2%2C1"
+  },
+  {
+   "id": "Fahkumram-1,2,1,4",
+   "input": "1,2,1,4",
+   "name": "Ban Chiang Combination",
+   "parentId": "Fahkumram-1,2,1",
+   "hitLevels": "h,h,m,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 51,
+   "hit": "+13a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Knee",
+    "Combo from 3rd hit with 10f delay",
+    "Interrupt with i4 from 1st block",
+    "Recovers 3F faster on hit (t95 r31)",
+    "Move can be delayed 10f",
+    "Input can be delayed 12f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-1%2C2%2C1%2C4"
+  },
+  {
+   "id": "Fahkumram-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can&#039;t block for 5 seconds",
+    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
+    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Attacks taken will be CH for 5 seconds"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Fahkumram-1,2,4",
+   "input": "1,2,4",
+   "name": null,
+   "parentId": "Fahkumram-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Move cannot be interrupted",
+    "Recovers 3F faster on hit (t63 r24)",
+    "Move cannot be delayed",
+    "Input can be delayed 2f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-1%2C2%2C4"
+  },
+  {
+   "id": "Fahkumram-1,2,4,3",
+   "input": "1,2,4,3",
+   "name": "Left Right Combo > Thunderstorm",
+   "parentId": "Fahkumram-1,2,4",
+   "hitLevels": "h,h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+6",
+   "counterHit": "+29a",
+   "notes": [
+    "Balcony Break (airborne)",
+    "Combo from 3rd hit",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-1%2C2%2C4%2C3"
+  },
+  {
+   "id": "Fahkumram-1,2,4,3~4",
+   "input": "1,2,4,3~4",
+   "name": "Left Right Combo > Erupting Knee",
+   "parentId": "Fahkumram-1,2,4",
+   "hitLevels": "h,h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+9",
+   "counterHit": "[[Fahkumram_combos#Mini-combos|+44a]]",
+   "notes": [
+    "Knee",
+    "i36~37 effective startup (cancel takes 15F)",
+    "Shift to Erupting Knee Convergence",
+    "Interrupt with i17 from 3rd block",
+    "Interrupt with i5 from 3rd hit",
+    "Whiffs vs delayed SSR, SWR from 1st block (SSR and SWR must be delayed by ~1-9F)",
+    "Can be charged with up to 24F charge (i32~33)",
+    "Move can be delayed by 2F",
+    "Cancel input can be delayed by 16F",
+    "Recovers 2f slower on block (t101 r25)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-1%2C2%2C4%2C3~4"
+  },
+  {
+   "id": "Fahkumram-1,2,4,3~4*",
+   "input": "1,2,4,3~4*",
+   "name": "Left Right Combo > Charged Erupting Knee",
+   "parentId": "Fahkumram-1,2,4",
+   "hitLevels": "h,h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+73a (+57)",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Instant Tornado on hit",
+    "i51~52 effective startup (cancel takes 15F)",
+    "Interrupt with i32 from 3rd block",
+    "Interrupt with i20 from 3rd hit",
+    "Whiffs vs SS, SW from 3rd block or hit (SSR/SWR more consistent on big bodies)",
+    "10 chip damage on block",
+    "Move can be delayed by 2F",
+    "Cancel input can be delayed by 16F",
+    "Cancel to FC r20 cs6~20 with F at frames 17~25 of charge (Eruption Feint)",
+    "Cannot block i33/i21 from 3rd block/hit",
+    "Power up with GRF (Fatal Erupting Knee)",
+    "Consumes 300F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-1%2C2%2C4%2C3~4*"
+  },
+  {
+   "id": "Fahkumram-1,2,4,3~4*~B",
+   "input": "1,2,4,3~4*~B",
+   "name": "Left Right Combo > Eruption Maw",
+   "parentId": "Fahkumram-1,2,4",
+   "hitLevels": "h,h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "i53 effective startup (1st cancel takes 15F, 2nd cancel takes 16F)",
+    "Interrupt with i34 from 3rd block",
+    "Interrupt with i22 from 3rd hit",
+    "Input B during frames 17~25 of charge",
+    "Move can be delayed by 8F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-1%2C2%2C4%2C3~4*~B"
+  },
+  {
+   "id": "Fahkumram-1,2,4,4",
+   "input": "1,2,4,4",
+   "name": "Left Right Combo > Twin Bolts",
+   "parentId": "Fahkumram-1,2,4",
+   "hitLevels": "h,h,h,L",
+   "lastHit": "L",
+   "startup": 10,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "-4",
+   "counterHit": "+0d",
+   "notes": [
+    "Combo from 3rd hit",
+    "Interrupt with i6 from 3rd block",
+    "-4c on crouching hit",
+    "3F timestop on CH",
+    "Shift to attack throw Murderous Sweep and gain GRF on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-1%2C2%2C4%2C4"
+  },
+  {
+   "id": "Fahkumram-1+3",
+   "input": "1+3",
+   "name": "Killer Sweep",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-1%2B3"
+  },
+  {
+   "id": "Fahkumram-1,4",
+   "input": "1,4",
+   "name": "Jab > High Kick",
+   "parentId": "Fahkumram-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 2F delay",
+    "Move cannot be interrupted",
+    "Move cannot be delayed",
+    "Input can be delayed by 2F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-1%2C4"
+  },
+  {
+   "id": "Fahkumram-2",
+   "input": "2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-2"
+  },
+  {
+   "id": "Fahkumram-2,1",
+   "input": "2,1",
+   "name": "Double Elbow Strike",
+   "parentId": "Fahkumram-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+15a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Combo from 1st hit with 5F delay",
+    "Interrupt with i1 from 1st block",
+    "Recovers 3F faster on hit (t63 r29)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-2%2C1"
+  },
+  {
+   "id": "Fahkumram-2,3",
+   "input": "2,3",
+   "name": "Double Blast",
+   "parentId": "Fahkumram-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+27a (+17)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH",
+    "Interrupt with i12 from 1st block",
+    "Move can be delayed by 5F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-2%2C3"
+  },
+  {
+   "id": "Fahkumram-2+4",
+   "input": "2+4",
+   "name": "Raging Knee",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "Sideswaps on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-2%2B4"
+  },
+  {
+   "id": "Fahkumram-3",
+   "input": "3",
+   "name": "Ayutthaya",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+2",
+   "counterHit": "+9",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-3"
+  },
+  {
+   "id": "Fahkumram-3,1",
+   "input": "3,1",
+   "name": null,
+   "parentId": "Fahkumram-3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 2F delay",
+    "Move cannot be interrupted",
+    "Move cannot be delayed",
+    "Input can be delayed by 2F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-3%2C1"
+  },
+  {
+   "id": "Fahkumram-3,1,2",
+   "input": "3,1,2",
+   "name": "Ayutthaya Piercing Thunder",
+   "parentId": "Fahkumram-3,1",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "[[Fahkumram_combos#Mini-combos|+38d (+30)]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Combo from 2nd CH with 6F delay",
+    "Interrupt with i3 from 2nd block",
+    "Move can be delayed by 5F",
+    "Input can be delayed by 6F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-3%2C1%2C2"
+  },
+  {
+   "id": "Fahkumram-3,1,4",
+   "input": "3,1,4",
+   "name": "Ayutthaya Roaring Thunder",
+   "parentId": "Fahkumram-3,1",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+8a (-1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 6F delay",
+    "Interrupt with i3 from 2nd block",
+    "Move can be delayed by 5F",
+    "Input can be delayed by 6F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-3%2C1%2C4"
+  },
+  {
+   "id": "Fahkumram-3,1,d+4",
+   "input": "3,1,d+4",
+   "name": "Ayutthaya Rumbling Thunder",
+   "parentId": "Fahkumram-3,1",
+   "hitLevels": "m,h,L",
+   "lastHit": "L",
+   "startup": 13,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "-4",
+   "counterHit": "+0d",
+   "notes": [
+    "Combo from 2nd CH with 6F delay",
+    "Interrupt with i2 from 2nd block",
+    "-4c on crouching hit",
+    "Shift to attack throw Murderous Sweep and gain GRF on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-3%2C1%2Cd%2B4"
+  },
+  {
+   "id": "Fahkumram-3+4",
+   "input": "3+4",
+   "name": "Heavy Middle Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+18a (+9)",
+   "counterHit": "[[Fahkumram_combos#Staples|+58a]]",
+   "notes": [
+    "Balcony Break",
+    "Has good right sidestep tracking",
+    "Crumple stun",
+    "4F timestop on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-3%2B4"
+  },
+  {
+   "id": "Fahkumram-3,4",
+   "input": "3,4",
+   "name": "Ayutthaya Rush",
+   "parentId": "Fahkumram-3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+24g",
+   "counterHit": "[[Fahkumram_combos#Mini-combos|+34d (+26)]]",
+   "notes": [
+    "Knee",
+    "Balcony Break on CH",
+    "Combo from 1st CH with 7F delay",
+    "Interrupt with i1 from 1st block",
+    "Move can be delayed by 5F",
+    "Input can be delayed by 7F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-3%2C4"
+  },
+  {
+   "id": "Fahkumram-3,4~3",
+   "input": "3,4~3",
+   "name": "Ayutthaya > Tornado Kick",
+   "parentId": "Fahkumram-3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+9",
+   "counterHit": "[[Fahkumram_combos#Mini-combos|+37d (+29)]]",
+   "notes": [
+    "Tornado",
+    "Balcony Break on CH",
+    "i34 effective startup (Cancel takes 16F)",
+    "Shift to Tornado Kick Convergence",
+    "Combo from 1st CH with 3F delay (3,4 input) or 14F charge (i19)",
+    "Interrupt with i16 from 1st block",
+    "Interrupt with i5 from 1st hit",
+    "Whiffs vs SWR from 1st block (Inconsistent with big bodies)",
+    "Move cannot be delayed",
+    "Cancel input can be delayed by 15F",
+    "Can be charged with up to 24F charge (i29)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-3%2C4~3"
+  },
+  {
+   "id": "Fahkumram-3,4~3*",
+   "input": "3,4~3*",
+   "name": "Ayutthaya > Charged Tornado Kick",
+   "parentId": "Fahkumram-3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+70a (+54)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "i52 effective startup (Cancel takes 16F)",
+    "25F minimum charge",
+    "Interrupt with i34 from 1st block",
+    "Interrupt with i23/i16 from 1st hit/CH",
+    "Whiffs vs SS, SW from 1st block or hit/CH",
+    "Cancel to FC r20 cs6~20 with F at frames 21~25 of charge (Tornado Feint)",
+    "Cannot block i39/i28/i21 from 1st block/hit/CH",
+    "9 chip damage on block",
+    "Power up with GRF (Fatal Tornado Kick)",
+    "Consumes 300F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-3%2C4~3*"
+  },
+  {
+   "id": "Fahkumram-3,4~3*~B",
+   "input": "3,4~3*~B",
+   "name": "Ayutthaya > Tornado Maw",
+   "parentId": "Fahkumram-3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "i54~55 effective startup (1st cancel takes 16F, 2nd cancel takes 16F)",
+    "Interrupt with i36 from 1st block",
+    "Interrupt with i25/i18 from 1st hit/CH",
+    "Input B during frames 17~25 of charge",
+    "Move can be delayed by 8F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-3%2C4~3*~B"
+  },
+  {
+   "id": "Fahkumram-3,4:4",
+   "input": "3,4:4",
+   "name": "Ayutthaya Night Thunder (bluespark)",
+   "parentId": "Fahkumram-3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+13g",
+   "counterHit": "+30a",
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Strong Aerial Tailspin",
+    "i32~33 effective startup (Cancel takes 16F)",
+    "Input 4 during frames 14~16 of 3,4",
+    "Combo from 1st CH with 7F delay (3,4 input) or 3F delay (3,4~4 input)",
+    "Interrupt with i14 from 1st block",
+    "Interrupt with i3 from 1st hit",
+    "Cancel input can be delayed by 2F",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-3%2C4%3A4"
+  },
+  {
+   "id": "Fahkumram-3,4~4",
+   "input": "3,4~4",
+   "name": "Ayutthaya Night Thunder",
+   "parentId": "Fahkumram-3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+13g",
+   "counterHit": "+30a",
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Strong Aerial Tailspin",
+    "i29~30 effective startup (Cancel takes 13F)",
+    "Combo from 1st CH with 7F delay (3,4 input) or 3F delay (3,4~4 input)",
+    "Interrupt with i11 from 1st block",
+    "Cancel input can be delayed by 12F",
+    "6 chip damage on block",
+    "Just frame input 3,4:4: input 4 during frames 14~16 of 3,4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-3%2C4~4"
+  },
+  {
+   "id": "Fahkumram-4",
+   "input": "4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Recovers 3F faster on hit (t39 r27)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-4"
+  },
+  {
+   "id": "Fahkumram-4,3",
+   "input": "4,3",
+   "name": "Thunderstorm",
+   "parentId": "Fahkumram-4",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+6",
+   "counterHit": "+29a",
+   "notes": [
+    "Combo from 1st hit",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-4%2C3"
+  },
+  {
+   "id": "Fahkumram-4,3~4",
+   "input": "4,3~4",
+   "name": "Erupting Knee",
+   "parentId": "Fahkumram-4",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+9",
+   "counterHit": "[[Fahkumram_combos#Mini-combos|+44a]]",
+   "notes": [
+    "Knee",
+    "i36~37 effective startup (cancel takes 15F)",
+    "Shift to Erupting Knee Convergence",
+    "Interrupt with i17 from 1st block",
+    "Interrupt with i5 from 1st hit",
+    "Whiffs vs delayed SSR, SWR from 1st block (SSR and SWR must be delayed by ~1-9F)",
+    "Can be charged with up to 24F charge (i32~33)",
+    "Move can be delayed by 2F",
+    "Cancel input can be delayed by 16F",
+    "Recovers 2F slower on block (t74 r25)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-4%2C3~4"
+  },
+  {
+   "id": "Fahkumram-4,3~4*",
+   "input": "4,3~4*",
+   "name": "Charged Erupting Knee",
+   "parentId": "Fahkumram-4",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+73a (+57)",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Instant Tornado on hit",
+    "i51~52 effective startup (cancel takes 15F)",
+    "Interrupt with i32 from 1st block",
+    "Interrupt with i20 from 1st hit",
+    "Whiffs vs SS, SW from 1st block or hit (SSR/SWR more consistent on big bodies)",
+    "10 chip damage on block",
+    "Move can be delayed by 2F",
+    "Cancel input can be delayed by 16F",
+    "Cancel to FC r20 cs6~20 with F at frames 17~25 of charge (Eruption Feint)",
+    "Cannot block i33/i21 from 1st block/hit",
+    "Power up with GRF (Fatal Erupting Knee)",
+    "Consumes 300F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-4%2C3~4*"
+  },
+  {
+   "id": "Fahkumram-4,3~4*~B",
+   "input": "4,3~4*~B",
+   "name": "Eruption Maw",
+   "parentId": "Fahkumram-4",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "i53 effective startup (1st cancel takes 15F, 2nd cancel takes 16F)",
+    "Input B during frames 17~25 of charge",
+    "Interrupt with i34 from 1st block",
+    "Interrupt with i22 from 1st hit",
+    "Move can be delayed by 8F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-4%2C3~4*~B"
+  },
+  {
+   "id": "Fahkumram-4,4",
+   "input": "4,4",
+   "name": "Twin Bolts",
+   "parentId": "Fahkumram-4",
+   "hitLevels": "h,L",
+   "lastHit": "L",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "-4",
+   "counterHit": "+0d",
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i6 from 1st block",
+    "-4c on crouching hit",
+    "3F timestop on CH",
+    "Shift to attack throw Murderous Sweep and gain GRF on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-4%2C4"
+  },
+  {
+   "id": "Fahkumram-b+1",
+   "input": "b+1",
+   "name": "Surging Elbow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Fahkumram_combos#Mini-combos|+34a]]",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Jab evasion (frames 8 to 11?)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-b%2B1"
+  },
+  {
+   "id": "Fahkumram-b+1+3",
+   "input": "b+1+3",
+   "name": "Triple Vengeance",
+   "parentId": null,
+   "hitLevels": "m,m,h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+19a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Kick parry; parries high, mid and low kicks",
+    "Shift to attack throw on successful parry"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-b%2B1%2B3"
+  },
+  {
+   "id": "Fahkumram-b+1+4",
+   "input": "b+1+4",
+   "name": "Maximum Voltage",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 60,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+9a",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Unblockable",
+    "20f timestop on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-b%2B1%2B4"
+  },
+  {
+   "id": "Fahkumram-b+2",
+   "input": "b+2",
+   "name": "Backhand Blow",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-b%2B2"
+  },
+  {
+   "id": "Fahkumram-b+2,1",
+   "input": "b+2,1",
+   "name": "Backhand Blow > Piercing Bolt",
+   "parentId": "Fahkumram-b+2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+15a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Interrupt with i2 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-b%2B2%2C1"
+  },
+  {
+   "id": "Fahkumram-b+2+4",
+   "input": "b+2+4",
+   "name": "Force Interrupt",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Parries high and mid punches",
+    "Grants GRF on successful parry",
+    "Regain 10 recoverable health on successful parry"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-b%2B2%2B4"
+  },
+  {
+   "id": "Fahkumram-b+3",
+   "input": "b+3",
+   "name": "Thundershock Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+15a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Homing",
+    "Balcony Break",
+    "5 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-b%2B3"
+  },
+  {
+   "id": "Fahkumram-b+3+4",
+   "input": "b+3+4",
+   "name": "Heavy Teep",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+3",
+   "counterHit": "[[Fahkumram_combos#Mini-combos|+33d (+25)]]",
+   "notes": [
+    "Balcony Break on counterhit",
+    "Recovers 2F faster on hit (t49 r31)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-b%2B3%2B4"
+  },
+  {
+   "id": "Fahkumram-b+4",
+   "input": "b+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-b%2B4"
+  },
+  {
+   "id": "Fahkumram-b+4,3",
+   "input": "b+4,3",
+   "name": null,
+   "parentId": "Fahkumram-b+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Combo from 1st hit with 1F delay",
+    "Interrupt with i5 from 1st block",
+    "-1c on crouching hit",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-b%2B4%2C3"
+  },
+  {
+   "id": "Fahkumram-b+4,3,2",
+   "input": "b+4,3,2",
+   "name": "Triple Crush",
+   "parentId": "Fahkumram-b+4,3",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 49,
+   "hit": "+16a",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Elbow",
+    "Interrupt with i13 from 1st block",
+    "Grants GRF on hit",
+    "20f timestop on hit",
+    "Move cannot be delayed",
+    "Input can be delayed by 4F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-b%2B4%2C3%2C2"
+  },
+  {
+   "id": "Fahkumram-Back Throw",
+   "input": "Back Throw",
+   "name": "Checkmate",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable throw"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-Back%20Throw"
+  },
+  {
+   "id": "Fahkumram-b,f+4",
+   "input": "b,f+4",
+   "name": "Lashing Squall",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "[[Fahkumram_combos#Staples|+47a]]",
+   "counterHit": null,
+   "notes": [
+    "Reversal Break",
+    "Has good left sidestep tracking",
+    "Crumple stun",
+    "20f timestop on hit",
+    "Recovers 3f faster on hit (t57 r38)",
+    "10 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-b%2Cf%2B4"
+  },
+  {
+   "id": "Fahkumram-CH d+4",
+   "input": "d+4 (counterhit)",
+   "name": "Murderous Sweep",
+   "parentId": null,
+   "hitLevels": "L, t",
+   "lastHit": "t",
+   "startup": 14,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": null,
+   "counterHit": "+0d",
+   "notes": [
+    "Grants GRF on hit",
+    "Shifts to throw on front grounded CH",
+    "3F timestop on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-CH%20d%2B4"
+  },
+  {
+   "id": "Fahkumram-d+1",
+   "input": "d+1",
+   "name": "Lightning Elbow",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+8c",
+   "counterHit": "[[Fahkumram_combos#Mini-combos|+13c]]",
+   "notes": [
+    "Elbow",
+    "4f timestop on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-d%2B1"
+  },
+  {
+   "id": "Fahkumram-d+2",
+   "input": "d+2",
+   "name": "Quick Low Elbow",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-d%2B2"
+  },
+  {
+   "id": "Fahkumram-d+3",
+   "input": "d+3",
+   "name": "Left Low Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "-5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-d%2B3"
+  },
+  {
+   "id": "Fahkumram-d+3,4",
+   "input": "d+3,4",
+   "name": null,
+   "parentId": "Fahkumram-d+3",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH with 1F delay",
+    "Interrupt with i1 from 1st block",
+    "Recovers 3F faster on hit (t61 r24)",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-d%2B3%2C4"
+  },
+  {
+   "id": "Fahkumram-d+3,4,3",
+   "input": "d+3,4,3",
+   "name": "Left Low Kick > Thunderstorm",
+   "parentId": "Fahkumram-d+3,4",
+   "hitLevels": "L,h,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+6",
+   "counterHit": "+29a",
+   "notes": [
+    "Balcony Break (airborne)",
+    "Combo from 1st CH or 2nd hit",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-d%2B3%2C4%2C3"
+  },
+  {
+   "id": "Fahkumram-d+3,4,3~4",
+   "input": "d+3,4,3~4",
+   "name": "Left Low Kick > Erupting Knee",
+   "parentId": "Fahkumram-d+3,4",
+   "hitLevels": "L,h,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+9",
+   "counterHit": "[[Fahkumram_combos#Mini-combos|+44a]]",
+   "notes": [
+    "Knee",
+    "i36~37 effective startup (cancel takes 15F)",
+    "Shift to Erupting Knee Convergence",
+    "Interrupt with i17 from 2nd block",
+    "Interrupt with i5 from 2nd hit",
+    "Whiffs vs delayed SSR, SWR from 2nd block (SSR and SWR must be delayed by ~1-9F)",
+    "Can be charged with up to 24F charge (i32~33)",
+    "Move can be delayed by 2F",
+    "Cancel input can be delayed by 16F",
+    "Recovers 2f slower on block (t99 r25)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-d%2B3%2C4%2C3~4"
+  },
+  {
+   "id": "Fahkumram-d+3,4,3~4*",
+   "input": "d+3,4,3~4*",
+   "name": "Left Low Kick > Charged Erupting Knee",
+   "parentId": "Fahkumram-d+3,4",
+   "hitLevels": "L,h,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+73a (+57)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Knee",
+    "Instant Tornado on hit",
+    "i51~52 effective startup (cancel takes 15F)",
+    "Interrupt with i32 from 2nd block",
+    "Interrupt with i20 from 2nd hit",
+    "Whiffs vs SS, SW from 2nd block or hit (SSR/SWR more consistent on big bodies)",
+    "10 chip damage on block",
+    "Move can be delayed by 2F",
+    "Cancel input can be delayed by 16F",
+    "Cancel to FC r20 cs6~20 with F at frames 17~25 of charge (Eruption Feint)",
+    "Cannot block i33/i21 from 2nd block/hit",
+    "Power up with GRF (Fatal Erupting Knee)",
+    "Consumes 300F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-d%2B3%2C4%2C3~4*"
+  },
+  {
+   "id": "Fahkumram-d+3,4,3~4*~B",
+   "input": "d+3,4,3~4*~B",
+   "name": "Left Low Kick > Eruption Maw",
+   "parentId": "Fahkumram-d+3,4",
+   "hitLevels": "L,h,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "i53 effective startup (1st cancel takes 15F, 2nd cancel takes 16F)",
+    "Interrupt with i34 from 2nd block",
+    "Interrupt with i22 from 2nd hit",
+    "Input B during frames 17~25 of charge",
+    "Move can be delayed by 8F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-d%2B3%2C4%2C3~4*~B"
+  },
+  {
+   "id": "Fahkumram-d+3,4,4",
+   "input": "d+3,4,4",
+   "name": "Left Low Kick > Twin Bolts",
+   "parentId": "Fahkumram-d+3,4",
+   "hitLevels": "L,h,L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "-4",
+   "counterHit": "+0d",
+   "notes": [
+    "Combo from 2nd hit",
+    "Interrupt with i6 from 2nd block",
+    "-4c on crouching hit",
+    "3F timestop on CH",
+    "Shift to attack throw Murderous Sweep and gain GRF on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-d%2B3%2C4%2C4"
+  },
+  {
+   "id": "Fahkumram-d+4",
+   "input": "d+4",
+   "name": "Rumbling Thunder",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 14,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "-4",
+   "counterHit": "+0d",
+   "notes": [
+    "Shift to attack throw Murderous Sweep and gain GRF on CH",
+    "3f timestop on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-d%2B4"
+  },
+  {
+   "id": "Fahkumram-db+1",
+   "input": "db+1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r24 cs1~25 with f at frame 25",
+    "+6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-db%2B1"
+  },
+  {
+   "id": "Fahkumram-db+2",
+   "input": "db+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "High evasion (frames 9 to 13?)",
+    "+1c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-db%2B2"
+  },
+  {
+   "id": "Fahkumram-db+2,2",
+   "input": "db+2,2",
+   "name": "Lightning Rod",
+   "parentId": "Fahkumram-db+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Combo from 1st hit",
+    "Interrupt with i6 from 1st block",
+    "Links to 10-hit string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-db%2B2%2C2"
+  },
+  {
+   "id": "Fahkumram-db+2,2,3",
+   "input": "db+2,2,3",
+   "name": "3rd Hit",
+   "parentId": "Fahkumram-db+2,2",
+   "hitLevels": "m,m,L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-20",
+    "value": -20,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "-9",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "Interrupt with i9 from 2nd block",
+    "Similar move to d+3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-db%2B2%2C2%2C3"
+  },
+  {
+   "id": "Fahkumram-db+2,2,3,4",
+   "input": "db+2,2,3,4",
+   "name": "4th Hit",
+   "parentId": "Fahkumram-db+2,2,3",
+   "hitLevels": "m,m,L,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-20",
+    "value": -20,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "-8",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break on airborne hit",
+    "10-hit combo string",
+    "Interrupt with i1 from 3rd block",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F",
+    "i21 effective startup",
+    "Similar move to d+3,4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-db%2B2%2C2%2C3%2C4"
+  },
+  {
+   "id": "Fahkumram-db+2,2,3,4,3",
+   "input": "db+2,2,3,4,3",
+   "name": "5th Hit",
+   "parentId": "Fahkumram-db+2,2,3,4",
+   "hitLevels": "m,m,L,h,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-22",
+    "value": -22,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "-9",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "Combo from 4th hit",
+    "Move cannot be interrupted",
+    "Similar move to d+3,4,3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-db%2B2%2C2%2C3%2C4%2C3"
+  },
+  {
+   "id": "Fahkumram-db+2,2,3,4,3,4",
+   "input": "db+2,2,3,4,3,4",
+   "name": "6th Hit",
+   "parentId": "Fahkumram-db+2,2,3,4,3",
+   "hitLevels": "m,m,L,h,h,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-21",
+    "value": -21,
+    "crouch": false
+   },
+   "damage": 65,
+   "hit": "-10",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "10-hit combo string",
+    "Interrupt with i6 from 5th block",
+    "Whiffs vs SSR from 5th block",
+    "Similar move to b+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-db%2B2%2C2%2C3%2C4%2C3%2C4"
+  },
+  {
+   "id": "Fahkumram-db+2,2,3,4,3,4,3",
+   "input": "db+2,2,3,4,3,4,3",
+   "name": "7th Hit",
+   "parentId": "Fahkumram-db+2,2,3,4,3,4",
+   "hitLevels": "m,m,L,h,h,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 75,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "10-hit combo string",
+    "Combo from 6th hit with 1F delay",
+    "Interrupt with i5 from 6th block",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F",
+    "Similar move to b+4,3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-db%2B2%2C2%2C3%2C4%2C3%2C4%2C3"
+  },
+  {
+   "id": "Fahkumram-db+2,2,3,4,3,4,3,2",
+   "input": "db+2,2,3,4,3,4,3,2",
+   "name": "8th Hit",
+   "parentId": "Fahkumram-db+2,2,3,4,3,4,3",
+   "hitLevels": "m,m,L,h,h,m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-20",
+    "value": -20,
+    "crouch": false
+   },
+   "damage": 90,
+   "hit": "+15a",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Knee",
+    "10-hit combo string",
+    "Combo from 7th CH with 1F delay",
+    "Interrupt with i12 from 7th block",
+    "Whiffs vs SSR from 7th block",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F",
+    "Similar move to b+3,4,2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-db%2B2%2C2%2C3%2C4%2C3%2C4%2C3%2C2"
+  },
+  {
+   "id": "Fahkumram-db+2,2,3,4,3,4,3,2,3",
+   "input": "db+2,2,3,4,3,4,3,2,3",
+   "name": "9th Hit",
+   "parentId": "Fahkumram-db+2,2,3,4,3,4,3,2",
+   "hitLevels": "m,m,L,h,h,m,m,m,L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 107,
+   "hit": "+16a / (+6a (-1))",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "Airborne combo from 7th CH or 8th hit (+6a (-1))",
+    "Interrupt with i6 from 8th block",
+    "Similar move to f,F+4~3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-db%2B2%2C2%2C3%2C4%2C3%2C4%2C3%2C2%2C3"
+  },
+  {
+   "id": "Fahkumram-db+2,2,3,4,3,4,3,2,3,2",
+   "input": "db+2,2,3,4,3,4,3,2,3,2",
+   "name": "10 Hit Combo",
+   "parentId": "Fahkumram-db+2,2,3,4,3,4,3,2,3",
+   "hitLevels": "m,m,L,h,h,m,m,m,L,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-30",
+    "value": -30,
+    "crouch": false
+   },
+   "damage": 151,
+   "hit": "+19a (+9) / +0a (-7) / +3a (-4)",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "10-hit combo string",
+    "Airborne combo from 9th hit with 2F delay (+0a (-7))",
+    "Airborne combo from 7th CH or 8th hit with 2F delay (+3a (-4))",
+    "Interrupt with i7 from 9th block",
+    "Whiffs vs SSR from 9th block",
+    "Move cannot be delayed",
+    "Input can be delayed by 2F",
+    "Similar move to f,F+4~3,2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-db%2B2%2C2%2C3%2C4%2C3%2C4%2C3%2C2%2C3%2C2"
+  },
+  {
+   "id": "Fahkumram-db+3+4",
+   "input": "db+3+4",
+   "name": "Encroaching Storm",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 30,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+15a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Sidesteps to the right"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-db%2B3%2B4"
+  },
+  {
+   "id": "Fahkumram-db+4",
+   "input": "db+4",
+   "name": "Haang Jora Khee",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "[[Fahkumram_combos#Mini-combos|+35a]]",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "2nd active frame is inactive when blocked on 1st active frame",
+    "Recovers 2F slower on block (t53 r33)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-db%2B4"
+  },
+  {
+   "id": "Fahkumram-df+1",
+   "input": "df+1",
+   "name": "Aiyara",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B1"
+  },
+  {
+   "id": "Fahkumram-df+1,2",
+   "input": "df+1,2",
+   "name": "Aiyara Combination: Mid",
+   "parentId": "Fahkumram-df+1",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+12a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Elbow",
+    "i29~30 effective startup",
+    "Combo from 1st hit with 3F delay",
+    "Interrupt with i7 from 1st block",
+    "Grants GRF on hit",
+    "20f timestop on hit",
+    "Move can be delayed by 2F",
+    "Input can be delayed by 4F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B1%2C2"
+  },
+  {
+   "id": "Fahkumram-df+1,4",
+   "input": "df+1,4",
+   "name": "Aiyara Combination: High",
+   "parentId": "Fahkumram-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+20a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +62a (+42)",
+    "Knee",
+    "Balcony Break",
+    "Combo from 1st hit with 4F delay",
+    "Interrupt with i3 from 1st block",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B1%2C4"
+  },
+  {
+   "id": "Fahkumram-df+1,4~3",
+   "input": "df+1,4~3",
+   "name": "Aiyara > Tornado Kick",
+   "parentId": "Fahkumram-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+9",
+   "counterHit": "[[Fahkumram_combos#Mini-combos|+37d (+29)]]",
+   "notes": [
+    "Tornado",
+    "Balcony Break on CH",
+    "i40 effective startup (Cancel takes 22F)",
+    "Shift to Tornado Kick Convergence",
+    "Interrupt with i18 from 1st block",
+    "Interrupt with i9 from 1st hit",
+    "Whiffs vs SSR, SWR from 1st block (SWR less inconsistent w/ big bodies)",
+    "Whiffs vs SSR from 1st hit (inconsistent)",
+    "Cancel input can be delayed by 21F",
+    "Can be charged with up to 24F charge (i29)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B1%2C4~3"
+  },
+  {
+   "id": "Fahkumram-df+1,4~3*",
+   "input": "df+1,4~3*",
+   "name": "Aiyara > Charged Tornado Kick",
+   "parentId": "Fahkumram-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+70a (+54)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "i58 effective startup (Cancel takes 22F)",
+    "25F minimum charge",
+    "Interrupt with i36 from 1st block",
+    "Interrupt with i27 from 1st hit",
+    "Whiffs vs SS, SW from 1st block or hit",
+    "10 chip damage on block",
+    "Cancel to FC r20 cs6~20 with F at frames 21~25 of charge (Tornado Feint)",
+    "Cannot block i41/i32 from 1st block/hit",
+    "Power up with GRF (Fatal Tornado Kick)",
+    "Consumes 300F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B1%2C4~3*"
+  },
+  {
+   "id": "Fahkumram-df+1,4~3*~B",
+   "input": "df+1,4~3*~B",
+   "name": "Aiyara > Tornado Maw",
+   "parentId": "Fahkumram-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "i60~61 effective startup (1st cancel takes 22F, 2nd cancel takes 16F)",
+    "Interrupt with i38 from 1st block",
+    "Interrupt with i29 from 1st hit",
+    "Input B during frames 17~25 of charge",
+    "Move can be delayed by 8F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B1%2C4~3*~B"
+  },
+  {
+   "id": "Fahkumram-df+1,4:4",
+   "input": "df+1,4:4",
+   "name": "Aiyara Night Thunder (bluespark)",
+   "parentId": "Fahkumram-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+13g",
+   "counterHit": "+30a",
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Strong Aerial Tailspin",
+    "i38~39 effective startup (Cancel takes 22F)",
+    "Input 4 during frames 20~22 of df+1,4",
+    "Interrupt with i16 from 1st block",
+    "Interrupt with i7 from 1st hit",
+    "Cancel input can be delayed by 2F",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B1%2C4%3A4"
+  },
+  {
+   "id": "Fahkumram-df+1,4~4",
+   "input": "df+1,4~4",
+   "name": "Aiyara Night Thunder",
+   "parentId": "Fahkumram-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+13g",
+   "counterHit": "+30a",
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Strong Aerial Tailspin",
+    "i35~36 effective startup (Cancel takes 19F)",
+    "Interrupt with i13 from 1st block",
+    "Interrupt with i4 from 1st hit",
+    "Cancel input can be delayed by 18F",
+    "6 chip damage on block",
+    "Just frame input df+1,4:4: input 4 during frames 20~22 of df+1,4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B1%2C4~4"
+  },
+  {
+   "id": "Fahkumram-df+2",
+   "input": "df+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B2"
+  },
+  {
+   "id": "Fahkumram-df+2,1",
+   "input": "df+2,1",
+   "name": "Searing Elbow",
+   "parentId": "Fahkumram-df+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+13a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Elbow",
+    "Combo from 1st hit with 5F delay",
+    "Interrupt with i5 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B2%2C1"
+  },
+  {
+   "id": "Fahkumram-df+2,3",
+   "input": "df+2,3",
+   "name": "Searing High Switch",
+   "parentId": "Fahkumram-df+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "[[Fahkumram_combos#Staples|+52cs]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break on airborne hit",
+    "Combo from 1st hit",
+    "20f timestop on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B2%2C3"
+  },
+  {
+   "id": "Fahkumram-df+3",
+   "input": "df+3",
+   "name": "Sweeping Thunder",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "-1c",
+   "counterHit": "+28g",
+   "notes": [
+    "Rarely hits grounded on some angles"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B3"
+  },
+  {
+   "id": "Fahkumram-df+3~3",
+   "input": "df+3~3",
+   "name": "Thunderbolt",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+12a",
+   "counterHit": null,
+   "notes": [
+    "i35~36 effective startup (Cancel takes 18F)",
+    "Cancel input can be delayed by 17F",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B3~3"
+  },
+  {
+   "id": "Fahkumram-df+3+4",
+   "input": "df+3+4",
+   "name": "Stomach Rupture",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Has good right sidestep tracking"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B3%2B4"
+  },
+  {
+   "id": "Fahkumram-df+3~4",
+   "input": "df+3~4",
+   "name": "Lightning Streamer",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 25,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+21a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Knee",
+    "i29 to i31 effective startup depending on cancel input (Cancel takes 4-6F)",
+    "Input 4 during frames 3 to 6",
+    "Regular cancel can be delayed by 2F",
+    "Regular cancel input can be delayed by 3F",
+    "Just frame input 4 on frames 1-2 (26 damage, i27 effective startup, t56)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B3~4"
+  },
+  {
+   "id": "Fahkumram-df+3+4,GRF.3",
+   "input": "df+3+4,GRF.3",
+   "name": "Naga Devourer",
+   "parentId": "Fahkumram-df+3+4",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+13 RAM",
+   "counterHit": null,
+   "notes": [
+    "Consumes GRF",
+    "Consumes 240F of remaining Heat Time",
+    "Transition to RAM r115 on hit (+13)",
+    "Combo from 1st hit with 25F delay (4F from 2nd hit)",
+    "Interrupt with i8 from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 4F",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B3%2B4%2CGRF.3"
+  },
+  {
+   "id": "Fahkumram-df+4",
+   "input": "df+4",
+   "name": "Crushing Middle",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B4"
+  },
+  {
+   "id": "Fahkumram-df+4,1",
+   "input": "df+4,1",
+   "name": "Chao Suea Rush",
+   "parentId": "Fahkumram-df+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+14a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 1F delay",
+    "Interrupt with i1 from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F",
+    "i23~24 effective startup",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B4%2C1"
+  },
+  {
+   "id": "Fahkumram-df+4,3",
+   "input": "df+4,3",
+   "name": "Chao Suea Raid",
+   "parentId": "Fahkumram-df+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+9d",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Knee",
+    "Combo from 1st hit with 1F delay",
+    "Interrupt with i4 from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F",
+    "i26~27 effective startup"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-df%2B4%2C3"
+  },
+  {
+   "id": "Fahkumram-f+1+2",
+   "input": "f+1+2",
+   "name": "Horizon Dash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+24a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +36a (+26)",
+    "Balcony Break",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2B1%2B2"
+  },
+  {
+   "id": "Fahkumram-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2B2"
+  },
+  {
+   "id": "Fahkumram-f+2,1",
+   "input": "f+2,1",
+   "name": "Cross Blitz",
+   "parentId": "Fahkumram-f+2",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+33a (+18)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 1F delay",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F",
+    "Recovers 3F faster on hit (t69 r31)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2B2%2C1"
+  },
+  {
+   "id": "Fahkumram-f+2,1,GRF.2",
+   "input": "f+2,1,GRF.2",
+   "name": "Naga Slaughter",
+   "parentId": null,
+   "hitLevels": "m,M,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 65,
+   "hit": "+15a / -5d",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Elbow",
+    "Consumes GRF",
+    "Consumes 300F of remaining Heat Time",
+    "Airborne combo from 1st hit (-5d)",
+    "f+2,1: 17 damage on hit when f+2,1,GRF.2 is performed",
+    "Interrupt with i8 from 2nd block",
+    "Whiffs vs SSR, SWR from 2nd block",
+    "20f timestop on hit",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2B2%2C1%2CGRF.2"
+  },
+  {
+   "id": "Fahkumram-f+3",
+   "input": "f+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2B3"
+  },
+  {
+   "id": "Fahkumram-f+3,2",
+   "input": "f+3,2",
+   "name": "Berserker Combination",
+   "parentId": "Fahkumram-f+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i1 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2B3%2C2"
+  },
+  {
+   "id": "Fahkumram-f+3,2,1",
+   "input": "f+3,2,1",
+   "name": "Berserker Combination: Hook",
+   "parentId": "Fahkumram-f+3,2",
+   "hitLevels": "m,m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 49,
+   "hit": "+24a (+15)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "i20~21 effective startup",
+    "Combo from 2nd hit with 6F delay",
+    "Move cannot be interrupted",
+    "Move can be delayed by 5F",
+    "Input can be delayed by 6F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2B3%2C2%2C1"
+  },
+  {
+   "id": "Fahkumram-f+3,2,4",
+   "input": "f+3,2,4",
+   "name": "Berserker Combination: Knee",
+   "parentId": "Fahkumram-f+3,2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 49,
+   "hit": "+6",
+   "counterHit": "[[Fahkumram_combos#Mini-combos|+36d (+28)]]",
+   "notes": [
+    "Knee",
+    "Combo from 2nd hit with 6F delay",
+    "Move cannot be interrupted",
+    "Recovers 4F faster on hit (t87 r28)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2B3%2C2%2C4"
+  },
+  {
+   "id": "Fahkumram-f+3,2,4~3",
+   "input": "f+3,2,4~3",
+   "name": "Berserker Combination > Tornado Kick",
+   "parentId": "Fahkumram-f+3,2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 49,
+   "hit": "+9",
+   "counterHit": "[[Fahkumram_combos#Mini-combos|+37d (+29)]]",
+   "notes": [
+    "Tornado",
+    "Balcony Break on CH",
+    "i35 effective startup (Cancel takes 17F)",
+    "Shift to Tornado Kick Convergence",
+    "Interrupt with i15 from 2nd block",
+    "Interrupt with i4 from 2nd hit",
+    "Whiffs vs SSR, SWR from 2nd block (SWR less inconsistent w/ big bodies)",
+    "Cancel input can be delayed by 16F",
+    "Can be charged with up to 24F charge (i29)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2B3%2C2%2C4~3"
+  },
+  {
+   "id": "Fahkumram-f+3,2,4~3*",
+   "input": "f+3,2,4~3*",
+   "name": "Berserker Combination > Charged Tornado Kick",
+   "parentId": "Fahkumram-f+3,2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": "+70a (+54)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "i53 effective startup (Cancel takes 17F)",
+    "25F minimum charge",
+    "Interrupt with i33 from 2nd block",
+    "Interrupt with i22 from 2nd hit",
+    "Whiffs vs SS, SW from 2nd block or hit",
+    "Cancel to FC r20 cs6~20 with F at frames 21~25 of charge (Tornado Feint)",
+    "Cannot block i38/i27 from 2nd block/hit",
+    "9 chip damage on block",
+    "Power up with GRF (Fatal Tornado Kick)",
+    "Consumes 300F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2B3%2C2%2C4~3*"
+  },
+  {
+   "id": "Fahkumram-f+3,2,4~3*~B",
+   "input": "f+3,2,4~3*~B",
+   "name": "Berserker Combination > Tornado Maw",
+   "parentId": "Fahkumram-f+3,2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 54,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "i55~56 effective startup (1st cancel takes 17F, 2nd cancel takes 16F)",
+    "Interrupt with i35 from 2nd block",
+    "Interrupt with i24 from 2nd hit",
+    "Input B during frames 17~25 of charge",
+    "Move can be delayed by 8F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2B3%2C2%2C4~3*~B"
+  },
+  {
+   "id": "Fahkumram-f+3,2,4:4",
+   "input": "f+3,2,4:4",
+   "name": "Berserker Night Thunder (bluespark)",
+   "parentId": "Fahkumram-f+3,2",
+   "hitLevels": "m,m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 53,
+   "hit": "+13g",
+   "counterHit": "+30a",
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Strong Aerial Tailspin",
+    "i33~34 effective startup (Cancel takes 17F)",
+    "Input 4 during frames 15~17 of f+3,2,4",
+    "Interrupt with i13 from 1st block",
+    "Interrupt with i2 from 1st hit",
+    "Cancel input can be delayed by 2F",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2B3%2C2%2C4%3A4"
+  },
+  {
+   "id": "Fahkumram-f+3,2,4~4",
+   "input": "f+3,2,4~4",
+   "name": "Berserker Night Thunder",
+   "parentId": "Fahkumram-f+3,2",
+   "hitLevels": "m,m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 49,
+   "hit": "+13g",
+   "counterHit": "+30a",
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Strong Aerial Tailspin",
+    "i30~31 effective startup (Cancel takes 14F)",
+    "Combo from 2nd hit with no delay",
+    "Interrupt with i10 from 1st block",
+    "Cancel input can be delayed by 13F",
+    "6 chip damage on block",
+    "Just frame input f+3,2,4:4: input 4 during frames 15~17 of f+3,2,4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2B3%2C2%2C4~4"
+  },
+  {
+   "id": "Fahkumram-f+3+4",
+   "input": "f+3+4",
+   "name": "Deadly Knee",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+19a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "-9 frame advantage and 8 chip damage on block after absorbing an attack in power crush state",
+    "20f timestop on hit",
+    "Grants GRF on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2B3%2B4"
+  },
+  {
+   "id": "Fahkumram-f+4",
+   "input": "f+4",
+   "name": "Heel Strike",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 25,
+   "block": {
+    "raw": "+3c",
+    "value": 3,
+    "crouch": true
+   },
+   "damage": 26,
+   "hit": "+8c",
+   "counterHit": "[[Fahkumram_combos#Mini-combos|+14c]]",
+   "notes": [
+    "Spike",
+    "4f timestop on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2B4"
+  },
+  {
+   "id": "Fahkumram-FC.df+2",
+   "input": "FC.df+2",
+   "name": "Slant Elbow",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+4",
+   "counterHit": "[[Fahkumram_combos#Mini-combos|+12a]]",
+   "notes": [
+    "Elbow",
+    "Opponent recovers in FDFT on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-FC.df%2B2"
+  },
+  {
+   "id": "Fahkumram-f,F+1+2",
+   "input": "f,F+1+2",
+   "name": "Vicious Uppercut",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+43a (+33)",
+   "counterHit": null,
+   "notes": [
+    "Grants GRF on hit",
+    "Jab evasion (frames 7 to 9?)",
+    "Recovers 4F faster on hit (t49 r30)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2CF%2B1%2B2"
+  },
+  {
+   "id": "Fahkumram-f,F+3",
+   "input": "f,F+3",
+   "name": "Flash Channel",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 21,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2CF%2B3"
+  },
+  {
+   "id": "Fahkumram-f,F+4",
+   "input": "f,F+4",
+   "name": "Stormbreaker",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "[[Fahkumram_combos#Mini-combos|+33a]]",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Recovers 2F faster on hit (t56 r33)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2CF%2B4"
+  },
+  {
+   "id": "Fahkumram-f,F+4~1",
+   "input": "f,F+4~1",
+   "name": "Barbaric Elbow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-3c",
+    "value": -3,
+    "crouch": true
+   },
+   "damage": 20,
+   "hit": "+8c",
+   "counterHit": "+32d",
+   "notes": [
+    "Spike",
+    "Floor Break (CH)",
+    "i39 efective startup (Cancel takes 18F)",
+    "Input 1 at frame 18 of f,F+4",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2CF%2B4~1"
+  },
+  {
+   "id": "Fahkumram-f,F+4~3",
+   "input": "f,F+4~3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+1c",
+   "counterHit": null,
+   "notes": [
+    "Stagger on block",
+    "i37~38 effective startup (Cancel takes 18F)",
+    "Input 3 at frame 18 of f,F+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2CF%2B4~3"
+  },
+  {
+   "id": "Fahkumram-f,F+4~3,2",
+   "input": "f,F+4~3,2",
+   "name": "Ramasura",
+   "parentId": "Fahkumram-f,F+4~3",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+0~+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+13a (-4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Combo from 1st CH",
+    "Move is delayed 2F",
+    "Move cannot be interrupted from 1st hit (Cannot be counterhit)",
+    "Input cannot be delayed",
+    "6 chip damage on block",
+    "Inconsistent grounded hit",
+    "Powered up in GRF (Fatal Ramasura)",
+    "Combo from 1st hit during Heat",
+    "Consumes 240F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2CF%2B4~3%2C2"
+  },
+  {
+   "id": "Fahkumram-f,F+4~3,GRF.2",
+   "input": "f,F+4~3,GRF.2",
+   "name": "Fatal Ramasura",
+   "parentId": "Fahkumram-f,F+4~3",
+   "hitLevels": "L,M, t",
+   "lastHit": "t",
+   "startup": 19,
+   "block": {
+    "raw": "+0~+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Consumes GRF",
+    "Consumes 240F of remaining Heat Time",
+    "Combo from 1st hit",
+    "Shift to attack throw on hit",
+    "6 chip damage on block",
+    "1 extra damage on wall splat",
+    "Move is delayed 2F",
+    "Input cannot be delayed",
+    "Inconsistent grounded hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2CF%2B4~3%2CGRF.2"
+  },
+  {
+   "id": "Fahkumram-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Gale Force",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+15a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Knee",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Fahkumram-GRF.1+2",
+   "input": "GRF.1+2",
+   "name": "Garuda Pressure",
+   "parentId": null,
+   "hitLevels": "sp,m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+13 RAM",
+   "counterHit": null,
+   "notes": [
+    "Consumes GRF",
+    "Consumes 450F of remaining Heat time",
+    "Transition to RAM r115 after absorbing an attack (+13)",
+    "Attack only occurs after attack absorption",
+    "Rarely blockable after absorbing an attack (-9 on block and 8 chip damage)",
+    "r21? freeze for the opponent after absorbing an attack",
+    "i36? counterattack effective startup"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-GRF.1%2B2"
+  },
+  {
+   "id": "Fahkumram-GRF.3*",
+   "input": "...GRF.3*",
+   "name": "Fatal Tornado Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 36,
+   "block": {
+    "raw": "+13 RAM",
+    "value": 13,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+58a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Guard Break",
+    "Reversal Break",
+    "Balcony Break (airborne)",
+    "Consumes GRF",
+    "Consumes 300F of remaining Heat time",
+    "Transition to RAM r115 on block (+13)",
+    "Cancel to Surendrajit with D at frames 17~25 of charge",
+    "Crumple stun on hit",
+    "20f timestop on hit",
+    "10 chip damage on block",
+    "Remaining individual string properties are identical to non-GRF equivalents (See ...4~3",
+    ")"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-GRF.3*"
+  },
+  {
+   "id": "Fahkumram-GRF.3_4*~d",
+   "input": "...GRF.3_4*~d",
+   "name": "Surenradjit",
+   "parentId": null,
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 27,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": "+31a (+5) / +11a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Consumes GRF",
+    "Consumes 600F of remaining Heat time",
+    "Jail from 1st block",
+    "Airborne combo from 1st hit (+11a (+10))",
+    "20f timestop on hit",
+    "+31a (+5) if only the 2nd hit hits",
+    "Input B during frames 17~25 of charge",
+    "Move can be delayed by 8F",
+    "Can always interrupt 1st hit with at least i23 even on previous counterhit",
+    "Effectively homing?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-GRF.3_4*~d"
+  },
+  {
+   "id": "Fahkumram-GRF.4*",
+   "input": "...GRF.4*",
+   "name": "Fatal Erupting Knee",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 36,
+   "block": {
+    "raw": "+13 RAM",
+    "value": 13,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+42a (+32)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Guard Break",
+    "Reversal Break",
+    "Knee",
+    "Consumes GRF",
+    "Consumes 300F of remaining Heat time",
+    "Transition to RAM r115 on block (+13)",
+    "Cancel to Surendrajit with D at frames 17~25 of charge",
+    "20f timestop on hit",
+    "10 chip damage on block",
+    "Remaining individual string properties are identical to non-GRF equivalents (See ...3~4",
+    ")"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-GRF.4*"
+  },
+  {
+   "id": "Fahkumram-H.2+3",
+   "input": "H.2+3",
+   "name": "Hanuman Impact",
+   "parentId": null,
+   "hitLevels": "m,m (t)",
+   "lastHit": "m (t)",
+   "startup": 16,
+   "block": {
+    "raw": "+7",
+    "value": 7,
+    "crouch": false
+   },
+   "damage": 150,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Balcony Break",
+    "Transition to attack throw on hit (50dmg)",
+    "55dmg on wall hit",
+    "+27a (+1) from 2nd hit",
+    "20f timestop on 2nd hit",
+    "5 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-H.2%2B3"
+  },
+  {
+   "id": "Fahkumram-hFC.3",
+   "input": "hFC.3",
+   "name": "Crouch Spin Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [
+    "-6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-hFC.3"
+  },
+  {
+   "id": "Fahkumram-hFC.4",
+   "input": "hFC.4",
+   "name": "Crouch Shin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "-4c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-hFC.4"
+  },
+  {
+   "id": "Fahkumram-Left Throw",
+   "input": "Left Throw",
+   "name": "Killer Sweep",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-Left%20Throw"
+  },
+  {
+   "id": "Fahkumram-RAM",
+   "input": "RAM",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Stance moves can be delayed by 75F",
+    "Transition to i23 block with b_db or after 197F in stance",
+    "Cannot block i10 moves"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-RAM"
+  },
+  {
+   "id": "Fahkumram-RAM.1",
+   "input": "RAM.1",
+   "name": "Nandaka",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+20a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-RAM.1"
+  },
+  {
+   "id": "Fahkumram-RAM.1+3",
+   "input": "RAM.1+3",
+   "name": "Sudarshana Chakra",
+   "parentId": null,
+   "hitLevels": "h!",
+   "lastHit": "h!",
+   "startup": 23,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Floor Break",
+    "Unbreakable throw",
+    "Grants GRF on hit",
+    "Opponent recovers FUFL"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-RAM.1%2B3"
+  },
+  {
+   "id": "Fahkumram-RAM.2",
+   "input": "RAM.2",
+   "name": "Sharnga",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 40,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+18a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "20F timestop on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-RAM.2"
+  },
+  {
+   "id": "Fahkumram-RAM.3",
+   "input": "RAM.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-RAM.3"
+  },
+  {
+   "id": "Fahkumram-RAM.3,4",
+   "input": "RAM.3,4",
+   "name": "Brahmastra",
+   "parentId": "Fahkumram-RAM.3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 21,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+13a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 1st block with 9F delay",
+    "Combo from 1st hit with 9F delay",
+    "20F timestop on hit",
+    "Move cannot be delayed",
+    "Input can be delayed by 9F",
+    "10 chip damage on block",
+    "Recovers 5F faster on hit (t100 r45)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-RAM.3%2C4"
+  },
+  {
+   "id": "Fahkumram-RAM.4",
+   "input": "RAM.4",
+   "name": "Varunapasha",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 21,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+11a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-RAM.4"
+  },
+  {
+   "id": "Fahkumram-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Avatar of Garuda",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-R.df%2B1%2B2"
+  },
+  {
+   "id": "Fahkumram-Right Throw",
+   "input": "Right Throw",
+   "name": "Raging Knee",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 2",
+    "Sideswaps on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-Right%20Throw"
+  },
+  {
+   "id": "Fahkumram-SS.4",
+   "input": "SS.4",
+   "name": "Sky Needle",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+38a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Knee",
+    "i24~25 effective move startup (Sidestep takes 9F)",
+    "Recovers 2F faster on hit (t45 r29)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-SS.4"
+  },
+  {
+   "id": "Fahkumram-uf+1",
+   "input": "uf+1",
+   "name": "Thundercloud",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Fahkumram_combos#Mini-combos|+24d]]",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Elbow",
+    "ub+1,u+1: no forward momentum",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-uf%2B1"
+  },
+  {
+   "id": "Fahkumram-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Genocidal Rush",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Throw break 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-uf%2B1%2B2"
+  },
+  {
+   "id": "Fahkumram-uf+2",
+   "input": "uf+2",
+   "name": "Beast Elbow",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+22a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "+0 and 8 chip damage on block after attack absorption"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-uf%2B2"
+  },
+  {
+   "id": "Fahkumram-uf+3",
+   "input": "uf+3",
+   "name": "Erawan Tusk",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+9a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Knee",
+    "Balcony Break",
+    "Recovers 3F faster on hit (t50 r35)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-uf%2B3"
+  },
+  {
+   "id": "Fahkumram-uf+3+4",
+   "input": "uf+3+4",
+   "name": "Twin Knee Barrage",
+   "parentId": null,
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+16a (-1)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-uf%2B3%2B4"
+  },
+  {
+   "id": "Fahkumram-uf+4",
+   "input": "uf+4",
+   "name": "Tyrant Teep",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+66a (+50)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Instant tornado on hit",
+    "Recovers 2F slower on block (t57 r36)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-uf%2B4"
+  },
+  {
+   "id": "Fahkumram-uf,n,4",
+   "input": "uf,n,4",
+   "name": "Delayed Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+32a (+22a)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-uf%2Cn%2C4"
+  },
+  {
+   "id": "Fahkumram-ws1",
+   "input": "ws1",
+   "name": "Quick Elbow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-ws1"
+  },
+  {
+   "id": "Fahkumram-ws1,2",
+   "input": "ws1,2",
+   "name": "Khorat Combination",
+   "parentId": "Fahkumram-ws1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+20a (11)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Elbow",
+    "Balcony Break",
+    "Combo from 1st hit with 8F delay",
+    "Interrupt with i1 from 1st block",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 12F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-ws1%2C2"
+  },
+  {
+   "id": "Fahkumram-ws2",
+   "input": "ws2",
+   "name": "Demon Horn",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-ws2"
+  },
+  {
+   "id": "Fahkumram-ws2,4",
+   "input": "ws2,4",
+   "name": "Demonbreaker",
+   "parentId": "Fahkumram-ws2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "[[Fahkumram_combos#Mini-combos|+34a]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Homing",
+    "Combo from 1st hit with 5F delay",
+    "Interrupt with i6 from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 5F",
+    "Recovers 2F faster on hit (t75 r32)",
+    "Can cancel into the same options as f,F+4 (f,F+4~1 and f,F+4~3,2)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-ws2%2C4"
+  },
+  {
+   "id": "Fahkumram-ws2,4~1",
+   "input": "ws2,4~1",
+   "name": "Demon Horn > Barbaric Elbow",
+   "parentId": "Fahkumram-ws2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-3c",
+    "value": -3,
+    "crouch": true
+   },
+   "damage": 33,
+   "hit": "+8c",
+   "counterHit": "+32d",
+   "notes": [
+    "Spike",
+    "Floor Break (CH)",
+    "i39 effective startup (Cancel takes 18F)",
+    "Input 1 at frame 18 of ws2,4",
+    "Interrupt with i23 from 1st block",
+    "Interrupt with i7 from 1st hit",
+    "Whiffs vs SS, SW from 1st block",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-ws2%2C4~1"
+  },
+  {
+   "id": "Fahkumram-ws2,4~3",
+   "input": "ws2,4~3",
+   "name": null,
+   "parentId": "Fahkumram-ws2",
+   "hitLevels": "m,L",
+   "lastHit": "L",
+   "startup": 14,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+1c",
+   "counterHit": null,
+   "notes": [
+    "Stagger on block",
+    "i37~38 effective startup (Cancel takes 18F)",
+    "Input 3 at frame 18 of ws2,4",
+    "Interrupt with i21 from 1st block",
+    "Interrupt with i5 from 1st hit",
+    "Whiffs vs SS, SW from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-ws2%2C4~3"
+  },
+  {
+   "id": "Fahkumram-ws2,4~3,2",
+   "input": "ws2,4~3,2",
+   "name": "Demon Horn > Ramasura",
+   "parentId": "Fahkumram-ws2,4~3",
+   "hitLevels": "m,L,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "+0~+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+13a (-4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Combo from 1st CH",
+    "Move is delayed 2F",
+    "Move cannot be interrupted from 2nd hit (Cannot be counterhit)",
+    "Input cannot be delayed",
+    "6 chip damage on block",
+    "Inconsistent grounded hit",
+    "Powered up in GRF (Fatal Ramasura)",
+    "Combo from 2nd hit during Heat",
+    "Consumes 240F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-ws2%2C4~3%2C2"
+  },
+  {
+   "id": "Fahkumram-ws3",
+   "input": "ws3",
+   "name": "Sumeru Knee",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+55a",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Crumple stun"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-ws3"
+  },
+  {
+   "id": "Fahkumram-ws4",
+   "input": "ws4",
+   "name": "Toe Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Fahkumram_movelist#Fahkumram-ws4"
+  }
+ ]
+}

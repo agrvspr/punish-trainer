@@ -1,0 +1,3790 @@
+{
+ "character": "Lidia",
+ "slug": "lidia",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Lidia-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-1"
+  },
+  {
+   "id": "Lidia-1+2",
+   "input": "1+2",
+   "name": "Heian Shodan Seikenzuki",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 31,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+17g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Cancel with b,b or f,f",
+    "Opponent recovers crouching on hit",
+    "Hold for 20~30 frames"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-1%2B2"
+  },
+  {
+   "id": "Lidia-1+2*",
+   "input": "1+2*",
+   "name": "Heian Shodan Seikenzuki (Slight Hold)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 42,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+32a (+24)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Cancel with input b,b or f,f",
+    "Hold for 31~54 frames",
+    "5 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-1%2B2*"
+  },
+  {
+   "id": "Lidia-1+2**",
+   "input": "1+2**",
+   "name": "Heian Shodan Seikenzuki: Digress",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 65,
+   "block": {
+    "raw": "+7",
+    "value": 7,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "[[Lidia_combos#Staples|+55a]]",
+   "counterHit": null,
+   "notes": [
+    "9 chip damage on block",
+    "Hold for 55 frames"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-1%2B2**"
+  },
+  {
+   "id": "Lidia-1,2",
+   "input": "1,2",
+   "name": "Flurry",
+   "parentId": "Lidia-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack with 4f delay",
+    "Combo from 1st hit with 4f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-1%2C2"
+  },
+  {
+   "id": "Lidia-1,2,2",
+   "input": "1,2,2",
+   "name": "Flurry > Mid Chaser",
+   "parentId": "Lidia-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 3f delay",
+    "Interrupt with i3 from 1st block",
+    "Transition to CAT on hit or block only",
+    "CAT transition is -16"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-1%2C2%2C2"
+  },
+  {
+   "id": "Lidia-1,2,3",
+   "input": "1,2,3",
+   "name": "Flurry > Gale Kick",
+   "parentId": "Lidia-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+20a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i7 from 1st block",
+    "Whiffs vs SSL, SWL from 1st block",
+    "Input can be delayed 3f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-1%2C2%2C3"
+  },
+  {
+   "id": "Lidia-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can&#039;t block for 5 seconds",
+    "CH state for 5 seconds"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Lidia-1,2,4",
+   "input": "1,2,4",
+   "name": "Flurry > Low Right Kick",
+   "parentId": "Lidia-1,2",
+   "hitLevels": "h,h,l",
+   "lastHit": "l",
+   "startup": 10,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+3",
+   "counterHit": "+26a",
+   "notes": [
+    "Input can be delayed 8f",
+    "Interrupt with i7 from 2nd block",
+    "Can be low parried on hit",
+    "Can hit grounded while off-axis"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-1%2C2%2C4"
+  },
+  {
+   "id": "Lidia-1+3",
+   "input": "1+3",
+   "name": "Moonlit Frost",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break: 1 or 2",
+    "Opponent on break: standing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-1%2B3"
+  },
+  {
+   "id": "Lidia-1+3+4",
+   "input": "1+3+4",
+   "name": "Bow",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-1%2B3%2B4"
+  },
+  {
+   "id": "Lidia-1,4",
+   "input": "1,4",
+   "name": "High Jab > High Right Kick",
+   "parentId": "Lidia-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 4f delay",
+    "Move cannot be interrupted",
+    "Balcony break on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-1%2C4"
+  },
+  {
+   "id": "Lidia-2",
+   "input": "2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-2"
+  },
+  {
+   "id": "Lidia-2,1",
+   "input": "2,1",
+   "name": null,
+   "parentId": "Lidia-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-2%2C1"
+  },
+  {
+   "id": "Lidia-2,1,4",
+   "input": "2,1,4",
+   "name": null,
+   "parentId": "Lidia-2,1",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-2%2C1%2C4"
+  },
+  {
+   "id": "Lidia-2,1,4,4",
+   "input": "2,1,4,4",
+   "name": null,
+   "parentId": "Lidia-2,1,4",
+   "hitLevels": "h,h,h,l",
+   "lastHit": "l",
+   "startup": 11,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-2%2C1%2C4%2C4"
+  },
+  {
+   "id": "Lidia-2,1,4,4,1",
+   "input": "2,1,4,4,1",
+   "name": null,
+   "parentId": "Lidia-2,1,4,4",
+   "hitLevels": "h,h,h,l,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-2%2C1%2C4%2C4%2C1"
+  },
+  {
+   "id": "Lidia-2,1,4,4,1,2",
+   "input": "2,1,4,4,1,2",
+   "name": null,
+   "parentId": "Lidia-2,1,4,4,1",
+   "hitLevels": "h,h,h,l,m,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 51,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-2%2C1%2C4%2C4%2C1%2C2"
+  },
+  {
+   "id": "Lidia-2,1,4,4,1,2,1",
+   "input": "2,1,4,4,1,2,1",
+   "name": null,
+   "parentId": "Lidia-2,1,4,4,1,2",
+   "hitLevels": "h,h,h,l,m,h,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 59,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-2%2C1%2C4%2C4%2C1%2C2%2C1"
+  },
+  {
+   "id": "Lidia-2,1,4,4,1,2,1,3",
+   "input": "2,1,4,4,1,2,1,3",
+   "name": null,
+   "parentId": "Lidia-2,1,4,4,1,2,1",
+   "hitLevels": "h,h,h,l,m,h,h,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 64,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-2%2C1%2C4%2C4%2C1%2C2%2C1%2C3"
+  },
+  {
+   "id": "Lidia-2,1,4,4,1,2,1,3,2",
+   "input": "2,1,4,4,1,2,1,3,2",
+   "name": null,
+   "parentId": "Lidia-2,1,4,4,1,2,1,3",
+   "hitLevels": "h,h,h,l,m,h,h,m,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 68,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-2%2C1%2C4%2C4%2C1%2C2%2C1%2C3%2C2"
+  },
+  {
+   "id": "Lidia-2,1,4,4,1,2,1,3,2,1",
+   "input": "2,1,4,4,1,2,1,3,2,1",
+   "name": "10 Hit Combo",
+   "parentId": "Lidia-2,1,4,4,1,2,1,3,2",
+   "hitLevels": "h,h,h,l,m,h,h,m,m,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 95,
+   "hit": "+11a (+6)",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-2%2C1%2C4%2C4%2C1%2C2%2C1%2C3%2C2%2C1"
+  },
+  {
+   "id": "Lidia-2,2",
+   "input": "2,2",
+   "name": "Double Twisting Chop",
+   "parentId": "Lidia-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+11g",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Combo from 1st hit with 4f delay",
+    "Move cannot be interrupted",
+    "Transition to CAT on hit or block only",
+    "CAT transition is -12"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-2%2C2"
+  },
+  {
+   "id": "Lidia-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-2%2B3"
+  },
+  {
+   "id": "Lidia-2+4",
+   "input": "2+4",
+   "name": "Parched Valley",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Floor Break",
+    "Throw break: 1 or 2",
+    "Opponent on hit: FUFA",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-2%2B4"
+  },
+  {
+   "id": "Lidia-2,4",
+   "input": "2,4",
+   "name": "High Right Reverse Jab > Mid Right Front Kick",
+   "parentId": "Lidia-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 4f delay",
+    "Interrupt with i1 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-2%2C4"
+  },
+  {
+   "id": "Lidia-3",
+   "input": "3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-3"
+  },
+  {
+   "id": "Lidia-3,2",
+   "input": "3,2",
+   "name": "Gankaku",
+   "parentId": "Lidia-3",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "[[Lidia_combos#Staples|+58a]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit with 3f delay",
+    "Just frame input within a 3f window (14~16) adds 2 damage",
+    "Interrupt with i5 from 1st block",
+    "Whiffs vs SSR from 1st block",
+    "Balcony break on airborne hit",
+    "Hitstop 20f on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-3%2C2"
+  },
+  {
+   "id": "Lidia-3+4",
+   "input": "3+4",
+   "name": "Floret Maelstrom",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+23g",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack",
+    "Balcony break on airborne hit",
+    "Transition to CAT on hit or block only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-3%2B4"
+  },
+  {
+   "id": "Lidia-4",
+   "input": "4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-4"
+  },
+  {
+   "id": "Lidia-4,3",
+   "input": "4,3",
+   "name": "High Right Roundhouse Kick > Jumping Back Spin Kick",
+   "parentId": "Lidia-4",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+27a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH",
+    "Interrupt with i7 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-4%2C3"
+  },
+  {
+   "id": "Lidia-(airborne).f,F+4,3",
+   "input": "(airborne).f,F+4,3",
+   "name": "Celestial Comet Punch",
+   "parentId": null,
+   "hitLevels": "m,m,th",
+   "lastHit": "th",
+   "startup": 18,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Power up based on Heaven and Earth level",
+    "HAE lvl.0 16 damage",
+    "HAE lvl.1 20 damage",
+    "HAE lvl.2 28 damage",
+    "HAE lvl.3 38 damage",
+    "lvl.3 causes Wallsplat",
+    "Regain recoverable health"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-(airborne).f%2CF%2B4%2C3"
+  },
+  {
+   "id": "Lidia-b+1",
+   "input": "b+1",
+   "name": "Stalwart Governance",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+22cg",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a (+26)",
+    "Balcony Break",
+    "4 chip damage on block",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-b%2B1"
+  },
+  {
+   "id": "Lidia-b+1+2",
+   "input": "b+1+2",
+   "name": "Iron Lady",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+11a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "-8 frame advantage and 10 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-b%2B1%2B2"
+  },
+  {
+   "id": "Lidia-b+1+3",
+   "input": "b+1+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Parries high or mid punches"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-b%2B1%2B3"
+  },
+  {
+   "id": "Lidia-b+1+4",
+   "input": "b+1+4",
+   "name": "Gekisai Ura-uchi",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 60,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+9a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-b%2B1%2B4"
+  },
+  {
+   "id": "Lidia-b+2",
+   "input": "b+2",
+   "name": "Ruling Party",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-b%2B2"
+  },
+  {
+   "id": "Lidia-b+2,3",
+   "input": "b+2,3",
+   "name": "Crushing Left Knee",
+   "parentId": "Lidia-b+2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+6",
+   "counterHit": "[[Lidia_combos#Staples|+63a]]",
+   "notes": [
+    "Knee",
+    "Combo from 1st hit with 7f delay",
+    "Input 3 on frames 12~14 to add 3 damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-b%2B2%2C3"
+  },
+  {
+   "id": "Lidia-b+3",
+   "input": "b+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-b%2B3"
+  },
+  {
+   "id": "Lidia-b+3,1",
+   "input": "b+3,1",
+   "name": "Birds of Prey",
+   "parentId": "Lidia-b+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-11~-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+5",
+   "counterHit": "+14",
+   "notes": [
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-b%2B3%2C1"
+  },
+  {
+   "id": "Lidia-b+3+4",
+   "input": "b+3+4",
+   "name": "Cat Stance",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Actionable after 20f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-b%2B3%2B4"
+  },
+  {
+   "id": "Lidia-b+3,4",
+   "input": "b+3,4",
+   "name": null,
+   "parentId": "Lidia-b+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+0s",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-b%2B3%2C4"
+  },
+  {
+   "id": "Lidia-b+3,4,1+2",
+   "input": "b+3,4,1+2",
+   "name": "Birds and Beasts",
+   "parentId": "Lidia-b+3,4",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 51,
+   "hit": "+21a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st or 2nd hit",
+    "Input qcf+1+2 to add 2 damage",
+    "Power up based on Heaven and Earth level",
+    "HAE lvl.0 19 damage",
+    "HAE lvl.1 21 damage",
+    "HAE lvl.2 23 damage",
+    "HAE lvl.3 29 damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-b%2B3%2C4%2C1%2B2"
+  },
+  {
+   "id": "Lidia-b+4",
+   "input": "b+4",
+   "name": "Back Spin Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+6",
+   "counterHit": "+31a",
+   "notes": [
+    "Homing",
+    "Balcony break on airborne or CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-b%2B4"
+  },
+  {
+   "id": "Lidia-Back throw",
+   "input": "Back throw",
+   "name": "Smear Campaign",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break: none",
+    "Opponent on hit: FDFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-Back%20throw"
+  },
+  {
+   "id": "Lidia-CAT.1",
+   "input": "CAT.1",
+   "name": "Mid Left Thrust",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+18a (+9)",
+   "counterHit": "[[Lidia_combos#Mini-combos|+38a (+30)]]",
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-CAT.1"
+  },
+  {
+   "id": "Lidia-CAT.1+2",
+   "input": "CAT.1+2",
+   "name": "Gojushiho",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+27g",
+   "counterHit": "+37 (+29)",
+   "notes": [
+    "Tornado",
+    "Transition to WLF on hit or block only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-CAT.1%2B2"
+  },
+  {
+   "id": "Lidia-CAT.2",
+   "input": "CAT.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-CAT.2"
+  },
+  {
+   "id": "Lidia-CAT.2,2",
+   "input": "CAT.2,2",
+   "name": "Rising Carp",
+   "parentId": "Lidia-CAT.2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+19a (+12)",
+   "counterHit": "+73a (+57)",
+   "notes": [
+    "Tornado",
+    "Combo from 1st CH",
+    "Just frame input within a 3f window (13~15) adds 2 damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-CAT.2%2C2"
+  },
+  {
+   "id": "Lidia-CAT.2,3",
+   "input": "CAT.2,3",
+   "name": null,
+   "parentId": "Lidia-CAT.2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-CAT.2%2C3"
+  },
+  {
+   "id": "Lidia-CAT.2,3,1",
+   "input": "CAT.2,3,1",
+   "name": "Enlightenment",
+   "parentId": "Lidia-CAT.2,3",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+12a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Combo from 2nd hit with 10f delay",
+    "Combo from 1st CH",
+    "Move can be delayed 9f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-CAT.2%2C3%2C1"
+  },
+  {
+   "id": "Lidia-CAT.3",
+   "input": "CAT.3",
+   "name": "High Left Reverse Hook Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+11g",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-CAT.3"
+  },
+  {
+   "id": "Lidia-CAT.4",
+   "input": "CAT.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+8c",
+   "counterHit": "[[Lidia_combos#Staples|+33a]]",
+   "notes": [
+    "Transition to WLF on hit or block only",
+    "Crouching state ends early on frame 20 when transitioning to WLF",
+    "WLF transition is -14",
+    "Powered up based on Heaven and Earth Level",
+    "HAE lvl.1 16 damage",
+    "HAE lvl.2 18 damage",
+    "HAE lvl.3 20 damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-CAT.4"
+  },
+  {
+   "id": "Lidia-CAT.4,3+4",
+   "input": "CAT.4,3+4",
+   "name": "Crouching Tiger, Rising Dragon",
+   "parentId": "Lidia-CAT.4",
+   "hitLevels": "L,M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+5a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st CH",
+    "Jails from 1st hit",
+    "HAE lvl.3:",
+    "Combos from 1st hit and decreases Heaven and Earth level by 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-CAT.4%2C3%2B4"
+  },
+  {
+   "id": "Lidia-CAT.b",
+   "input": "CAT.b",
+   "name": "Cat Stance > Cancel",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "After recovery, limited to blocking for 7 frames"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-CAT.b"
+  },
+  {
+   "id": "Lidia-CAT.b,B",
+   "input": "CAT.b,B",
+   "name": "Cat Stance > Vacuity",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-CAT.b%2CB"
+  },
+  {
+   "id": "Lidia-CAT.F",
+   "input": "CAT.F",
+   "name": "Cat Stance > Stalking Wolf Stance",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Actionable after 20f",
+    "Stance moves can be delayed by 16F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-CAT.F"
+  },
+  {
+   "id": "Lidia-CH.db+3",
+   "input": "CH.db+3",
+   "name": "Red Tape",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 16,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 128,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Power up based on Heaven and Earth level:",
+    "Level 0: 17 damage",
+    "Level 1: 19 damage",
+    "Level 2: 21 damage",
+    "Level 3: 27 damage",
+    "Restores recoverable health"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-CH.db%2B3"
+  },
+  {
+   "id": "Lidia-d+1",
+   "input": "d+1",
+   "name": "Chop",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-7c",
+    "value": -7,
+    "crouch": true
+   },
+   "damage": 20,
+   "hit": "+6c",
+   "counterHit": "[[Lidia combos#Mini-combos|+21d]]",
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-d%2B1"
+  },
+  {
+   "id": "Lidia-d+2",
+   "input": "d+2",
+   "name": "Lame Duck",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-4",
+   "counterHit": "[[Lidia_combos#Mini-combos|+12]]",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-d%2B2"
+  },
+  {
+   "id": "Lidia-d+3",
+   "input": "d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 15,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "-5",
+   "counterHit": "+5",
+   "notes": [
+    "Can hit grounded off-axis"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-d%2B3"
+  },
+  {
+   "id": "Lidia-d+3,1",
+   "input": "d+3,1",
+   "name": "Kansetsu-geri",
+   "parentId": "Lidia-d+3",
+   "hitLevels": "l,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH with 1f delay",
+    "Jail from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-d%2B3%2C1"
+  },
+  {
+   "id": "Lidia-d+3,1,2",
+   "input": "d+3,1,2",
+   "name": "Majority Rules",
+   "parentId": "Lidia-d+3,1",
+   "hitLevels": "l,h,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+17cg",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 2nd hit",
+    "Combo from 1st CH",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-d%2B3%2C1%2C2"
+  },
+  {
+   "id": "Lidia-d+4",
+   "input": "d+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-d%2B4"
+  },
+  {
+   "id": "Lidia-db+1",
+   "input": "db+1",
+   "name": "Down Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r24 with f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-db%2B1"
+  },
+  {
+   "id": "Lidia-db+2",
+   "input": "db+2",
+   "name": "Valley Breeze",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-db%2B2"
+  },
+  {
+   "id": "Lidia-db+3",
+   "input": "db+3",
+   "name": "Adjourning Sweep",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Clean hit adds 3 damage",
+    "Transition to HRS on hit or block only",
+    "Transition to attack throw on CH",
+    "HRS transition is -19"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-db%2B3"
+  },
+  {
+   "id": "Lidia-db+3+4",
+   "input": "db+3+4",
+   "name": "For the People",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Has low parry effect",
+    "Does not parry weapon lows"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-db%2B3%2B4"
+  },
+  {
+   "id": "Lidia-db+3+4,P.1",
+   "input": "db+3+4,P.1",
+   "name": "For the Nation",
+   "parentId": "Lidia-db+3+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 22,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+33a (+25)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Just frame input within a 2f window (21~22) adds 2 damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-db%2B3%2B4%2CP.1"
+  },
+  {
+   "id": "Lidia-db+4",
+   "input": "db+4",
+   "name": "Shin Splinter",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 22,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Can hit grounded off-axis"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-db%2B4"
+  },
+  {
+   "id": "Lidia-df+1",
+   "input": "df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-df%2B1"
+  },
+  {
+   "id": "Lidia-df+1,2",
+   "input": "df+1,2",
+   "name": "Mid Left Hook Thrust > Reverse Chop",
+   "parentId": "Lidia-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 1f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-df%2B1%2C2"
+  },
+  {
+   "id": "Lidia-df+1,3",
+   "input": "df+1,3",
+   "name": "Mid Left Hook Thrust > Mid Left Sidekick",
+   "parentId": "Lidia-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+10a (+1)",
+   "counterHit": "[[Lidia_combos#Staples|+55a]]",
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH with 3f delay",
+    "Input can be delayed 6f",
+    "Move can be delayed 5f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-df%2B1%2C3"
+  },
+  {
+   "id": "Lidia-df+2",
+   "input": "df+2",
+   "name": "Coiled Elbow Slam",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+11",
+   "counterHit": "+14 (+24g)",
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Elbow",
+    "Transition to CAT on hit or block only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-df%2B2"
+  },
+  {
+   "id": "Lidia-df+3",
+   "input": "df+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-df%2B3"
+  },
+  {
+   "id": "Lidia-df+3+4",
+   "input": "df+3+4",
+   "name": "Tourbillion",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+12g",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-df%2B3%2B4"
+  },
+  {
+   "id": "Lidia-df+3,4",
+   "input": "df+3,4",
+   "name": "Mid Left Knee > Mid Right Sidekick",
+   "parentId": "Lidia-df+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "[[Lidia_combos#Mini-combos|+31a (+23)]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH with 2f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-df%2B3%2C4"
+  },
+  {
+   "id": "Lidia-df+4",
+   "input": "df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-df%2B4"
+  },
+  {
+   "id": "Lidia-df+4,2",
+   "input": "df+4,2",
+   "name": "Crescent Kick > High Elbow Strike",
+   "parentId": "Lidia-df+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "[[Lidia_combos#Mini-combos|+11d]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Elbow",
+    "Combo from 1st hit with 1f delay",
+    "Balcony break on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-df%2B4%2C2"
+  },
+  {
+   "id": "Lidia-df+4~3",
+   "input": "df+4~3",
+   "name": "Rapture",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "[[Lidia_combos#Staples|+57a]]",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-df%2B4~3"
+  },
+  {
+   "id": "Lidia-df+4~4",
+   "input": "df+4~4",
+   "name": "Triangle Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "+6c~+7c",
+    "value": 7,
+    "crouch": true
+   },
+   "damage": 27,
+   "hit": "[[Lidia_combos#Mini-combos|+15a]]",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-df%2B4~4"
+  },
+  {
+   "id": "Lidia-f+1+2",
+   "input": "f+1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2B1%2B2"
+  },
+  {
+   "id": "Lidia-f+1+2,3",
+   "input": "f+1+2,3",
+   "name": null,
+   "parentId": "Lidia-f+1+2",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Jail from 1st attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2B1%2B2%2C3"
+  },
+  {
+   "id": "Lidia-f+1+2,3,1+2",
+   "input": "f+1+2,3,1+2",
+   "name": "Political Storm",
+   "parentId": "Lidia-f+1+2,3",
+   "hitLevels": "h,m,m,m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+20d (+15)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Power up with input qcf+1+2 (adds 5 dmg to last hit)",
+    "Jail from any attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2B1%2B2%2C3%2C1%2B2"
+  },
+  {
+   "id": "Lidia-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2B2"
+  },
+  {
+   "id": "Lidia-f+2,4",
+   "input": "f+2,4",
+   "name": "Horned Lark",
+   "parentId": "Lidia-f+2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+16a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 1st attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2B2%2C4"
+  },
+  {
+   "id": "Lidia-f+3",
+   "input": "f+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-4",
+   "counterHit": "+6",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2B3"
+  },
+  {
+   "id": "Lidia-f+3,2",
+   "input": "f+3,2",
+   "name": "Viola Mandshurica",
+   "parentId": "Lidia-f+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+24g",
+   "counterHit": "+59a",
+   "notes": [
+    "Tornado",
+    "Transition to WLF r30 on hit or block",
+    "Combo from 1st CH with 11F delay",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SSR from 1st block",
+    "WLF transition is -12",
+    "Crumple stun on CH",
+    "4F timestop on CH",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 13F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2B3%2C2"
+  },
+  {
+   "id": "Lidia-f+3+4",
+   "input": "f+3+4",
+   "name": "Horse Stance",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Actionable after 20f",
+    "Stance moves can be delayed by 12F?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2B3%2B4"
+  },
+  {
+   "id": "Lidia-f+3,4",
+   "input": "f+3,4",
+   "name": "Jumping Front Kick > Helm Splitter",
+   "parentId": "Lidia-f+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+17",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH with 10f delay",
+    "Move can be delayed 7f",
+    "Can be ducked on hit",
+    "Interrupt with i5 from 1st block",
+    "Power up with input qcf+4, adds 2 damage",
+    "Balcony break on airborne hit",
+    "Transitions to HRS",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2B3%2C4"
+  },
+  {
+   "id": "Lidia-f+4",
+   "input": "f+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2B4"
+  },
+  {
+   "id": "Lidia-f+4,3",
+   "input": "f+4,3",
+   "name": null,
+   "parentId": "Lidia-f+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack with 1f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2B4%2C3"
+  },
+  {
+   "id": "Lidia-f+4,3,1",
+   "input": "f+4,3,1",
+   "name": "Kusanku Double Kick > Uraken-uchi",
+   "parentId": "Lidia-f+4,3",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+17a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Combo from 2nd CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2B4%2C3%2C1"
+  },
+  {
+   "id": "Lidia-f+4,3,4",
+   "input": "f+4,3,4",
+   "name": "Kusanku Triple Kick",
+   "parentId": "Lidia-f+4,3",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+19a (+12)",
+   "counterHit": "[[Lidia_combos#Staples|+28a (+22)]]",
+   "notes": [
+    "Tornado",
+    "Combo from 2nd CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2B4%2C3%2C4"
+  },
+  {
+   "id": "Lidia-FC.df+2",
+   "input": "FC.df+2",
+   "name": "Flash Elbow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+9a",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Balcony Break",
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-FC.df%2B2"
+  },
+  {
+   "id": "Lidia-FC.df+3",
+   "input": "FC.df+3",
+   "name": "Odd-tooth Snake",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "+12a on clean hit, 4 extra damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-FC.df%2B3"
+  },
+  {
+   "id": "Lidia-f,F+1+2",
+   "input": "f,F+1+2",
+   "name": "White Whale",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+13a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Clean hit adds 7 damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2CF%2B1%2B2"
+  },
+  {
+   "id": "Lidia-f,F+2",
+   "input": "f,F+2",
+   "name": "Lightning Seikenzuki",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+15g",
+   "counterHit": "[[Lidia_combos#Mini-combos|+17]]",
+   "notes": [
+    "Transition to HRS on hit or block only",
+    "Input f,f,F+2 to power up"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2CF%2B2"
+  },
+  {
+   "id": "Lidia-f,F+3",
+   "input": "f,F+3",
+   "name": "Flying Forward Kick",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "[[Lidia_combos#Staples|+30a (+20)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2CF%2B3"
+  },
+  {
+   "id": "Lidia-f,F+4",
+   "input": "f,F+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2CF%2B4"
+  },
+  {
+   "id": "Lidia-f,F+4,3",
+   "input": "f,F+4,3",
+   "name": "Hazy Moon Double Kick",
+   "parentId": "Lidia-f,F+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-27",
+    "value": -27,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+17a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Transition to attack throw on airborne hit for additional damage that increases based on Heaven and Earth level",
+    "HAE lvl.3:",
+    "Removes Recoverable Health",
+    "Decreases HAE lvl by 1 on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2CF%2B4%2C3"
+  },
+  {
+   "id": "Lidia-f,f,F+1",
+   "input": "f,f,F+1",
+   "name": "Swift High Seikenzuki",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+24a (+19)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "7 Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2Cf%2CF%2B1"
+  },
+  {
+   "id": "Lidia-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Flying Blade",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+11cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "9 Chip damage on block",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Lidia-H.1+2",
+   "input": "H.1+2",
+   "name": "Heian Shodan Seikenzuki > Heaven and Earth",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 31,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+37a (+29)",
+   "counterHit": null,
+   "notes": [
+    "Reversal Break",
+    "Balcony Break",
+    "Cancel to r35 backdash with b,b at frame 10",
+    "Cancel to r18 forward dash with f,f at frame 3",
+    "Transition to HAE on hit or block only",
+    "Cancel HAE transition with B",
+    "Consumes 90F of remaining Heat time",
+    "Hold for 20~30 frames"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-H.1%2B2"
+  },
+  {
+   "id": "Lidia-H.1+2*",
+   "input": "H.1+2*",
+   "name": "Heian Shodan Seikenzuki (Slight Hold) > Heaven and Earth",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 42,
+   "block": {
+    "raw": "+6g",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+37a (+29)",
+   "counterHit": null,
+   "notes": [
+    "Reversal Break",
+    "Balcony Break",
+    "Cancel with b,b or f,f",
+    "Transition to HAE on hit or block only",
+    "Cancel HAE transition with B",
+    "Partially uses remaining Heat time",
+    "Hold for 31~54 frames"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-H.1%2B2*"
+  },
+  {
+   "id": "Lidia-H.1+2**",
+   "input": "H.1+2**",
+   "name": "Heian Shodan Seikenzuki: Digress > Heaven and Earth",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 65,
+   "block": {
+    "raw": "+10g",
+    "value": 10,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+63a",
+   "counterHit": null,
+   "notes": [
+    "Reversal Break",
+    "Balcony Break",
+    "Cancel with b,b or f,f",
+    "Transition to HAE on hit or block only",
+    "Cancel HAE transition with B",
+    "Partially uses remaining Heat time",
+    "Hold for 55 frames"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-H.1%2B2**"
+  },
+  {
+   "id": "Lidia-H.2+3",
+   "input": "H.2+3",
+   "name": "Efflorescent Blizzard",
+   "parentId": null,
+   "hitLevels": "m,m,m,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "+10g",
+    "value": 10,
+    "crouch": false
+   },
+   "damage": 95,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Balcony Break",
+    "Shift to attack throw on hit",
+    "Transition to r31 HAE on block",
+    "Cancel HAE transition with B on block",
+    "Increases HAE level by 1 on hit",
+    "+10a (+1) from 2nd hit",
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-H.2%2B3"
+  },
+  {
+   "id": "Lidia-HAE.1",
+   "input": "HAE.1",
+   "name": "Heaven&#039;s Gavel: Injustice Banish",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "[[Lidia_combos#Staples|+80a (+60)]]",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Power up based on Heaven and Earth level",
+    "7/6/4 chip damage on block",
+    "-7 frame advantage after absorbing an attack in power crush state",
+    "Guarantees grounded hit vs airborne opponent",
+    "+51a on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-HAE.1"
+  },
+  {
+   "id": "Lidia-HAE.1+2",
+   "input": "HAE.1+2",
+   "name": "Heaven&#039;s Cannon: Crushing Defamation",
+   "parentId": null,
+   "hitLevels": "h!",
+   "lastHit": "h!",
+   "startup": 16,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 114,
+   "hit": "+0a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Power up based on Heaven and Earth level"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-HAE.1%2B2"
+  },
+  {
+   "id": "Lidia-HAE.2",
+   "input": "HAE.2",
+   "name": "Heaven&#039;s Sword: Wreath Puncture",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 82,
+   "hit": "+14a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "7/11/12 chip damage on block",
+    "Power up based on Heaven and Earth level",
+    "+35a (-1) on hit with HAE level 3",
+    "2nd hit available on hit or block only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-HAE.2"
+  },
+  {
+   "id": "Lidia-HAE.b",
+   "input": "HAE.b",
+   "name": "Heaven and Earth > Cancel",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "After recovery, limited to blocking for 7 frames"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-HAE.b"
+  },
+  {
+   "id": "Lidia-H.CAT.U",
+   "input": "H.CAT.U",
+   "name": "Cat Stance > Heaven and Earth",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Stance moves can be delayed by 14F",
+    "Parries all highs or mids",
+    "Transition to +12g? HAE on successful parry",
+    "Entering HAE increases Heaven and Earth level (carries over into next round)",
+    "Partially uses remaining Heat time",
+    "Heat consumption is reduced the higher the level",
+    "Level 1: Consumes 900F of remaining Heat time",
+    "Level 2: Consumes 300F of remaining Heat time",
+    "Level 3: Consumes 210?F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-H.CAT.U"
+  },
+  {
+   "id": "Lidia-hFC.1",
+   "input": "hFC.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to r25? with f",
+    "Transition input can be delayed 16f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-hFC.1"
+  },
+  {
+   "id": "Lidia-hFC.2",
+   "input": "hFC.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-hFC.2"
+  },
+  {
+   "id": "Lidia-hFC.3",
+   "input": "hFC.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-hFC.3"
+  },
+  {
+   "id": "Lidia-hFC.4",
+   "input": "hFC.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-hFC.4"
+  },
+  {
+   "id": "Lidia-H.f,F+2",
+   "input": "H.f,F+2",
+   "name": "Lightning Seikenzuki",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+17",
+   "counterHit": null,
+   "notes": [
+    "Reversal Break",
+    "Transition to HRS on hit or block only",
+    "Partially uses remaining Heat time",
+    "Input H.f,f,F+2 to power up"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-H.f%2CF%2B2"
+  },
+  {
+   "id": "Lidia-H.f,f,F+1",
+   "input": "H.f,f,F+1",
+   "name": "Swift High Seikenzuki > Heaven and Earth",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+31a (+23)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Transition to HAE on hit or block only",
+    "Cancel HAE transition with B",
+    "Partially uses remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-H.f%2Cf%2CF%2B1"
+  },
+  {
+   "id": "Lidia-H.HRS.U",
+   "input": "H.HRS.U",
+   "name": "Horse Stance > Heaven and Earth",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Stance moves can be delayed by 14F",
+    "Parries all highs or mids",
+    "Transition to +12g? HAE on successful parry",
+    "Entering HAE increases Heaven and Earth level (carries over into next round)",
+    "Partially uses remaining Heat time",
+    "Heat consumption is reduced the higher the level",
+    "Level 1: Consumes 900F of remaining Heat time",
+    "Level 2: Consumes 300F of remaining Heat time",
+    "Level 3: Consumes 210?F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-H.HRS.U"
+  },
+  {
+   "id": "Lidia-HRS.1",
+   "input": "HRS.1",
+   "name": "Hachi-wari",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+16g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Homing",
+    "Transition to WLF on hit or block",
+    "+8 WLF frame advantage and 8 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-HRS.1"
+  },
+  {
+   "id": "Lidia-HRS.1+2",
+   "input": "HRS.1+2",
+   "name": "Low Chop",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "-1c",
+   "counterHit": "[[Lidia_combos#Staples|+67a (+51)]]",
+   "notes": [
+    "Powered up based on Heaven and Earth Level",
+    "HAE lvl.1 19 damage",
+    "HAE lvl.2 21 damage",
+    "HAE lvl.3 23 damage +21a on hit, and decreases HAE level by 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-HRS.1%2B2"
+  },
+  {
+   "id": "Lidia-HRS.2",
+   "input": "HRS.2",
+   "name": "Unanimous Consent",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 16,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +67a (+50)",
+    "Transitions to attack throw on front hit",
+    "Does not transition to throw when using Heat Dash",
+    "Activates Heat when throw is completed",
+    "Transition to r33 HAE on hit only when heat is not depleted",
+    "Cancel HAE transition with B (+6)",
+    "+6 on hit when heat is depleted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-HRS.2"
+  },
+  {
+   "id": "Lidia-HRS.3",
+   "input": "HRS.3",
+   "name": "Kumo-geri",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+14",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Homing",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-HRS.3"
+  },
+  {
+   "id": "Lidia-HRS.3+4",
+   "input": "HRS.3+4",
+   "name": "Higekiri",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+32d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Transitions to WLF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-HRS.3%2B4"
+  },
+  {
+   "id": "Lidia-HRS.4",
+   "input": "HRS.4",
+   "name": "Muramasa",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Lidia_combos#Mini-combos|+22d]]",
+   "counterHit": "[[Lidia_combos#Staples|+44a]]",
+   "notes": [
+    "Spike",
+    "6 chip damage on block",
+    "Transition to WLF on hit or block only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-HRS.4"
+  },
+  {
+   "id": "Lidia-HRS.b",
+   "input": "HRS.b",
+   "name": "Horse Stance > Cancel",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "After recovery, limited to blocking for 13 frames",
+    "Takes 8f to cancel into block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-HRS.b"
+  },
+  {
+   "id": "Lidia-HRS.b,B",
+   "input": "HRS.b,B",
+   "name": "Horse Stance > Vacuity",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-HRS.b%2CB"
+  },
+  {
+   "id": "Lidia-HRS.F",
+   "input": "HRS.F",
+   "name": "Stalking Wolf Stance",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Actionable after 20f",
+    "Stance moves can be delayed by 16F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-HRS.F"
+  },
+  {
+   "id": "Lidia-H.WLF.1",
+   "input": "H.WLF.1",
+   "name": "Bassai-zuki > Heaven and Earth",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+6g",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+38a (+30)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Cancel with b,b or f,f on frames 10~18",
+    "Transition to HAE on hit or block only",
+    "Cancel HAE transition with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-H.WLF.1"
+  },
+  {
+   "id": "Lidia-H.WLF.1*",
+   "input": "H.WLF.1*",
+   "name": "Bassai-zuki (Hold) > Heaven and Earth",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 36,
+   "block": {
+    "raw": "+10g",
+    "value": 10,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+66",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Cancel with b,b or f,f on frames 10~18",
+    "Transition to HAE on hit or block only",
+    "Cancel HAE transition with B",
+    "Balcony break on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-H.WLF.1*"
+  },
+  {
+   "id": "Lidia-H.WLF.U",
+   "input": "H.WLF.U",
+   "name": "Stalking Wolf Stance > Heaven and Earth",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Stance moves can be delayed by 14F",
+    "Parries all highs or mids",
+    "Transition to +12g? HAE on successful parry",
+    "Entering HAE increases Heaven and Earth level (carries over into next round)",
+    "Partially uses remaining Heat time",
+    "Heat consumption is reduced the higher the level",
+    "Level 1: Consumes 900F of remaining Heat time",
+    "Level 2: Consumes 300F of remaining Heat time",
+    "Level 3: Consumes 210?F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-H.WLF.U"
+  },
+  {
+   "id": "Lidia-Left throw",
+   "input": "Left throw",
+   "name": "Moonlit Frost",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1",
+    "Opponent on break: standing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-Left%20throw"
+  },
+  {
+   "id": "Lidia-OTG.d+1+2",
+   "input": "OTG.d+1+2",
+   "name": "Veto",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+6c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Power up based on Heaven and Earth level",
+    "Regain recoverable health"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-OTG.d%2B1%2B2"
+  },
+  {
+   "id": "Lidia-P.b+1+3",
+   "input": "P.b+1+3",
+   "name": "Law of the Land",
+   "parentId": null,
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+23a (+18)",
+   "counterHit": null,
+   "notes": [
+    "Input 2 within a 2f window (15~16) on the second punch, adds 2 damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-P.b%2B1%2B3"
+  },
+  {
+   "id": "Lidia-P.HAE",
+   "input": "P.HAE",
+   "name": "Heaven and Earth",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to HAE",
+    "Strong parry effect"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-P.HAE"
+  },
+  {
+   "id": "Lidia-qcf+1+2",
+   "input": "qcf+1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Alternate input: db+1+2 but does 3 less damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-qcf%2B1%2B2"
+  },
+  {
+   "id": "Lidia-qcf+1+2,2",
+   "input": "qcf+1+2,2",
+   "name": "Red Poppy",
+   "parentId": "Lidia-qcf+1+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+24g",
+   "counterHit": "[[Lidia_combos#Staples|+58a]]",
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit",
+    "Combo from 1st CH with 12f delay",
+    "Transition to WLF on hit or block only",
+    "Balcony break on airborne hit",
+    "Can be charged to enhance",
+    "WLF transition is -12"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-qcf%2B1%2B2%2C2"
+  },
+  {
+   "id": "Lidia-qcf+1+2,2*",
+   "input": "qcf+1+2,2*",
+   "name": "Red Poppy (charged)",
+   "parentId": "Lidia-qcf+1+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+34d (+26)",
+   "counterHit": "[[Lidia_combos#Staples|+58a]]",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Transition to WLF on hit or block only",
+    "10 Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-qcf%2B1%2B2%2C2*"
+  },
+  {
+   "id": "Lidia-qcf+2",
+   "input": "qcf+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Input qcf,qcf+2 to power up, adds 3 damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-qcf%2B2"
+  },
+  {
+   "id": "Lidia-qcf+2,2",
+   "input": "qcf+2,2",
+   "name": null,
+   "parentId": "Lidia-qcf+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-qcf%2B2%2C2"
+  },
+  {
+   "id": "Lidia-qcf+2,2,1+2",
+   "input": "qcf+2,2,1+2",
+   "name": "Blossom Fury",
+   "parentId": "Lidia-qcf+2,2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 54,
+   "hit": "+18a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd hit",
+    "Combo from 1st CH",
+    "Input qcf,qcf+2,2,b,f,F+1+2 to power up, adds 5 damage",
+    "Full string deals 47 damage with power up input, 42 damage without"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-qcf%2B2%2C2%2C1%2B2"
+  },
+  {
+   "id": "Lidia-qcf+4",
+   "input": "qcf+4",
+   "name": "Helm Splitter",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "[[Lidia_combos#Mini-combos|+17]]",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Transitions to HRS",
+    "8 Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-qcf%2B4"
+  },
+  {
+   "id": "Lidia-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Scarlet Valor: Martial Devotion",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-R.df%2B1%2B2"
+  },
+  {
+   "id": "Lidia-Right throw",
+   "input": "Right throw",
+   "name": "Parched Valley",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Throw break: 2",
+    "Opponent on hit: FUFA",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-Right%20throw"
+  },
+  {
+   "id": "Lidia-SS.2",
+   "input": "SS.2",
+   "name": "Elbow Slam",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-1c",
+    "value": -1,
+    "crouch": true
+   },
+   "damage": 18,
+   "hit": "+10c",
+   "counterHit": "+17c",
+   "notes": [
+    "Floor Break",
+    "Elbow",
+    "Transition to HRS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-SS.2"
+  },
+  {
+   "id": "Lidia-SS.4",
+   "input": "SS.4",
+   "name": "Evasive High Right Back Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+16g",
+   "counterHit": "+14",
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-SS.4"
+  },
+  {
+   "id": "Lidia-uf+1",
+   "input": "uf+1",
+   "name": "Gyre",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Parries high punches or kicks",
+    "Hitstop on successful parry",
+    "Forced 2nd hit on successful parry"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-uf%2B1"
+  },
+  {
+   "id": "Lidia-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Trifecta",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1+2",
+    "Opponent on hit: FUFA",
+    "Regain recoverable health",
+    "Only when Heaven and Earth lvl is 3:",
+    "50 damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-uf%2B1%2B2"
+  },
+  {
+   "id": "Lidia-uf+1,P",
+   "input": "uf+1,P",
+   "name": "Vortex",
+   "parentId": "Lidia-uf+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 23,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+11g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Input P:2 to deal 23 damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-uf%2B1%2CP"
+  },
+  {
+   "id": "Lidia-uf+3",
+   "input": "uf+3",
+   "name": "Willow Branch",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 25,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+15cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-uf%2B3"
+  },
+  {
+   "id": "Lidia-uf+4",
+   "input": "uf+4",
+   "name": "Cleaving Spirit",
+   "parentId": null,
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 49,
+   "hit": "[[Lidia_combos#Staples|+69a (+53)]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Transition to CAT on hit or block only",
+    "2nd hit available only as airborne combo from 1st hit",
+    "CAT transition is -13"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-uf%2B4"
+  },
+  {
+   "id": "Lidia-uf,n,4",
+   "input": "uf,n,4",
+   "name": "Delayed Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Lidia_combos#Staples|+32a (+22)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-uf%2Cn%2C4"
+  },
+  {
+   "id": "Lidia-WLF.1",
+   "input": "WLF.1",
+   "name": "Bassai-zuki",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+30a (+22)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Cancel with b,b or f,f on frames 10~18",
+    "7 Chip damage on block",
+    "Jab evasion"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-WLF.1"
+  },
+  {
+   "id": "Lidia-WLF.1*",
+   "input": "WLF.1*",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 36,
+   "block": {
+    "raw": "+7",
+    "value": 7,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "[[Lidia_combos#Staples|+57a]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "13 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-WLF.1*"
+  },
+  {
+   "id": "Lidia-WLF.2",
+   "input": "WLF.2",
+   "name": "Jion Upward Thrust",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+22a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Steel pedal"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-WLF.2"
+  },
+  {
+   "id": "Lidia-WLF.3",
+   "input": "WLF.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-WLF.3"
+  },
+  {
+   "id": "Lidia-WLF.3,1",
+   "input": "WLF.3,1",
+   "name": "Mid Left Kick > Nimble Thrust",
+   "parentId": "Lidia-WLF.3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+37a (+29)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-WLF.3%2C1"
+  },
+  {
+   "id": "Lidia-WLF.4",
+   "input": "WLF.4",
+   "name": "Serpent Incision",
+   "parentId": null,
+   "hitLevels": "L,M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 30,
+   "hit": "+5c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Second hit available on hit or block only",
+    "Power up based on Heaven and Earth level",
+    "HAE lvl.0 30 damage",
+    "HAE lvl.1 32 damage",
+    "HAE lvl.2 34 damage",
+    "HAE lvl.3 38 damage",
+    "lvl.3 +2d on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-WLF.4"
+  },
+  {
+   "id": "Lidia-WLF.b",
+   "input": "WLF.b",
+   "name": "Stalking Wolf Stance > Cancel",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "After recovery, limited to blocking for 7 frames"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-WLF.b"
+  },
+  {
+   "id": "Lidia-WLF.b,B",
+   "input": "WLF.b,B",
+   "name": "Stalking Wolf Stance > Vacuity",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-WLF.b%2CB"
+  },
+  {
+   "id": "Lidia-ws1",
+   "input": "ws1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-ws1"
+  },
+  {
+   "id": "Lidia-ws1,2",
+   "input": "ws1,2",
+   "name": "White-tailed Eagle",
+   "parentId": "Lidia-ws1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+11",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 1f delay",
+    "Transition to CAT on hit or block only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-ws1%2C2"
+  },
+  {
+   "id": "Lidia-ws1,4",
+   "input": "ws1,4",
+   "name": "Wild Eagle",
+   "parentId": "Lidia-ws1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+21a (+16)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Knee",
+    "Combo from 1st hit with 1f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-ws1%2C4"
+  },
+  {
+   "id": "Lidia-ws2",
+   "input": "ws2",
+   "name": "Upward Thrust",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "[[Lidia_combos#Staples|+29a (+19)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-ws2"
+  },
+  {
+   "id": "Lidia-ws3",
+   "input": "ws3",
+   "name": "Bridging the Gap",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Lidia_combos#Mini-combos|+32a (+24)]]",
+   "counterHit": "[[Lidia_combos#Staples|+71a (+55)]]",
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-ws3"
+  },
+  {
+   "id": "Lidia-ws4",
+   "input": "ws4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-ws4"
+  },
+  {
+   "id": "Lidia-ws4,2",
+   "input": "ws4,2",
+   "name": "Caustic Retort",
+   "parentId": "Lidia-ws4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 2f delay",
+    "Transition to CAT on hit or block only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-ws4%2C2"
+  }
+ ]
+}

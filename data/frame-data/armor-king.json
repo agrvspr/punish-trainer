@@ -1,0 +1,4013 @@
+{
+ "character": "Armor King",
+ "slug": "armor-king",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Armor King-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-1"
+  },
+  {
+   "id": "Armor King-1+2",
+   "input": "1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Transition to r15 BT with B (-10/+0)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-1%2B2"
+  },
+  {
+   "id": "Armor King-1,2",
+   "input": "1,2",
+   "name": "One Two Punch",
+   "parentId": "Armor King-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 2F delay",
+    "Jail from 1st block with 2F delay",
+    "Recovers 1F faster on hit (t41 r21)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-1%2C2"
+  },
+  {
+   "id": "Armor King-1,2,1",
+   "input": "1,2,1",
+   "name": "Left Right Uppercut",
+   "parentId": "Armor King-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+1",
+   "counterHit": "+11",
+   "notes": [
+    "Combo from 2nd CH with 3F delay",
+    "Interrupt with i4 from 2nd block",
+    "Move can be delayed by 10F",
+    "Cancel to r38 BAD with F (-19/-11) at frame 13"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-1%2C2%2C1"
+  },
+  {
+   "id": "Armor King-1+2,2",
+   "input": "1+2,2",
+   "name": "Dark Cyclone",
+   "parentId": "Armor King-1+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+16a",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 11F delay",
+    "Interrupt with i2 from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 11F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-1%2B2%2C2"
+  },
+  {
+   "id": "Armor King-1+2,4",
+   "input": "1+2,4",
+   "name": "Dark Buzzsaw",
+   "parentId": "Armor King-1+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+8",
+   "counterHit": "+58a",
+   "notes": [
+    "Combo from 1st hit with 11F delay",
+    "Interrupt with i3 from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 11F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-1%2B2%2C4"
+  },
+  {
+   "id": "Armor King-1+3",
+   "input": "1+3",
+   "name": "Knee Bash",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "f+1+3: Extended range, i15~17, t50 r33",
+    "Opponent left FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-1%2B3"
+  },
+  {
+   "id": "Armor King-1+3+4",
+   "input": "1+3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h!",
+   "lastHit": "h!",
+   "startup": 37,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+12g?",
+   "counterHit": null,
+   "notes": [
+    "Extremely high hitbox"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-1%2B3%2B4"
+  },
+  {
+   "id": "Armor King-2",
+   "input": "2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-2"
+  },
+  {
+   "id": "Armor King-2,1",
+   "input": "2,1",
+   "name": "Right Jab > Uppercut",
+   "parentId": "Armor King-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i3 from 1st block",
+    "Recovers 2F faster on hit (t53 r19)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-2%2C1"
+  },
+  {
+   "id": "Armor King-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-2%2B3"
+  },
+  {
+   "id": "Armor King-2+4",
+   "input": "2+4",
+   "name": "Suplex",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "f+2+4: Extended range, i15~17, t50 r33",
+    "Opponent left FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-2%2B4"
+  },
+  {
+   "id": "Armor King-2+4,d+1+2",
+   "input": "2+4,d+1+2",
+   "name": "Jaguar Screwdriver",
+   "parentId": "Armor King-2+4",
+   "hitLevels": "th(h)",
+   "lastHit": null,
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 73,
+   "hit": "-10d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Unbreakable throw extension",
+    "Input d+1+2 by frame 101",
+    "Opponent left FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-2%2B4%2Cd%2B1%2B2"
+  },
+  {
+   "id": "Armor King-3",
+   "input": "3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Has good right sidestep tracking"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-3"
+  },
+  {
+   "id": "Armor King-3+4",
+   "input": "3+4",
+   "name": "Round Out Kick",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 25,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "BT.3+4 spins backwards and recovers frontfacing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-3%2B4"
+  },
+  {
+   "id": "Armor King-3+4*",
+   "input": "3+4(hold)",
+   "name": "Phenomenon Shadow DDT",
+   "parentId": "Armor King-3+4",
+   "hitLevels": "M,t (h)",
+   "lastHit": "t (h)",
+   "startup": 25,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 54,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Shift to attack throw on front grounded hit",
+    "Interrupt with i24 from 1st block",
+    "Interrupt with i14 from 1st hit",
+    "Whiffs vs SS, SW from 1st block or hit",
+    "Cannot throw break",
+    "Opponent is left FUFL"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-3%2B4*"
+  },
+  {
+   "id": "Armor King-3,4",
+   "input": "3,4",
+   "name": null,
+   "parentId": "Armor King-3",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 7F delay",
+    "Move cannot be interrupted",
+    "Move can be delayed by 7F",
+    "Input can be delayed by 8F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-3%2C4"
+  },
+  {
+   "id": "Armor King-3+4,1",
+   "input": "3+4,1",
+   "name": "Dark Blast",
+   "parentId": "Armor King-3+4",
+   "hitLevels": "M,h",
+   "lastHit": "h",
+   "startup": 25,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i6 from 1st block",
+    "Transition to BAD r28 with F (-8/+8)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-3%2B4%2C1"
+  },
+  {
+   "id": "Armor King-3,4,1",
+   "input": "3,4,1",
+   "name": "Dark Stampede",
+   "parentId": "Armor King-3,4",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+15a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Shoulder",
+    "Combo from 2nd CH with 14F delay",
+    "Move can be delayed by 13F",
+    "Input can be delayed by 16F",
+    "Trade with i1?",
+    "i17 r17 cancel with B (-14/-2)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-3%2C4%2C1"
+  },
+  {
+   "id": "Armor King-3+4,1+2",
+   "input": "3+4,1+2",
+   "name": "Round Out Body Press",
+   "parentId": "Armor King-3+4",
+   "hitLevels": "M,M,t",
+   "lastHit": "t",
+   "startup": 25,
+   "block": {
+    "raw": "+0c",
+    "value": 0,
+    "crouch": true
+   },
+   "damage": 44,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Transition to attack throw on close range front hit",
+    "+2c~+12c on mid hit",
+    "Interrupt with i13 from 1st block",
+    "Whiffs vs SS, SW from 1st block",
+    "Opponent left FUFA",
+    "Armor King recovers FUFL on hit, and FDFL on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-3%2B4%2C1%2B2"
+  },
+  {
+   "id": "Armor King-3+4,2",
+   "input": "3+4,2",
+   "name": "Round Out Elbow",
+   "parentId": "Armor King-3+4",
+   "hitLevels": "M,M",
+   "lastHit": "M",
+   "startup": 25,
+   "block": {
+    "raw": "-18d",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "-16a (-52)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Combo from 1st hit",
+    "Opponent recovers FDFA; opponent cannot tech roll",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block",
+    "AK recovers standing on hit (t136 r62)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-3%2B4%2C2"
+  },
+  {
+   "id": "Armor King-4",
+   "input": "4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+6",
+   "counterHit": "+6s",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-4"
+  },
+  {
+   "id": "Armor King-4,3",
+   "input": "4,3",
+   "name": "High Kick Tornado",
+   "parentId": "Armor King-4",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+9",
+   "counterHit": "+27d",
+   "notes": [
+    "Balcony Break on 2nd CH",
+    "Combo from 1st hit with 5F delay",
+    "Combo from 1st CH with 5F delay (+23a (+16))",
+    "Interrupt with i5 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block",
+    "i18 r17 cancel with B (-16/-5)",
+    "Move can be delayed by 6F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-4%2C3"
+  },
+  {
+   "id": "Armor King-AIR.BAD.2+4",
+   "input": "AIR.BAD.2+4",
+   "name": "D Trigger",
+   "parentId": null,
+   "hitLevels": "t(a)",
+   "lastHit": "t(a)",
+   "startup": 14,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Cannot throw break",
+    "Opponent recovers in FDFA."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-AIR.BAD.2%2B4"
+  },
+  {
+   "id": "Armor King-AIR.f,f,F+2+4",
+   "input": "AIR.f,f,F+2+4",
+   "name": "Running Cross Driver",
+   "parentId": null,
+   "hitLevels": "t(a)",
+   "lastHit": "t(a)",
+   "startup": 10,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 105,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Cannot throw break.",
+    "Input n,f,F+2+4 within 6 frames after dash startup (f,n,f) to execute \"blue spark\" (+5 damage).",
+    "Opponent recovers in FUFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-AIR.f%2Cf%2CF%2B2%2B4"
+  },
+  {
+   "id": "Armor King-AIR.f,hcf+1",
+   "input": "AIR.f,hcf+1",
+   "name": "Muscle Driver",
+   "parentId": null,
+   "hitLevels": "t(a)",
+   "lastHit": "t(a)",
+   "startup": 10,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 85,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Cannot throw break.",
+    "Input all 6 directions of throw, press df for 1-3F, at most 1F of f followed by f+1 for blue spark (+5 damage).",
+    "AIR.BAD1+3: i14 startup. Cannot execute blue spark variant",
+    "Opponent recovers in FDFA.",
+    "Side switch"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-AIR.f%2Chcf%2B1"
+  },
+  {
+   "id": "Armor King-b+1",
+   "input": "b+1",
+   "name": "Dark Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-b%2B1"
+  },
+  {
+   "id": "Armor King-b+1+2",
+   "input": "b+1+2",
+   "name": "Blindside",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+4",
+   "counterHit": "+15",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-b%2B1%2B2"
+  },
+  {
+   "id": "Armor King-b+1,2",
+   "input": "b+1,2",
+   "name": "Dark Jab > Hell Stab",
+   "parentId": "Armor King-b+1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+8",
+   "counterHit": "+11",
+   "notes": [
+    "Combo from 1st hit with 11F delay",
+    "Jail from 1st block with 2F delay",
+    "Transition to r30 BAD with F (-12/+8/+11)",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 11F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-b%2B1%2C2"
+  },
+  {
+   "id": "Armor King-b+1+3",
+   "input": "b+1+3",
+   "name": "Catch",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Reverses High or Mid punches only",
+    "Opponent recovers FUFA when parrying a left punch",
+    "Opponent recovers FDFL when parrying a right punch",
+    "Has a followup on whiff only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-b%2B1%2B3"
+  },
+  {
+   "id": "Armor King-b+1+3,2",
+   "input": "b+1+3,2",
+   "name": "Jugular Thrust Trap",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+3",
+   "counterHit": "+27a",
+   "notes": [
+    "i38 effective startup (b+1+3 takes 21 frames)",
+    "On CH transition to True Dark Smash"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-b%2B1%2B3%2C2"
+  },
+  {
+   "id": "Armor King-b+2",
+   "input": "b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+0c",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-b%2B2"
+  },
+  {
+   "id": "Armor King-b+2,1",
+   "input": "b+2,1",
+   "name": null,
+   "parentId": "Armor King-b+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Move cannot be interrupted",
+    "Move is delayed 2f",
+    "Move cannot be delayed",
+    "Input cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-b%2B2%2C1"
+  },
+  {
+   "id": "Armor King-b+2,1,2",
+   "input": "b+2,1,2",
+   "name": "Knife Edge Combo",
+   "parentId": "Armor King-b+2,1",
+   "hitLevels": "m,m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+19a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st or 2nd CH with 5F delay",
+    "Interrupt with i5 from 2nd block",
+    "Move can be delayed by 20F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-b%2B2%2C1%2C2"
+  },
+  {
+   "id": "Armor King-b+3",
+   "input": "b+3",
+   "name": "Dark Toll Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+66a (+50)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-b%2B3"
+  },
+  {
+   "id": "Armor King-b+3+4",
+   "input": "b+3+4",
+   "name": "Pendulum Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+12a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-b%2B3%2B4"
+  },
+  {
+   "id": "Armor King-b+4",
+   "input": "b+4",
+   "name": "Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-b%2B4"
+  },
+  {
+   "id": "Armor King-b+4,1+2",
+   "input": "b+4,1+2",
+   "name": "Toe Kick > Stunner",
+   "parentId": "Armor King-b+4",
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 15,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw only comes out on front hit",
+    "Input 1+2 during frames 1-17 of b+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-b%2B4%2C1%2B2"
+  },
+  {
+   "id": "Armor King-Back Throw",
+   "input": "(Back Throw)",
+   "name": "Quick Reverse DDT",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "!",
+    "value": null,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "-4d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable throw",
+    "Opponent left FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-Back%20Throw"
+  },
+  {
+   "id": "Armor King-(Back to wall).b,b,UB",
+   "input": "(Back to wall).b,b,UB",
+   "name": "Wall Jump Attack",
+   "parentId": null,
+   "hitLevels": "h!,t",
+   "lastHit": "t",
+   "startup": 40,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Shift to attack throw on hit",
+    "Opponent recovers FUFR?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-(Back%20to%20wall).b%2Cb%2CUB"
+  },
+  {
+   "id": "Armor King-BAD.1",
+   "input": "BAD.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-BAD.1"
+  },
+  {
+   "id": "Armor King-BAD.1+2",
+   "input": "BAD.1+2",
+   "name": "Brigand Stomping Headbutt",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 26,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+12c",
+   "counterHit": "+40a",
+   "notes": [
+    "Head",
+    "4f timestop on CH",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-BAD.1%2B2"
+  },
+  {
+   "id": "Armor King-BAD.1,2",
+   "input": "BAD.1,2",
+   "name": "Ruffian Double Smash",
+   "parentId": "Armor King-BAD.1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+18a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Combo from 1st hit with 6F delay",
+    "Interrupt with i5 from 1st block",
+    "20f timestop on hit",
+    "Input can be delayed by 6F",
+    "Move can be delayed by 1F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-BAD.1%2C2"
+  },
+  {
+   "id": "Armor King-BAD.1,4",
+   "input": "BAD.1,4",
+   "name": "Ruffian Raid",
+   "parentId": "Armor King-BAD.1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "+4~+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+11g~+12g",
+   "counterHit": null,
+   "notes": [
+    "Transition to BT",
+    "Combo from 1st hit with 6F delay",
+    "Interrupt with i3 from 1st block",
+    "Input can be delayed by 6F",
+    "Move can be delayed by 1F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-BAD.1%2C4"
+  },
+  {
+   "id": "Armor King-BAD.2",
+   "input": "BAD.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-BAD.2"
+  },
+  {
+   "id": "Armor King-BAD.2,3",
+   "input": "BAD.2,3",
+   "name": "Thug Force",
+   "parentId": "Armor King-BAD.2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+18cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Combo from 1st hit with 7F delay",
+    "Interrupt with i6 from 1st block",
+    "Input can be delayed by 8F",
+    "Move can be delayed by 5F",
+    "Forces crouching on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-BAD.2%2C3"
+  },
+  {
+   "id": "Armor King-BAD.2+4",
+   "input": "BAD.2+4",
+   "name": "Gloriously Disgraceful Kick",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 14,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing during Heat",
+    "Throw break 2",
+    "Opponent recovers in FDFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-BAD.2%2B4"
+  },
+  {
+   "id": "Armor King-BAD.2,4",
+   "input": "BAD.2,4",
+   "name": "S.C.S",
+   "parentId": "Armor King-BAD.2",
+   "hitLevels": "m,m,t",
+   "lastHit": "t",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 8F delay",
+    "Interrupt with i2 from 1st block",
+    "Input can be delayed by 8F",
+    "Move can be delayed by 5F",
+    "Transitions to attack throw on front hit only",
+    "Opponent left FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-BAD.2%2C4"
+  },
+  {
+   "id": "Armor King-BAD.3",
+   "input": "BAD.3",
+   "name": "Blackguard Gut Rench",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+11a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Has good right sidestep tracking",
+    "Power up if an attack is absorbed",
+    "Reversal Break",
+    "8 chip damage on block",
+    "-9 on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-BAD.3"
+  },
+  {
+   "id": "Armor King-BAD.3,H.2",
+   "input": "BAD.3,H.2",
+   "name": "Blackguard Rush: Villain",
+   "parentId": null,
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 34,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+1a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 1st block",
+    "Opponent left FDFA",
+    "Consumes 240F of remaining Heat time",
+    "11 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-BAD.3%2CH.2"
+  },
+  {
+   "id": "Armor King-BAD.4",
+   "input": "BAD.4",
+   "name": "Bandido Snatch",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+3c",
+   "counterHit": "+26a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-BAD.4"
+  },
+  {
+   "id": "Armor King-BAD.db+1+2",
+   "input": "BAD.db+1+2",
+   "name": "Shadow Press",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 14,
+   "block": {
+    "raw": "-18c",
+    "value": -18,
+    "crouch": true
+   },
+   "damage": 33,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Shift to attack throw on grounded, airborne, and backturn hit",
+    "Recovers standing r66 on hit",
+    "Opponent is left FUFT on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-BAD.db%2B1%2B2"
+  },
+  {
+   "id": "Armor King-b,B+2+3",
+   "input": "b,B+2+3",
+   "name": "Dark Destroyer",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 63,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+52a",
+   "counterHit": null,
+   "notes": [
+    "Cancel to r45 FC with D at frame 36"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-b%2CB%2B2%2B3"
+  },
+  {
+   "id": "Armor King-BM.2,1,2,1",
+   "input": "BM.2,1,2,1",
+   "name": "Back Mount > Ultimate Punch",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "-6d",
+   "counterHit": null,
+   "notes": [
+    "Could be any 1/2 combination (e.g. 1,1,1,1 / 1,2,2,1)",
+    "Throw break the 1st/4th hit by input the opposite to King&#039;s 1st/4th button.",
+    "Opponent recovers FDFT",
+    "AK recovers FUFA on throw break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-BM.2%2C1%2C2%2C1"
+  },
+  {
+   "id": "Armor King-BT.1+4",
+   "input": "BT.1+4",
+   "name": "Moonsault Drop",
+   "parentId": null,
+   "hitLevels": "M!",
+   "lastHit": "M!",
+   "startup": 41,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Armor King recovers FDFR on close hit on frames 41~42 (t91 r49 fs43~91), and FUFT on far hit (frames 43 to 47) or whiff"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-BT.1%2B4"
+  },
+  {
+   "id": "Armor King-BT.3",
+   "input": "BT.3",
+   "name": "Blind Kick",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 13,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+49a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Unparryable by traditional kick parries (bug?)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-BT.3"
+  },
+  {
+   "id": "Armor King-BT.4",
+   "input": "BT.4",
+   "name": "Turn Sobat",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+11a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-BT.4"
+  },
+  {
+   "id": "Armor King-CH.ws2,2",
+   "input": "CH.ws2,2",
+   "name": "True Dark Smash",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 99,
+   "hit": "+35a (+28)",
+   "counterHit": null,
+   "notes": [
+    "Power up with input f,d,df+2 in a 20f sequence",
+    "Can input during frames 25-74"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-CH.ws2%2C2"
+  },
+  {
+   "id": "Armor King-d+1",
+   "input": "d+1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r24 cs1~25 with f at frame 25",
+    "+6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-d%2B1"
+  },
+  {
+   "id": "Armor King-d+1+3",
+   "input": "d+1+3",
+   "name": "Demon Bomb",
+   "parentId": null,
+   "hitLevels": "th(m)",
+   "lastHit": "th(m)",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Unbreakable",
+    "Opponent recovers FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-d%2B1%2B3"
+  },
+  {
+   "id": "Armor King-d+1,4",
+   "input": "d+1,4",
+   "name": "Knee Lift Combination",
+   "parentId": "Armor King-d+1",
+   "hitLevels": "sl,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Jail from 1st block",
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-d%2B1%2C4"
+  },
+  {
+   "id": "Armor King-d+2",
+   "input": "d+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+5c",
+   "counterHit": "+13",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-d%2B2"
+  },
+  {
+   "id": "Armor King-d+2+3",
+   "input": "d+2+3",
+   "name": "Corporate Elbow",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 30,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+0c",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-d%2B2%2B3"
+  },
+  {
+   "id": "Armor King-d+2+4",
+   "input": "d+2+4",
+   "name": "Storm Maker",
+   "parentId": null,
+   "hitLevels": "th(m)",
+   "lastHit": "th(m)",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Unable to Heat Dash",
+    "Unbreakable",
+    "Opponent recovers FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-d%2B2%2B4"
+  },
+  {
+   "id": "Armor King-d+2,4",
+   "input": "d+2,4",
+   "name": null,
+   "parentId": "Armor King-d+2",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i1 from 1st block",
+    "Move is delayed 2F",
+    "Input cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-d%2B2%2C4"
+  },
+  {
+   "id": "Armor King-d+2,4,3",
+   "input": "d+2,4,3",
+   "name": "Blackjack Combination",
+   "parentId": "Armor King-d+2,4",
+   "hitLevels": "m,M,M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-11c",
+    "value": -11,
+    "crouch": true
+   },
+   "damage": 50,
+   "hit": "+7a",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd hit",
+    "Interrupt with i10 from 2nd block",
+    "Jab evasion"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-d%2B2%2C4%2C3"
+  },
+  {
+   "id": "Armor King-d+3",
+   "input": "d+3",
+   "name": "Stomp",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+2",
+   "counterHit": "+9",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-d%2B3"
+  },
+  {
+   "id": "Armor King-d+3+4",
+   "input": "d+3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 17,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "-2",
+   "counterHit": "+0",
+   "notes": [
+    "Can be done from Crouch Level 1",
+    "Recovers 3F faster on hit (r32 t49)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-d%2B3%2B4"
+  },
+  {
+   "id": "Armor King-d+3+4,1",
+   "input": "d+3+4,1",
+   "name": "Taurus Cutter Edge",
+   "parentId": "Armor King-d+3+4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+15g",
+   "counterHit": "+27d",
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH with 8F delay",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block (inconsistent)",
+    "Move cannot be delayed",
+    "Input can be delayed by 8F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-d%2B3%2B4%2C1"
+  },
+  {
+   "id": "Armor King-d+3+4,3",
+   "input": "d+3+4,3",
+   "name": "Taurus Cutter Trap",
+   "parentId": "Armor King-d+3+4",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+15a (-2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Combo from 1st CH with 8F delay",
+    "Interrupt with i11 from 1st block",
+    "Whiffs vs SSR, SWL, SWR from 1st block (SSL less consistent)",
+    "Move cannot be delayed",
+    "Input can be delayed by 8F",
+    "Opponent recovers FDFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-d%2B3%2B4%2C3"
+  },
+  {
+   "id": "Armor King-d+4",
+   "input": "d+4",
+   "name": "Crouch Shin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 14,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "-4c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-d%2B4"
+  },
+  {
+   "id": "Armor King-db+1+2",
+   "input": "db+1+2",
+   "name": "DDT",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+2d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2",
+    "Side switch on hit",
+    "Opponent left FUFA",
+    "Armor King recovers FUFA on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-db%2B1%2B2"
+  },
+  {
+   "id": "Armor King-db+2",
+   "input": "db+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Increased opponent blockstun (r19 -> r21) when performing db+2,H.1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-db%2B2"
+  },
+  {
+   "id": "Armor King-db+2,3",
+   "input": "db+2,3",
+   "name": "Killer PK Combo",
+   "parentId": "Armor King-db+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+11a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Interrupt with i6 from 1st block",
+    "Whiffs vs SSL and SWL from 1st block (inconsistent, character & range dependent)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-db%2B2%2C3"
+  },
+  {
+   "id": "Armor King-db+2,4",
+   "input": "db+2,4",
+   "name": null,
+   "parentId": "Armor King-db+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break on airborne hit",
+    "Combo from 1st hit",
+    "Move cannot be interrupted (can be parried by Raven b+1+3)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-db%2B2%2C4"
+  },
+  {
+   "id": "Armor King-db+2,4,2",
+   "input": "db+2,4,2",
+   "name": "Dark Flood",
+   "parentId": "Armor King-db+2,4",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 56,
+   "hit": "+32a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 5F delay",
+    "Interrupt with i5 from 2nd block",
+    "Move can be delayed by 4F",
+    "Input can be delayed by 5F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-db%2B2%2C4%2C2"
+  },
+  {
+   "id": "Armor King-db+2,H.1",
+   "input": "db+2,H.1",
+   "name": "Outbreak: Villain",
+   "parentId": "Armor King-db+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+17a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Interrupt with i5 from 1st block",
+    "Consumes 240F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-db%2B2%2CH.1"
+  },
+  {
+   "id": "Armor King-db+3",
+   "input": "db+3",
+   "name": "Foot Sweep",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 22,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+6",
+   "counterHit": "+74a (+58)",
+   "notes": [
+    "Homing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-db%2B3"
+  },
+  {
+   "id": "Armor King-db+3+4",
+   "input": "db+3+4",
+   "name": "Shadow Force",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+18cg",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "4 chip damage on block",
+    "Opponent recovers crouching",
+    "Hit vs BT +13a (+4)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-db%2B3%2B4"
+  },
+  {
+   "id": "Armor King-db+4",
+   "input": "db+4",
+   "name": "Low Drop Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 29,
+   "block": {
+    "raw": "-17 FDFT",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "-3d",
+   "counterHit": "+27a",
+   "notes": [
+    "Opponent recovers FDFA",
+    "Transitions to FDFT",
+    "Transitions to r41 FC on hit (t71 r41 fs30~34, cs35~71)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-db%2B4"
+  },
+  {
+   "id": "Armor King-db,n,f+2+4",
+   "input": "db,n,f+2+4",
+   "name": "Tombstone Piledriver",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 11,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 53,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Throw break 2",
+    "Opponent left FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-db%2Cn%2Cf%2B2%2B4"
+  },
+  {
+   "id": "Armor King-df+1",
+   "input": "df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Recovers 1F faster on hit (t33 r19)",
+    "Jab evasion?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-df%2B1"
+  },
+  {
+   "id": "Armor King-df+1,2",
+   "input": "df+1,2",
+   "name": "Bastard Rush",
+   "parentId": "Armor King-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+8",
+   "counterHit": "+12c",
+   "notes": [
+    "Tornado",
+    "Combo on 1st CH with 8F delay",
+    "4f timestop on CH",
+    "Interrupt with i1 from 1st block",
+    "Move can be delayed 8F",
+    "Input can be delayed 9F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-df%2B1%2C2"
+  },
+  {
+   "id": "Armor King-df+2",
+   "input": "df+2",
+   "name": "Concussion Hook",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+4",
+   "counterHit": "+22a",
+   "notes": [
+    "Jab evasion?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-df%2B2"
+  },
+  {
+   "id": "Armor King-df+2,1",
+   "input": "df+2,1",
+   "name": "Double Concussion",
+   "parentId": "Armor King-df+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+8",
+   "counterHit": "+11",
+   "notes": [
+    "Combo from 1st hit",
+    "Transition to BAD r25 with F (+0/+8/+11)",
+    "Interrupt with i1 from 1st block",
+    "Move is delayed 5f",
+    "Move cannot be delayed",
+    "Input cannot be delayed",
+    "No KND on 1st CH",
+    "Links to 10-hit strings"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-df%2B2%2C1"
+  },
+  {
+   "id": "Armor King-df+2+3",
+   "input": "df+2+3",
+   "name": "Driving Headbutt",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Throw break 2",
+    "Opponent left FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-df%2B2%2B3"
+  },
+  {
+   "id": "Armor King-df+3",
+   "input": "df+3",
+   "name": "Dark Knee Lift",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+5",
+   "counterHit": "+49a",
+   "notes": [
+    "Knee",
+    "4f timestop on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-df%2B3"
+  },
+  {
+   "id": "Armor King-df+3+4",
+   "input": "df+3+4",
+   "name": "Frankensteiner",
+   "parentId": null,
+   "hitLevels": "SM,t",
+   "lastHit": "t",
+   "startup": 28,
+   "block": {
+    "raw": "-11~-18?",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+17d/-7c~0c",
+   "counterHit": null,
+   "notes": [
+    "Throw only when opponent standing close.",
+    "Cannot throw break.",
+    "Transition to BT r129? after attack throw"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-df%2B3%2B4"
+  },
+  {
+   "id": "Armor King-df+4",
+   "input": "df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-df%2B4"
+  },
+  {
+   "id": "Armor King-DMD.1",
+   "input": "DMD.1",
+   "name": "Flinging Half Nelson",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "1 break",
+    "Power up with input 2+4,1+2",
+    "40/45 total damage",
+    "Opponent recovers FDFA",
+    "Side switch on hit or break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-DMD.1"
+  },
+  {
+   "id": "Armor King-DMD.1+2",
+   "input": "DMD.1+2",
+   "name": "Neck Drop",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "1+2 break",
+    "Power up with input 2,1,1+2",
+    "30/35 total damage",
+    "Opponent recovers FDFA",
+    "Side switch on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-DMD.1%2B2"
+  },
+  {
+   "id": "Armor King-DMD.1+2,1",
+   "input": "DMD.1+2,1",
+   "name": "Choke Sleeper",
+   "parentId": "Armor King-DMD.1+2",
+   "hitLevels": "t,t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 70,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "1 break",
+    "Power up with input 4,3,4,1+2",
+    "50/60 total damage",
+    "Opponent recovers FDFL?",
+    "AK recovers FUFA on break",
+    "Side switch on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-DMD.1%2B2%2C1"
+  },
+  {
+   "id": "Armor King-DMD.1+2,2",
+   "input": "DMD.1+2,2",
+   "name": "3-Count Pound",
+   "parentId": "Armor King-DMD.1+2",
+   "hitLevels": "t,t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 80,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "2 break",
+    "Power up with input 2,1,1,1+2",
+    "55/65 total damage",
+    "Opponent recovers FDFR?",
+    "AK recovers FUFA on break",
+    "Side switch on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-DMD.1%2B2%2C2"
+  },
+  {
+   "id": "Armor King-DMD.2",
+   "input": "DMD.2",
+   "name": "Sleeper",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "2 break",
+    "Power up with input 3+4,1+2",
+    "30/35 total damage",
+    "Opponent recovers FDFR?",
+    "Side switch on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-DMD.2"
+  },
+  {
+   "id": "Armor King-DMD.2,1",
+   "input": "DMD.2,1",
+   "name": "Triple Trouble",
+   "parentId": "Armor King-DMD.2",
+   "hitLevels": "t,t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "1 break",
+    "Power up with input 1,1,1+2",
+    "45/55 total damage",
+    "Opponent recovers FDFR?",
+    "AK recovers FUFA on break",
+    "Side switch on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-DMD.2%2C1"
+  },
+  {
+   "id": "Armor King-DMD.2,2",
+   "input": "DMD.2,2",
+   "name": "Human Necktie",
+   "parentId": "Armor King-DMD.2",
+   "hitLevels": "t,t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 70,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "2 break",
+    "Power up with input 3,4,1+2",
+    "50/60 total damage",
+    "Opponent recovers FDFL?",
+    "AK recovers FUFA on break",
+    "Side switch on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-DMD.2%2C2"
+  },
+  {
+   "id": "Armor King-f+1+2",
+   "input": "f+1+2",
+   "name": "Wrecking Cyclone",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+22g",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Transition to BAD r28 on hit only with F (+26g)",
+    "-6 frame advantage and 8 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2B1%2B2"
+  },
+  {
+   "id": "Armor King-f+1+4",
+   "input": "f+1+4",
+   "name": "Shoulder Impact",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+17a (+12)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Shoulder"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2B1%2B4"
+  },
+  {
+   "id": "Armor King-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2B2"
+  },
+  {
+   "id": "Armor King-f+2,1",
+   "input": "f+2,1",
+   "name": "Dark Elbow Hook",
+   "parentId": "Armor King-f+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+16a",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a (+26)",
+    "Balcony Break",
+    "Combo from 1st hit with 5F delay",
+    "Combo from 1st CH with 11F delay",
+    "Trade with i1?",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 11F",
+    "Opponent recovers in FDFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2B2%2C1"
+  },
+  {
+   "id": "Armor King-f+3",
+   "input": "f+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2B3"
+  },
+  {
+   "id": "Armor King-f+3,2",
+   "input": "f+3,2",
+   "name": null,
+   "parentId": "Armor King-f+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 4F delay",
+    "Move cannot be interrupted",
+    "Transition to CD r19 with DF (-1/+15)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2B3%2C2"
+  },
+  {
+   "id": "Armor King-f+3,2,1",
+   "input": "f+3,2,1",
+   "name": "Dark Tide",
+   "parentId": "Armor King-f+3,2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+16cg",
+   "counterHit": "+34a",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 2nd CH with 4F delay",
+    "Opponent recovers crouching on hit",
+    "Recovers 1F faster on hit (t98 r32)",
+    "Interrupt with i8 from 2nd block",
+    "Whiffs vs SSL from 2nd block",
+    "Move can be delayed by 8F",
+    "Input can be delayed by 11F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2B3%2C2%2C1"
+  },
+  {
+   "id": "Armor King-f+3+4",
+   "input": "f+3+4",
+   "name": "Bad Jaguar",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to BAD",
+    "Parries mid and high punches",
+    "Cannot block in stance",
+    "Stance moves can be delayed by 25f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2B3%2B4"
+  },
+  {
+   "id": "Armor King-f+3+4,P",
+   "input": "f+3+4,P",
+   "name": "Unforgiven",
+   "parentId": null,
+   "hitLevels": "h!",
+   "lastHit": "h!",
+   "startup": 25,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+23g",
+   "counterHit": null,
+   "notes": [
+    "On successful parry, gives a special stun that makes throws unbreakable for the stun duration",
+    "Cannot K.O"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2B3%2B4%2CP"
+  },
+  {
+   "id": "Armor King-f+4",
+   "input": "f+4",
+   "name": "Wind-Up Stomp",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 23,
+   "block": {
+    "raw": "+3c",
+    "value": 3,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "+7c",
+   "counterHit": "+12c",
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2B4"
+  },
+  {
+   "id": "Armor King-FC.df+2",
+   "input": "FC.df+2",
+   "name": "Backhand Chop",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+52a",
+   "counterHit": null,
+   "notes": [
+    "6 chip damage on block",
+    "20f timestop on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-FC.df%2B2"
+  },
+  {
+   "id": "Armor King-FDFA.db+1+3",
+   "input": "FDFA.db+1+3",
+   "name": "Wake-Up Lariat",
+   "parentId": null,
+   "hitLevels": "th(g)",
+   "lastHit": "th(g)",
+   "startup": 18,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+8d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1",
+    "Opponent recovers FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-FDFA.db%2B1%2B3"
+  },
+  {
+   "id": "Armor King-FDFL.db+1+3",
+   "input": "FDFL.db+1+3",
+   "name": "Back Mount",
+   "parentId": null,
+   "hitLevels": "th(g)",
+   "lastHit": "th(g)",
+   "startup": 18,
+   "block": {
+    "raw": "+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "-10d",
+   "counterHit": null,
+   "notes": [
+    "1 or 2 throw break, depending on Armor King&#039;s input.",
+    "Transitions to Back Mount (BM), which has the Ultimate Punch followup",
+    "Opponent recovers in FDFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-FDFL.db%2B1%2B3"
+  },
+  {
+   "id": "Armor King-FDFT.db+1+3",
+   "input": "FDFT.db+1+3",
+   "name": "Standing Ankle Hold",
+   "parentId": null,
+   "hitLevels": "th(g)",
+   "lastHit": "th(g)",
+   "startup": 18,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1",
+    "Opponent recovers FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-FDFT.db%2B1%2B3"
+  },
+  {
+   "id": "Armor King-f,F+2",
+   "input": "f,F+2",
+   "name": "Hell-Shaker Punch",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+6",
+   "counterHit": "+44a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2CF%2B2"
+  },
+  {
+   "id": "Armor King-f,F+3",
+   "input": "f,F+3",
+   "name": "Comeback Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+15a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Homing",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2CF%2B3"
+  },
+  {
+   "id": "Armor King-f,F+3+4",
+   "input": "f,F+3+4",
+   "name": "Drop Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 23,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+10cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Forces tech back roll on hit",
+    "10 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2CF%2B3%2B4"
+  },
+  {
+   "id": "Armor King-f,F+4",
+   "input": "f,F+4",
+   "name": "Brawler Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+13cg",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +36a (+26)",
+    "Balcony Break",
+    "Forces tech back roll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2CF%2B4"
+  },
+  {
+   "id": "Armor King-f,f,F+2+4",
+   "input": "f,f,F+2+4",
+   "name": "Brilliant Brawler Kick",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 85,
+   "hit": "+10d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Homing during heat",
+    "Throw break 1+2",
+    "Input n,f,F+2+4 within 6 frames after dash startup (f,n,f) to execute \"blue spark\" (+5 damage).",
+    "i13 startup for Bluespark throw with buffered input",
+    "Opponent left FUFT",
+    "Armor King recovers FUFT on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2Cf%2CF%2B2%2B4"
+  },
+  {
+   "id": "Armor King-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Flying Brawler Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+22cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "9 chip damage on block",
+    "Forces tech backroll on hit",
+    "Recovers 1F faster on hit (t49 r24)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Armor King-f,f,F+3+4",
+   "input": "f,f,F+3+4",
+   "name": "Running Exploder",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "+17g",
+    "value": 17,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+6cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2Cf%2CF%2B3%2B4"
+  },
+  {
+   "id": "Armor King-f,f,n,2",
+   "input": "f,f,n,2",
+   "name": "Underhanded",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+5",
+   "counterHit": "+10",
+   "notes": [
+    "Transition to BAD r29 on hit with F (+8/+13)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2Cf%2Cn%2C2"
+  },
+  {
+   "id": "Armor King-f,hcf+1",
+   "input": "f,hcf+1",
+   "name": "Double Arm Swing",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 10,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 160,
+   "hit": "-20d (-50)",
+   "counterHit": null,
+   "notes": [
+    "Homing during Heat",
+    "Throw break 1",
+    "Perform tech ukemi to reduce 5 damage.",
+    "Side switch",
+    "70 damage on wall splat regardless of input.",
+    "Input all directions, df for 1-3F, f for 0-1F, and f+1 to execute bluespark.",
+    "f,b,d,f are required inputs for normal throw",
+    "i11 startup for Bluespark throw with buffered input",
+    "BAD.1+3: i14 startup (t43). Cannot execute blue spark variant",
+    "Opponent recovers in FDFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2Chcf%2B1"
+  },
+  {
+   "id": "Armor King-f,n,d,df",
+   "input": "f,n,d,df",
+   "name": "Beast Step",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cannot be buffered",
+    "Stance moves can be buffered out of heat dash",
+    "Recovers in FC at frame 20",
+    "Cancel to SS with u",
+    "Cancel to standing block with b from frames 1 to 9"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2Cn%2Cd%2Cdf"
+  },
+  {
+   "id": "Armor King-f,n,d,df+1",
+   "input": "f,n,d,df+1",
+   "name": "Shadow Lariat",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+16a",
+   "counterHit": null,
+   "notes": [
+    "6 chip damage on block",
+    "20f timestop on hit",
+    "Recovers 8F faster on hit (t38 r22)",
+    "Opponent left FDFA on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2Cn%2Cd%2Cdf%2B1"
+  },
+  {
+   "id": "Armor King-f,n,d,df+1+2",
+   "input": "f,n,d,df+1+2",
+   "name": "Poison Mist",
+   "parentId": null,
+   "hitLevels": "h!",
+   "lastHit": "h!",
+   "startup": 35,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+23g",
+   "counterHit": null,
+   "notes": [
+    "On hit, gives a special stun that makes throws unbreakable for the stun duration",
+    "Comes out faster in heat",
+    "Cannot K.O"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2Cn%2Cd%2Cdf%2B1%2B2"
+  },
+  {
+   "id": "Armor King-f,n,d,df+1+3",
+   "input": "f,n,d,df+1+3",
+   "name": "Cobra Clutch (DMD)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "1 or 2 break depending on Armor King&#039;s input",
+    "1 for CD1+3/1+4, 2 for CD2+4/2+3",
+    "Transition to DMD",
+    "i20 fastest possible startup in neutral (f,n,d,df,1+3_2+4)",
+    "df and 1+3_2+4 cannot be input on the same frame",
+    "Opponent recovers FDFT",
+    "Side switch on hit or break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2Cn%2Cd%2Cdf%2B1%2B3"
+  },
+  {
+   "id": "Armor King-f,n,d,df+2",
+   "input": "f,n,d,df+2",
+   "name": "Dark Smash",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+36a (+26)",
+   "counterHit": null,
+   "notes": [
+    "Can also be performed with f,n,df#2 (i13+)",
+    "Recovers 1F faster on hit(t39 r27)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2Cn%2Cd%2Cdf%2B2"
+  },
+  {
+   "id": "Armor King-f,n,d,DF+3",
+   "input": "f,n,d,DF+3",
+   "name": "Dark Inferno",
+   "parentId": null,
+   "hitLevels": "h!",
+   "lastHit": "h!",
+   "startup": 35,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+19a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Cancel to r41 standing with B at frame 19",
+    "20f timestop on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2Cn%2Cd%2CDF%2B3"
+  },
+  {
+   "id": "Armor King-f,n,d,DF+4",
+   "input": "f,n,d,DF+4",
+   "name": "Knee Vault",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+28a (+20)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-f%2Cn%2Cd%2CDF%2B4"
+  },
+  {
+   "id": "Armor King-FUFA.db+1+3",
+   "input": "FUFA.db+1+3",
+   "name": "Enzui Knee",
+   "parentId": null,
+   "hitLevels": "th(g)",
+   "lastHit": "th(g)",
+   "startup": 18,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "-19d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Can wall splat",
+    "Throw break 1",
+    "Opponent recovers FDFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-FUFA.db%2B1%2B3"
+  },
+  {
+   "id": "Armor King-FUFL.db+1+3",
+   "input": "FUFL.db+1+3",
+   "name": "Turn Over",
+   "parentId": null,
+   "hitLevels": "th(g)",
+   "lastHit": "th(g)",
+   "startup": 18,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+25d",
+   "counterHit": null,
+   "notes": [
+    "1 or 2 throw break, depending on Armor King&#039;s input.",
+    "Opponent recovers in FDFL/FDFR."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-FUFL.db%2B1%2B3"
+  },
+  {
+   "id": "Armor King-FUFT.b+3+4",
+   "input": "FUFT.b+3+4",
+   "name": "Whirling Spring Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-25",
+    "value": -25,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+4a (-6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Faster than normal spring kick and knocks down."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-FUFT.b%2B3%2B4"
+  },
+  {
+   "id": "Armor King-FUFT.db+1+3",
+   "input": "FUFT.db+1+3",
+   "name": "Seesaw Whip",
+   "parentId": null,
+   "hitLevels": "th(g)",
+   "lastHit": "th(g)",
+   "startup": 18,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+20d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Throw break 1",
+    "7F throw break window on NH or CH (throw escape cannot be buffered or held)",
+    "Side swap",
+    "Can wall splat",
+    "Opponent recovers FDFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-FUFT.db%2B1%2B3"
+  },
+  {
+   "id": "Armor King-H.2+3",
+   "input": "H.2+3",
+   "name": "Infierno Jaguar",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 17,
+   "block": {
+    "raw": "+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 54,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Balcony Break",
+    "Can also be done during BAD",
+    "Transition to attack throw on hit",
+    "2nd hit 16dmg and +13a (-4) on hit after 1st whiff",
+    "Opponent left FUFT after attack throw",
+    "5 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-H.2%2B3"
+  },
+  {
+   "id": "Armor King-hFC.1",
+   "input": "hFC.1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r24 cs1~25 with f at frame 25",
+    "+6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-hFC.1"
+  },
+  {
+   "id": "Armor King-hFC.1+2",
+   "input": "hFC.1+2",
+   "name": "Ultimate Tackle (UT)",
+   "parentId": null,
+   "hitLevels": "t(s)",
+   "lastHit": "t(s)",
+   "startup": 26,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "1+2 throw break (except from behind).",
+    "Catches standing and crouching opponent from all directions.",
+    "Can be done from Crouch Level 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-hFC.1%2B2"
+  },
+  {
+   "id": "Armor King-hFC.2",
+   "input": "hFC.2",
+   "name": "Crouch Straight",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "+7c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-hFC.2"
+  },
+  {
+   "id": "Armor King-hFC.3",
+   "input": "hFC.3",
+   "name": "Crouch Spin Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "-2c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-hFC.3"
+  },
+  {
+   "id": "Armor King-hFC.4",
+   "input": "hFC.4",
+   "name": "Crouch Shin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 14,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "-4c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-hFC.4"
+  },
+  {
+   "id": "Armor King-H.f,n,d,df+1+2",
+   "input": "H.f,n,d,df+1+2",
+   "name": "Malice Mist: Villain",
+   "parentId": null,
+   "hitLevels": "h!",
+   "lastHit": "h!",
+   "startup": 25,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+23g",
+   "counterHit": null,
+   "notes": [
+    "On hit, gives a special stun that makes throws unbreakable for the stun duration",
+    "Consumes 600F of remaining Heat time",
+    "Only deals recoverable damage",
+    "Cannot K.O"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-H.f%2Cn%2Cd%2Cdf%2B1%2B2"
+  },
+  {
+   "id": "Armor King-H.ub+1",
+   "input": "H.ub+1",
+   "name": "Neck Hunter: Villain",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 24,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+74a (+58)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Homing",
+    "Balcony Break",
+    "Instant Tornado",
+    "Transition to r26 BAD with F (+5/+75a(+59))",
+    "Cancel 2nd active frame",
+    "Consumes 150F of remaining Heat time",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-H.ub%2B1"
+  },
+  {
+   "id": "Armor King-H.ub+1+2*",
+   "input": "H.ub+1+2*",
+   "name": "Mexican Uppercut: Villain",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 50,
+   "block": {
+    "raw": "+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+65a (+49)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Can also be done during BAD",
+    "Consumes 240F of remaining Heat time",
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-H.ub%2B1%2B2*"
+  },
+  {
+   "id": "Armor King-Left Throw",
+   "input": "(Left Side Throw)",
+   "name": "Reverse Valley Death Bomb",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Throw break 1",
+    "Opponent left FDFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-Left%20Throw"
+  },
+  {
+   "id": "Armor King-OTG.d+4",
+   "input": "OTG.d+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-16c",
+    "value": -16,
+    "crouch": true
+   },
+   "damage": 18,
+   "hit": "-5d (-13)",
+   "counterHit": null,
+   "notes": [
+    "-5 on hit when opponent is standing",
+    "-5c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-OTG.d%2B4"
+  },
+  {
+   "id": "Armor King-OTG.d+4,4",
+   "input": "OTG.d+4,4",
+   "name": null,
+   "parentId": "Armor King-OTG.d+4",
+   "hitLevels": "L,L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-16c",
+    "value": -16,
+    "crouch": true
+   },
+   "damage": 31,
+   "hit": "-8d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Scaled combo from 1st hit on grounded opponent",
+    "-5 on hit when opponent is standing",
+    "-5c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-OTG.d%2B4%2C4"
+  },
+  {
+   "id": "Armor King-OTG.d+4,4,3+4",
+   "input": "OTG.d+4,4,3+4",
+   "name": "Crazy Torment",
+   "parentId": "Armor King-OTG.d+4,4",
+   "hitLevels": "L,L,SM",
+   "lastHit": "SM",
+   "startup": 19,
+   "block": {
+    "raw": "-17c",
+    "value": -17,
+    "crouch": true
+   },
+   "damage": 51,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit on grounded opponent",
+    "+5 on hit when opponent is standing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-OTG.d%2B4%2C4%2C3%2B4"
+  },
+  {
+   "id": "Armor King-OTG.d+4,4,4",
+   "input": "OTG.d+4,4,4",
+   "name": "Crazy Stomp",
+   "parentId": "Armor King-OTG.d+4,4",
+   "hitLevels": "L,L,L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-16c",
+    "value": -16,
+    "crouch": true
+   },
+   "damage": 40,
+   "hit": "-8d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break (Airborne)",
+    "Scaled combo from 1st hit on grounded opponent",
+    "-5 on hit when opponent is standing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-OTG.d%2B4%2C4%2C4"
+  },
+  {
+   "id": "Armor King-OTG.db+2+4",
+   "input": "OTG.db+2+4",
+   "name": "Stand Up",
+   "parentId": null,
+   "hitLevels": "th(g)",
+   "lastHit": "th(g)",
+   "startup": 18,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+12 / +9",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2",
+    "7F throw break window on NH or CH (throw escape cannot be buffered or held)",
+    "Opponent recovers standing (+12)",
+    "Opponent can be FUFT,FUFA,FDFT,FDFA",
+    "If opponent was FUFA or FDFA, opponent recovers BT (+9)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-OTG.db%2B2%2B4"
+  },
+  {
+   "id": "Armor King-qcb+1+2",
+   "input": "qcb+1+2",
+   "name": "Hades Drop",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 11,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 85,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Homing during heat",
+    "Opponent takes 5 additional damage when they hit the ground",
+    "Opponent takes 4 additional damage when they hit a wall",
+    "Throw break 1+2",
+    "Opponent left FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-qcb%2B1%2B2"
+  },
+  {
+   "id": "Armor King-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Dark Supernova",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-R.df%2B1%2B2"
+  },
+  {
+   "id": "Armor King-Right Throw",
+   "input": "(Right Side Throw)",
+   "name": "Reverse DDT",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2",
+    "Opponent left FDFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-Right%20Throw"
+  },
+  {
+   "id": "Armor King-SS.2",
+   "input": "SS.2",
+   "name": "Shadow Sweep",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+3",
+   "counterHit": "+6c",
+   "notes": [
+    "BT.d+2: cs4~50"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-SS.2"
+  },
+  {
+   "id": "Armor King-SS.4",
+   "input": "SS.4",
+   "name": "Buzz Saw Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+13a",
+   "counterHit": "+58a",
+   "notes": [
+    "Balcony Break",
+    "+13a (+4) on side or backturned hit",
+    "5f timestop on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-SS.4"
+  },
+  {
+   "id": "Armor King-u+1+2",
+   "input": "u+1+2",
+   "name": "Capital Punishment",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 35,
+   "block": {
+    "raw": "+2c",
+    "value": 2,
+    "crouch": true
+   },
+   "damage": 25,
+   "hit": "+22a",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-u%2B1%2B2"
+  },
+  {
+   "id": "Armor King-u+1+2*",
+   "input": "u+1+2*",
+   "name": "Burning Knuckle",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 67,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+11a",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-u%2B1%2B2*"
+  },
+  {
+   "id": "Armor King-ub+1",
+   "input": "ub+1",
+   "name": "Neck Hunter",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 24,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+39d (+31)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Homing",
+    "6 chip damage on block",
+    "Powered up during Heat",
+    "+19d on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-ub%2B1"
+  },
+  {
+   "id": "Armor King-ub+1+2",
+   "input": "ub+1+2",
+   "name": "Straight Arrow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 30,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+33d (+25)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Sidesteps to the right",
+    "+13d on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-ub%2B1%2B2"
+  },
+  {
+   "id": "Armor King-ub+1+2*",
+   "input": "ub+1+2*",
+   "name": "Mexican Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 50,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+29a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "7 chip damage on block",
+    "Sidesteps to the right",
+    "Opponent recovers FUFA",
+    "Powered up during Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-ub%2B1%2B2*"
+  },
+  {
+   "id": "Armor King-ub+4",
+   "input": "ub+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+19a (+9)",
+   "counterHit": "+33a (+29)",
+   "notes": [
+    "Balcony Break",
+    "No forward momentum",
+    "Recovers 2f faster on hit (t46 r29)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-ub%2B4"
+  },
+  {
+   "id": "Armor King-uf+1",
+   "input": "uf+1",
+   "name": "Spinning Lariat",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+11g",
+   "counterHit": "+58a",
+   "notes": [
+    "Balcony Break",
+    "6 chip damage on block",
+    "+18a (+9) on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-uf%2B1"
+  },
+  {
+   "id": "Armor King-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Armor King Driver",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Throw break 1+2",
+    "Opponent left FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-uf%2B1%2B2"
+  },
+  {
+   "id": "Armor King-uf+2",
+   "input": "uf+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-uf%2B2"
+  },
+  {
+   "id": "Armor King-uf+2,1",
+   "input": "uf+2,1",
+   "name": "Death Sandwich",
+   "parentId": "Armor King-uf+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+45a (+37)",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Elbow",
+    "Combo from 1st hit with 1F delay",
+    "Interrupt with i7",
+    "May whiff vs SSR from 1st block (inconsistent)",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F",
+    "+50a (+38) on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-uf%2B2%2C1"
+  },
+  {
+   "id": "Armor King-uf+3",
+   "input": "uf+3",
+   "name": "Switch Jumping Knee",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+5",
+   "counterHit": "+35a (+25)",
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-uf%2B3"
+  },
+  {
+   "id": "Armor King-uf+3+4",
+   "input": "uf+3+4",
+   "name": "Scissors Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 32,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+22a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Can tech roll",
+    "-17 on tech roll",
+    "Ukemi input timing 6F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-uf%2B3%2B4"
+  },
+  {
+   "id": "Armor King-uf+4",
+   "input": "uf+4",
+   "name": "Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+33a (+23)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-uf%2B4"
+  },
+  {
+   "id": "Armor King-uf,n,4",
+   "input": "uf,n,4",
+   "name": "Delayed Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+32a (+22)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-uf%2Cn%2C4"
+  },
+  {
+   "id": "Armor King-UT.1+2",
+   "input": "UT.1+2",
+   "name": "Armbar",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "1+2 throw break.",
+    "Can also input at 3rd hit of Ultimate Punch.",
+    "Opponent recovers in FUFR."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-UT.1%2B2"
+  },
+  {
+   "id": "Armor King-UT.2,1,2,1",
+   "input": "UT.2,1,2,1",
+   "name": "Ultimate Punch",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Could be any 1/2 combination (e.g. 1,1,1,1 / 1,2,2,1)",
+    "Throw break the 1st/4th hit by input the opposite to King&#039;s 1st/4th button."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-UT.2%2C1%2C2%2C1"
+  },
+  {
+   "id": "Armor King-WALL.1+3",
+   "input": "WALL.1+3",
+   "name": "Black Rain of Hell",
+   "parentId": null,
+   "hitLevels": "t(w)",
+   "lastHit": "t(w)",
+   "startup": 10,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 65,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Cannot throw break.",
+    "Opponent recovers in FUFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-WALL.1%2B3"
+  },
+  {
+   "id": "Armor King-wr4",
+   "input": "(2 steps or more) wr4",
+   "name": "Dashing Low Drop Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-21",
+    "value": -21,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+0d",
+   "counterHit": "+30a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-wr4"
+  },
+  {
+   "id": "Armor King-ws1",
+   "input": "ws1",
+   "name": "Snap Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+31a (+21)",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Recovers 2F faster on hit (t44 r29)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-ws1"
+  },
+  {
+   "id": "Armor King-ws2",
+   "input": "ws2",
+   "name": "Jugular Thrust",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+3",
+   "counterHit": "+27a",
+   "notes": [
+    "On CH can shift to True Dark Smash with 2 or f,d,df+2",
+    "4f timestop on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-ws2"
+  },
+  {
+   "id": "Armor King-ws3",
+   "input": "ws3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-ws3"
+  },
+  {
+   "id": "Armor King-ws3,1",
+   "input": "ws3,1",
+   "name": "Prison Crusher",
+   "parentId": "Armor King-ws3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+28a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Balcony Break",
+    "Combo from 1st hit with 6F delay",
+    "Interrupt with i6 from 1st block",
+    "Whiffs vs SSR from 1st block (Not possible with big bodies)",
+    "Move can be delayed by 5F",
+    "Input can be delayed by 6F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-ws3%2C1"
+  },
+  {
+   "id": "Armor King-ws4",
+   "input": "ws4",
+   "name": "Toe Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-ws4"
+  }
+ ]
+}

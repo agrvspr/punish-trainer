@@ -1,0 +1,2813 @@
+{
+ "character": "Miary Zo",
+ "slug": "miary-zo",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Miary Zo-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-1"
+  },
+  {
+   "id": "Miary Zo-1,1",
+   "input": "1,1",
+   "name": null,
+   "parentId": "Miary Zo-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack with 2f delay",
+    "Combo from 1st hit with 4f delay",
+    "Move can be delayed 4f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-1%2C1"
+  },
+  {
+   "id": "Miary Zo-1,1,2",
+   "input": "1,1,2",
+   "name": "Mandihy ny Aye-aye",
+   "parentId": "Miary Zo-1,1",
+   "hitLevels": "h,h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Wall Crush +16g on hit",
+    "Hit vs BT +13d",
+    "Combo from 1st hit with 7f delay",
+    "Jails attack inputs from 1st block (crouch assist bufferable)",
+    "Duckable",
+    "Input can be delayed 7f",
+    "Move can be delayed 4f",
+    "Enter MOR -8 +5 r28 with F on hit or block only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-1%2C1%2C2"
+  },
+  {
+   "id": "Miary Zo-1+2",
+   "input": "1+2",
+   "name": "Manafika",
+   "parentId": null,
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a (+26)",
+    "Balcony Break (airborne)",
+    "Wall Crush +16g on hit",
+    "Jail from 1st attack",
+    "Good right sidestep tracking",
+    "Hit vs BT +18a (+9)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-1%2B2"
+  },
+  {
+   "id": "Miary Zo-1,2",
+   "input": "1,2",
+   "name": "One Two Punch",
+   "parentId": "Miary Zo-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack with 4f delay",
+    "Move can be delayed 4f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-1%2C2"
+  },
+  {
+   "id": "Miary Zo-1,2,2",
+   "input": "1,2,2",
+   "name": "Lefon&#039;hery",
+   "parentId": "Miary Zo-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+14d",
+   "counterHit": "+67a (+51)",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st CH",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block",
+    "Chip damage on block",
+    "Instant Tornado on CH",
+    "Hit vs BT +11d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-1%2C2%2C2"
+  },
+  {
+   "id": "Miary Zo-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can&#039;t block for 5 seconds",
+    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
+    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Attacks taken will be CH for 5 seconds"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Miary Zo-1+3",
+   "input": "1+3",
+   "name": "Angano avy any Tandrefana",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Homing",
+    "Throw break 1 or 2",
+    "Transition to WAL on throw break if Miary Zo makes contact with a wall"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-1%2B3"
+  },
+  {
+   "id": "Miary Zo-1,3",
+   "input": "1,3",
+   "name": "Gidro Roa",
+   "parentId": "Miary Zo-1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 4f delay",
+    "Interrupt with i1 from 1st block",
+    "Move can be delayed 4f",
+    "+0c on crouching hit",
+    "Links to 10-hit strings"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-1%2C3"
+  },
+  {
+   "id": "Miary Zo-1+3+4",
+   "input": "1+3+4",
+   "name": "Taunt",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-1%2B3%2B4"
+  },
+  {
+   "id": "Miary Zo-2",
+   "input": "2",
+   "name": "Right Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-2"
+  },
+  {
+   "id": "Miary Zo-2,2",
+   "input": "2,2",
+   "name": "Lefon&#039;aina",
+   "parentId": "Miary Zo-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+14d",
+   "counterHit": "+67a (+51)",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit with 2f delay",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block",
+    "Move can be delayed 2f",
+    "Chip damage on block",
+    "Instant Tornado on CH",
+    "Hit vs BT +11d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-2%2C2"
+  },
+  {
+   "id": "Miary Zo-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "Cancel to r45 with b,b on frame 42",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-2%2B3"
+  },
+  {
+   "id": "Miary Zo-2+4",
+   "input": "2+4",
+   "name": "Tantara avy an Tatsinanana",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Homing",
+    "Throw break 1 or 2",
+    "Side switch on hit and throw break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-2%2B4"
+  },
+  {
+   "id": "Miary Zo-3",
+   "input": "3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-3"
+  },
+  {
+   "id": "Miary Zo-3,1",
+   "input": "3,1",
+   "name": null,
+   "parentId": "Miary Zo-3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Enter MOR -7 +4 r25 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-3%2C1"
+  },
+  {
+   "id": "Miary Zo-3,1,2",
+   "input": "3,1,2",
+   "name": "Mandihy ny Fosa",
+   "parentId": "Miary Zo-3,1",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+28a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH with 11f delay",
+    "Jail from 1st block with ?F delay",
+    "Input can be delayed 11f",
+    "Move can be delayed 9f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-3%2C1%2C2"
+  },
+  {
+   "id": "Miary Zo-3,2",
+   "input": "3,2",
+   "name": "Basy Lelafo",
+   "parentId": "Miary Zo-3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+24a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Balcony Break",
+    "Combo from 1st hit with 5f delay",
+    "Interrupt with i4 from 1st block",
+    "Move can be delayed 5f",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-3%2C2"
+  },
+  {
+   "id": "Miary Zo-3+4",
+   "input": "3+4",
+   "name": "Baobab Mihira",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Actionable after 20f",
+    "Cancel to r35 with DB on frame 20"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-3%2B4"
+  },
+  {
+   "id": "Miary Zo-4",
+   "input": "4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-4"
+  },
+  {
+   "id": "Miary Zo-4,4",
+   "input": "4,4",
+   "name": "Maki Roa",
+   "parentId": "Miary Zo-4",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i2 from 1st block",
+    "Transition to BAO +6 r26 automatically on hit only",
+    "Cancel BAO transition -13 +0 r32 with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-4%2C4"
+  },
+  {
+   "id": "Miary Zo-b+1",
+   "input": "b+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+4",
+   "counterHit": "+4s",
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-b%2B1"
+  },
+  {
+   "id": "Miary Zo-b+1+2",
+   "input": "b+1+2",
+   "name": "Ampinga Afo",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+20a (+15)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Block advantage -9 on successful attack absorption, deals chip damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-b%2B1%2B2"
+  },
+  {
+   "id": "Miary Zo-b+1,4",
+   "input": "b+1,4",
+   "name": "Vavaky ny Avana",
+   "parentId": "Miary Zo-b+1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+16a (-1)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 1st hit with 3f delay",
+    "Interrupt with i3 from 1st block",
+    "Move can be delayed 3f",
+    "Launches opponent if first hit is CH +71a (+55)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-b%2B1%2C4"
+  },
+  {
+   "id": "Miary Zo-b+2",
+   "input": "b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Homing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-b%2B2"
+  },
+  {
+   "id": "Miary Zo-b+2,3",
+   "input": "b+2,3",
+   "name": null,
+   "parentId": "Miary Zo-b+2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit",
+    "Jail from 1st block",
+    "Enter MOR -6 +5 r28 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-b%2B2%2C3"
+  },
+  {
+   "id": "Miary Zo-b+2,3,2",
+   "input": "b+2,3,2",
+   "name": "Tondradrano Masina",
+   "parentId": "Miary Zo-b+2,3",
+   "hitLevels": "h,h,h,h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 51,
+   "hit": "+21d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Interrupt with i4 from 1st block",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-b%2B2%2C3%2C2"
+  },
+  {
+   "id": "Miary Zo-b+3",
+   "input": "b+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-b%2B3"
+  },
+  {
+   "id": "Miary Zo-b+3+4",
+   "input": "b+3+4",
+   "name": "Mikisaka Malaky",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to WAL r20 on contact with wall",
+    "d+3+4 foreground jump, u+3+4 background jump (r60 js9~34 fs35~37)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-b%2B3%2B4"
+  },
+  {
+   "id": "Miary Zo-b+3,4",
+   "input": "b+3,4",
+   "name": null,
+   "parentId": "Miary Zo-b+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "-5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i5 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-b%2B3%2C4"
+  },
+  {
+   "id": "Miary Zo-b+3,4,2",
+   "input": "b+3,4,2",
+   "name": "Mandihy ny Indry",
+   "parentId": "Miary Zo-b+3,4",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+7a (-2)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Enter MOR -1 +19a (+10) r30 with F",
+    "Interrupt with i6 from 1st block",
+    "Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-b%2B3%2C4%2C2"
+  },
+  {
+   "id": "Miary Zo-b+4",
+   "input": "b+4",
+   "name": "Daka Rahona",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+22a (+13)",
+   "counterHit": "+39a",
+   "notes": [
+    "Balcony Break",
+    "Good right sidestep tracking"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-b%2B4"
+  },
+  {
+   "id": "Miary Zo-Back Throw",
+   "input": "Back Throw",
+   "name": "Finoana avy any Atsimo",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "!",
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Unbreakable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-Back%20Throw"
+  },
+  {
+   "id": "Miary Zo-BAO.1",
+   "input": "BAO.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-BAO.1"
+  },
+  {
+   "id": "Miary Zo-BAO.1,4",
+   "input": "BAO.1,4",
+   "name": "Hiran&#039;ny Vonikazo",
+   "parentId": "Miary Zo-BAO.1",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+24d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Floor Break",
+    "Combo from 1st hit with 1f delay",
+    "Interrupt with i1 from 1st block",
+    "Input can be delayed 1f",
+    "Move cannot be delayed",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-BAO.1%2C4"
+  },
+  {
+   "id": "Miary Zo-BAO.2",
+   "input": "BAO.2",
+   "name": "Hiran&#039;ny Fakany",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 23,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+33a (+23)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Steel pedal"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-BAO.2"
+  },
+  {
+   "id": "Miary Zo-BAO.3",
+   "input": "BAO.3",
+   "name": "Hiran&#039;ny Raviny",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+15d (+5)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Homing",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-BAO.3"
+  },
+  {
+   "id": "Miary Zo-BAO.4",
+   "input": "BAO.4",
+   "name": "Hiran&#039;ny Raviny",
+   "parentId": null,
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-24",
+    "value": -24,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "-2d",
+   "counterHit": "+66a (+50)",
+   "notes": [
+    "Tornado",
+    "Jab evasion?",
+    "2nd available only on hit or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-BAO.4"
+  },
+  {
+   "id": "Miary Zo-BAO.F",
+   "input": "BAO.F",
+   "name": "Baobab Mihira > Morengy Miroso",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-BAO.F"
+  },
+  {
+   "id": "Miary Zo-BAO.uf",
+   "input": "BAO.uf",
+   "name": "Baobab Mihira > Move Forward",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Evasive forward leap"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-BAO.uf"
+  },
+  {
+   "id": "Miary Zo-b,B+2+3",
+   "input": "b,B+2+3",
+   "name": "Afo&#039;n Andrianerinerina",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 62,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "-6d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-b%2CB%2B2%2B3"
+  },
+  {
+   "id": "Miary Zo-d+1+2",
+   "input": "d+1+2",
+   "name": "Dandrok&#039;ady",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+35a (+25)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Chip damage on block",
+    "Recovers 3f faster on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-d%2B1%2B2"
+  },
+  {
+   "id": "Miary Zo-d+2",
+   "input": "d+2",
+   "name": "Famakin&#039;naina",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 26,
+   "block": {
+    "raw": "-4c",
+    "value": -4,
+    "crouch": true
+   },
+   "damage": 20,
+   "hit": "+8d",
+   "counterHit": "+53a",
+   "notes": [
+    "Spike",
+    "Weapon",
+    "Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-d%2B2"
+  },
+  {
+   "id": "Miary Zo-d+3",
+   "input": "d+3",
+   "name": "Diavolana",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+1",
+   "counterHit": "+12g",
+   "notes": [
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-d%2B3"
+  },
+  {
+   "id": "Miary Zo-db+1+2",
+   "input": "db+1+2",
+   "name": "Maritoa Afo",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+13c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-db%2B1%2B2"
+  },
+  {
+   "id": "Miary Zo-db+2",
+   "input": "db+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-db%2B2"
+  },
+  {
+   "id": "Miary Zo-db+2,3",
+   "input": "db+2,3",
+   "name": "Tsingy Roa",
+   "parentId": "Miary Zo-db+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Combo from 1st hit with 9f delay",
+    "Interrupt with i4 from 1st block",
+    "Move can be delayed 8f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-db%2B2%2C3"
+  },
+  {
+   "id": "Miary Zo-db+2,4",
+   "input": "db+2,4",
+   "name": "Sifaka Roa",
+   "parentId": "Miary Zo-db+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+6",
+   "counterHit": "+35a (+25)",
+   "notes": [
+    "Knee",
+    "Combo from 1st hit with 9f delay",
+    "Interrupt with i3 from 1st block",
+    "Move can be delayed by 8F",
+    "Transition to BAO +6 r24 automatically on hit only",
+    "Cancel BAO transition -13 -6 +23a (+13) r36 with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-db%2B2%2C4"
+  },
+  {
+   "id": "Miary Zo-db+3",
+   "input": "db+3",
+   "name": "Daka Zavona",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 22,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+5c",
+   "counterHit": "+44a",
+   "notes": [
+    "Stagger on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-db%2B3"
+  },
+  {
+   "id": "Miary Zo-db+4",
+   "input": "db+4",
+   "name": "Daka Tany",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-db%2B4"
+  },
+  {
+   "id": "Miary Zo-df+1",
+   "input": "df+1",
+   "name": "Mid Check",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-df%2B1"
+  },
+  {
+   "id": "Miary Zo-df+1,1",
+   "input": "df+1,1",
+   "name": null,
+   "parentId": "Miary Zo-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 2f delay",
+    "Interrupt with i2 from 1st block",
+    "Input can be delayed 2f",
+    "Move cannot be delayed",
+    "Enter MOR +0 +8 r22 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-df%2B1%2C1"
+  },
+  {
+   "id": "Miary Zo-df+1,1,1+2",
+   "input": "df+1,1,1+2",
+   "name": "Tandrokin&#039;ny Ala",
+   "parentId": "Miary Zo-df+1,1",
+   "hitLevels": "m,h,M",
+   "lastHit": "M",
+   "startup": 13,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+35a (+25)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Interrupt with i5 from 2nd block",
+    "Input can be delayed 1f",
+    "Move cannot be delayed",
+    "Chip damage on block",
+    "Recovers 3f faster on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-df%2B1%2C1%2C1%2B2"
+  },
+  {
+   "id": "Miary Zo-df+1,1,2",
+   "input": "df+1,1,2",
+   "name": "Famakin&#039;ny Ala",
+   "parentId": "Miary Zo-df+1,1",
+   "hitLevels": "m,h,M",
+   "lastHit": "M",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+5a",
+   "counterHit": "+50a",
+   "notes": [
+    "Spike",
+    "Weapon",
+    "Interrupt with i8 from 2nd block",
+    "Input can be delayed 1f",
+    "Move cannot be delayed",
+    "Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-df%2B1%2C1%2C2"
+  },
+  {
+   "id": "Miary Zo-df+1,4",
+   "input": "df+1,4",
+   "name": "Sifaka An&#039;ala",
+   "parentId": "Miary Zo-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+6",
+   "counterHit": "+35a (+25)",
+   "notes": [
+    "Knee",
+    "Combo from 1st hit with 7f delay",
+    "Interrupt with i3 from 1st block",
+    "Input can be delayed 9f",
+    "Move can be delayed 5f",
+    "Transition to BAO +6 r24 automatically on hit only",
+    "Cancel BAO transition -13 -6 +23a (+13) r36 with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-df%2B1%2C4"
+  },
+  {
+   "id": "Miary Zo-df+2",
+   "input": "df+2",
+   "name": "Sifaka An&#039;ala",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+34a (+24)",
+   "counterHit": null,
+   "notes": [
+    "+4s against crouching",
+    "Launches crouching on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-df%2B2"
+  },
+  {
+   "id": "Miary Zo-df+3",
+   "input": "df+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-df%2B3"
+  },
+  {
+   "id": "Miary Zo-df+3,3",
+   "input": "df+3,3",
+   "name": "Masoandro",
+   "parentId": "Miary Zo-df+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+15a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-df%2B3%2C3"
+  },
+  {
+   "id": "Miary Zo-df+3+4",
+   "input": "df+3+4",
+   "name": "Daka Fanala",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 21,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "-4",
+   "counterHit": "+6a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-df%2B3%2B4"
+  },
+  {
+   "id": "Miary Zo-df+4",
+   "input": "df+4",
+   "name": "Daka Varatra",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+5",
+   "counterHit": "+57a",
+   "notes": [
+    "Knee",
+    "Enter MOR -1 +8 +60a r26 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-df%2B4"
+  },
+  {
+   "id": "Miary Zo-f+1+2",
+   "input": "f+1+2",
+   "name": "Claw Rain",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2B1%2B2"
+  },
+  {
+   "id": "Miary Zo-f+1+2,1+2",
+   "input": "f+1+2,1+2",
+   "name": "Lightning Claws",
+   "parentId": "Miary Zo-f+1+2",
+   "hitLevels": "m,m,m,m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with ?F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2B1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Miary Zo-f+1+2,1+2,3+4",
+   "input": "f+1+2,1+2,3+4",
+   "name": "Oram-Baratra",
+   "parentId": "Miary Zo-f+1+2,1+2",
+   "hitLevels": "m,m,m,m,m,m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-22",
+    "value": -22,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+6a (-11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 1st attack with 1f delay",
+    "Input can be delayed 1f",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2B1%2B2%2C1%2B2%2C3%2B4"
+  },
+  {
+   "id": "Miary Zo-f+2",
+   "input": "f+2",
+   "name": "Sabatra Afo",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Punch Sabaki, +30d (+22) and Balcony Break on successful parry"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2B2"
+  },
+  {
+   "id": "Miary Zo-f+3",
+   "input": "f+3",
+   "name": "Morengy Miroso",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Actionable after 15f",
+    "Cancel to r1? FC with DB on frame 16~. 1F cost?",
+    "Stance moves available on frames 15~31"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2B3"
+  },
+  {
+   "id": "Miary Zo-f+3+4",
+   "input": "f+3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2B3%2B4"
+  },
+  {
+   "id": "Miary Zo-f+3+4,2",
+   "input": "f+3+4,2",
+   "name": "Fanasin&#039;ny Mpamsavy",
+   "parentId": "Miary Zo-f+3+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-20",
+    "value": -20,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+64a (+48)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit with 2f delay",
+    "Interrupt with i7 from 1st block",
+    "Input can be delayed 2f",
+    "Move cannot be delayed",
+    "Chip damage on block",
+    "Instant Tornado on hit",
+    "Can hit grounded when off-axis, steel pedal effect"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2B3%2B4%2C2"
+  },
+  {
+   "id": "Miary Zo-f+4",
+   "input": "f+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2B4"
+  },
+  {
+   "id": "Miary Zo-f+4,2",
+   "input": "f+4,2",
+   "name": "Fombafomban&#039;ny Menarana",
+   "parentId": "Miary Zo-f+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+16a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit with 1f delay",
+    "Input can be delayed 1f",
+    "Move cannot be delayed",
+    "Chip damage on block",
+    "Interrupt with i7 from 1st block",
+    "f+4,d+2 to push opponent to foreground",
+    "f+4,u+2 to push opponent to background",
+    "Power up in Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2B4%2C2"
+  },
+  {
+   "id": "Miary Zo-f+4,4",
+   "input": "f+4,4",
+   "name": null,
+   "parentId": "Miary Zo-f+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 1f delay",
+    "Interrupt with i2 from 1st block",
+    "Input can be delayed 1f",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2B4%2C4"
+  },
+  {
+   "id": "Miary Zo-f+4,4,4",
+   "input": "f+4,4,4",
+   "name": "Fomba&#039;ny Vazimba",
+   "parentId": "Miary Zo-f+4,4",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 57,
+   "hit": "+14d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i9 from 2nd block",
+    "Whiffs vs SS, SW from 2nd block",
+    "Input can be delayed 1f",
+    "Move cannot be delayed",
+    "Hit vs BT +11d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2B4%2C4%2C4"
+  },
+  {
+   "id": "Miary Zo-f+4,H.2",
+   "input": "f+4,H.2",
+   "name": "Fombafomban&#039;ny Zanahary",
+   "parentId": "Miary Zo-f+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+16a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Combos from 1st hit",
+    "Interrupt with i7 from 1st block",
+    "7 chip damage on block",
+    "Partially consumes remaining Heat Time",
+    "f+4,H.d+2 to push opponent to foreground",
+    "f+4,H.u+2 to push opponent to background"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2B4%2CH.2"
+  },
+  {
+   "id": "Miary Zo-FC.df+4",
+   "input": "FC.df+4",
+   "name": "Mpiady Mierona",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+4c",
+   "counterHit": null,
+   "notes": [
+    "Clean hit +9a, 4 extra damage",
+    "Stagger on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-FC.df%2B4"
+  },
+  {
+   "id": "Miary Zo-f,F+2",
+   "input": "f,F+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2CF%2B2"
+  },
+  {
+   "id": "Miary Zo-f,F+2,2",
+   "input": "f,F+2,2",
+   "name": "Rano Masina",
+   "parentId": "Miary Zo-f,F+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+32a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit",
+    "Jail from 1st block",
+    "Available only on hit or block",
+    "Chip damage on block",
+    "Power up in Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2CF%2B2%2C2"
+  },
+  {
+   "id": "Miary Zo-f,F+2,H.2",
+   "input": "f,F+2,H.2",
+   "name": "Rano Masini&#039;i Zanahary",
+   "parentId": "Miary Zo-f,F+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+40a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Combos from 1st hit",
+    "Jail from 1st block with ?F delay",
+    "Available only on hit or block",
+    "7 chip damage on block",
+    "Partially consumes remaining Heat Time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2CF%2B2%2CH.2"
+  },
+  {
+   "id": "Miary Zo-f,F+3",
+   "input": "f,F+3",
+   "name": "Mandrivotra",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Homing",
+    "Balcony Break (airborne)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2CF%2B3"
+  },
+  {
+   "id": "Miary Zo-f,f,F+2",
+   "input": "f,f,F+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2Cf%2CF%2B2"
+  },
+  {
+   "id": "Miary Zo-f,f,F+2,1",
+   "input": "f,f,F+2,1",
+   "name": "Mangatsiaka",
+   "parentId": "Miary Zo-f,f,F+2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+33d (+25)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Jail from 1st attack",
+    "Chip damage on block",
+    "Enter MOR +4 +36d (+28) r27 with F on hit or block only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2Cf%2CF%2B2%2C1"
+  },
+  {
+   "id": "Miary Zo-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Dakan&#039;ny Vazimba",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "+6~+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+19a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Chip damage on block",
+    "Transition to BAO +6 r34 automatically on hit or block only",
+    "Cancel BAO transition with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Miary Zo-H.2+3",
+   "input": "H.2+3",
+   "name": "Fitahin-d Ratovantany",
+   "parentId": null,
+   "hitLevels": "m,th",
+   "lastHit": "th",
+   "startup": 17,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Floor Break",
+    "Transition to BAO +6 r24 automatically on block only",
+    "Cancel BAO transition -13 -6 +23a (+13) r36 with B",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-H.2%2B3"
+  },
+  {
+   "id": "Miary Zo-H.b+3+4",
+   "input": "H.b+3+4",
+   "name": "Zanahary Mihira",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to WAL",
+    "d+3+4 foreground jump, u+3+4 background jump (r60 js9~34 fs35~37)",
+    "Partially consumes remaining Heat Time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-H.b%2B3%2B4"
+  },
+  {
+   "id": "Miary Zo-Left Throw",
+   "input": "Left Throw",
+   "name": "Angano avy any Tandrefana",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-6d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Homing",
+    "Throw break 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-Left%20Throw"
+  },
+  {
+   "id": "Miary Zo-MOR.1",
+   "input": "MOR.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Good right sidestep tracking"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-MOR.1"
+  },
+  {
+   "id": "Miary Zo-MOR.1+2",
+   "input": "MOR.1+2",
+   "name": "Tafika Maitso",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 26,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+29d",
+   "counterHit": "+84a (+64)",
+   "notes": [
+    "Spike",
+    "Transition to BAO automatically on hit or block only",
+    "Cancel BAO transition +6 +23d +83a (+63) r31 with B",
+    "Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-MOR.1%2B2"
+  },
+  {
+   "id": "Miary Zo-MOR.1,2",
+   "input": "MOR.1,2",
+   "name": "Bibilava Fotsy",
+   "parentId": "Miary Zo-MOR.1",
+   "hitLevels": "m,h,h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+24cg",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit with 10f delay",
+    "Move cannot be interrupted",
+    "Input can be delayed 10f",
+    "Move can be delayed 7f",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-MOR.1%2C2"
+  },
+  {
+   "id": "Miary Zo-MOR.1,4",
+   "input": "MOR.1,4",
+   "name": "Sifaka Fotsy",
+   "parentId": "Miary Zo-MOR.1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+6",
+   "counterHit": "+35a (+25)",
+   "notes": [
+    "Knee",
+    "Combo from 1st hit with 10f delay",
+    "Interrupt with i1 from 1st block",
+    "Input can be delayed 10f",
+    "Move can be delayed 7f",
+    "Transition to BAO +6 r24 automatically on hit only",
+    "Cancel BAO transition -13 -6 r36 with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-MOR.1%2C4"
+  },
+  {
+   "id": "Miary Zo-MOR.2",
+   "input": "MOR.2",
+   "name": "Daroka Manga",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+18a (+1)",
+   "counterHit": "+72a (+56)",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Elbow",
+    "Jab evasion?",
+    "Steel pedal"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-MOR.2"
+  },
+  {
+   "id": "Miary Zo-MOR.3",
+   "input": "MOR.3",
+   "name": "Tosika Mena",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+12a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "-9 and 8 chip damage on block after absorbing an attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-MOR.3"
+  },
+  {
+   "id": "Miary Zo-MOR.3+4",
+   "input": "MOR.3+4",
+   "name": "Morengy Miroso > Baobab Mihira",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-MOR.3%2B4"
+  },
+  {
+   "id": "Miary Zo-MOR.4",
+   "input": "MOR.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-MOR.4"
+  },
+  {
+   "id": "Miary Zo-MOR.4,3",
+   "input": "MOR.4,3",
+   "name": "Lako Mavo",
+   "parentId": "Miary Zo-MOR.4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Combo from 1st hit",
+    "-36 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-MOR.4%2C3"
+  },
+  {
+   "id": "Miary Zo-MOR.4,3,H.1+2",
+   "input": "MOR.4,3,H.1+2",
+   "name": "Tandrok&#039;i Zanahary",
+   "parentId": "Miary Zo-MOR.4,3",
+   "hitLevels": "L,h,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+14a (-3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Combos from 1st hit",
+    "Interrupt with i6 from 1st block",
+    "Partially consumes remaining Heat Time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-MOR.4%2C3%2CH.1%2B2"
+  },
+  {
+   "id": "Miary Zo-MOR.u+1+2",
+   "input": "MOR.u+1+2",
+   "name": "Arahaba tsy Miloko",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-MOR.u%2B1%2B2"
+  },
+  {
+   "id": "Miary Zo-qcf+1",
+   "input": "qcf+1",
+   "name": "Ranomandry",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+25a (+15)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Bufferable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-qcf%2B1"
+  },
+  {
+   "id": "Miary Zo-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Hazon&#039;n Andriamanitry ny Hay-ady",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-R.df%2B1%2B2"
+  },
+  {
+   "id": "Miary Zo-Right Throw",
+   "input": "Right Throw",
+   "name": "Tantara avy an Tatsinanana",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Homing",
+    "Throw break 2",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-Right%20Throw"
+  },
+  {
+   "id": "Miary Zo-SS.2",
+   "input": "SS.2",
+   "name": "Antsy Afo",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+3",
+   "counterHit": "+59a",
+   "notes": [
+    "Balcony Break (airborne)",
+    "Enter MOR +4 +6 r32 with F",
+    "4 chip damage on block",
+    "Sidestep takes 9f, effective startup i29"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-SS.2"
+  },
+  {
+   "id": "Miary Zo-Tromba",
+   "input": "Tromba",
+   "name": "Tromba",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Miary Zo clings to the wall for a short time",
+    "Cancel with DB",
+    "Can enter WAL without wall contact when in Heat with H.b+3+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-Tromba"
+  },
+  {
+   "id": "Miary Zo-u+1+2",
+   "input": "u+1+2",
+   "name": "Tora-bato",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+13c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Chip damage on block",
+    "Hit vs BT +25d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-u%2B1%2B2"
+  },
+  {
+   "id": "Miary Zo-u+3",
+   "input": "u+3",
+   "name": "Hazavana",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+27g",
+   "counterHit": "+40a",
+   "notes": [
+    "Weapon",
+    "Opponent recovers crouching on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-u%2B3"
+  },
+  {
+   "id": "Miary Zo-u+3,H.2",
+   "input": "u+3,H.2",
+   "name": "Hazavan&#039;i Zanahary",
+   "parentId": "Miary Zo-u+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+29a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Combos from 1st hit",
+    "Jail from 1st block with ?F delay",
+    "Available only on hit or block",
+    "5 chip damage on block",
+    "Partially consumes remaining Heat Time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-u%2B3%2CH.2"
+  },
+  {
+   "id": "Miary Zo-u+4",
+   "input": "u+4",
+   "name": "Daka Sifaka",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+6",
+   "counterHit": "+35a (+25)",
+   "notes": [
+    "Knee",
+    "Transition to BAO +6 r24 automatically on hit only",
+    "Cancel BAO transition -13 -6 +23a (+13) r36 with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-u%2B4"
+  },
+  {
+   "id": "Miary Zo-ub+1",
+   "input": "ub+1",
+   "name": "Fiderana avy any Avaratra",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 17,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Transitions to attack throw on front hit only",
+    "Hit vs BT +16a (+9)",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-ub%2B1"
+  },
+  {
+   "id": "Miary Zo-uf+1",
+   "input": "uf+1",
+   "name": "Fiderana avy any Atsimo",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 17,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Transitions to attack throw on front hit only",
+    "Hit vs BT +16a (+9)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-uf%2B1"
+  },
+  {
+   "id": "Miary Zo-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Honohono avy any Avaratra",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Throw break 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-uf%2B1%2B2"
+  },
+  {
+   "id": "Miary Zo-uf+2",
+   "input": "uf+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+2",
+   "counterHit": "+3",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-uf%2B2"
+  },
+  {
+   "id": "Miary Zo-uf+2,3",
+   "input": "uf+2,3",
+   "name": "Vavaka Maraina",
+   "parentId": "Miary Zo-uf+2",
+   "hitLevels": "h,L",
+   "lastHit": "L",
+   "startup": 17,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-uf%2B2%2C3"
+  },
+  {
+   "id": "Miary Zo-uf+2,4",
+   "input": "uf+2,4",
+   "name": "Vavak&#039;ariva",
+   "parentId": "Miary Zo-uf+2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+6c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Combo from 1st hit CH",
+    "Interrupt with i4 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-uf%2B2%2C4"
+  },
+  {
+   "id": "Miary Zo-uf+3",
+   "input": "uf+3",
+   "name": "Lanitra",
+   "parentId": null,
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-uf%2B3"
+  },
+  {
+   "id": "Miary Zo-uf+3+4",
+   "input": "uf+3+4",
+   "name": "Dakan&#039;ny Kalanoro",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 25,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+20a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Cancel to r50 with UB"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-uf%2B3%2B4"
+  },
+  {
+   "id": "Miary Zo-uf+3,H.2",
+   "input": "uf+3,H.2",
+   "name": "Lanitry Zanahary",
+   "parentId": "Miary Zo-uf+3",
+   "hitLevels": "h,h,m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+17a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Combos from 1st hit",
+    "Jail from 1st block with ?F delay",
+    "4 chip damage on block",
+    "Partially consumes remaining Heat Time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-uf%2B3%2CH.2"
+  },
+  {
+   "id": "Miary Zo-uf+4",
+   "input": "uf+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-7s",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-uf%2B4"
+  },
+  {
+   "id": "Miary Zo-uf+4,4",
+   "input": "uf+4,4",
+   "name": "Varika Roa",
+   "parentId": "Miary Zo-uf+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+67a (+51)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit",
+    "Jail from 1st block with ?F delay",
+    "Instant Tornado on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-uf%2B4%2C4"
+  },
+  {
+   "id": "Miary Zo-WAL.4",
+   "input": "WAL.4",
+   "name": "Dakan&#039;ny Famadihana",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+10a (+34)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Reversal Break",
+    "Transition to MOR +5 +13d with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-WAL.4"
+  },
+  {
+   "id": "Miary Zo-WAL.F",
+   "input": "WAL.F",
+   "name": "Tromba > Morengy Miroso",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to MOR"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-WAL.F"
+  },
+  {
+   "id": "Miary Zo-WAL.uf",
+   "input": "WAL.uf",
+   "name": "Tromba > Baobab Mihira",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to BAO"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-WAL.uf"
+  },
+  {
+   "id": "Miary Zo-ws1",
+   "input": "ws1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-ws1"
+  },
+  {
+   "id": "Miary Zo-ws1,4",
+   "input": "ws1,4",
+   "name": "Volamena Roa",
+   "parentId": "Miary Zo-ws1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+18a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Balcony Break",
+    "Combo from 1st hit with 9f delay",
+    "Move cannot be interrupted",
+    "Move can be delayed 9f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-ws1%2C4"
+  },
+  {
+   "id": "Miary Zo-ws2",
+   "input": "ws2",
+   "name": "Daroka Henjana",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+32a (+22)",
+   "counterHit": null,
+   "notes": [
+    "Jab evasion?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-ws2"
+  },
+  {
+   "id": "Miary Zo-ws3",
+   "input": "ws3",
+   "name": "Daka Manorana",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+7c",
+   "counterHit": "+54a",
+   "notes": [
+    "Spike",
+    "Hit vs BT +14d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-ws3"
+  },
+  {
+   "id": "Miary Zo-ws4",
+   "input": "ws4",
+   "name": "Toe Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-ws4"
+  }
+ ]
+}

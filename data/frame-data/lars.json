@@ -1,0 +1,2709 @@
+{
+ "character": "Lars",
+ "slug": "lars",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Lars-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-1"
+  },
+  {
+   "id": "Lars-1,1",
+   "input": "1,1",
+   "name": null,
+   "parentId": "Lars-1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH with 3f delay",
+    "Jail from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-1%2C1"
+  },
+  {
+   "id": "Lars-1,1,1",
+   "input": "1,1,1",
+   "name": "Delta Slicer",
+   "parentId": "Lars-1,1",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+17a",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Spike",
+    "Combo from 1st CH or 2nd hit with 4f delay",
+    "Interrupt with i2 from 1st block",
+    "Move can be delayed 4f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-1%2C1%2C1"
+  },
+  {
+   "id": "Lars-1+2",
+   "input": "1+2",
+   "name": "X-Ray",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 25,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+7d",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "-7 on block and chip damage on successful attack absorption"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-1%2B2"
+  },
+  {
+   "id": "Lars-1,2",
+   "input": "1,2",
+   "name": "Left Right Combo",
+   "parentId": "Lars-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack with 4f delay",
+    "Move can be delayed 4f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-1%2C2"
+  },
+  {
+   "id": "Lars-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Lars-1+3",
+   "input": "1+3",
+   "name": "Hostile Takedown",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Homing",
+    "Throw break: 1 or 2",
+    "Opponent status on hit: FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-1%2B3"
+  },
+  {
+   "id": "Lars-1,4",
+   "input": "1,4",
+   "name": "Legionnaire&#039;s Spin",
+   "parentId": "Lars-1",
+   "hitLevels": "h,L",
+   "lastHit": "L",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH with 2f delay",
+    "Interrupt with i3 from 1st block",
+    "Move can be delayed 2f",
+    "Transition to LEN -12 +3 r32 with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-1%2C4"
+  },
+  {
+   "id": "Lars-2",
+   "input": "2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-2"
+  },
+  {
+   "id": "Lars-2,1",
+   "input": "2,1",
+   "name": "Ring Current",
+   "parentId": "Lars-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 3f delay",
+    "Interrupt with i3 from 1st block",
+    "Input can be delayed 3f",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-2%2C1"
+  },
+  {
+   "id": "Lars-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-2%2B3"
+  },
+  {
+   "id": "Lars-2+4",
+   "input": "2+4",
+   "name": "Raging Thunder",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "0",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break: 1 or 2",
+    "Opponent status on hit: FDFT perpendicular",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-2%2B4"
+  },
+  {
+   "id": "Lars-3",
+   "input": "3",
+   "name": "Kick Start",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Transition to LEN -11 +6 r34 with D",
+    "cs31~ on LEN transition"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-3"
+  },
+  {
+   "id": "Lars-3+4",
+   "input": "3+4",
+   "name": "Electric Jolt",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+17d",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a (+26)",
+    "Balcony Break",
+    "Forces tech backroll on hit",
+    "Hit vs BT +14d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-3%2B4"
+  },
+  {
+   "id": "Lars-4",
+   "input": "4",
+   "name": "Spinning Cutter",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+18a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-4"
+  },
+  {
+   "id": "Lars-(airborne).DEN.2+4",
+   "input": "(airborne).DEN.2+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-(airborne).DEN.2%2B4"
+  },
+  {
+   "id": "Lars-(airborne).f,f,F+2+4",
+   "input": "(airborne).f,f,F+2+4",
+   "name": "Rejection",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": "0",
+   "counterHit": null,
+   "notes": [
+    "Throw break: none",
+    "Opponent status on hit: FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-(airborne).f%2Cf%2CF%2B2%2B4"
+  },
+  {
+   "id": "Lars-b+1",
+   "input": "b+1",
+   "name": "Chevron Slash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4",
+   "counterHit": "+14a (+5)",
+   "notes": [
+    "Homing",
+    "Balcony Break on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-b%2B1"
+  },
+  {
+   "id": "Lars-b+1+2",
+   "input": "b+1+2",
+   "name": "Wind Liger",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Homing",
+    "Can evade jabs from range"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-b%2B1%2B2"
+  },
+  {
+   "id": "Lars-b+2",
+   "input": "b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Has good left sidestep tracking"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-b%2B2"
+  },
+  {
+   "id": "Lars-b+2,1",
+   "input": "b+2,1",
+   "name": "Gilbert Smash",
+   "parentId": "Lars-b+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+4",
+   "counterHit": "+32a",
+   "notes": [
+    "Combo from 1st hit with 15F delay",
+    "Jail from 1st block with ?F delay",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 15F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-b%2B2%2C1"
+  },
+  {
+   "id": "Lars-b+2,3",
+   "input": "b+2,3",
+   "name": "Gilbert Cannon",
+   "parentId": "Lars-b+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+38d (-20)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Combo from 1st hit with 5F delay",
+    "Interrupt with i1 from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 5F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-b%2B2%2C3"
+  },
+  {
+   "id": "Lars-b+3",
+   "input": "b+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Transition to SEN with input F (-5/+11)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-b%2B3"
+  },
+  {
+   "id": "Lars-b+3,4",
+   "input": "b+3,4",
+   "name": "Impulse Plus",
+   "parentId": "Lars-b+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+19 (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with ?F delay",
+    "Interrupt with i3 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-b%2B3%2C4"
+  },
+  {
+   "id": "Lars-b+4",
+   "input": "b+4",
+   "name": "Magnetic Knee",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-b%2B4"
+  },
+  {
+   "id": "Lars-b+4,1+2",
+   "input": "b+4,1+2",
+   "name": "Magnetic Knee Blast",
+   "parentId": "Lars-b+4",
+   "hitLevels": "m,th",
+   "lastHit": "th",
+   "startup": 15,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Available on b+4 frontal standing hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-b%2B4%2C1%2B2"
+  },
+  {
+   "id": "Lars-Back throw",
+   "input": "Back throw",
+   "name": "Swift Silence",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "0",
+   "counterHit": null,
+   "notes": [
+    "Throw break: none",
+    "Opponent status on hit: FDFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-Back%20throw"
+  },
+  {
+   "id": "Lars-(back to wall).b,b,ub",
+   "input": "(Back to wall).b,b,UB",
+   "name": "Wall Jump Divekick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 29,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+19cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Bryan",
+    "Fahkumram",
+    "Heihachi",
+    "Kazuya",
+    "Lars",
+    "Law",
+    "Forces tech back roll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-(back%20to%20wall).b%2Cb%2Cub"
+  },
+  {
+   "id": "Lars-d+1+2",
+   "input": "d+1+2",
+   "name": "Earth Battery",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 24,
+   "block": {
+    "raw": "-20",
+    "value": -20,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+9d",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-d%2B1%2B2"
+  },
+  {
+   "id": "Lars-d+2",
+   "input": "d+2",
+   "name": "Tactical Sword",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "+0c",
+    "value": 0,
+    "crouch": true
+   },
+   "damage": 17,
+   "hit": "+8c",
+   "counterHit": "+30d",
+   "notes": [
+    "Spike",
+    "Elbow",
+    "Transition to FC with input D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-d%2B2"
+  },
+  {
+   "id": "Lars-d+3",
+   "input": "d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-d%2B3"
+  },
+  {
+   "id": "Lars-d+3,1",
+   "input": "d+3,1",
+   "name": "Tesla Gravity",
+   "parentId": "Lars-d+3",
+   "hitLevels": "l,h,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-d%2B3%2C1"
+  },
+  {
+   "id": "Lars-d+3,1 (wall stun)",
+   "input": "d+3,1(wall stun)",
+   "name": "Tesla Gravity Thrust",
+   "parentId": "Lars-d+3,1",
+   "hitLevels": "l,h,h,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 49,
+   "hit": "-3a (-15)",
+   "counterHit": null,
+   "notes": [
+    "Spike ?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-d%2B3%2C1%20(wall%20stun)"
+  },
+  {
+   "id": "Lars-db+1",
+   "input": "db+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-db%2B1"
+  },
+  {
+   "id": "Lars-db+1+2",
+   "input": "db+1+2",
+   "name": "Inductance",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 26,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Transition to DEN with input D (-6/+11)",
+    "Backsway"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-db%2B1%2B2"
+  },
+  {
+   "id": "Lars-db+1,3",
+   "input": "db+1,3",
+   "name": "Arc Combination",
+   "parentId": "Lars-db+1",
+   "hitLevels": "l,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "-31 on 1st block",
+    "Transition to LEN with input D (-31/-12/+3)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-db%2B1%2C3"
+  },
+  {
+   "id": "Lars-db+2",
+   "input": "db+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Transition to SEN with input F (-5/+6)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-db%2B2"
+  },
+  {
+   "id": "Lars-db+2,1",
+   "input": "db+2,1",
+   "name": "Double Tap",
+   "parentId": "Lars-db+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with ?F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-db%2B2%2C1"
+  },
+  {
+   "id": "Lars-db+2,3",
+   "input": "db+2,3",
+   "name": "HE Combination",
+   "parentId": "Lars-db+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Wall Crush +20g on hit",
+    "Input can be held to power up and deal more chip damage on block",
+    "Input can be delayed by 5F? from 1st?",
+    "Interrupt with i4 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-db%2B2%2C3"
+  },
+  {
+   "id": "Lars-db+2,3*",
+   "input": "db+2,3*",
+   "name": "HE Combination (Hold)",
+   "parentId": "Lars-db+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+13",
+    "value": 13,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+24d (+14)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Input can be partially held from i? to i?",
+    "Interrupt with i36 from 1st block",
+    "Interrupt with i25 from 1st hit",
+    "Whiffs vs SSL, SW from 1st block",
+    "Whiffs vs SS, SW from 1st hit",
+    "10 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-db%2B2%2C3*"
+  },
+  {
+   "id": "Lars-db+4",
+   "input": "db+4",
+   "name": "Shadow Cutter",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 20,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+5c",
+   "counterHit": "+29a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-db%2B4"
+  },
+  {
+   "id": "Lars-DEN.1",
+   "input": "DEN.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Transition to SEN with input F (-3/+4)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-DEN.1"
+  },
+  {
+   "id": "Lars-DEN.1+2",
+   "input": "DEN.1+2",
+   "name": "Into the Storm",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+29a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-DEN.1%2B2"
+  },
+  {
+   "id": "Lars-DEN.1,2",
+   "input": "DEN.1,2",
+   "name": "Double Barrel",
+   "parentId": "Lars-DEN.1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+21c",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Jail from 1st block",
+    "Combo from 1st hit with 6F delay?",
+    "Move cannot be delayed",
+    "Input can be delayed by 6F",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-DEN.1%2C2"
+  },
+  {
+   "id": "Lars-DEN.2",
+   "input": "DEN.2",
+   "name": "Rimfire",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+7",
+   "counterHit": "+62a",
+   "notes": [
+    "Transition to Avalanche Flip on hit or CH with input UF (+9/+64a)",
+    "Jab evasion"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-DEN.2"
+  },
+  {
+   "id": "Lars-DEN.2+4",
+   "input": "DEN.2+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-DEN.2%2B4"
+  },
+  {
+   "id": "Lars-DEN.3",
+   "input": "DEN.3",
+   "name": "Bow Shock",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Homing",
+    "Transition to SEN (cannot cancel, does not transition when using Heat Dash)",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-DEN.3"
+  },
+  {
+   "id": "Lars-DEN.3+4",
+   "input": "DEN.3+4",
+   "name": "Stack Up",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 22,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "-3",
+   "counterHit": "+5c",
+   "notes": [
+    "Transition to SEN with input F (-7/+4/+12c)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-DEN.3%2B4"
+  },
+  {
+   "id": "Lars-DEN.4",
+   "input": "DEN.4",
+   "name": "Legionnaire&#039;s Shot",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 23,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Transition to LEN with input D (-12/+3)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-DEN.4"
+  },
+  {
+   "id": "Lars-DEN.B",
+   "input": "DEN.B",
+   "name": "Dynamic Entry",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to DEN",
+    "Can only performed on first DEN transition starting with frame 17",
+    "Stance moves can be delayed by 19F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-DEN.B"
+  },
+  {
+   "id": "Lars-DEN.n,F",
+   "input": "DEN.n,F",
+   "name": "Silent Entry",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to SEN",
+    "Stance moves can be delayed by 20F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-DEN.n%2CF"
+  },
+  {
+   "id": "Lars-df+1",
+   "input": "df+1",
+   "name": "Alert L",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2F faster on hit (t33 r20)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-df%2B1"
+  },
+  {
+   "id": "Lars-df+1,1",
+   "input": "df+1,1",
+   "name": null,
+   "parentId": "Lars-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 1F delay",
+    "Interrupt with i2 from 1st block",
+    "Transition to DEN r25 with D (-2/+10)",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-df%2B1%2C1"
+  },
+  {
+   "id": "Lars-df+1,1,3",
+   "input": "df+1,1,3",
+   "name": "Lightning Barrage",
+   "parentId": "Lars-df+1,1",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 49,
+   "hit": "+15cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 10F delay",
+    "Interrupt with i5 from 1st block",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 14F",
+    "Forces tech back roll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-df%2B1%2C1%2C3"
+  },
+  {
+   "id": "Lars-df+1+2",
+   "input": "R.df+1+2",
+   "name": "Zeus Unlimited",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation and on hit",
+    "Restores recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-df%2B1%2B2"
+  },
+  {
+   "id": "Lars-df+1,3",
+   "input": "df+1,3",
+   "name": "Lightning Spark",
+   "parentId": "Lars-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+13a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH with 1F delay",
+    "Interrupt with i5 from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-df%2B1%2C3"
+  },
+  {
+   "id": "Lars-df+2",
+   "input": "df+2",
+   "name": "Flash Bullet",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+9",
+   "counterHit": "+13c",
+   "notes": [
+    "Elbow",
+    "Transition to SEN",
+    "Transition to standing r34 with B (-11/+1/+5c)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-df%2B2"
+  },
+  {
+   "id": "Lars-df+3",
+   "input": "df+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Transition to DEN with D (-4/+15)",
+    "Only +11 guaranteed on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-df%2B3"
+  },
+  {
+   "id": "Lars-df+3,3",
+   "input": "df+3,3",
+   "name": "Outpost Blitz",
+   "parentId": "Lars-df+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+29a (+14a)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 2F delay",
+    "16 damage with scaling from 1st hit",
+    "Interrupt with i4 from 1st block",
+    "Input can be delayed by 2F",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-df%2B3%2C3"
+  },
+  {
+   "id": "Lars-df+4",
+   "input": "df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-df%2B4"
+  },
+  {
+   "id": "Lars-f+1",
+   "input": "f+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2B1"
+  },
+  {
+   "id": "Lars-f+1+2",
+   "input": "f+1+2",
+   "name": "Ark Blast",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Lars_combos#Staples|+28]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2B1%2B2"
+  },
+  {
+   "id": "Lars-f+1,2",
+   "input": "f+1,2",
+   "name": "Flash Claw",
+   "parentId": "Lars-f+1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to SEN",
+    "Combo from 1st hit with 1F delay",
+    "Input can be delayed by 1F",
+    "Jails from 1st block",
+    "Transition to standing with B (-8/+3)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2B1%2C2"
+  },
+  {
+   "id": "Lars-f+1,2,3",
+   "input": "f+1,2,3",
+   "name": "Flash Bang",
+   "parentId": "Lars-f+1,2",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+22c",
+   "counterHit": "+49a",
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd hit CH",
+    "Interrupt with i4 from 1st block",
+    "Transition to DEN",
+    "Cancel DEN and transition to standing with input B (-12/+41d (-17)/+42a)",
+    "Forces tech backroll on hit",
+    "Opponent recovers crouching"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2B1%2C2%2C3"
+  },
+  {
+   "id": "Lars-f+1+4",
+   "input": "f+1+4",
+   "name": "Power Slug",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+18a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Shoulder"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2B1%2B4"
+  },
+  {
+   "id": "Lars-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2B2"
+  },
+  {
+   "id": "Lars-f+2,1",
+   "input": "f+2,1",
+   "name": "Charge Factor",
+   "parentId": "Lars-f+2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Jails",
+    "Transition to SEN",
+    "Cancel SEN and transition to standing with input B (-6/+5)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2B2%2C1"
+  },
+  {
+   "id": "Lars-f+2,4",
+   "input": "f+2,4",
+   "name": "Death Mask",
+   "parentId": "Lars-f+2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+15 (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2B2%2C4"
+  },
+  {
+   "id": "Lars-f+3",
+   "input": "f+3",
+   "name": "Dynamic Entry",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to DEN",
+    "Stance moves can be delayed by 19F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2B3"
+  },
+  {
+   "id": "Lars-f+4",
+   "input": "f+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2B4"
+  },
+  {
+   "id": "Lars-f+4,1",
+   "input": "f+4,1",
+   "name": null,
+   "parentId": "Lars-f+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with ?F delay",
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2B4%2C1"
+  },
+  {
+   "id": "Lars-f+4,1,2",
+   "input": "f+4,1,2",
+   "name": null,
+   "parentId": "Lars-f+4,1",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with ?F delay",
+    "Combo from 2nd hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2B4%2C1%2C2"
+  },
+  {
+   "id": "Lars-f+4,1,2,1",
+   "input": "f+4,1,2,1",
+   "name": "Volcanic Lightning",
+   "parentId": "Lars-f+4,1,2",
+   "hitLevels": "m,m,m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+19 (+9)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 3rd CH",
+    "Interrupt with i5 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2B4%2C1%2C2%2C1"
+  },
+  {
+   "id": "Lars-FC.df+2",
+   "input": "FC.df+2",
+   "name": "Power Spike",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+5",
+   "counterHit": "+63a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-FC.df%2B2"
+  },
+  {
+   "id": "Lars-f,F+1+2",
+   "input": "f,F+1+2",
+   "name": "Elbow Corona",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+14 (+5)",
+   "counterHit": "+59a (+39)",
+   "notes": [
+    "Elbow",
+    "Balcony Break",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2CF%2B1%2B2"
+  },
+  {
+   "id": "Lars-f,F+2",
+   "input": "f,F+2",
+   "name": "Surge Blast",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 21,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Lars_combos#Staples|+35a]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Transition to SEN on hit with input F (+37a)",
+    "Switches sides"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2CF%2B2"
+  },
+  {
+   "id": "Lars-f,F+3+4",
+   "input": "f,F+3+4",
+   "name": "Double Action",
+   "parentId": null,
+   "hitLevels": "l,l",
+   "lastHit": "l",
+   "startup": 19,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+0c",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2CF%2B3%2B4"
+  },
+  {
+   "id": "Lars-f,F+4",
+   "input": "f,F+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 21,
+   "block": {
+    "raw": "-31",
+    "value": -31,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2CF%2B4"
+  },
+  {
+   "id": "Lars-f,F+4,2",
+   "input": "f,F+4,2",
+   "name": "Cross Transistor",
+   "parentId": "Lars-f,F+4",
+   "hitLevels": "l,h",
+   "lastHit": "h",
+   "startup": 21,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+11",
+   "counterHit": null,
+   "notes": [
+    "Cannot cancel DEN transition (cannot block i36 moves?)",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2CF%2B4%2C2"
+  },
+  {
+   "id": "Lars-f,F+4,3",
+   "input": "f,F+4,3",
+   "name": "Double Pulse",
+   "parentId": "Lars-f,F+4",
+   "hitLevels": "l,m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2CF%2B4%2C3"
+  },
+  {
+   "id": "Lars-f,f,F+1",
+   "input": "f,f,F+1",
+   "name": "Flash Blade",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+36a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "9 chip damage on block",
+    "Transition to t51? r33? standing with B (+2/+34a)",
+    "Effectively homing?",
+    "Unparryable (bug?)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2Cf%2CF%2B1"
+  },
+  {
+   "id": "Lars-f,f,F+2+4",
+   "input": "f,f,F+2+4",
+   "name": "SHB",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "0",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1+2",
+    "Opponent status on hit: FDFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2Cf%2CF%2B2%2B4"
+  },
+  {
+   "id": "Lars-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Red Sprite",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+15a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Lars-f,n,b+2",
+   "input": "f,n,b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2Cn%2Cb%2B2"
+  },
+  {
+   "id": "Lars-f,n,b+2,1",
+   "input": "f,n,b+2,1",
+   "name": "Blue Bolt",
+   "parentId": "Lars-f,n,b+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Lars_combos#Staples|+47a (+39)]]",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with ?F delay",
+    "Combo from 1st hit with ?F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-f%2Cn%2Cb%2B2%2C1"
+  },
+  {
+   "id": "Lars-H.2+3",
+   "input": "H.2+3",
+   "name": "Thunderbird Descent",
+   "parentId": null,
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "+12c",
+    "value": 12,
+    "crouch": true
+   },
+   "damage": 55,
+   "hit": "+0d / +81a",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Floor Break",
+    "Transition to 30dmg attack throw on 1st hit",
+    "2nd hit +81a 25dmg on 1st block or whiff",
+    "Transition to r35 DEN (+12c/+81a)",
+    "Transition to r37 standing with B (+10c/+79a)",
+    "7 chip damage on block",
+    "Opponent recovers FDFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-H.2%2B3"
+  },
+  {
+   "id": "Lars-H.DEN.3+4",
+   "input": "H.DEN.3+4",
+   "name": "Stack Up Insurgence",
+   "parentId": null,
+   "hitLevels": "L,SM",
+   "lastHit": "SM",
+   "startup": 22,
+   "block": {
+    "raw": "-14?",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+21d",
+   "counterHit": null,
+   "notes": [
+    "Available only on 1st hit",
+    "Transition to r19 SEN with input F (-7/+34d)",
+    "Consumes 600F of remaining heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-H.DEN.3%2B4"
+  },
+  {
+   "id": "Lars-H.f+3+4",
+   "input": "H.f+3+4",
+   "name": "Rebellion",
+   "parentId": null,
+   "hitLevels": "sm",
+   "lastHit": "sm",
+   "startup": 18,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+10",
+   "counterHit": null,
+   "notes": [
+    "Transition to SEN",
+    "Consumes 300F of remaining heat time",
+    "Only deals recoverable damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-H.f%2B3%2B4"
+  },
+  {
+   "id": "Lars-hFC.1+2",
+   "input": "hFC.1+2",
+   "name": "Double Smack",
+   "parentId": null,
+   "hitLevels": "l,l",
+   "lastHit": "l",
+   "startup": 18,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+1c",
+   "counterHit": null,
+   "notes": [
+    "Transition to LEN on hit with input n,D (+3c)",
+    "Can be done from Crouch Level 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-hFC.1%2B2"
+  },
+  {
+   "id": "Lars-H.LEN.1",
+   "input": "H.LEN.1",
+   "name": "Blue Jet",
+   "parentId": null,
+   "hitLevels": "L,t",
+   "lastHit": "t",
+   "startup": 16,
+   "block": {
+    "raw": "-12c",
+    "value": -12,
+    "crouch": true
+   },
+   "damage": 30,
+   "hit": "+5d",
+   "counterHit": null,
+   "notes": [
+    "Consumes 600F of remaining Heat time",
+    "Side switch and recover standing on hit throw",
+    "Opponent is left FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-H.LEN.1"
+  },
+  {
+   "id": "Lars-H.LEN.2",
+   "input": "H.LEN.2",
+   "name": "Rising Force (Heat)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+29d",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Elbow",
+    "Consumes 240F of remaining Heat time",
+    "10 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-H.LEN.2"
+  },
+  {
+   "id": "Lars-H.SS.2",
+   "input": "H.SS.2",
+   "name": "Shockwave Insurgence",
+   "parentId": null,
+   "hitLevels": "m,SM",
+   "lastHit": "SM",
+   "startup": 16,
+   "block": {
+    "raw": "+6c",
+    "value": 6,
+    "crouch": true
+   },
+   "damage": 30,
+   "hit": "+27d",
+   "counterHit": null,
+   "notes": [
+    "6 chip damage on block",
+    "Consumes 270F of remaining heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-H.SS.2"
+  },
+  {
+   "id": "Lars-Left throw",
+   "input": "Left throw",
+   "name": "Tactical Knee",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "0",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1",
+    "Opponent status on hit: FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-Left%20throw"
+  },
+  {
+   "id": "Lars-LEN.1",
+   "input": "LEN.1",
+   "name": "Blasting Smack",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+4c",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-LEN.1"
+  },
+  {
+   "id": "Lars-LEN.2",
+   "input": "LEN.2",
+   "name": "Rising Force",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+25 (+15)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Elbow",
+    "8 chip damage on block",
+    "Powers up during Heat (Uses Heat Time, Tornado launches on hit)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-LEN.2"
+  },
+  {
+   "id": "Lars-Right throw",
+   "input": "Right throw",
+   "name": "Lethal Force",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 2",
+    "Opponent status on hit: FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-Right%20throw"
+  },
+  {
+   "id": "Lars-SEN.1",
+   "input": "SEN.1",
+   "name": "Lightning Thrust",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+23a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-SEN.1"
+  },
+  {
+   "id": "Lars-SEN.1+2",
+   "input": "SEN.1+2",
+   "name": "Entangling Ejector",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+20a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Recovers 7F? faster on hit (t44 r28?)",
+    "-7 and 8 chip damage on block after attack absorption"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-SEN.1%2B2"
+  },
+  {
+   "id": "Lars-SEN.2",
+   "input": "SEN.2",
+   "name": "Turbine Hook",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+6c",
+   "counterHit": "+27d",
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-SEN.2"
+  },
+  {
+   "id": "Lars-SEN.3",
+   "input": "SEN.3",
+   "name": "Rising Storm",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+29a (+19)",
+   "counterHit": null,
+   "notes": [
+    "Recovers 3F faster on hit (t45 r29)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-SEN.3"
+  },
+  {
+   "id": "Lars-SEN.3+4",
+   "input": "SEN.3+4",
+   "name": "Lightning Axle",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "+0c",
+    "value": 0,
+    "crouch": true
+   },
+   "damage": 45,
+   "hit": "+22d (-13)",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Jail from 1st block",
+    "6 chip damage on block",
+    "+17d and balcony break on 2nd hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-SEN.3%2B4"
+  },
+  {
+   "id": "Lars-SEN.4",
+   "input": "SEN.4",
+   "name": "Electric Volley",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+31a",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Homing",
+    "Balcony Break",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-SEN.4"
+  },
+  {
+   "id": "Lars-SEN.B",
+   "input": "SEN.B",
+   "name": "Dynamic Entry",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to DEN (backwards movement)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-SEN.B"
+  },
+  {
+   "id": "Lars-SEN.D",
+   "input": "SEN.D",
+   "name": "Limited Entry",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to LEN",
+    "Perform WS moves immediately with f_b+1_2_3_4",
+    "Transition to r1 FC with no input"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-SEN.D"
+  },
+  {
+   "id": "Lars-SS.2",
+   "input": "SS.2",
+   "name": "Shockwave",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+22d",
+   "counterHit": null,
+   "notes": [
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-SS.2"
+  },
+  {
+   "id": "Lars-ub+1+2",
+   "input": "ub+1+2",
+   "name": "Zeus",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 84,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+61a",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-ub%2B1%2B2"
+  },
+  {
+   "id": "Lars-uf+1",
+   "input": "uf+1",
+   "name": "Alternating Current",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Cancel 2nd hit to r35? with B (-12/-5) at frame 16",
+    "Transition to LEN r29 on hit with D (+3)",
+    "Interrupt with i2 from 1st block",
+    "Has good right sidestep tracking"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-uf%2B1"
+  },
+  {
+   "id": "Lars-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Apocalypse",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "0",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1+2",
+    "Opponent status on hit: FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-uf%2B1%2B2"
+  },
+  {
+   "id": "Lars-uf+2",
+   "input": "uf+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Normal hit offsets opponent slightly to the left of the axis and rotates them.",
+    "Counter hit pushes the opponent on axis like most moves and does not rotate the opponent."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-uf%2B2"
+  },
+  {
+   "id": "Lars-uf+3",
+   "input": "uf+3",
+   "name": "Lightning Screw",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "[[Lars_combos#Staples|+33a (+15)]]",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Second hit available on 1st hit (t75 r38, js12~61, fs62~64)",
+    "Transition to FC on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-uf%2B3"
+  },
+  {
+   "id": "Lars-uf+3+4",
+   "input": "uf+3+4",
+   "name": "Avalanche Flip",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-uf%2B3%2B4"
+  },
+  {
+   "id": "Lars-uf+3+4,1+2",
+   "input": "uf+3+4,1+2",
+   "name": "Avalanche Drop",
+   "parentId": "Lars-uf+3+4",
+   "hitLevels": "sp,t(h)",
+   "lastHit": "t(h)",
+   "startup": null,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1+2",
+    "i29~31 effective startup (uf+3+4 takes i20)",
+    "Side switch on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-uf%2B3%2B4%2C1%2B2"
+  },
+  {
+   "id": "Lars-uf+3+4,4",
+   "input": "uf+3+4,4",
+   "name": "Avalanche Flip Break Down",
+   "parentId": "Lars-uf+3+4",
+   "hitLevels": "sp,m,t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Shift to attack throw on front hit",
+    "+8c on BT hit",
+    "i37~38 effective startup (uf+3+4 takes i20)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-uf%2B3%2B4%2C4"
+  },
+  {
+   "id": "Lars-uf+4",
+   "input": "uf+4",
+   "name": "Storm Axle",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 25,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Lars_combos#Staples|+42a]]",
+   "counterHit": null,
+   "notes": [
+    "Has high and mid evasive frames from frames 4? to 10?",
+    "Increased evasion when performed from crouching state or LEN"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-uf%2B4"
+  },
+  {
+   "id": "Lars-uf,n,4",
+   "input": "uf,n,4",
+   "name": "Delayed Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Lars_combos#Staples|+32a (+22)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-uf%2Cn%2C4"
+  },
+  {
+   "id": "Lars-ws1",
+   "input": "ws1",
+   "name": "Streamer",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "[[Lars combos#Staples|+38a]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Transition to SEN r32 with F on hit (+36a)",
+    "Switches sides"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-ws1"
+  },
+  {
+   "id": "Lars-ws2",
+   "input": "ws2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Transition to DEN r30 with D (-12/-1)",
+    "Retreats during stance transition",
+    "Transition to SEN r23 with F (-5/+6)",
+    "Jab evasion (from frames 1 to 11?)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-ws2"
+  },
+  {
+   "id": "Lars-ws2,1",
+   "input": "ws2,1",
+   "name": "Multiplied Force",
+   "parentId": "Lars-ws2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-12c",
+    "value": -12,
+    "crouch": true
+   },
+   "damage": 30,
+   "hit": "+2c",
+   "counterHit": "+4d",
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-ws2%2C1"
+  },
+  {
+   "id": "Lars-ws2,3",
+   "input": "ws2,3",
+   "name": "Glass Breaker",
+   "parentId": "Lars-ws2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 6F delay",
+    "Interrupt with i7",
+    "Move cannot be delayed",
+    "Transition to LEN r34 with D (-11/+6)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-ws2%2C3"
+  },
+  {
+   "id": "Lars-ws3",
+   "input": "ws3",
+   "name": "Tower Cannon",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+21a (+15)",
+   "counterHit": null,
+   "notes": [
+    "Transition to LEN r34 with input D (+4/+26a (+20))"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-ws3"
+  },
+  {
+   "id": "Lars-ws4",
+   "input": "ws4",
+   "name": "Shell Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Lars_movelist#Lars-ws4"
+  }
+ ]
+}

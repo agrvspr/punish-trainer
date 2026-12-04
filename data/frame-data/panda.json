@@ -1,0 +1,2920 @@
+{
+ "character": "Panda",
+ "slug": "panda",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Panda-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-1"
+  },
+  {
+   "id": "Panda-1,1",
+   "input": "1,1",
+   "name": null,
+   "parentId": "Panda-1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "-4c",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit CH with 2F delay",
+    "Move can be delayed by 3F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-1%2C1"
+  },
+  {
+   "id": "Panda-1,1,1",
+   "input": "1,1,1",
+   "name": "G-Clef Cannon",
+   "parentId": "Panda-1,1",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+69a (+23)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 2nd hit",
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-1%2C1%2C1"
+  },
+  {
+   "id": "Panda-1+2",
+   "input": "1+2",
+   "name": "Demon Bear Breath",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+18cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Forces crouch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-1%2B2"
+  },
+  {
+   "id": "Panda-1,2",
+   "input": "1,2",
+   "name": "Angry Lumberjack",
+   "parentId": "Panda-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+11 (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 1st hit",
+    "Duckable",
+    "Combo from 1st CH with 3F delay",
+    "10 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-1%2C2"
+  },
+  {
+   "id": "Panda-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Panda-1+3",
+   "input": "1+3",
+   "name": "Bear&#039;s Bite",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break: 1 or 2",
+    "Opponent status on hit: FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-1%2B3"
+  },
+  {
+   "id": "Panda-1+3+4",
+   "input": "1+3+4",
+   "name": "You&#039;re Welcome",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-1%2B3%2B4"
+  },
+  {
+   "id": "Panda-2",
+   "input": "2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-2"
+  },
+  {
+   "id": "Panda-2,1",
+   "input": "2,1",
+   "name": null,
+   "parentId": "Panda-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 2F delay",
+    "+2c on crouching hit",
+    "Panda: Reduced vertical hitbox (does not hit as high)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-2%2C1"
+  },
+  {
+   "id": "Panda-2,1,2",
+   "input": "2,1,2",
+   "name": "Bear Combo Middle",
+   "parentId": "Panda-2,1",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+31a (+21)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-2%2C1%2C2"
+  },
+  {
+   "id": "Panda-2,1,3",
+   "input": "2,1,3",
+   "name": "Bear Combo Low",
+   "parentId": "Panda-2,1",
+   "hitLevels": "h,m,l",
+   "lastHit": "l",
+   "startup": 10,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-2%2C1%2C3"
+  },
+  {
+   "id": "Panda-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-2%2B3"
+  },
+  {
+   "id": "Panda-2+4",
+   "input": "2+4",
+   "name": "Bear Hug",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break: 1 or 2",
+    "Opponent status on hit: FUFT",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-2%2B4"
+  },
+  {
+   "id": "Panda-3",
+   "input": "3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+21a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-3"
+  },
+  {
+   "id": "Panda-3+4",
+   "input": "3+4",
+   "name": "Hunting",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Alternate input: FDFA.3+4",
+    "Can low parry in HBS with F",
+    "Transition to HBS",
+    "Transition to r10 FC with input ub_u_uf",
+    "Transition to r15 FC with DB",
+    "Remains in stance indefinitely",
+    "Can move in stance with F or B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-3%2B4"
+  },
+  {
+   "id": "Panda-4",
+   "input": "4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+5",
+   "counterHit": "+30a",
+   "notes": [
+    "Balcony Break on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-4"
+  },
+  {
+   "id": "Panda-b+1",
+   "input": "b+1",
+   "name": "Bear Slash",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 22,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+13a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Transition to -13 HBS with input D or 3+4",
+    "9 chip damage on block",
+    "12 chip damage on block after absorbing an attack in power crush state",
+    "-3 on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-b%2B1"
+  },
+  {
+   "id": "Panda-b+1+2",
+   "input": "b+1+2",
+   "name": "Bear X",
+   "parentId": null,
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+13d",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Floor Break on airborne hit",
+    "Homing",
+    "Strong Aerial Tailspin 1st hit only",
+    "12 chip damage",
+    "Transition to HBS r36 with input D or 3+4 (does not shift when using Heat Dash)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-b%2B1%2B2"
+  },
+  {
+   "id": "Panda-b+1+4",
+   "input": "b+1+4",
+   "name": "Deadly Claw",
+   "parentId": null,
+   "hitLevels": "ub(m)",
+   "lastHit": "ub(m)",
+   "startup": 60,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+16a/+21a HBS",
+   "counterHit": null,
+   "notes": [
+    "Transition to HBS with input D or 3+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-b%2B1%2B4"
+  },
+  {
+   "id": "Panda-b+1+4,f,f",
+   "input": "b+1+4,f,f",
+   "name": "Rolling Bear",
+   "parentId": null,
+   "hitLevels": "sm",
+   "lastHit": "sm",
+   "startup": 55,
+   "block": {
+    "raw": "-20~+55",
+    "value": 55,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+42a~+117a",
+   "counterHit": null,
+   "notes": [
+    "Hold F to extend attack",
+    "Recovers in FUFT on hit or block",
+    "If attack is extended to where you roll past the opponent, recovers in FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-b%2B1%2B4%2Cf%2Cf"
+  },
+  {
+   "id": "Panda-b+2",
+   "input": "b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-b%2B2"
+  },
+  {
+   "id": "Panda-b+2,1",
+   "input": "b+2,1",
+   "name": null,
+   "parentId": "Panda-b+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-3 / - 4 HBS / -14 ROL",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+8 / +7 HBS / -3 ROL",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit",
+    "Transition to HBS with input D or 3+4",
+    "Transition to ROL with input F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-b%2B2%2C1"
+  },
+  {
+   "id": "Panda-b+2,1,1+2",
+   "input": "b+2,1,1+2",
+   "name": "Howling Bear",
+   "parentId": "Panda-b+2,1",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+15a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combos from 2nd hit CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-b%2B2%2C1%2C1%2B2"
+  },
+  {
+   "id": "Panda-b+2,2",
+   "input": "b+2,2",
+   "name": null,
+   "parentId": "Panda-b+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-b%2B2%2C2"
+  },
+  {
+   "id": "Panda-b+2,2,1",
+   "input": "b+2,2,1",
+   "name": "Salmon Massacre",
+   "parentId": "Panda-b+2,2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": "+25a (+15)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Does not Tornado on wall hit",
+    "Combos from 2nd hit CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-b%2B2%2C2%2C1"
+  },
+  {
+   "id": "Panda-b+3+4",
+   "input": "b+3+4",
+   "name": "High Jinks",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-28",
+    "value": -28,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+61a",
+   "counterHit": null,
+   "notes": [
+    "Alternate input: ws3+4",
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-b%2B3%2B4"
+  },
+  {
+   "id": "Panda-Back throw",
+   "input": "Back throw",
+   "name": "Swing Swung",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 70,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Throw break: none",
+    "Opponent status on hit: FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-Back%20throw"
+  },
+  {
+   "id": "Panda-b,f+2",
+   "input": "b,f+2",
+   "name": "Anger Hook",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+17a (+8)",
+   "counterHit": "+62a (+42)",
+   "notes": [
+    "Balcony Break",
+    "Tailspin",
+    "Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-b%2Cf%2B2"
+  },
+  {
+   "id": "Panda-d+1",
+   "input": "d+1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r24 with f at frame 25",
+    "+6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-d%2B1"
+  },
+  {
+   "id": "Panda-d+1+2",
+   "input": "d+1+2",
+   "name": "Hip Smash",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+13d (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Hip",
+    "27 damage on clean hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-d%2B1%2B2"
+  },
+  {
+   "id": "Panda-d+2",
+   "input": "d+2",
+   "name": "Crouch Straight",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "+7c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-d%2B2"
+  },
+  {
+   "id": "Panda-d3",
+   "input": "d+3",
+   "name": "Crouch Spin Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [
+    "-6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-d3"
+  },
+  {
+   "id": "Panda-d+3+4",
+   "input": "d+3+4",
+   "name": "Bear Sit",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Alternative input: db+3+4",
+    "Transition to ROL with input SIT.F",
+    "Transition to California Roll with input SIT.B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-d%2B3%2B4"
+  },
+  {
+   "id": "Panda-d+4",
+   "input": "d+4",
+   "name": "Crouch Shin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "-4c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-d%2B4"
+  },
+  {
+   "id": "Panda-db+1",
+   "input": "db+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+4",
+   "counterHit": "+9",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-db%2B1"
+  },
+  {
+   "id": "Panda-db+1+2",
+   "input": "db+1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "mm",
+   "lastHit": "mm",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+2~3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-db%2B1%2B2"
+  },
+  {
+   "id": "Panda-db+1,2",
+   "input": "db+1,2",
+   "name": "Double Wild Slap",
+   "parentId": "Panda-db+1",
+   "hitLevels": "h,M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+4",
+   "counterHit": "+13c",
+   "notes": [
+    "Spike",
+    "Combo from 1st hit",
+    "Hold 2 to power up, up to 2 charge levels",
+    "Transition to HBS with input D or 3+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-db%2B1%2C2"
+  },
+  {
+   "id": "Panda-db+1,2*",
+   "input": "db+1,2*",
+   "name": "Double Wild Slap",
+   "parentId": "Panda-db+1",
+   "hitLevels": "h,M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+13c",
+   "counterHit": "+42a",
+   "notes": [
+    "Spike",
+    "8 chip damage on block",
+    "Heat skips to db+1,2",
+    "charge with i34~35 startup",
+    "Transition to HBS with D or 3+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-db%2B1%2C2*"
+  },
+  {
+   "id": "Panda-db+1,2**",
+   "input": "db+1,2**",
+   "name": "Fresh Wild Slap",
+   "parentId": "Panda-db+1",
+   "hitLevels": "h,M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+42a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Reversal Break",
+    "12 chip damage on block",
+    "Startup shortened during Heat: i34~35 startup (partially consumes Heat time)",
+    "Transition to HBS with D or 3+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-db%2B1%2C2**"
+  },
+  {
+   "id": "Panda-db+1+2,1+2",
+   "input": "db+1+2,1+2",
+   "name": null,
+   "parentId": "Panda-db+1+2",
+   "hitLevels": "mm,mm",
+   "lastHit": "mm",
+   "startup": 14,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "0",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit",
+    "+10 CH but only on the last hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-db%2B1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Panda-db+1+2,1+2,2",
+   "input": "db+1+2,1+2,2",
+   "name": "Drum Roll",
+   "parentId": "Panda-db+1+2,1+2",
+   "hitLevels": "mm,mm,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+22a (+12)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-db%2B1%2B2%2C1%2B2%2C2"
+  },
+  {
+   "id": "Panda-db+2",
+   "input": "db+2",
+   "name": "Bear Lariat",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Transition to HBS with D or 3+4 (-17/-3)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-db%2B2"
+  },
+  {
+   "id": "Panda-db+2+3",
+   "input": "db+2+3",
+   "name": "Salmon Hunter",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 32,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+39a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Hold 2+3 to power up, up to 2 charge levels and deal more chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-db%2B2%2B3"
+  },
+  {
+   "id": "Panda-db+2+3*",
+   "input": "db+2+3*",
+   "name": "Salmon Hunter",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 45,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+39a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-db%2B2%2B3*"
+  },
+  {
+   "id": "Panda-db+2+3**",
+   "input": "db+2+3**",
+   "name": "Fresh Salmon Hunter",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 60,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+43a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-db%2B2%2B3**"
+  },
+  {
+   "id": "Panda-db+3",
+   "input": "db+3",
+   "name": "Bear Pump in Pedal",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 18,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-db%2B3"
+  },
+  {
+   "id": "Panda-db+4",
+   "input": "db+4",
+   "name": "Spinning Kuma",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 21,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+6",
+   "counterHit": "+74a (+58)",
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-db%2B4"
+  },
+  {
+   "id": "Panda-db+4,H.1",
+   "input": "db+4,H.1",
+   "name": "Spinning Panda Flight",
+   "parentId": "Panda-db+4",
+   "hitLevels": "l,m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+17a (-18)",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "On hit only",
+    "Combos from 1st hit",
+    "Partially consumes remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-db%2B4%2CH.1"
+  },
+  {
+   "id": "Panda-df+1",
+   "input": "df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-df%2B1"
+  },
+  {
+   "id": "Panda-df+1,2",
+   "input": "df+1,2",
+   "name": null,
+   "parentId": "Panda-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-df%2B1%2C2"
+  },
+  {
+   "id": "Panda-df+1,2,1+2",
+   "input": "df+1,2,1+2",
+   "name": "Grizzly Rampage",
+   "parentId": "Panda-df+1,2",
+   "hitLevels": "m,m,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 35,
+   "hit": "+17d",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd hit with 9F delay",
+    "Combo from 1st CH",
+    "Move can be delayed by 8F",
+    "Input can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-df%2B1%2C2%2C1%2B2"
+  },
+  {
+   "id": "Panda-df+2",
+   "input": "df+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-df%2B2"
+  },
+  {
+   "id": "Panda-df+2,1",
+   "input": "df+2,1",
+   "name": "Kuma Musou",
+   "parentId": "Panda-df+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+35a (+25)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 4F delay",
+    "Input can be delayed by 4F",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-df%2B2%2C1"
+  },
+  {
+   "id": "Panda-df+3",
+   "input": "df+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "+2c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-df%2B3"
+  },
+  {
+   "id": "Panda-df+3,2",
+   "input": "df+3,2",
+   "name": "Honey Trap",
+   "parentId": "Panda-df+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+22a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break on airborne hit",
+    "Combo from 1st hit",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-df%2B3%2C2"
+  },
+  {
+   "id": "Panda-df+4",
+   "input": "df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-df%2B4"
+  },
+  {
+   "id": "Panda-f+1+2",
+   "input": "f+1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+18a",
+   "counterHit": null,
+   "notes": [
+    "Pseudo-homing?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-f%2B1%2B2"
+  },
+  {
+   "id": "Panda-f+1+2,1+2",
+   "input": "f+1+2,1+2",
+   "name": "Bear Claw Cross",
+   "parentId": "Panda-f+1+2",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+65a (+49)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit with 2F delay",
+    "Interrupt with i8 from 1st block",
+    "Grounded hit on off-axis hit against large body size characters?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-f%2B1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Panda-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-f%2B2"
+  },
+  {
+   "id": "Panda-f+2,1",
+   "input": "f+2,1",
+   "name": "Wild Lumberjack",
+   "parentId": "Panda-f+2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+36a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 9F delay",
+    "Move can be delayed by 13F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-f%2B2%2C1"
+  },
+  {
+   "id": "Panda-f+3",
+   "input": "f+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+21a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-f%2B3"
+  },
+  {
+   "id": "Panda-f+3+4",
+   "input": "f+3+4",
+   "name": "Shape-Up Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 28,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+6a",
+   "counterHit": null,
+   "notes": [
+    "Unparryable (bug?)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-f%2B3%2B4"
+  },
+  {
+   "id": "Panda-f+3+4,1+2",
+   "input": "f+3+4,1+2",
+   "name": "Shape-Up Hip",
+   "parentId": "Panda-f+3+4",
+   "hitLevels": "L,M",
+   "lastHit": "M",
+   "startup": 28,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 74,
+   "hit": "-13a",
+   "counterHit": null,
+   "notes": [
+    "Hip",
+    "Interrupt with i31 from 1st block",
+    "24 damage from 1st hit with grounded scaling"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-f%2B3%2B4%2C1%2B2"
+  },
+  {
+   "id": "Panda-f+4",
+   "input": "f+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+5",
+   "counterHit": "+30a",
+   "notes": [
+    "Balcony Break on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-f%2B4"
+  },
+  {
+   "id": "Panda-FDFA.1+2",
+   "input": "FDFA.1+2",
+   "name": "Bear Butterfly",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+6",
+   "counterHit": "+6",
+   "notes": [
+    "Transition to HBS",
+    "Move is airborne, requires strong parry"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-FDFA.1%2B2"
+  },
+  {
+   "id": "Panda-f,F+1+2",
+   "input": "f,F+1+2",
+   "name": "Falling Bear",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 37,
+   "block": {
+    "raw": "+8 HBS / +5 ROL",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "52a HBS / +49a ROL",
+   "counterHit": null,
+   "notes": [
+    "Chip damage",
+    "Transition to HBS (cannot cancel into standing)",
+    "Transition to ROL with input F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-f%2CF%2B1%2B2"
+  },
+  {
+   "id": "Panda-f,F+2",
+   "input": "f,F+2",
+   "name": "Demon Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+45a (+35)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-f%2CF%2B2"
+  },
+  {
+   "id": "Panda-f,f,F+1+2",
+   "input": "f,f,F+1+2",
+   "name": "Rabid Bear",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+35d (-23)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Heat Engager",
+    "Chip damage",
+    "Transition to HBS with input D or 3+4 (does not shift when using Heat Dash)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-f%2Cf%2CF%2B1%2B2"
+  },
+  {
+   "id": "Panda-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Leaping Side Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+13a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Panda-FUFA.1+2",
+   "input": "FUFA.1+2",
+   "name": "Bear Backstroke",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-2 (-2)",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+6 (+6)",
+   "counterHit": "+6 (+6)",
+   "notes": [
+    "Transition to HBS (Cannot cancel)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-FUFA.1%2B2"
+  },
+  {
+   "id": "Panda-FUFT.d+1+2",
+   "input": "FUFT.d+1+2",
+   "name": "Get Up Punch",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 30,
+   "block": {
+    "raw": "+17",
+    "value": 17,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+37a",
+   "counterHit": "+37a",
+   "notes": [
+    "Transition to SIT (Cannot cancel)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-FUFT.d%2B1%2B2"
+  },
+  {
+   "id": "Panda-H.2+3",
+   "input": "H.2+3",
+   "name": "Panda Super Attack",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Floor Break",
+    "Balcony Break",
+    "Alternate input: H.HBS.2+3",
+    "Transition to +8 ROL with F on block only",
+    "Transition to +13g HBS with D or 3+4 on block only",
+    "9 chip damage on block",
+    "Floor breaks if 1st hit connects, or if 2nd hit connects on airborne opponent",
+    "Balcony breaks if only 2nd hit connects on standing opponent"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-H.2%2B3"
+  },
+  {
+   "id": "Panda-HBS.1",
+   "input": "HBS.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+2",
+   "counterHit": "+12",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-HBS.1"
+  },
+  {
+   "id": "Panda-HBS.1+2",
+   "input": "HBS.1+2",
+   "name": "Bear Fling",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+79a",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-HBS.1%2B2"
+  },
+  {
+   "id": "Panda-HBS.1,2",
+   "input": "HBS.1,2",
+   "name": "Honeycomb Spike",
+   "parentId": "Panda-HBS.1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+4",
+   "counterHit": "+13c",
+   "notes": [
+    "Hold 2 to power up, up to 2 charge levels"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-HBS.1%2C2"
+  },
+  {
+   "id": "Panda-HBS.1,2*",
+   "input": "HBS.1,2*",
+   "name": "Honeycomb Spike",
+   "parentId": "Panda-HBS.1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+13c",
+   "counterHit": "+49a",
+   "notes": [
+    "chip damage on block",
+    "Heat skips to Level 2 charge"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-HBS.1%2C2*"
+  },
+  {
+   "id": "Panda-HBS.1,2**",
+   "input": "HBS.1,2**",
+   "name": "Fresh Honeycomb Spike",
+   "parentId": "Panda-HBS.1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+49a",
+   "counterHit": null,
+   "notes": [
+    "chip damage on block",
+    "Cannot absorb with power crush",
+    "Heat reduces charge length (consumes partial Heat time)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-HBS.1%2C2**"
+  },
+  {
+   "id": "Panda-HBS.2",
+   "input": "HBS.2",
+   "name": "Bear Claw",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 21,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+21g",
+   "counterHit": null,
+   "notes": [
+    "Transition to HBS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-HBS.2"
+  },
+  {
+   "id": "Panda-HBS.3",
+   "input": "HBS.3",
+   "name": "Hunting to Roll Over",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to FUFA",
+    "Alternative input: HBS.4 (HBS.3 is into background, HBS.4 is into foreground)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-HBS.3"
+  },
+  {
+   "id": "Panda-HBS.3+4",
+   "input": "HBS.3+4",
+   "name": "Bear Tackle",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+9a (-1)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Panda: Decreased attack range and height hitbox (does not hit as deep)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-HBS.3%2B4"
+  },
+  {
+   "id": "Panda-HBS.b+1+2",
+   "input": "HBS.b+1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 26,
+   "block": {
+    "raw": "-25c",
+    "value": -25,
+    "crouch": true
+   },
+   "damage": 16,
+   "hit": "+14a",
+   "counterHit": null,
+   "notes": [
+    "Transition to HBS with input D or 3+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-HBS.b%2B1%2B2"
+  },
+  {
+   "id": "Panda-HBS.b+1+2,1+2",
+   "input": "HBS.b+1+2,1+2",
+   "name": "Break&#039;n",
+   "parentId": "Panda-HBS.b+1+2",
+   "hitLevels": "l,l",
+   "lastHit": "l",
+   "startup": 26,
+   "block": {
+    "raw": "-29c",
+    "value": -29,
+    "crouch": true
+   },
+   "damage": 49,
+   "hit": "+8a / -3a (-10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Less frame advantage occurs after Combo from last hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-HBS.b%2B1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Panda-HBS.b,b",
+   "input": "HBS.b,b",
+   "name": "Backward Roll",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Alternate input: SIT.B",
+    "Transition to HBS with input D or 3+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-HBS.b%2Cb"
+  },
+  {
+   "id": "Panda-HBS.d+1+2",
+   "input": "HBS.d+1+2",
+   "name": "Frolicking Bear",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+4",
+   "counterHit": "+76a (+60)",
+   "notes": [
+    "Tornado",
+    "Transition to HBS",
+    "Tornado on CH only",
+    "t44? r24? on hit",
+    "Panda: Increased vertical attack hitbox height. Decreased attack range and height hitbox on frames 18-20 (does not hit as deep or high)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-HBS.d%2B1%2B2"
+  },
+  {
+   "id": "Panda-HBS.d+3+4",
+   "input": "HBS.d+3+4",
+   "name": "Hunting to Play Dead",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to FDFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-HBS.d%2B3%2B4"
+  },
+  {
+   "id": "Panda-HBS.df+1",
+   "input": "HBS.df+1",
+   "name": "Hornet Buster",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 25,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+20a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Strong Aerial Tailspin",
+    "9 chip damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-HBS.df%2B1"
+  },
+  {
+   "id": "Panda-HBS.df+2",
+   "input": "HBS.df+2",
+   "name": "Big Tree",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+35a (+25)",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-HBS.df%2B2"
+  },
+  {
+   "id": "Panda-HBS.f+1+2",
+   "input": "HBS.f+1+2",
+   "name": "Bear Toss",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 26,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "-2d",
+   "counterHit": null,
+   "notes": [
+    "Removes Recoverable Health",
+    "Spike",
+    "Throw break: none",
+    "Opponent status on hit: FUFA",
+    "Panda: Reduced attack range and vertical hitbox (does not hit as high)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-HBS.f%2B1%2B2"
+  },
+  {
+   "id": "Panda-HBS.f+3+4",
+   "input": "HBS.f+3+4",
+   "name": "Hunting Hip Smash",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Alternate input: HBS.b+3+4",
+    "Transition to SIT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-HBS.f%2B3%2B4"
+  },
+  {
+   "id": "Panda-HBS.f,f",
+   "input": "HBS.f,f",
+   "name": "Bear Roll",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": 26,
+   "block": {
+    "raw": "+1~+6 / -6~-1 HBS",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+7~+12 / 0~+5 HBS",
+   "counterHit": null,
+   "notes": [
+    "Transition to ROL",
+    "Becomes Special Mid attack during Heat (partially uses remaining Heat time)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-HBS.f%2Cf"
+  },
+  {
+   "id": "Panda-hcb,f+1+2",
+   "input": "hcb,f+1+2",
+   "name": "Rock&#039;n Roll Circus",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 11,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1+2",
+    "60 dmg if opponent hits the wall",
+    "Opponent status on hit: FUFA",
+    "Side switch on throw break and hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-hcb%2Cf%2B1%2B2"
+  },
+  {
+   "id": "Panda-H.db+1+3",
+   "input": "H.db+1+3",
+   "name": "So Shoe Me (Panda Style)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 15,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+12",
+   "counterHit": null,
+   "notes": [
+    "Alternate input: H.db+2+4",
+    "Unbreakable",
+    "Uses 300F of remaining heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-H.db%2B1%2B3"
+  },
+  {
+   "id": "Panda-hFC.1",
+   "input": "hFC.1",
+   "name": "Watch Your Feet",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Can be done from Crouch Level 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-hFC.1"
+  },
+  {
+   "id": "Panda-hFC.1+2",
+   "input": "hFC.1+2",
+   "name": "Bear Roll",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": 26,
+   "block": {
+    "raw": "+1~+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+7~+12",
+   "counterHit": null,
+   "notes": [
+    "Transition to ROL",
+    "Becomes SM projectile 5dmg attack during Heat (Consumes 120F of remaining Heat time)",
+    "+14~+19 or -6~-1 HBS or +1~+6 FC on block",
+    "+20~+25 or +0~+5 HBS or +7~+12 FC on hit",
+    "Can be done from Crouch Level 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-hFC.1%2B2"
+  },
+  {
+   "id": "Panda-H.uf+3+4",
+   "input": "H.uf+3+4",
+   "name": "Panda Shooting Star",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+12g",
+    "value": 12,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+7a",
+   "counterHit": null,
+   "notes": [
+    "Alternate input: H.ROL.uf+3+4",
+    "Uses 240F of remaining heat time",
+    "Transition to SIT (cannot cancel)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-H.uf%2B3%2B4"
+  },
+  {
+   "id": "Panda-Left throw",
+   "input": "Left throw",
+   "name": "Bear Slam",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1",
+    "Spike",
+    "Opponent status on hit: FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-Left%20throw"
+  },
+  {
+   "id": "Panda-OTG.d+1+4",
+   "input": "OTG.d+1+4",
+   "name": "Dance With Me",
+   "parentId": null,
+   "hitLevels": "l,ub(l)",
+   "lastHit": "ub(l)",
+   "startup": 55,
+   "block": {
+    "raw": "N/A",
+    "value": null,
+    "crouch": false
+   },
+   "damage": 108,
+   "hit": "8 (0) / +14",
+   "counterHit": null,
+   "notes": [
+    "Cancel into BT with input OTG.d+1+4,3+4",
+    "More frame advantage when hitting standing opponent"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-OTG.d%2B1%2B4"
+  },
+  {
+   "id": "Panda-qcf+2",
+   "input": "d,df,f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-qcf%2B2"
+  },
+  {
+   "id": "Panda-qcf+2,1",
+   "input": "d,df,f+2,1",
+   "name": "Grizzly Claws",
+   "parentId": "Panda-qcf+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+33a (+7) / HE",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Heat Engager"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-qcf%2B2%2C1"
+  },
+  {
+   "id": "Panda-qcf+2,2",
+   "input": "d,df,f+2,2",
+   "name": "Grizzly Claw Smash",
+   "parentId": "Panda-qcf+2",
+   "hitLevels": "m,l",
+   "lastHit": "l",
+   "startup": 17,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+21d",
+   "counterHit": null,
+   "notes": [
+    "Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-qcf%2B2%2C2"
+  },
+  {
+   "id": "Panda-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Close Call! Panda Storming Flower",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-R.df%2B1%2B2"
+  },
+  {
+   "id": "Panda-Right throw",
+   "input": "Right throw",
+   "name": "Choke Slam",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 2",
+    "Opponent status on hit: FUFT off axis"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-Right%20throw"
+  },
+  {
+   "id": "Panda-ROL.1",
+   "input": "ROL.1",
+   "name": "Bear Shove",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+35d (+27)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Guard Break during Heat",
+    "Power up during Heat: +13 on block guard break (Uses 240F of remaining Heat time)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-ROL.1"
+  },
+  {
+   "id": "Panda-ROL.1+2",
+   "input": "ROL.1+2",
+   "name": "Giant Roll",
+   "parentId": null,
+   "hitLevels": "sm",
+   "lastHit": "sm",
+   "startup": 10,
+   "block": {
+    "raw": "-30",
+    "value": -30,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+45a",
+   "counterHit": null,
+   "notes": [
+    "Recovers in FUFT on hit",
+    "Recovers in off axis FUFT on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-ROL.1%2B2"
+  },
+  {
+   "id": "Panda-ROL.2",
+   "input": "ROL.2",
+   "name": "Bear Backhand",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+28a (+18)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-ROL.2"
+  },
+  {
+   "id": "Panda-ROL.3",
+   "input": "ROL.3",
+   "name": "Bear Slide",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 18,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+33a",
+   "counterHit": null,
+   "notes": [
+    "Recovers in FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-ROL.3"
+  },
+  {
+   "id": "Panda-ROL.4",
+   "input": "ROL.4",
+   "name": "Bear Rolling Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 26,
+   "block": {
+    "raw": "+7",
+    "value": 7,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+26a",
+   "counterHit": null,
+   "notes": [
+    "Recovers in FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-ROL.4"
+  },
+  {
+   "id": "Panda-SIT.1",
+   "input": "SIT.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 21,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+4",
+   "counterHit": "+9",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-SIT.1"
+  },
+  {
+   "id": "Panda-SIT.1,1",
+   "input": "SIT.1,1",
+   "name": "Double Trout Sweep",
+   "parentId": "Panda-SIT.1",
+   "hitLevels": "l,l",
+   "lastHit": "l",
+   "startup": 21,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-SIT.1%2C1"
+  },
+  {
+   "id": "Panda-SIT.2",
+   "input": "SIT.2",
+   "name": "Trout Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+73a (+57)",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-SIT.2"
+  },
+  {
+   "id": "Panda-SIT.3+4",
+   "input": "SIT.3+4",
+   "name": "Rebound",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 25,
+   "block": {
+    "raw": "-12 / -10 ROL",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "-4a / -2a ROL",
+   "counterHit": null,
+   "notes": [
+    "Transition to ROL with input F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-SIT.3%2B4"
+  },
+  {
+   "id": "Panda-SIT.f",
+   "input": "SIT.f",
+   "name": "Bear Roll",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": 26,
+   "block": {
+    "raw": "+1~+6 / -6~-1 HBS",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+7~+12 / 0~+5 HBS",
+   "counterHit": null,
+   "notes": [
+    "Alternative input: FC.3+4 or FDFA.f",
+    "Transition to ROL",
+    "Transition to HBS with input ROL.D or ROL.3+4",
+    "Becomes special mid attack during Heat (partially uses remaining Heat time)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-SIT.f"
+  },
+  {
+   "id": "Panda-SS.1+2",
+   "input": "SS.1+2",
+   "name": "Salmon Swipe",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+6c",
+   "counterHit": null,
+   "notes": [
+    "9 chip damage",
+    "Transition to +12 +3 HBS with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-SS.1%2B2"
+  },
+  {
+   "id": "Panda-u+1+2",
+   "input": "u+1+2",
+   "name": "Big Bear Attack",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-8 / -7 HBS",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+6 / +7 HBS",
+   "counterHit": "+8a / +9a",
+   "notes": [
+    "Transition to HBS with input D or 3+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-u%2B1%2B2"
+  },
+  {
+   "id": "Panda-u+3+4",
+   "input": "u+3+4",
+   "name": "Pancake Press",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 34,
+   "block": {
+    "raw": "+14cg",
+    "value": 14,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+20d",
+   "counterHit": null,
+   "notes": [
+    "Transition to SIT (cannot cancel)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-u%2B3%2B4"
+  },
+  {
+   "id": "Panda-ub+1+2",
+   "input": "ub+1+2",
+   "name": "Bear Skip",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 31,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+12a",
+   "counterHit": null,
+   "notes": [
+    "Cancel into HBS with input D or 3+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-ub%2B1%2B2"
+  },
+  {
+   "id": "Panda-uf+1",
+   "input": "uf+1",
+   "name": "Hornet Sweep",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 26,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+22a",
+   "counterHit": null,
+   "notes": [
+    "Alternate input: ub+1 or u+1",
+    "chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-uf%2B1"
+  },
+  {
+   "id": "Panda-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Headbutt",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+26d (+7)",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1+2",
+    "Balcony Break",
+    "Opponent status on hit: FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-uf%2B1%2B2"
+  },
+  {
+   "id": "Panda-uf+2",
+   "input": "uf+2",
+   "name": "Ultra Kuma",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+30a",
+   "counterHit": "+65a (+45)",
+   "notes": [
+    "Balcony Break",
+    "Homing",
+    "Tailspin",
+    "Alternate input: ub+2 or u+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-uf%2B2"
+  },
+  {
+   "id": "Panda-uf+3",
+   "input": "uf+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+30a (+20)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-uf%2B3"
+  },
+  {
+   "id": "Panda-uf+3,4",
+   "input": "uf+3,4",
+   "name": null,
+   "parentId": "Panda-uf+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+30a (+20) / +21a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Less frame advantage occurs after Combo from last hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-uf%2B3%2C4"
+  },
+  {
+   "id": "Panda-uf+3,4,1+2",
+   "input": "uf+3,4,1+2",
+   "name": "Bear Double Hop Kick Combo",
+   "parentId": "Panda-uf+3,4",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+16a / -2a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Transition to HBS with input D or 3+4",
+    "Less frame advantage occurs after Combo from last hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-uf%2B3%2C4%2C1%2B2"
+  },
+  {
+   "id": "Panda-uf+4",
+   "input": "uf+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 29,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "-10a (-20)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-uf%2B4"
+  },
+  {
+   "id": "Panda-uf+4,3",
+   "input": "uf+4,3",
+   "name": "Kuma Hell Axle",
+   "parentId": "Panda-uf+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 29,
+   "block": {
+    "raw": "+7",
+    "value": 7,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+21a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Only connects on hit or block",
+    "Recovers in FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-uf%2B4%2C3"
+  },
+  {
+   "id": "Panda-ws1",
+   "input": "ws1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+2",
+   "counterHit": "+7",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-ws1"
+  },
+  {
+   "id": "Panda-ws1,2",
+   "input": "ws1,2",
+   "name": "Killing Claws",
+   "parentId": "Panda-ws1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+6 (+20g)",
+   "counterHit": "+18",
+   "notes": [
+    "Hold 2 to power up, up to 2 charge levels",
+    "Transition to HBS with input D or 3+4",
+    "Tornado",
+    "Wall Crush +20g on hit",
+    "Wallsplat on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-ws1%2C2"
+  },
+  {
+   "id": "Panda-ws1,2*",
+   "input": "ws1,2*",
+   "name": "Killing Claws",
+   "parentId": "Panda-ws1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+18c",
+   "counterHit": "+33a (-2)",
+   "notes": [
+    "Heat skips to Level 2 charge",
+    "Transition to HBS with input D or 3+4",
+    "Balcony Break",
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-ws1%2C2*"
+  },
+  {
+   "id": "Panda-ws1,2**",
+   "input": "ws1,2**",
+   "name": "Fresh Killing Claws",
+   "parentId": "Panda-ws1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 51,
+   "hit": "+27a (-9)",
+   "counterHit": null,
+   "notes": [
+    "Transition to HBS with input D or 3+4",
+    "Balcony Break",
+    "Tornado",
+    "chip damage on block",
+    "Cannot absorb with power crush",
+    "Heat reduces charge length (consumes partial Heat time)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-ws1%2C2**"
+  },
+  {
+   "id": "Panda-ws2",
+   "input": "ws2",
+   "name": "Mad Angler",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+29a (+19)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-ws2"
+  },
+  {
+   "id": "Panda-ws3",
+   "input": "ws3",
+   "name": "Spinning Bear Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+17 (+8)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Homing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-ws3"
+  },
+  {
+   "id": "Panda-ws4",
+   "input": "ws4",
+   "name": "Paw Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Panda_movelist#Panda-ws4"
+  }
+ ]
+}

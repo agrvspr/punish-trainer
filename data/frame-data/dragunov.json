@@ -1,0 +1,3212 @@
+{
+ "character": "Dragunov",
+ "slug": "dragunov",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Dragunov-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)",
+    "Increased tracking and different animation when 1,3 is input"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-1"
+  },
+  {
+   "id": "Dragunov-1,1",
+   "input": "1,1",
+   "name": null,
+   "parentId": "Dragunov-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i1 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-1%2C1"
+  },
+  {
+   "id": "Dragunov-1,1,3",
+   "input": "1,1,3",
+   "name": "Eye Gouge > Hilt",
+   "parentId": "Dragunov-1,1",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+15a (+6)",
+   "counterHit": "+36a (+0)",
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 5f delay",
+    "Interrupt with i5 from 1st block",
+    "Input can be 10f delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-1%2C1%2C3"
+  },
+  {
+   "id": "Dragunov-1+2",
+   "input": "1+2",
+   "name": "Bloodhound Strike",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+19a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "-9 frame advantage and 10 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-1%2B2"
+  },
+  {
+   "id": "Dragunov-1,2",
+   "input": "1,2",
+   "name": null,
+   "parentId": "Dragunov-1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-1%2C2"
+  },
+  {
+   "id": "Dragunov-1,2,1",
+   "input": "1,2,1",
+   "name": "Salvo",
+   "parentId": "Dragunov-1,2",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+15cg",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Combo from 1st or 2nd CH",
+    "Jail from 1st block",
+    "Opponent recovers Crouching"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-1%2C2%2C1"
+  },
+  {
+   "id": "Dragunov-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can&#039;t block for 5 seconds",
+    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
+    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Attacks taken will be CH for 5 seconds"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Dragunov-1+3",
+   "input": "1+3",
+   "name": "Volk Clutch",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "Opponent recovers in FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-1%2B3"
+  },
+  {
+   "id": "Dragunov-1,3",
+   "input": "1,3",
+   "name": null,
+   "parentId": "Dragunov-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+1",
+   "counterHit": "+9",
+   "notes": [
+    "Jail from 1st attack",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-1%2C3"
+  },
+  {
+   "id": "Dragunov-1,3,1",
+   "input": "1,3,1",
+   "name": null,
+   "parentId": "Dragunov-1,3",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SS, SW from 1st block",
+    "Links to 10-hit strings"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-1%2C3%2C1"
+  },
+  {
+   "id": "Dragunov-1,3,2",
+   "input": "1,3,2",
+   "name": "Hammer and Sickle",
+   "parentId": "Dragunov-1,3",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "[[Dragunov combos#Staples|+41a]]",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 2nd CH",
+    "Interrupt with i4 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-1%2C3%2C2"
+  },
+  {
+   "id": "Dragunov-1,3,2~1+2",
+   "input": "1,3,2~1+2",
+   "name": "Feint & Catch",
+   "parentId": "Dragunov-1,3",
+   "hitLevels": "h,h,t",
+   "lastHit": "t",
+   "startup": 10,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 59,
+   "hit": "-2d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Input 1+2 at frame 21 of 1,3,2",
+    "i50 effective startup",
+    "Throw break: 1+2",
+    "Unbreakable during Heat",
+    "Consumes 180F of remaining Heat time",
+    "Cancel to r28 with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-1%2C3%2C2~1%2B2"
+  },
+  {
+   "id": "Dragunov-2",
+   "input": "2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-2"
+  },
+  {
+   "id": "Dragunov-2,1",
+   "input": "2,1",
+   "name": null,
+   "parentId": "Dragunov-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack",
+    "Combo from 1st hit",
+    "Enter SNK -1 +10 r20 with DF",
+    "Enter -3, -14 PGR with 3+4 (or d+3+4)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-2%2C1"
+  },
+  {
+   "id": "Dragunov-2,1,3",
+   "input": "2,1,3",
+   "name": "One Two Scud Kick",
+   "parentId": "Dragunov-2,1",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+14cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i2 from 1st block",
+    "Forces tech back roll on hit",
+    "Input can be delayed 14f",
+    "Move can be delayed 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-2%2C1%2C3"
+  },
+  {
+   "id": "Dragunov-2,1,4",
+   "input": "2,1,4",
+   "name": "One Two Mine Kick",
+   "parentId": "Dragunov-2,1",
+   "hitLevels": "h,h,L",
+   "lastHit": "L",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+3c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Interrupt with i7 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-2%2C1%2C4"
+  },
+  {
+   "id": "Dragunov-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-2%2B3"
+  },
+  {
+   "id": "Dragunov-2+4",
+   "input": "2+4",
+   "name": "Purge Slam",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "Side switch on hit or break",
+    "Opponent recovers in FDFL"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-2%2B4"
+  },
+  {
+   "id": "Dragunov-3",
+   "input": "3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-3"
+  },
+  {
+   "id": "Dragunov-3,1",
+   "input": "3,1",
+   "name": null,
+   "parentId": "Dragunov-3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i3 from 1st block",
+    "Enter SNK -3 +6 r23 with DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-3%2C1"
+  },
+  {
+   "id": "Dragunov-3,1,2",
+   "input": "3,1,2",
+   "name": "Disconnector Combo Middle",
+   "parentId": "Dragunov-3,1",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+12a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 2nd block with 1F delay",
+    "Combo from 2nd CH with 10f delay",
+    "Input can be delayed 11f",
+    "Move can be delayed 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-3%2C1%2C2"
+  },
+  {
+   "id": "Dragunov-3,1,4",
+   "input": "3,1,4",
+   "name": "Disconnector Combo High",
+   "parentId": "Dragunov-3,1",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+16cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 7f delay",
+    "Interrupt with i2 from 2nd block",
+    "Input can be delayed 11f",
+    "Move can be delayed 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-3%2C1%2C4"
+  },
+  {
+   "id": "Dragunov-3+4",
+   "input": "3+4",
+   "name": "Pigeon Roll",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transitions to FC on frame 28~"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-3%2B4"
+  },
+  {
+   "id": "Dragunov-4",
+   "input": "4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-1",
+   "counterHit": "+2",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-4"
+  },
+  {
+   "id": "Dragunov-4,1",
+   "input": "4,1",
+   "name": "Karnov Hook",
+   "parentId": "Dragunov-4",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Combo from 1st hit",
+    "Jails attack inputs from 1st block (movement bufferable)",
+    "Duckable",
+    "Recovers 3f faster on hit or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-4%2C1"
+  },
+  {
+   "id": "Dragunov-4,3",
+   "input": "4,3",
+   "name": "Karnov Kick",
+   "parentId": "Dragunov-4",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "[[Dragunov combos#Mini-combos|+14c]]",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st CH",
+    "Interrupt with i4 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-4%2C3"
+  },
+  {
+   "id": "Dragunov-4,4",
+   "input": "4,4",
+   "name": "Karnov Avalanche",
+   "parentId": "Dragunov-4",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+29a (+20)",
+   "counterHit": "[[Dragunov combos#Mini-combos|+46a]]",
+   "notes": [
+    "Balcony Break",
+    "6 chip damage on block",
+    "Interrupt with i15 from 1st block",
+    "Interrupt with i8 from 1st hit",
+    "Whiffs vs SS, SW from 1st block",
+    "Whiffs vs SSR, SWR from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-4%2C4"
+  },
+  {
+   "id": "Dragunov-b+1",
+   "input": "b+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-b%2B1"
+  },
+  {
+   "id": "Dragunov-b+1+2",
+   "input": "b+1+2",
+   "name": "Blizzard Hammer",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "[[Dragunov combos#Mini-combos|+13c]]",
+   "counterHit": null,
+   "notes": [
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-b%2B1%2B2"
+  },
+  {
+   "id": "Dragunov-b+1,2",
+   "input": "b+1,2",
+   "name": "Pommel Fling",
+   "parentId": "Dragunov-b+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+18cg",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 1st hit with 1f delay",
+    "Interrupt with i6 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block",
+    "Opponent recovers crouching"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-b%2B1%2C2"
+  },
+  {
+   "id": "Dragunov-b+1+3",
+   "input": "b+1+3",
+   "name": "Red Alert",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Parries mid and high punches and kicks",
+    "+1d on a successful kick parry",
+    "100% recoverable damage",
+    "Sometimes Side switches on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-b%2B1%2B3"
+  },
+  {
+   "id": "Dragunov-b+2",
+   "input": "b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-b%2B2"
+  },
+  {
+   "id": "Dragunov-b+2,1",
+   "input": "b+2,1",
+   "name": null,
+   "parentId": "Dragunov-b+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 3F delay",
+    "Move cannot be interrupted",
+    "Move cannot be delayed",
+    "Input can be delayed by 3F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-b%2B2%2C1"
+  },
+  {
+   "id": "Dragunov-b+2,1,3",
+   "input": "b+2,1,3",
+   "name": "Eye Gouge > Stingray",
+   "parentId": "Dragunov-b+2,1",
+   "hitLevels": "m,h,l",
+   "lastHit": "l",
+   "startup": 15,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "-2c",
+   "counterHit": "+1d",
+   "notes": [
+    "Clean hit +4",
+    "Interrupt with i11 from 1st block",
+    "Shift to Clipping Heel Hook on close range CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-b%2B2%2C1%2C3"
+  },
+  {
+   "id": "Dragunov-b+3",
+   "input": "b+3",
+   "name": "Serrated Edge",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+11g",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "+18a (+9) on BT hit",
+    "Transitions to throw on counterhit from the front",
+    "20 damage, +1d",
+    "Removes Recoverable Health"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-b%2B3"
+  },
+  {
+   "id": "Dragunov-b+3+4",
+   "input": "b+3+4",
+   "name": "Inertia Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 28,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Transitions to throw on block front hit",
+    "+26a on side or back hit",
+    "Punch parry"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-b%2B3%2B4"
+  },
+  {
+   "id": "Dragunov-b+3+4:1+2",
+   "input": "b+3+4&#58;1+2",
+   "name": "Inertia Kick (throw)",
+   "parentId": "Dragunov-b+3+4",
+   "hitLevels": "h,t",
+   "lastHit": "t",
+   "startup": 28,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Removes Recoverable Health",
+    "Unbreakable",
+    "Transitions to throw when blocked from the front",
+    "Just frame not required during Heat",
+    "Partially consumes remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-b%2B3%2B4%3A1%2B2"
+  },
+  {
+   "id": "Dragunov-b+4",
+   "input": "b+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "+4c on crouching opponents"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-b%2B4"
+  },
+  {
+   "id": "Dragunov-b+4,2",
+   "input": "b+4,2",
+   "name": null,
+   "parentId": "Dragunov-b+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Combo from 1st CH with 5f delay",
+    "Interrupt with i1",
+    "Enter FC r26 with D or DB",
+    "Enter SNK -6 +5 r25 with DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-b%2B4%2C2"
+  },
+  {
+   "id": "Dragunov-b+4,2,1",
+   "input": "b+4,2,1",
+   "name": "Tundra Strike > Ear Grab",
+   "parentId": "Dragunov-b+4,2",
+   "hitLevels": "m,m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+5",
+   "counterHit": "[[Dragunov combos#Mini-combos|+14c]]",
+   "notes": [
+    "Combo from 1st CH or 2nd hit with 7F delay",
+    "Interrupt with i3 from 1st block",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-b%2B4%2C2%2C1"
+  },
+  {
+   "id": "Dragunov-b+4,2,1+2",
+   "input": "b+4,2,1+2",
+   "name": "Tundra Strike > Ambush Tackle",
+   "parentId": "Dragunov-b+4,2",
+   "hitLevels": "m,m,t",
+   "lastHit": "t",
+   "startup": 14,
+   "block": {
+    "raw": "-5 BT",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2",
+    "Recovery in BT",
+    "Unbreakable during Heat",
+    "Consumes 300F of remaining Heat time",
+    "Interrupt with i21 from 2nd block",
+    "Interrupt with i9 from 2nd hit",
+    "Whiffs vs SSL, SW from 2nd block",
+    "Whiffs vs SSL, SWL from 2nd hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-b%2B4%2C2%2C1%2B2"
+  },
+  {
+   "id": "Dragunov-b+4,3",
+   "input": "b+4,3",
+   "name": "Tundra Slash",
+   "parentId": "Dragunov-b+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+21a (+12)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Combo from 1st hit with 1f delay",
+    "Jails attack inputs (movement bufferable)",
+    "Duckable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-b%2B4%2C3"
+  },
+  {
+   "id": "Dragunov-Back throw",
+   "input": "Back throw",
+   "name": "Absolute Silence",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-Back%20throw"
+  },
+  {
+   "id": "Dragunov-BT.d+3",
+   "input": "BT.d+3",
+   "name": "Cane Stab",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+10d",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-BT.d%2B3"
+  },
+  {
+   "id": "Dragunov-d+1",
+   "input": "d+1",
+   "name": "Bunker-buster Elbow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "+1c",
+    "value": 1,
+    "crouch": true
+   },
+   "damage": 18,
+   "hit": "+8c",
+   "counterHit": "[[Dragunov combos#Mini-combos|+13d]]",
+   "notes": [
+    "Floor Break",
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-d%2B1"
+  },
+  {
+   "id": "Dragunov-d+1+2",
+   "input": "d+1+2",
+   "name": "Pit Fall",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+5d",
+   "counterHit": null,
+   "notes": [
+    "Parries lows except weapons",
+    "Can side switch on a successful parry",
+    "100% recoverable damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-d%2B1%2B2"
+  },
+  {
+   "id": "Dragunov-d+1+3",
+   "input": "d+1+3",
+   "name": "Cold Fate",
+   "parentId": null,
+   "hitLevels": "t (m)",
+   "lastHit": "t (m)",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Side switch",
+    "Crouch throw"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-d%2B1%2B3"
+  },
+  {
+   "id": "Dragunov-d+2",
+   "input": "d+2",
+   "name": "Razer",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "-1c",
+   "counterHit": "+13g",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-d%2B2"
+  },
+  {
+   "id": "Dragunov-d+3",
+   "input": "d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 17,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "-3",
+   "counterHit": "+1c",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-d%2B3"
+  },
+  {
+   "id": "Dragunov-d+3,2",
+   "input": "d+3,2",
+   "name": null,
+   "parentId": "Dragunov-d+3",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH",
+    "Interrupt with i5 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-d%2B3%2C2"
+  },
+  {
+   "id": "Dragunov-d+3,2,1+2",
+   "input": "d+3,2,1+2",
+   "name": "Avalanche Hammer Rush",
+   "parentId": "Dragunov-d+3,2",
+   "hitLevels": "L,h,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-2c",
+    "value": -2,
+    "crouch": true
+   },
+   "damage": 55,
+   "hit": "+20a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "7 chip damage on block",
+    "Interrupt with i14 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-d%2B3%2C2%2C1%2B2"
+  },
+  {
+   "id": "Dragunov-d+3,4",
+   "input": "d+3,4",
+   "name": "Detached Kick",
+   "parentId": "Dragunov-d+3",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+5",
+   "counterHit": "+23g",
+   "notes": [
+    "Floor Break",
+    "Combo from 1st CH",
+    "Interrupt with i9 from 1st block",
+    "Whiffs vs SSR, SW from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-d%2B3%2C4"
+  },
+  {
+   "id": "Dragunov-d+4",
+   "input": "d+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-9",
+   "counterHit": "-4",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-d%2B4"
+  },
+  {
+   "id": "Dragunov-d+4,1",
+   "input": "d+4,1",
+   "name": null,
+   "parentId": "Dragunov-d+4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH with 1f delay",
+    "-27 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-d%2B4%2C1"
+  },
+  {
+   "id": "Dragunov-d+4,1,3",
+   "input": "d+4,1,3",
+   "name": "Separator",
+   "parentId": "Dragunov-d+4,1",
+   "hitLevels": "L,h,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+9a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH or 2nd hit",
+    "Jails from 2nd block",
+    "Interrupt with i12 from 1st block",
+    "Whiffs vs SS, SW from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-d%2B4%2C1%2C3"
+  },
+  {
+   "id": "Dragunov-d+4,4",
+   "input": "d+4,4",
+   "name": "Stiletto",
+   "parentId": "Dragunov-d+4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+16a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH",
+    "Interrupt with i3 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-d%2B4%2C4"
+  },
+  {
+   "id": "Dragunov-db+2",
+   "input": "db+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-db%2B2"
+  },
+  {
+   "id": "Dragunov-db+2,1",
+   "input": "db+2,1",
+   "name": null,
+   "parentId": "Dragunov-db+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+1",
+   "counterHit": "+3",
+   "notes": [
+    "Combo from 1st hit with 9f delay",
+    "Interrupt with i1 from 1st block",
+    "Input can be delayed 11f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-db%2B2%2C1"
+  },
+  {
+   "id": "Dragunov-db+2,1,2",
+   "input": "db+2,1,2",
+   "name": "Death&#039;s Door",
+   "parentId": "Dragunov-db+2,1",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "[[Dragunov combos#Staples|+29a (+23)]]",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH with 6f delay",
+    "Interrupt with i6",
+    "Whiffs vs SSR from 2nd block",
+    "Input can be delayed 14f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-db%2B2%2C1%2C2"
+  },
+  {
+   "id": "Dragunov-db+3",
+   "input": "db+3",
+   "name": "Clipping Sweep",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 27,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "-2c",
+   "counterHit": "[[Dragunov combos#Staples|+67a (+51)]]",
+   "notes": [
+    "Clean hit +67a (+51)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-db%2B3"
+  },
+  {
+   "id": "Dragunov-db+3~1+2",
+   "input": "db+3~1+2",
+   "name": "Feint & Low Catch",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 19,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Side switch",
+    "Crouch throw",
+    "Cancel to FC with D, DB or DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-db%2B3~1%2B2"
+  },
+  {
+   "id": "Dragunov-db+3+4",
+   "input": "db+3+4",
+   "name": "Deadly Scorpion",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-31",
+    "value": -31,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+3g",
+   "counterHit": "[[Dragunov combos#Mini-combos|+20a]]",
+   "notes": [
+    "Balcony Break (airborne)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-db%2B3%2B4"
+  },
+  {
+   "id": "Dragunov-df+1",
+   "input": "df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Enter -2, -11 PGR with 3+4 (or d+3+4)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-df%2B1"
+  },
+  {
+   "id": "Dragunov-df+1,4",
+   "input": "df+1,4",
+   "name": "Switchblade Ripper",
+   "parentId": "Dragunov-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+22a (+13)",
+   "counterHit": "[[Dragunov combos#Staples|+58a]]",
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH with 8f delay",
+    "Interrupt with i2 from 1st block",
+    "Input can be delayed 12f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-df%2B1%2C4"
+  },
+  {
+   "id": "Dragunov-df+2",
+   "input": "df+2",
+   "name": "Scimitar",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "[[Dragunov combos#Staples|+28a (+18)]]",
+   "counterHit": null,
+   "notes": [
+    "Launches crouching opponent"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-df%2B2"
+  },
+  {
+   "id": "Dragunov-df+3",
+   "input": "df+3",
+   "name": "Mantis Heel",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-6~-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+5c~+8c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "+20 damage throw when hit from the front in close range",
+    "Removes Recoverable Health"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-df%2B3"
+  },
+  {
+   "id": "Dragunov-df+3+4",
+   "input": "df+3+4",
+   "name": "Reaper Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+12g",
+   "counterHit": "[[Dragunov combos#Mini-combos|+24d]]",
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Homing",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-df%2B3%2B4"
+  },
+  {
+   "id": "Dragunov-df+4",
+   "input": "df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-df%2B4"
+  },
+  {
+   "id": "Dragunov-(During enemy wall stun).f,f,F+4",
+   "input": "(During enemy wall stun).f,f,F+4",
+   "name": "Death&#039;s Fragrance",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 100,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Deals maximum 32 (20) damage due to scaling"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-(During%20enemy%20wall%20stun).f%2Cf%2CF%2B4"
+  },
+  {
+   "id": "Dragunov-f+1+2",
+   "input": "f+1+2",
+   "name": "Scabbard",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+35d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2B1%2B2"
+  },
+  {
+   "id": "Dragunov-f+1+4",
+   "input": "f+1+4",
+   "name": "Reverse Victor Clutch",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1",
+    "Side switch on hit",
+    "Opponent recovers in FDFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2B1%2B4"
+  },
+  {
+   "id": "Dragunov-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+3",
+   "counterHit": "+8",
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2B2"
+  },
+  {
+   "id": "Dragunov-f+2+3",
+   "input": "f+2+3",
+   "name": "Victor Clutch",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-1d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2",
+    "Opponent recovers in FUFA (FUFL?)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2B2%2B3"
+  },
+  {
+   "id": "Dragunov-f+2,4",
+   "input": "f+2,4",
+   "name": "Stun Gun",
+   "parentId": "Dragunov-f+2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "[[Dragunov combos#Staples|+28a (+23)]]",
+   "counterHit": "[[Dragunov combos#Staples|+31a (+25)]]",
+   "notes": [
+    "Balcony Break",
+    "Knee",
+    "Combo from 1st CH with 10f delay",
+    "Move cannot be interruptable",
+    "Input can be delayed 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2B2%2C4"
+  },
+  {
+   "id": "Dragunov-f+3",
+   "input": "f+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Enter SNK +0 +11 r19 with DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2B3"
+  },
+  {
+   "id": "Dragunov-f+3,1+2",
+   "input": "f+3,1+2",
+   "name": "Crushing Blizzard",
+   "parentId": "Dragunov-f+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "[[Dragunov combos#Mini-combos|+22a]]",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +67a (+50)",
+    "Balcony Break",
+    "Spike",
+    "Combo from 1st hit",
+    "8 chip damage on block",
+    "Interrupt with i10 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2B3%2C1%2B2"
+  },
+  {
+   "id": "Dragunov-f+3,3",
+   "input": "f+3,3",
+   "name": "Step-in Mantis",
+   "parentId": "Dragunov-f+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+1d / +1c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Combo from 1st CH",
+    "Interrupt with i4 from 1st block",
+    "Side switch on hit",
+    "+20 damage throw when hit from the front in close range",
+    "Removes Recoverable Health",
+    "+1c on normal hit at long range"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2B3%2C3"
+  },
+  {
+   "id": "Dragunov-f+3+4",
+   "input": "f+3+4",
+   "name": "Iron Flail",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 25,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "[[Dragunov combos#Staples|+41a]]",
+   "counterHit": null,
+   "notes": [
+    "Tech-rollable on frames 34~38"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2B3%2B4"
+  },
+  {
+   "id": "Dragunov-f+4",
+   "input": "f+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2B4"
+  },
+  {
+   "id": "Dragunov-f+4,3",
+   "input": "f+4,3",
+   "name": "Falcon Combination",
+   "parentId": "Dragunov-f+4",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+20a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 1st hit with 3f delay",
+    "Interrupt with i14 from 1st block",
+    "Whiffs vs SS, SW from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2B4%2C3"
+  },
+  {
+   "id": "Dragunov-f+4,4",
+   "input": "f+4,4",
+   "name": null,
+   "parentId": "Dragunov-f+4",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+0",
+   "counterHit": "[[Dragunov combos#Staples|+22a (+15)]]",
+   "notes": [
+    "Balcony Break",
+    "Only on CH",
+    "Combo from 1st hit with 5f delay",
+    "Interrupt with i4 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2B4%2C4"
+  },
+  {
+   "id": "Dragunov-f+4,4,3",
+   "input": "f+4,4,3",
+   "name": "Cougar Combination",
+   "parentId": "Dragunov-f+4,4",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+21a (+12)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i6 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2B4%2C4%2C3"
+  },
+  {
+   "id": "Dragunov-f+4,d+4",
+   "input": "f+4,d+4",
+   "name": "Orca Combination",
+   "parentId": "Dragunov-f+4",
+   "hitLevels": "h,L",
+   "lastHit": "L",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+3c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Combo from 1st hit with 5f delay",
+    "Interrupt with i6 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2B4%2Cd%2B4"
+  },
+  {
+   "id": "Dragunov-FC.df+1",
+   "input": "FC.df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-FC.df%2B1"
+  },
+  {
+   "id": "Dragunov-FC.df+1,4",
+   "input": "FC.df+1,4",
+   "name": "Hail Slicer",
+   "parentId": "Dragunov-FC.df+1",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Combo from 1st hit",
+    "Available only as combo from 1st hit",
+    "Input 4 on frames 16~19 to power up - 14 damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-FC.df%2B1%2C4"
+  },
+  {
+   "id": "Dragunov-FC.df+1,H.1+2",
+   "input": "FC.df+1,H.1+2",
+   "name": "Hail Slicer > Ambush Tackle",
+   "parentId": "Dragunov-FC.df+1",
+   "hitLevels": "L,t",
+   "lastHit": "t",
+   "startup": 16,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "-2d",
+   "counterHit": null,
+   "notes": [
+    "Consumes 300F of remaining Heat time",
+    "Shift to tackle on hit",
+    "Interrupt with i28 from 1st block",
+    "Interrupt with i19 from 1st hit",
+    "Whiffs vs SSL, SWL and SWR from 1st block or hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-FC.df%2B1%2CH.1%2B2"
+  },
+  {
+   "id": "Dragunov-FDFA.1+2",
+   "input": "FDFA.1+2",
+   "name": "Living Dead",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-FDFA.1%2B2"
+  },
+  {
+   "id": "Dragunov-FDFA.1+2,1+2",
+   "input": "FDFA.1+2,1+2",
+   "name": "Living Dead > Ambush Tackle",
+   "parentId": "Dragunov-FDFA.1+2",
+   "hitLevels": "m (t)",
+   "lastHit": "m (t)",
+   "startup": null,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1+2",
+    "Transition to BT on throw break",
+    "Shift to tackle on hit",
+    "Unbreakable and -2d on hit in heat (Consumes 300F of remaining Heat time)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-FDFA.1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Dragunov-FDFT.3 (Close)",
+   "input": "FDFT.3",
+   "name": "Clipping Heel Hook",
+   "parentId": null,
+   "hitLevels": "l,t",
+   "lastHit": "t",
+   "startup": 19,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "On close hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-FDFT.3%20(Close)"
+  },
+  {
+   "id": "Dragunov-f,F+2",
+   "input": "f,F+2",
+   "name": "Russian Sickle",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+15a",
+   "counterHit": "[[Dragunov combos#Mini-combos|+30d (+22)]]",
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Cancel to Feint & Catch with 1+2 at frame 14"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2CF%2B2"
+  },
+  {
+   "id": "Dragunov-f,F+3",
+   "input": "f,F+3",
+   "name": "Stinger Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 21,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+30a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "14 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2CF%2B3"
+  },
+  {
+   "id": "Dragunov-f,F+4",
+   "input": "f,F+4",
+   "name": "Rolling Thunder",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 26,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "[[Dragunov combos#Mini-combos|+13c]]",
+   "counterHit": null,
+   "notes": [
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2CF%2B4"
+  },
+  {
+   "id": "Dragunov-f,f,F+2",
+   "input": "f,f,F+2",
+   "name": "<div class=\"dotlist\">\n\n* Russian Assault\n* Russian Hook Special\n</div>",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+6cg",
+   "counterHit": "[[Dragunov combos#Staples|+44a]]",
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "4 chip damage on block",
+    "Do f,n,f+2 within 8 total frames for the powered up (bluespark) version - 26 damage and 7 chip damage on block",
+    "Forces tech back roll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2Cf%2CF%2B2"
+  },
+  {
+   "id": "Dragunov-f,f,F+2,H.1+2",
+   "input": "f,f,F+2,H.1+2",
+   "name": "Russian Hook Special > Ambush Tackle",
+   "parentId": "Dragunov-f,f,F+2",
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 15,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "-2d",
+   "counterHit": null,
+   "notes": [
+    "Consumes 300F of remaining Heat time",
+    "Shift to tackle on hit",
+    "Interrupt with i24 from 1st block",
+    "Whiffs vs SSL, SWL and SWR from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2Cf%2CF%2B2%2CH.1%2B2"
+  },
+  {
+   "id": "Dragunov-f,f,F+4",
+   "input": "f,f,F+4",
+   "name": "Snap Knee Assault",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "on wall hit only (Death&#039;s Fragrance)",
+    "Knee",
+    "Transition to attack throw on front standing or wall hit",
+    "Throw is unbreakable",
+    "Sometimes Side switches on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-f%2Cf%2CF%2B4"
+  },
+  {
+   "id": "Dragunov-H.2+3",
+   "input": "H.2+3",
+   "name": "Ultra Russian Sickle",
+   "parentId": null,
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 62,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Balcony Break",
+    "Only 1st and 3rd hit",
+    "7 Chip damage on block",
+    "Throw on 1st hit - 50 damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-H.2%2B3"
+  },
+  {
+   "id": "Dragunov-H.2+3,db+1+2",
+   "input": "H.2+3,db+1+2",
+   "name": "Ultra Russian Sickle > Ambush Tackle",
+   "parentId": "Dragunov-H.2+3",
+   "hitLevels": "m,m,m,t",
+   "lastHit": "t",
+   "startup": 15,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 62,
+   "hit": "-2d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable on hit",
+    "Shift to tackle on hit",
+    "Interrupt with i15 on 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-H.2%2B3%2Cdb%2B1%2B2"
+  },
+  {
+   "id": "Dragunov-Left throw",
+   "input": "Left throw",
+   "name": "Tarantula Sting",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1",
+    "Opponent recovers in FUFA (FUFL?)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-Left%20throw"
+  },
+  {
+   "id": "Dragunov-OTG.d+3+4",
+   "input": "OTG.db+3",
+   "name": "Six Feet Under",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 24,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "+0a (-8) on grounded"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-OTG.d%2B3%2B4"
+  },
+  {
+   "id": "Dragunov-PGR.1+2",
+   "input": "PGR.1+2",
+   "name": "Pigeon Roll > Ambush Tackle",
+   "parentId": null,
+   "hitLevels": "m(t)",
+   "lastHit": "m(t)",
+   "startup": 26,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1+2",
+    "Transition to BT on throw break",
+    "Shift to tackle on hit",
+    "Unbreakable and -2d on hit in heat (Consumes 300F of remaining Heat time)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-PGR.1%2B2"
+  },
+  {
+   "id": "Dragunov-PGR.2",
+   "input": "PGR.2",
+   "name": "Frozen Scythe",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+19a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-PGR.2"
+  },
+  {
+   "id": "Dragunov-PGR.3",
+   "input": "PGR.3",
+   "name": "Frozen Heel Hook",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 18,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "-1d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Shift to Clipping Heel Hook on front hit only for 20 more damage",
+    "+3 on hit from the side or back"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-PGR.3"
+  },
+  {
+   "id": "Dragunov-qcb+2",
+   "input": "qcb+2",
+   "name": "Mass Elbow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 26,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "[[Dragunov combos#Mini-combos|+32a]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-qcb%2B2"
+  },
+  {
+   "id": "Dragunov-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "White Angel of Death",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-R.df%2B1%2B2"
+  },
+  {
+   "id": "Dragunov-Right throw",
+   "input": "Right throw",
+   "name": "Reverse Fracture",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2",
+    "Opponent recovers in FUFL"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-Right%20throw"
+  },
+  {
+   "id": "Dragunov-SNK",
+   "input": "SNK",
+   "name": "Sneak",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Lapses to standing",
+    "Cancel to SS with u",
+    "Input d, DF to transition to FC instead of SNK",
+    "Stance moves can be delayed by 20F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-SNK"
+  },
+  {
+   "id": "Dragunov-SNK.1",
+   "input": "SNK.1",
+   "name": "Cocked Hammer",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Dragunov combos#Staples|+51a]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-SNK.1"
+  },
+  {
+   "id": "Dragunov-SNK.2",
+   "input": "SNK.2",
+   "name": "Stinger Elbow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "[[Dragunov combos#Staples|+36a (+26)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Elbow",
+    "High evasion?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-SNK.2"
+  },
+  {
+   "id": "Dragunov-SNK.3",
+   "input": "SNK.3",
+   "name": "Slay Ride",
+   "parentId": null,
+   "hitLevels": "L,t",
+   "lastHit": "t",
+   "startup": 17,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+0",
+   "counterHit": "+1d/(+26a)",
+   "notes": [
+    "Throw when CH from the front or on airborne hit in close range",
+    "Called \"Needle Hold\" in-game",
+    "+26a on CH from distance"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-SNK.3"
+  },
+  {
+   "id": "Dragunov-SNK.3+4",
+   "input": "SNK.3+4",
+   "name": "Snap Knee",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+27g",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Absorb a hit to transition to Snap Knee Assault",
+    "+1d 45dmg total",
+    "-7 frame advantage and 8 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-SNK.3%2B4"
+  },
+  {
+   "id": "Dragunov-SNK.4",
+   "input": "SNK.4",
+   "name": "Ignition Switch",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+7",
+    "value": 7,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+8c",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +67a (+50)",
+    "Balcony Break",
+    "Spike",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-SNK.4"
+  },
+  {
+   "id": "Dragunov-SS.2",
+   "input": "SS.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-SS.2"
+  },
+  {
+   "id": "Dragunov-SS.2,1+2",
+   "input": "SS.2,1+2",
+   "name": null,
+   "parentId": "Dragunov-SS.2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 1F delay",
+    "Interrupt with i8 from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-SS.2%2C1%2B2"
+  },
+  {
+   "id": "Dragunov-SS.2,1+2,1+2",
+   "input": "SS.2,1+2,1+2",
+   "name": "Integral Blitz > Ambush Tackle",
+   "parentId": "Dragunov-SS.2,1+2",
+   "hitLevels": "m,m,m,m (t)",
+   "lastHit": "m (t)",
+   "startup": 20,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1+2",
+    "Transition to BT on throw break",
+    "Shift to tackle on hit",
+    "Interrupt with i22 from 3rd block",
+    "Whiffs vs SSL, SW from 3rd block",
+    "Whiffs vs SSL, SWL from 3rd hit",
+    "Unbreakable and -2d on hit in heat (Consumes 300F of remaining Heat time)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-SS.2%2C1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Dragunov-SS.2,1+2,4",
+   "input": "SS.2,1+2,4",
+   "name": "Integral Blitz",
+   "parentId": "Dragunov-SS.2,1+2",
+   "hitLevels": "m,m,m,h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 64,
+   "hit": "+45a",
+   "counterHit": null,
+   "notes": [
+    "Move can be delayed by 15F",
+    "Interrupt with i6 from 3rd block",
+    "Whiffs vs SSR, SWR from 3rd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-SS.2%2C1%2B2%2C4"
+  },
+  {
+   "id": "Dragunov-SS.2,3",
+   "input": "SS.2,3",
+   "name": "Integral Slicer Clutch",
+   "parentId": "Dragunov-SS.2",
+   "hitLevels": "m,h,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 56,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Throw when hit from the front",
+    "Removes Recoverable Health",
+    "Side switch on front hit",
+    "+5 on side or BT hit",
+    "Combo from 1st hit with 12F delay",
+    "Interrupt with i1 from 1st block",
+    "Move can be delayed by 15F",
+    "Input can be delayed by 18F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-SS.2%2C3"
+  },
+  {
+   "id": "Dragunov-Tackle.1",
+   "input": "Tackle.1",
+   "name": "Frost Bite",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1",
+    "Removes Recoverable Health"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-Tackle.1"
+  },
+  {
+   "id": "Dragunov-Tackle.1+2",
+   "input": "Tackle.1+2",
+   "name": "Iron Curtain",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-Tackle.1%2B2"
+  },
+  {
+   "id": "Dragunov-Tackle.2",
+   "input": "Tackle.2",
+   "name": "Achilles&#039; Hold",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-Tackle.2"
+  },
+  {
+   "id": "Dragunov-u+3",
+   "input": "u+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+14a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-u%2B3"
+  },
+  {
+   "id": "Dragunov-u+4",
+   "input": "u+4",
+   "name": "Slicing Sobat",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-12~13",
+    "value": 13,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "[[Dragunov combos#Mini-combos|+15a]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-u%2B4"
+  },
+  {
+   "id": "Dragunov-ub+1",
+   "input": "ub+1",
+   "name": "Hunter Hook",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+8",
+   "counterHit": "+18g",
+   "notes": [
+    "Balcony Break (airborne)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-ub%2B1"
+  },
+  {
+   "id": "Dragunov-ub+1+2",
+   "input": "ub+1+2",
+   "name": "Sub-Zero",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 63,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+26d (-32)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Unblockable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-ub%2B1%2B2"
+  },
+  {
+   "id": "Dragunov-ub+2",
+   "input": "ub+2",
+   "name": "Counterstrike",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+9",
+   "counterHit": "[[Dragunov combos#Staples|+53a]]",
+   "notes": [
+    "Sidesteps left"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-ub%2B2"
+  },
+  {
+   "id": "Dragunov-ub+3",
+   "input": "ub+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-ub%2B3"
+  },
+  {
+   "id": "Dragunov-ub+4",
+   "input": "ub+4",
+   "name": "Slicing Sobat",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-16~17",
+    "value": 17,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+11a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-ub%2B4"
+  },
+  {
+   "id": "Dragunov-uf+1",
+   "input": "uf+1",
+   "name": "Eye Blast",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Dragunov combos#Mini-combos|+12c]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-uf%2B1"
+  },
+  {
+   "id": "Dragunov-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Blizzard Rush",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-10d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Throw break: 1+2",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-uf%2B1%2B2"
+  },
+  {
+   "id": "Dragunov-uf+2",
+   "input": "uf+2",
+   "name": "Under Pressure",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 30,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Dragunov combos#Mini-combos|+42a]]",
+   "counterHit": null,
+   "notes": [
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-uf%2B2"
+  },
+  {
+   "id": "Dragunov-uf+3",
+   "input": "uf+3",
+   "name": "Breaching Charge Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+20a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-uf%2B3"
+  },
+  {
+   "id": "Dragunov-uf+3+4",
+   "input": "uf+3+4",
+   "name": "Scorpion Scissors",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 38,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "-12d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable (avoid by ducking)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-uf%2B3%2B4"
+  },
+  {
+   "id": "Dragunov-uf+4",
+   "input": "uf+4",
+   "name": "Slicing Sobat",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "[[Dragunov combos#Mini-combos|+19a]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-uf%2B4"
+  },
+  {
+   "id": "Dragunov-uf,n,4",
+   "input": "uf,n,4",
+   "name": "Delayed Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+32a (+22a)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-uf%2Cn%2C4"
+  },
+  {
+   "id": "Dragunov-WR.F+3",
+   "input": "WR.F+3",
+   "name": "Chernobog Sweep",
+   "parentId": null,
+   "hitLevels": "L,t",
+   "lastHit": "t",
+   "startup": 17,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Transition to attack throw on front standing hit",
+    "Must run for 32f to access this move",
+    "+27a on BT hit",
+    "Normally Side switches on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-WR.F%2B3"
+  },
+  {
+   "id": "Dragunov-ws1",
+   "input": "ws1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Enter SNK -5 +2 r22 with DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-ws1"
+  },
+  {
+   "id": "Dragunov-ws1+2",
+   "input": "ws1+2",
+   "name": "Frost Tackle",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+19a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Balcony Break",
+    "Shoulder"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-ws1%2B2"
+  },
+  {
+   "id": "Dragunov-ws1,2",
+   "input": "ws1,2",
+   "name": "Qullion",
+   "parentId": "Dragunov-ws1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+10g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Interrupt with i4 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-ws1%2C2"
+  },
+  {
+   "id": "Dragunov-ws1,3",
+   "input": "ws1,3",
+   "name": "Double Hilt",
+   "parentId": "Dragunov-ws1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+15a (+6)",
+   "counterHit": "+36a (+0)",
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 1F delay",
+    "Move cannot be interrupted",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-ws1%2C3"
+  },
+  {
+   "id": "Dragunov-ws2",
+   "input": "ws2",
+   "name": "Ballistic Upper",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "[[Dragunov combos#Staples|+28a (+18)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-ws2"
+  },
+  {
+   "id": "Dragunov-ws3",
+   "input": "ws3",
+   "name": "Glacial Hilt",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+15a (+6)",
+   "counterHit": "+36a (+0)",
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-ws3"
+  },
+  {
+   "id": "Dragunov-ws4",
+   "input": "ws4",
+   "name": "Gelid Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-ws4"
+  }
+ ]
+}

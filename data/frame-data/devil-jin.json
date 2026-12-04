@@ -1,0 +1,3338 @@
+{
+ "character": "Devil Jin",
+ "slug": "devil-jin",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Devil Jin-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-1"
+  },
+  {
+   "id": "Devil Jin-1,1",
+   "input": "1,1",
+   "name": "Double Jab",
+   "parentId": "Devil Jin-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack with 3F delay",
+    "Combo from 1st hit with 3F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-1%2C1"
+  },
+  {
+   "id": "Devil Jin-1,1,2",
+   "input": "1,1,2",
+   "name": "Flash Claw Combo",
+   "parentId": "Devil Jin-1,1",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+18a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break on airborne hit",
+    "Jail from 1st block with 5F delay",
+    "Combo from 1st hit with 11F delay",
+    "+41? (+3?) on wall hit",
+    "+7a (-2) on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-1%2C1%2C2"
+  },
+  {
+   "id": "Devil Jin-1+2",
+   "input": "1+2",
+   "name": "Tsujikaze",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Interrupt with i1 from 1st block",
+    "1st forces crouching against crouching opponents (opponents recover standing after 2nd hit)",
+    "+14a (+5) on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-1%2B2"
+  },
+  {
+   "id": "Devil Jin-1,2",
+   "input": "1,2",
+   "name": "One Two Strike",
+   "parentId": "Devil Jin-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack with 4F delay",
+    "Combo from 1st hit with 4F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-1%2C2"
+  },
+  {
+   "id": "Devil Jin-1,2,2",
+   "input": "1,2,2",
+   "name": "Back Fist Combo",
+   "parentId": "Devil Jin-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 11F delay",
+    "Jail from 2nd hit with 2F delay",
+    "Move can be delayed 9F",
+    "Input can be delayed 11F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-1%2C2%2C2"
+  },
+  {
+   "id": "Devil Jin-1,2,3",
+   "input": "1,2,3",
+   "name": null,
+   "parentId": "Devil Jin-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "[[Devil Jin combos#Staples|+24a]]",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Input can be delayed 1f",
+    "Move cannot be delayed",
+    "Interrupt with i10 from 2nd block",
+    "Whiffs vs SS, SW from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-1%2C2%2C3"
+  },
+  {
+   "id": "Devil Jin-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can&#039;t block for 5 seconds",
+    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
+    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Attacks taken will be CH for 5 seconds"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Devil Jin-1,2,3,4",
+   "input": "1,2,3,4",
+   "name": "Shoot the Works",
+   "parentId": "Devil Jin-1,2,3",
+   "hitLevels": "h,h,m,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "+0~+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 68,
+   "hit": "+11c~+13c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Interrupt with i7 from 3rd block",
+    "Whiffs vs SSL, SWL from 3rd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-1%2C2%2C3%2C4"
+  },
+  {
+   "id": "Devil Jin-1,2,4",
+   "input": "1,2,4",
+   "name": "One Two Knee",
+   "parentId": "Devil Jin-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Jail from 1st block",
+    "Combo from 1st hit",
+    "Move is delayed 6F",
+    "Input cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-1%2C2%2C4"
+  },
+  {
+   "id": "Devil Jin-1+3",
+   "input": "1+3",
+   "name": "Double High Sweep",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+2d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break: 1 or 2",
+    "Can be done from FC",
+    "Transition to BT on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-1%2B3"
+  },
+  {
+   "id": "Devil Jin-1+4",
+   "input": "1+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "SL,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "-17 from 1st block",
+    "Can be performed in reverse during backturn (Fox Step)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-1%2B4"
+  },
+  {
+   "id": "Devil Jin-1+4,2",
+   "input": "1+4,2",
+   "name": "Three Ring Alaya",
+   "parentId": "Devil Jin-1+4",
+   "hitLevels": "SL,h,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+72a (+56)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 2nd CH",
+    "Interrupt with i4 from 2nd block",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-1%2B4%2C2"
+  },
+  {
+   "id": "Devil Jin-2",
+   "input": "2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-2"
+  },
+  {
+   "id": "Devil Jin-2,2",
+   "input": "2,2",
+   "name": "Demon Backhand Spin",
+   "parentId": "Devil Jin-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack with 2f delay",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-2%2C2"
+  },
+  {
+   "id": "Devil Jin-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-2%2B3"
+  },
+  {
+   "id": "Devil Jin-2+4",
+   "input": "2+4",
+   "name": "Judgment",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "Side switch on hit",
+    "Opponent recovers FUFA on hit",
+    "Can be done from FC"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-2%2B4"
+  },
+  {
+   "id": "Devil Jin-3",
+   "input": "3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-3"
+  },
+  {
+   "id": "Devil Jin-3,1",
+   "input": "3,1",
+   "name": null,
+   "parentId": "Devil Jin-3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i3 from 1st block",
+    "Move cancels 2nd and 3rd active frames of 3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-3%2C1"
+  },
+  {
+   "id": "Devil Jin-3,1,2",
+   "input": "3,1,2",
+   "name": "Hell Cyclone",
+   "parentId": "Devil Jin-3,1",
+   "hitLevels": "m,h,M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+72a (+56)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Interrupt with i9 from 2nd block",
+    "Whiffs vs SSR from 2nd block",
+    "Move can be delayed 4F",
+    "Input can be delayed 12F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-3%2C1%2C2"
+  },
+  {
+   "id": "Devil Jin-3,1,4",
+   "input": "3,1,4",
+   "name": "Hell Spiral",
+   "parentId": "Devil Jin-3,1",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+15a (+6)",
+   "counterHit": "[[Devil Jin combos#Staples|+59a]]",
+   "notes": [
+    "Balcony Break on normal hit",
+    "Interrupt with i7 from 2nd block",
+    "Whiffs vs SSR, SWR from 2nd block",
+    "4f timestop on CH",
+    "Move can be delayed 4F",
+    "Input can be delayed 12F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-3%2C1%2C4"
+  },
+  {
+   "id": "Devil Jin-3,1,f,F",
+   "input": "3,1,f,F",
+   "name": "Demon March",
+   "parentId": "Devil Jin-3,1",
+   "hitLevels": "m,h",
+   "lastHit": null,
+   "startup": 17,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-3%2C1%2Cf%2CF"
+  },
+  {
+   "id": "Devil Jin-3+4",
+   "input": "3+4",
+   "name": "Fly (FLY)",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-3%2B4"
+  },
+  {
+   "id": "Devil Jin-4",
+   "input": "4",
+   "name": "Last Rites",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+10g",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "7 chip damage on block",
+    "+17a (+8) on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-4"
+  },
+  {
+   "id": "Devil Jin-4~3",
+   "input": "4~3",
+   "name": "Wheel of Pain",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 29,
+   "block": {
+    "raw": "-7c",
+    "value": -7,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "+14a",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Parryable by traditional kick parries",
+    "Effective startup i30"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-4~3"
+  },
+  {
+   "id": "Devil Jin-4~3,1+2",
+   "input": "4~3,H.1+2",
+   "name": "Wheel of Pain > Annihilation Beam",
+   "parentId": "Devil Jin-4~3",
+   "hitLevels": "M,SM",
+   "lastHit": "SM",
+   "startup": 29,
+   "block": {
+    "raw": "+2~+13",
+    "value": 13,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+4cg~+15cg",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Balcony Break",
+    "Projectile (unparryable)",
+    "Forces tech back roll on hit",
+    "+58a (+42) from previous hit",
+    "Jail from 1st block",
+    "3 chip damage on block",
+    "Consumes 210F of remaining heat time",
+    "+1d on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-4~3%2C1%2B2"
+  },
+  {
+   "id": "Devil Jin-b+1",
+   "input": "b+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Tracks SSR/SWR completely"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2B1"
+  },
+  {
+   "id": "Devil Jin-b+1+2",
+   "input": "b+1+2",
+   "name": "Aratama Strike",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+3c",
+    "value": 3,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "+7c",
+   "counterHit": "[[Devil Jin combos#Minicombos|+24d]]",
+   "notes": [
+    "Spike",
+    "Opponent recovers FDFA on CH",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2B1%2B2"
+  },
+  {
+   "id": "Devil Jin-b+1,2",
+   "input": "b+1,2",
+   "name": "Brimstone Strike",
+   "parentId": "Devil Jin-b+1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+23a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 7f delay",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SSL, SSR, SWL, SWR after 1st block",
+    "Input can be delayed by 15f",
+    "Move can be delayed by 10f",
+    "Cancel to r32 with B on frame 17 (-18/-7)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2B1%2C2"
+  },
+  {
+   "id": "Devil Jin-b+1+3",
+   "input": "b+1+3",
+   "name": "Imperial Wrath",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+16a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "50% damage reduction when absorbing attacks",
+    "Attack only available on successful power crush",
+    "Reversal Break , -8 on block and 12 chip damage on block after attack absorption",
+    "t49 r34 on hit or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2B1%2B3"
+  },
+  {
+   "id": "Devil Jin-b+1+4",
+   "input": "b+1+4",
+   "name": "Lightning Screw Uppercut",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 63,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+20a (+10)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2B1%2B4"
+  },
+  {
+   "id": "Devil Jin-b+2",
+   "input": "b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2B2"
+  },
+  {
+   "id": "Devil Jin-b+2,1",
+   "input": "b+2,1",
+   "name": "Rakshasa&#039;s Rampage",
+   "parentId": "Devil Jin-b+2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+29a (+19)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Interrupt with i13 from 1st block",
+    "Can evade some jab interrupts",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2B2%2C1"
+  },
+  {
+   "id": "Devil Jin-b+2,3",
+   "input": "b+2,3",
+   "name": "Rakshasa&#039;s Fury",
+   "parentId": "Devil Jin-b+2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+8a (-1)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Interrupt with i7 from 1st block",
+    "Move cannot be delayed",
+    "+8d on side or BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2B2%2C3"
+  },
+  {
+   "id": "Devil Jin-b+3",
+   "input": "b+3",
+   "name": "Wicked Jambu Spear",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 29,
+   "block": {
+    "raw": "-18~-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+10a~+13a",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "6 chip damage on heat dash",
+    "Backswing blow",
+    "Max distance from opponent when performed at tip range: ~3.82-3.83 (frames 16-19?)",
+    "+5d~8d on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2B3"
+  },
+  {
+   "id": "Devil Jin-b+4",
+   "input": "b+4",
+   "name": "Demon Steel Pedal",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+6",
+   "counterHit": "[[Devil Jin combos#Staples|+30a (+24)]]",
+   "notes": [
+    "4f timestop on CH",
+    "Opponent recovers FDFA on grounded hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2B4"
+  },
+  {
+   "id": "Devil Jin-Back Throw",
+   "input": "Back Throw",
+   "name": "Pivoting Hip Throw",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-Back%20Throw"
+  },
+  {
+   "id": "Devil Jin-(back to wall).b,b,ub",
+   "input": "(back to wall).b,b,UB",
+   "name": "Wall Jump Sidekick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 36,
+   "block": {
+    "raw": "+0c",
+    "value": 0,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "+8a",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-(back%20to%20wall).b%2Cb%2Cub"
+  },
+  {
+   "id": "Devil Jin-b,f+1+2",
+   "input": "b,f+1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 25,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+31a (-2)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Projectile (unparryable)",
+    "17 damage on hit with scaling",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2Cf%2B1%2B2"
+  },
+  {
+   "id": "Devil Jin-b,f+1+2,2",
+   "input": "b,f+1+2,2",
+   "name": "Gates of Hades",
+   "parentId": "Devil Jin-b,f+1+2",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 25,
+   "block": {
+    "raw": "-31",
+    "value": -31,
+    "crouch": false
+   },
+   "damage": 75,
+   "hit": "-14a (-23)",
+   "counterHit": null,
+   "notes": [
+    "Balcony break on standing hit only",
+    "Combo from 1st hit with 7F delay",
+    "9 damage with scaling from 1st",
+    "Move cannot be delayed",
+    "Input can be delayed by 7F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2Cf%2B1%2B2%2C2"
+  },
+  {
+   "id": "Devil Jin-b,f+2",
+   "input": "b,f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Input bufferable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2Cf%2B2"
+  },
+  {
+   "id": "Devil Jin-b,f+2,1",
+   "input": "b,f+2,1",
+   "name": null,
+   "parentId": "Devil Jin-b,f+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Jail from 1st block with 6f delay",
+    "Combo from 1st hit with 13f delay",
+    "Move can be delayed by 7f",
+    "Input can be delayed by 13f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2Cf%2B2%2C1"
+  },
+  {
+   "id": "Devil Jin-b,f+2,1,2",
+   "input": "b,f+2,1,2",
+   "name": "Laser Cannon",
+   "parentId": "Devil Jin-b,f+2,1",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+15a (+6)",
+   "counterHit": "+45a (+0)",
+   "notes": [
+    "Balcony Break",
+    "Combo on 2nd CH with 7f delay",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block (SSL & SWL inconsistent with less evasive sidesteps)",
+    "Input can be delayed 20f",
+    "Move can be delayed 15f",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2Cf%2B2%2C1%2C2"
+  },
+  {
+   "id": "Devil Jin-b,f+2,1,4",
+   "input": "b,f+2,1,4",
+   "name": "Laser Crush",
+   "parentId": "Devil Jin-b,f+2,1",
+   "hitLevels": "m,m,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-8c",
+    "value": -8,
+    "crouch": true
+   },
+   "damage": 45,
+   "hit": "+14a",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Interrupt with i13 from 1st block",
+    "Whiffs vs SS, SW from 1st block",
+    "Move can be delayed by 14f",
+    "Input can be delayed by 20f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2Cf%2B2%2C1%2C4"
+  },
+  {
+   "id": "Devil Jin-b,f+2,1,4,1+2",
+   "input": "b,f+2,1,4,H.1+2",
+   "name": "Laser Crush > Annihilation Beam",
+   "parentId": "Devil Jin-b,f+2,1,4",
+   "hitLevels": "m,m,M,SM",
+   "lastHit": "SM",
+   "startup": 15,
+   "block": {
+    "raw": "+2~+13",
+    "value": 13,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+4cg~+15cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Weapon",
+    "Projectile (unparryable)",
+    "Forces tech back roll on hit",
+    "+59a(+43) from previous hit",
+    "Jail from 3rd block",
+    "3 chip damage on block",
+    "Consumes 210F of remaining heat time",
+    "+1d on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2Cf%2B2%2C1%2C4%2C1%2B2"
+  },
+  {
+   "id": "Devil Jin-b,f+2,1,df+2",
+   "input": "b,f+2,1,df+2",
+   "name": "Laser Scraper",
+   "parentId": "Devil Jin-b,f+2,1",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+25a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break on grounded hit only",
+    "Combo on 2nd CH with 11f delay",
+    "Interrupt with i5 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block",
+    "Input can be delayed 20f",
+    "Move can be delayed 14f",
+    "Opponent recovers FDFA on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2Cf%2B2%2C1%2Cdf%2B2"
+  },
+  {
+   "id": "Devil Jin-b,f+2,3",
+   "input": "b,f+2,3",
+   "name": "Laser Slice",
+   "parentId": "Devil Jin-b,f+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+16cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 6F delay",
+    "Interrupt with i4 from 1st block",
+    "Opponent recovers crouching on hit",
+    "Transition to MCR r35 with F on hit (+14)",
+    "-11 on an empty MCR transition",
+    "Move cannot be delayed",
+    "Input can be delayed by 6F",
+    "+11d (+9d MCR) on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2Cf%2B2%2C3"
+  },
+  {
+   "id": "Devil Jin-d+1",
+   "input": "d+1",
+   "name": "Corpse Thrust",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+20a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Damage taken during power crush state is recoverable.",
+    "Reversal Break and -9 on block if an attack is absorbed",
+    "10 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-d%2B1"
+  },
+  {
+   "id": "Devil Jin-d+2",
+   "input": "d+2",
+   "name": "Crouch Straight",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "+7c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-d%2B2"
+  },
+  {
+   "id": "Devil Jin-d+3",
+   "input": "d+3",
+   "name": "Broken Plate",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-1",
+   "counterHit": "+7c",
+   "notes": [
+    "Pseudo homing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-d%2B3"
+  },
+  {
+   "id": "Devil Jin-d+3+4",
+   "input": "d+3+4",
+   "name": "Double Lift Kicks",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+30a (+20)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-d%2B3%2B4"
+  },
+  {
+   "id": "Devil Jin-d+4",
+   "input": "d+4",
+   "name": "Crouch Shin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "-4c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-d%2B4"
+  },
+  {
+   "id": "Devil Jin-db+1",
+   "input": "db+1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r24 cs1~25 with f at frame 25",
+    "+6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-db%2B1"
+  },
+  {
+   "id": "Devil Jin-db+1+2",
+   "input": "db+1+2",
+   "name": "Demon&#039;s Spear",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Cancel to r27 MCR with F (js27~) at frame 5 onwards",
+    "Balcony Break on air hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-db%2B1%2B2"
+  },
+  {
+   "id": "Devil Jin-db+1+2*",
+   "input": "db+1+2*",
+   "name": "Demon&#039;s Spear (Slight Hold)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 39,
+   "block": {
+    "raw": "+5g",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+7",
+   "counterHit": "+37d (+29)",
+   "notes": [
+    "Balcony Break on CH or air hit",
+    "Cancel to r27 MCR with F (js27~)",
+    "10 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-db%2B1%2B2*"
+  },
+  {
+   "id": "Devil Jin-db+1+2**",
+   "input": "db+1+2**",
+   "name": "Demon&#039;s Lance (Max Hold)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 61,
+   "block": {
+    "raw": "[[Devil Jin combos#Mini-combos|+10]]",
+    "value": 10,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+37d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Guard Break",
+    "Cancel to r27 MCR with F (js27~)",
+    "16 chip damage on block",
+    "20f timestop on hit",
+    "+11d on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-db%2B1%2B2**"
+  },
+  {
+   "id": "Devil Jin-db+1+4",
+   "input": "db+1+4",
+   "name": "Hellfire Blast",
+   "parentId": null,
+   "hitLevels": "h!",
+   "lastHit": "h!",
+   "startup": 32,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-30cg~+1cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "-22cg~-19cg on average",
+    "Forces tech back roll on hit",
+    "-25d~-22d on average on BT hit (-33d~-2d)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-db%2B1%2B4"
+  },
+  {
+   "id": "Devil Jin-db+2",
+   "input": "db+2",
+   "name": "Malicious Mace",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 21,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+3c",
+   "counterHit": "[[Devil Jin combos#Mini-combos|+26a]]",
+   "notes": [
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-db%2B2"
+  },
+  {
+   "id": "Devil Jin-db+3",
+   "input": "db+3",
+   "name": "Crouch Spin Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [
+    "-6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-db%2B3"
+  },
+  {
+   "id": "Devil Jin-df+1",
+   "input": "df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+5",
+   "counterHit": "+9",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-df%2B1"
+  },
+  {
+   "id": "Devil Jin-df+1,2",
+   "input": "df+1,2",
+   "name": "Dark Twin Lancer",
+   "parentId": "Devil Jin-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+26a (+16)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo on 1st hit with 6F delay",
+    "Combo on 1st CH with 10F delay",
+    "Interrupt with i3 from 1st block",
+    "Move can be delayed by 4F",
+    "Input can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-df%2B1%2C2"
+  },
+  {
+   "id": "Devil Jin-df+1,4",
+   "input": "df+1,4",
+   "name": "Dark Twin Apparition",
+   "parentId": "Devil Jin-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+16cg",
+   "counterHit": "+31d (+23d)",
+   "notes": [
+    "Balcony Break",
+    "Combo on 1st CH with 10F delay",
+    "Interrupt with i5 from 1st block",
+    "Transition to MCR r33 with F on hit or CH (+16cg/+31d (+23d))",
+    "-9 on an empty MCR transition on hit",
+    "+11d on BT hit",
+    "Move can be delayed by 5F",
+    "Input can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-df%2B1%2C4"
+  },
+  {
+   "id": "Devil Jin-df+2",
+   "input": "df+2",
+   "name": "Bloody Glaive",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+6",
+   "counterHit": "+9",
+   "notes": [
+    "Transition to MCR r25 with F on hit or CH (+14/+17)",
+    "-11/-8 on an empty MCR transition",
+    "Has good right sidestep tracking",
+    "4f timestop on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-df%2B2"
+  },
+  {
+   "id": "Devil Jin-df+2+3",
+   "input": "df+2+3",
+   "name": "White Mountain",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-6d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Throw break 2",
+    "Can be done from FC"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-df%2B2%2B3"
+  },
+  {
+   "id": "Devil Jin-df+3",
+   "input": "df+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "+2c on hit against crouching opponents"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-df%2B3"
+  },
+  {
+   "id": "Devil Jin-df+3,2",
+   "input": "df+3,2",
+   "name": null,
+   "parentId": "Devil Jin-df+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "-7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-df%2B3%2C2"
+  },
+  {
+   "id": "Devil Jin-df+3,2,4",
+   "input": "df+3,2,4",
+   "name": "Rengoku",
+   "parentId": "Devil Jin-df+3,2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-22",
+    "value": -22,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+18a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 2nd CH with 4f delay",
+    "Interrupt with i1 from 1st block",
+    "Jail from 2nd hit with 4F delay",
+    "Enter FLY +36a (+26) with ub_u_uf on hit",
+    "Move can be delayed 16f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-df%2B3%2C2%2C4"
+  },
+  {
+   "id": "Devil Jin-df+4",
+   "input": "df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-df%2B4"
+  },
+  {
+   "id": "Devil Jin-df+4,4",
+   "input": "df+4,4",
+   "name": "Tsunami Kick",
+   "parentId": "Devil Jin-df+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "-4c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Jail from 1st block with 3F delay",
+    "Combo from 1st hit with 10F delay",
+    "Move can be delayed 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-df%2B4%2C4"
+  },
+  {
+   "id": "Devil Jin-f+2",
+   "input": "f+2",
+   "name": "893P",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2B2"
+  },
+  {
+   "id": "Devil Jin-f+2,4",
+   "input": "f+2,4",
+   "name": "893P > Knee Kick",
+   "parentId": "Devil Jin-f+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+0",
+   "counterHit": "+29a (+23)",
+   "notes": [
+    "Knee",
+    "Jail from 1st block with 3F delay",
+    "Combo from 1st hit with 14F delay",
+    "4f timestop on CH",
+    "Move can be delayed 13F",
+    "Input can be delayed by 14F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2B2%2C4"
+  },
+  {
+   "id": "Devil Jin-f+3",
+   "input": "f+3",
+   "name": "Mourning Crow (MCR)",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Stance moves can be delayed by 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2B3"
+  },
+  {
+   "id": "Devil Jin-f+4",
+   "input": "f+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2B4"
+  },
+  {
+   "id": "Devil Jin-f+4,3",
+   "input": "f+4,3",
+   "name": "Twisted Samsara",
+   "parentId": "Devil Jin-f+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-22",
+    "value": -22,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+18a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo on 1st CH with 3F delay",
+    "Interrupt with i7 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block",
+    "Move can be delayed by 15F",
+    "Enter FLY +36a (+26) with ub_u_uf on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2B4%2C3"
+  },
+  {
+   "id": "Devil Jin-f,F+2",
+   "input": "f,F+2",
+   "name": "Demon&#039;s Paw",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+15a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +36a (+26)",
+    "Balcony Break",
+    "7 chip damage on block",
+    "Active frame 1 range: 2.73"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2CF%2B2"
+  },
+  {
+   "id": "Devil Jin-f,F+4",
+   "input": "f,F+4",
+   "name": "Demon&#039;s Shaft",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+16cg",
+   "counterHit": "[[Devil Jin combos#Staples|+55a]]",
+   "notes": [
+    "Balcony Break on normal hit",
+    "Active frame 1 range: 3.70",
+    "+11a (+2) on BT hit",
+    "4f timestop on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2CF%2B4"
+  },
+  {
+   "id": "Devil Jin-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Leaping Side Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+6~+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+13a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "9 chip damage on block",
+    "Active frame 1 range: 2.90",
+    "Active frame 2 range: 3.53",
+    "Active frame 3 range: 3.62"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Devil Jin-f,hcf+1+2",
+   "input": "f,hcf+1+2",
+   "name": "Obliteration",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2",
+    "Side switch on hit when done on opponent&#039;s front and left sides from P1 side",
+    "Sideswap on hit when done on opponent&#039;s left side from P2 side",
+    "Can be done from FC"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2Chcf%2B1%2B2"
+  },
+  {
+   "id": "Devil Jin-FLY.1",
+   "input": "FLY.1",
+   "name": "Near Death",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+67a (+47)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "+22a (+13) on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-FLY.1"
+  },
+  {
+   "id": "Devil Jin-FLY.1+2",
+   "input": "FLY.1+2",
+   "name": "Infernal Destruction",
+   "parentId": null,
+   "hitLevels": "M!",
+   "lastHit": "M!",
+   "startup": 50,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "-72cg~-22cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "-72c~-56c on average",
+    "Forces tech back roll on hit",
+    "-75d~-25d on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-FLY.1%2B2"
+  },
+  {
+   "id": "Devil Jin-FLY.2",
+   "input": "FLY.2",
+   "name": "Infernal Annihilation",
+   "parentId": null,
+   "hitLevels": "h!,t",
+   "lastHit": "t",
+   "startup": 36,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Transition to attack throw on front standing or airborne hit",
+    "+1a (-8) on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-FLY.2"
+  },
+  {
+   "id": "Devil Jin-FLY.3",
+   "input": "FLY.3",
+   "name": "Amara",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-15~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+8cg~+15cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Forces tech back roll on hit",
+    "Opponent recovers in FC?",
+    "+5d on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-FLY.3"
+  },
+  {
+   "id": "Devil Jin-FLY.4",
+   "input": "FLY.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-29",
+    "value": -29,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-20s",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-FLY.4"
+  },
+  {
+   "id": "Devil Jin-FLY.4,1",
+   "input": "FLY.4,1",
+   "name": "Forsaken Soul",
+   "parentId": "Devil Jin-FLY.4",
+   "hitLevels": "M,h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+71a (+51)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Interrupt with i19 from 1st block",
+    "Whiffs vs SW from 1st block",
+    "+40a (+33) on neutral guard hit from 1st hit",
+    "+26a (+17) on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-FLY.4%2C1"
+  },
+  {
+   "id": "Devil Jin-FLY.4,2",
+   "input": "FLY.4,2",
+   "name": null,
+   "parentId": "Devil Jin-FLY.4",
+   "hitLevels": "M,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-27",
+    "value": -27,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+14a (+4)/ +52a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Airborne combo from 1st hit (+52a (+7))",
+    "Interrupt with i1 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-FLY.4%2C2"
+  },
+  {
+   "id": "Devil Jin-FLY.4,2,1",
+   "input": "FLY.4,2,1",
+   "name": null,
+   "parentId": "Devil Jin-FLY.4,2",
+   "hitLevels": "M,m,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 88,
+   "hit": "+29a (+19a) / +17a (+10) / +16a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Airborne combo from 1st hit or 2nd hit with 24F delay (+17a (+10) or +16a (+9))",
+    "Interrupt with i24 from 2nd block",
+    "Whiffs vs SS, SW from 2nd block",
+    "Move cannot be delayed",
+    "Input is delayed by 24F",
+    "Effective startup i45~47"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-FLY.4%2C2%2C1"
+  },
+  {
+   "id": "Devil Jin-FLY.4,2,1+2",
+   "input": "FLY.4,2,1+2",
+   "name": "Devil Starstorm",
+   "parentId": "Devil Jin-FLY.4,2",
+   "hitLevels": "M,m,m!,M!",
+   "lastHit": "M!",
+   "startup": 20,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 113,
+   "hit": "-6a",
+   "counterHit": null,
+   "notes": [
+    "Available only as airborne combo from 2nd hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-FLY.4%2C2%2C1%2B2"
+  },
+  {
+   "id": "Devil Jin-FLY.4,2,1,UF",
+   "input": "FLY.4,2,1,UF",
+   "name": "Cursed Starstorm",
+   "parentId": "Devil Jin-FLY.4,2,1",
+   "hitLevels": "M,m,m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 125,
+   "hit": "-4d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Airborne combo from 1st hit",
+    "Transition to attack throw on hit",
+    "Available only on hit",
+    "Opponent recovers FDFA on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-FLY.4%2C2%2C1%2CUF"
+  },
+  {
+   "id": "Devil Jin-FLY.f+1+2",
+   "input": "FLY.f+1+2",
+   "name": "Cross Infernal Destruction",
+   "parentId": null,
+   "hitLevels": "M!",
+   "lastHit": "M!",
+   "startup": 32,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "-65cg~-22cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "-52c~-50c on average?",
+    "Forces tech back roll on hit",
+    "Recovers front-facing when done from BT FLY",
+    "-68d~-25d on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-FLY.f%2B1%2B2"
+  },
+  {
+   "id": "Devil Jin-f,n,d,df",
+   "input": "f,n,d,df",
+   "name": "Wind God Step",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cannot be buffered",
+    "Stance moves can be buffered out of heat engager or heat dash",
+    "Recovers in FC at frame 20",
+    "Cancel to sidestep with u",
+    "Cancel to block with b from frames 1 to 6",
+    "Cancel to t1~t3 hFC with b from frames 7 to 9"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2Cn%2Cd%2Cdf"
+  },
+  {
+   "id": "Devil Jin-f,n,d,df${justFrame}2",
+   "input": "f,n,d,df#2",
+   "name": "Electric Wind God Fist",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+39a (+29)",
+   "counterHit": null,
+   "notes": [
+    "4 chip damage on block",
+    "Can also be performed with f,n,df#2 (i13+)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2Cn%2Cd%2Cdf%24%7BjustFrame%7D2"
+  },
+  {
+   "id": "Devil Jin-f,n,d,df+1",
+   "input": "f,n,d,df+1",
+   "name": "Thunder God Fist",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-16~-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+29a (+19)",
+   "counterHit": null,
+   "notes": [
+    "Active frame 1 range: 2.36",
+    "Active frame 2 range: 2.52"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2Cn%2Cd%2Cdf%2B1"
+  },
+  {
+   "id": "Devil Jin-f,n,d,df+1+2",
+   "input": "f,n,d,df+1+2",
+   "name": "Spiral of Madness",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 26,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+32d (+24d)",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "7 chip damage on block",
+    "Opponent recovers FUFA on CH",
+    "+12d on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2Cn%2Cd%2Cdf%2B1%2B2"
+  },
+  {
+   "id": "Devil Jin-f,n,d,df+1+2,1+2",
+   "input": "f,n,d,df+1+2,H.1+2",
+   "name": "Spiral of Madness > Annihilation Beam",
+   "parentId": "Devil Jin-f,n,d,df+1+2",
+   "hitLevels": "m,SM",
+   "lastHit": "SM",
+   "startup": 26,
+   "block": {
+    "raw": "+2~+13",
+    "value": 13,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+4cg~+15cg",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Projectile (unparryable)",
+    "+60a(+44) from previous hit",
+    "Jail from 1st block",
+    "4 chip damage on block",
+    "Consumes 600F of remaining heat time",
+    "No pushback on 1st CH",
+    "Forces tech back roll on hit",
+    "+1d on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2Cn%2Cd%2Cdf%2B1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Devil Jin-f,n,d,df+1,UF",
+   "input": "f,n,d,df+1,UF",
+   "name": "Heaven&#039;s Door",
+   "parentId": "Devil Jin-f,n,d,df+1",
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 22,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-4d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Transition to attack throw on hit",
+    "Available only on hit",
+    "Opponent recovers FDFA on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2Cn%2Cd%2Cdf%2B1%2CUF"
+  },
+  {
+   "id": "Devil Jin-f,n,d,df+2",
+   "input": "f,n,d,df+2",
+   "name": "Wind God Fist",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+39a (+29)",
+   "counterHit": null,
+   "notes": [
+    "Turns into EWGF (f,n,d,df#2) while in heat",
+    "Consumes 70F of remaining heat time while in heat",
+    "4 chip damage on block while in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2Cn%2Cd%2Cdf%2B2"
+  },
+  {
+   "id": "Devil Jin-f,n,d,df+3",
+   "input": "f,n,d,df+3",
+   "name": "Demon&#039;s Hoof",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 26,
+   "block": {
+    "raw": "-8c",
+    "value": -8,
+    "crouch": true
+   },
+   "damage": 25,
+   "hit": "+16a",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "7 chip damage on block",
+    "Active frame 1 range: 3.62",
+    "Active frame 2 range: 3.63?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2Cn%2Cd%2Cdf%2B3"
+  },
+  {
+   "id": "Devil Jin-f,n,d,DF+3",
+   "input": "f,n,d,DF+3",
+   "name": "Demon&#039;s Tail",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 33,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "-2a",
+   "counterHit": null,
+   "notes": [
+    "Opponent recovers FDFA on hit",
+    "Active frame 1 range: 3.89",
+    "Hold df for at least 13F after inputting f,n,d,df+3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2Cn%2Cd%2CDF%2B3"
+  },
+  {
+   "id": "Devil Jin-f,n,d,DF+4",
+   "input": "f,n,d,DF+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-23c",
+    "value": -23,
+    "crouch": true
+   },
+   "damage": 7,
+   "hit": "-5c",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2Cn%2Cd%2CDF%2B4"
+  },
+  {
+   "id": "Devil Jin-f,n,d,DF+4,1+2",
+   "input": "f,n,d,DF+4,1+2",
+   "name": "Spinning Demon Hellfire Beam",
+   "parentId": "Devil Jin-f,n,d,DF+4",
+   "hitLevels": "L,SM",
+   "lastHit": "SM",
+   "startup": 16,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+58a (+42)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Available only on hit",
+    "Opponent recovers FUFA on hit",
+    "9 damage with scaling from previous hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2Cn%2Cd%2CDF%2B4%2C1%2B2"
+  },
+  {
+   "id": "Devil Jin-f,n,d,DF+4,4",
+   "input": "f,n,d,DF+4,4",
+   "name": "Spinning Demon Scythe",
+   "parentId": "Devil Jin-f,n,d,DF+4",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+7c",
+   "counterHit": "+14a",
+   "notes": [
+    "Spike",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2Cn%2Cd%2CDF%2B4%2C4"
+  },
+  {
+   "id": "Devil Jin-f,n,d,DF+4,H.3",
+   "input": "f,n,d,DF+4,H.3",
+   "name": "Spinning Demon Leviathan",
+   "parentId": "Devil Jin-f,n,d,DF+4",
+   "hitLevels": "L,SM",
+   "lastHit": "SM",
+   "startup": 16,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 51,
+   "hit": "+72a (+56a)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Available only on hit",
+    "18 damage with combo scaling from 1st",
+    "Consumes 600F of remaining Heat timer on hit or block or whiff",
+    "+70a (+54) FUFA on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2Cn%2Cd%2CDF%2B4%2CH.3"
+  },
+  {
+   "id": "Devil Jin-f,n,d,df,UF",
+   "input": "f,n,d,df,UF",
+   "name": "Demon Hop",
+   "parentId": "Devil Jin-f,n,d,df",
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can access wr3 by inputting 3 on frames 1~2",
+    "Unable to act from frames 3~26"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2Cn%2Cd%2Cdf%2CUF"
+  },
+  {
+   "id": "Devil Jin-FUFT.u+3+4",
+   "input": "FUFT.u+3+4",
+   "name": "Yomigaeri",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "FUFA shift to Fly leaves attacker in backturn (Fox Step)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-FUFT.u%2B3%2B4"
+  },
+  {
+   "id": "Devil Jin-H.2+3",
+   "input": "H.2+3",
+   "name": "Vindictive Helix",
+   "parentId": null,
+   "hitLevels": "m,h,t",
+   "lastHit": "t",
+   "startup": 18,
+   "block": {
+    "raw": "+11 MCR",
+    "value": 11,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": "+5d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Balcony Break",
+    "Jail from 1st attack",
+    "Transition to attack throw on hit",
+    "Transition to MCR r29 on block only",
+    "-14 on an empty MCR transition",
+    "Cancel to r37 on block with B (+2~+12)",
+    "5 chip damage on block",
+    "+48? (+8?) on wall hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-H.2%2B3"
+  },
+  {
+   "id": "Devil Jin-H.MCR.1+2",
+   "input": "H.MCR.1+2",
+   "name": "Inner Purgatory",
+   "parentId": null,
+   "hitLevels": "h!,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Transition to attack throw on standing or airborne hit",
+    "Consumes 600F of the heat timer"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-H.MCR.1%2B2"
+  },
+  {
+   "id": "Devil Jin-Left Throw",
+   "input": "Left Throw",
+   "name": "Shoulder Flip",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1",
+    "Opponent recovers FUFA on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-Left%20Throw"
+  },
+  {
+   "id": "Devil Jin-MCR.1",
+   "input": "MCR.1",
+   "name": "Tiger Thrush",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Devil Jin combos#Mini-combos|+20d]]",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Opponent recovers FDFA on hit",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-MCR.1"
+  },
+  {
+   "id": "Devil Jin-MCR.1+2",
+   "input": "MCR.1+2",
+   "name": "Inner Turmoil",
+   "parentId": null,
+   "hitLevels": "h!",
+   "lastHit": "h!",
+   "startup": 20,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-MCR.1%2B2"
+  },
+  {
+   "id": "Devil Jin-MCR.2",
+   "input": "MCR.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Homing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-MCR.2"
+  },
+  {
+   "id": "Devil Jin-MCR.2,2",
+   "input": "MCR.2,2",
+   "name": "Dark Arachnid Twister",
+   "parentId": "Devil Jin-MCR.2",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 32,
+   "hit": "+2a",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Floor Break",
+    "Combo from 1st hit with 2F delay",
+    "Opponent recovers FDFA on hit",
+    "Interrupt with i3",
+    "Input can be delayed by 2F",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-MCR.2%2C2"
+  },
+  {
+   "id": "Devil Jin-MCR.3",
+   "input": "MCR.3",
+   "name": "Venomous Torment",
+   "parentId": null,
+   "hitLevels": "SM",
+   "lastHit": "SM",
+   "startup": 23,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+70a (+54)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "7 chip damage on block",
+    "Projectile (unparryable)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-MCR.3"
+  },
+  {
+   "id": "Devil Jin-MCR.4",
+   "input": "MCR.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-29",
+    "value": -29,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-20s",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-MCR.4"
+  },
+  {
+   "id": "Devil Jin-MCR.4,1",
+   "input": "MCR.4,1",
+   "name": "Forsaken Soul",
+   "parentId": "Devil Jin-MCR.4",
+   "hitLevels": "M,h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+71a (+51)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Interrupt with i19 from 1st block",
+    "Whiffs vs SW from 1st block",
+    "+40a (+33) on neutral guard hit from 1st hit",
+    "+26a (+17) on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-MCR.4%2C1"
+  },
+  {
+   "id": "Devil Jin-MCR.4,2",
+   "input": "MCR.4,2",
+   "name": null,
+   "parentId": "Devil Jin-MCR.4",
+   "hitLevels": "M,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-27",
+    "value": -27,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+14a (+4)/ +52a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Airborne combo from 1st hit (+52a (+7))",
+    "Interrupt with i1 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-MCR.4%2C2"
+  },
+  {
+   "id": "Devil Jin-MCR.4,2,1",
+   "input": "MCR.4,2,1",
+   "name": null,
+   "parentId": "Devil Jin-MCR.4,2",
+   "hitLevels": "M,m,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 88,
+   "hit": "+29a (+19a) / +17a (+10) / +16a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Airborne combo from 1st hit or 2nd hit with 24F delay (+17a (+10) or +16a (+9))",
+    "Interrupt with i24 from 2nd block",
+    "Whiffs vs SS, SW from 2nd block",
+    "Move cannot be delayed",
+    "Input is delayed by 24F",
+    "Effective startup i45~47"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-MCR.4%2C2%2C1"
+  },
+  {
+   "id": "Devil Jin-MCR.4,2,1+2",
+   "input": "MCR.4,2,1+2",
+   "name": "Devil Starstorm",
+   "parentId": "Devil Jin-MCR.4,2",
+   "hitLevels": "M,m,m!,M!",
+   "lastHit": "M!",
+   "startup": 20,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 113,
+   "hit": "-6a",
+   "counterHit": null,
+   "notes": [
+    "Available only as airborne combo from 2nd hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-MCR.4%2C2%2C1%2B2"
+  },
+  {
+   "id": "Devil Jin-MCR.4,2,1,UF",
+   "input": "MCR.4,2,1,UF",
+   "name": "Cursed Starstorm",
+   "parentId": "Devil Jin-MCR.4,2,1",
+   "hitLevels": "M,m,m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 125,
+   "hit": "-4d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Airborne combo from 1st hit",
+    "Transition to attack throw on hit",
+    "Available only on hit",
+    "Opponent recovers FDFA on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-MCR.4%2C2%2C1%2CUF"
+  },
+  {
+   "id": "Devil Jin-OTG.d+1+2",
+   "input": "OTG.d+1+2",
+   "name": "Hellfire Incinerator",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 23,
+   "block": {
+    "raw": "-16~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+5a~+13a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break on airborne hit",
+    "Weapon",
+    "Projectile (unparryable)",
+    "Typically connects grounded on frames i25~26 of startup at -14~-13/+12a~+13a(+0a~+1a)",
+    "Can be done from Crouch Level 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-OTG.d%2B1%2B2"
+  },
+  {
+   "id": "Devil Jin-qcb+1+3",
+   "input": "qcb+1+3",
+   "name": "Complicated Wire",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1",
+    "Opponent recovers FUFA on hit",
+    "Can be done from FC"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-qcb%2B1%2B3"
+  },
+  {
+   "id": "Devil Jin-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Devil Dimension: Tainted Chains",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82 (10-15,3-5,42-60)",
+    "114f timestop (192 total frames)",
+    "Freezes match timer on activation by 73F if idle recovery not canceled (57F if canceled, 15F on hit)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage",
+    "Opponent recovers FDFA on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-R.df%2B1%2B2"
+  },
+  {
+   "id": "Devil Jin-Right Throw",
+   "input": "Right Throw",
+   "name": "Over the Limit",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2",
+    "Side switch on hit",
+    "Opponent recovers FDFA on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-Right%20Throw"
+  },
+  {
+   "id": "Devil Jin-SS.2",
+   "input": "SS.2",
+   "name": "Devil Twister",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-22",
+    "value": -22,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "[[Devil Jin combos#Staples|+72a]]",
+   "counterHit": null,
+   "notes": [
+    "Transition to Hell&#039;s Gate on hit with U",
+    "Sidestep adds 9f, effective move startup: i26"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-SS.2"
+  },
+  {
+   "id": "Devil Jin-SS.2,U",
+   "input": "SS.2,U",
+   "name": "Hell&#039;s Gate",
+   "parentId": "Devil Jin-SS.2",
+   "hitLevels": "m,m!,M!",
+   "lastHit": "M!",
+   "startup": 17,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 144,
+   "hit": "-5a",
+   "counterHit": null,
+   "notes": [
+    "Only available as combo from 1st hit",
+    "44 damage with scaling"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-SS.2%2CU"
+  },
+  {
+   "id": "Devil Jin-u+1+2",
+   "input": "u+1+2",
+   "name": "Hellfire Cannon",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Hits airborne opponents only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-u%2B1%2B2"
+  },
+  {
+   "id": "Devil Jin-u+4",
+   "input": "u+4",
+   "name": "Samsara",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-25",
+    "value": -25,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+15a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "May evade some highs during frames 5-9",
+    "Might evade some mids during frames 7-9",
+    "Increased evasion when performed from crouching state",
+    "Enter FLY +35a (+25) with ub_u_uf on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-u%2B4"
+  },
+  {
+   "id": "Devil Jin-uf+1",
+   "input": "uf+1",
+   "name": "Infernal Shackle",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 21,
+   "block": {
+    "raw": "+11~+13 MCR",
+    "value": 13,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+16~+18 MCR",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Weapon",
+    "Balcony Break on airborne hit",
+    "Projectile (unparryable)",
+    "Transition to MCR r29 on hit or block only",
+    "-14/-9 on an \"empty\" transition",
+    "r47 opponent hitstun",
+    "2 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-uf%2B1"
+  },
+  {
+   "id": "Devil Jin-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Stonehead",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+25d (+7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Throw break 1+2",
+    "Side switch on throw break",
+    "Can be done from FC"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-uf%2B1%2B2"
+  },
+  {
+   "id": "Devil Jin-uf+2",
+   "input": "uf+2",
+   "name": "Decapitating Sword",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "[[Devil Jin combos#Minicombos|+25a]]",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony break on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-uf%2B2"
+  },
+  {
+   "id": "Devil Jin-uf+3",
+   "input": "uf+3",
+   "name": "Reaper&#039;s Scythe",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "+3c",
+    "value": 3,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "+13",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "+24d on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-uf%2B3"
+  },
+  {
+   "id": "Devil Jin-uf+3+4",
+   "input": "uf+3+4",
+   "name": "Hisou",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+7cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Forces tech back roll on hit",
+    "Pseudo homing to SSL/SWL side",
+    "+4d on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-uf%2B3%2B4"
+  },
+  {
+   "id": "Devil Jin-uf+3+4,1+2",
+   "input": "uf+3+4,H.1+2",
+   "name": "Hisou > Annihilation Beam",
+   "parentId": "Devil Jin-uf+3+4",
+   "hitLevels": "m,m,t",
+   "lastHit": "t",
+   "startup": 16,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Projectile (unparryable)",
+    "4 chip damage on block",
+    "Available only on hit or block",
+    "Unavailable on whiff",
+    "Jail from 1st block",
+    "Shift to r96 attack throw on front-facing hit",
+    "Combo from 1st hit with 13F delay",
+    "Move cannot be delayed",
+    "Input can be delayed by 13F",
+    "Consumes 240F of remaining heat time",
+    "-21a (-31) on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-uf%2B3%2B4%2C1%2B2"
+  },
+  {
+   "id": "Devil Jin-uf+4",
+   "input": "uf+4",
+   "name": "Wraith Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+11",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +62a (+42)",
+    "Balcony Break",
+    "+18a (+9) on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-uf%2B4"
+  },
+  {
+   "id": "Devil Jin-ws1",
+   "input": "ws1",
+   "name": "Solo Piston",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+5",
+   "counterHit": "+9",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-ws1"
+  },
+  {
+   "id": "Devil Jin-ws1,1",
+   "input": "ws1,1",
+   "name": "Solo Piston > Infernal Shackle",
+   "parentId": "Devil Jin-ws1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+11 MCR",
+    "value": 11,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+16 MCR",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break On air hit",
+    "Weapon",
+    "Projectile (unparryable)",
+    "Combo from 1st CH with 1F delay",
+    "Interrupt with i12 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block",
+    "Transition to MCR r29 on block or hit only",
+    "-14/-9 on an empty MCR transition",
+    "2 chip damage on block",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-ws1%2C1"
+  },
+  {
+   "id": "Devil Jin-ws1,2",
+   "input": "ws1,2",
+   "name": "Solo Piston > Bloody Glaive",
+   "parentId": "Devil Jin-ws1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+6",
+   "counterHit": "+10",
+   "notes": [
+    "Combo from 1st hit with 7F delay",
+    "Combo from 1st CH with 10F delay",
+    "4f timestop on CH",
+    "Interrupt with i4 from 1st block",
+    "Transition to MCR r25 with F on hit or CH (+14/+17)",
+    "-11/-8 on an empty MCR transition",
+    "Move can be delayed 9F",
+    "Input can be delayed 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-ws1%2C2"
+  },
+  {
+   "id": "Devil Jin-ws1,4",
+   "input": "ws1,4",
+   "name": "Twin Revival",
+   "parentId": "Devil Jin-ws1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+17a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 4f delay",
+    "Interrupt with i6 from 1st block",
+    "Whiffs vs SSR from 1st block",
+    "Input can be delayed 4f",
+    "Move can be delayed 3f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-ws1%2C4"
+  },
+  {
+   "id": "Devil Jin-ws2",
+   "input": "ws2",
+   "name": "Alaya",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+72a (+56)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "First active frame range: 2.50",
+    "6 chip damage on block",
+    "Slight jab evasion properties"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-ws2"
+  },
+  {
+   "id": "Devil Jin-ws3",
+   "input": "ws3",
+   "name": "Organ Wrecker",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+9",
+   "counterHit": "[[Devil Jin combos#Staples|+14]]",
+   "notes": [
+    "Knee",
+    "Transition to MCR r25 with F on hit or CH (+14/+23)",
+    "-12/-3 on an empty MCR transition",
+    "Alternate input: hold 3 then input f,n,d,df+4 or f,n,d,df+3+4",
+    "Jab evasion from frame 1? to 9?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-ws3"
+  },
+  {
+   "id": "Devil Jin-ws4",
+   "input": "ws4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-ws4"
+  },
+  {
+   "id": "Devil Jin-ws4,4",
+   "input": "ws4,4",
+   "name": "Wretched Heel",
+   "parentId": "Devil Jin-ws4",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 11,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+7c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st hit with 1F delay",
+    "Interrupt with i8 from 1st block",
+    "Input can be delayed by 1F",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-ws4%2C4"
+  }
+ ]
+}

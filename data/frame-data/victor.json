@@ -1,0 +1,2772 @@
+{
+ "character": "Victor",
+ "slug": "victor",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Victor-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-1"
+  },
+  {
+   "id": "Victor-1,1",
+   "input": "1,1",
+   "name": null,
+   "parentId": "Victor-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st hit with 2F delay",
+    "Jail from 1st block with 2F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-1%2C1"
+  },
+  {
+   "id": "Victor-1,1,2",
+   "input": "1,1,2",
+   "name": "Double Cabochon Cut",
+   "parentId": "Victor-1,1",
+   "hitLevels": "h,h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st hit",
+    "Jail from 1st block",
+    "Transition to r27 PRF with F (-8/+7)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-1%2C1%2C2"
+  },
+  {
+   "id": "Victor-1+2",
+   "input": "1+2",
+   "name": "Eden",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4",
+   "counterHit": "+46a",
+   "notes": [
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-1%2B2"
+  },
+  {
+   "id": "Victor-1,2",
+   "input": "1,2",
+   "name": "Basic Etiquette",
+   "parentId": "Victor-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st hit with 2F delay",
+    "Jail from 1st block with 2F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-1%2C2"
+  },
+  {
+   "id": "Victor-1,2,1",
+   "input": "1,2,1",
+   "name": "Briolette Cut",
+   "parentId": "Victor-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+18a (+1)",
+   "counterHit": "+72a (+56a)",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 2nd CH with 4F delay",
+    "Move can be delayed by 12F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-1%2C2%2C1"
+  },
+  {
+   "id": "Victor-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Victor-1+3",
+   "input": "1+3",
+   "name": "One Night Miracle",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break: 1 or 2",
+    "Opponent recovery on hit: FDFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-1%2B3"
+  },
+  {
+   "id": "Victor-1,3",
+   "input": "1,3",
+   "name": "Basic Manners",
+   "parentId": "Victor-1",
+   "hitLevels": "h,L",
+   "lastHit": "L",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 2F delay",
+    "-1c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-1%2C3"
+  },
+  {
+   "id": "Victor-2",
+   "input": "2",
+   "name": "Right Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-2"
+  },
+  {
+   "id": "Victor-2,1",
+   "input": "2,1",
+   "name": "Cutlery Etiquette",
+   "parentId": "Victor-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st hit with 6F delay",
+    "Transition to PRF with F (-4/+7)",
+    "Move cannot be delayed",
+    "Input can be delayed by 6F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-2%2C1"
+  },
+  {
+   "id": "Victor-2,2",
+   "input": "2,2",
+   "name": null,
+   "parentId": "Victor-2",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st hit with 6F delay",
+    "Move cannot be delayed",
+    "Input can be delayed by 6F",
+    "-10 if last hit whiffs"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-2%2C2"
+  },
+  {
+   "id": "Victor-2,2,2",
+   "input": "2,2,2",
+   "name": "Crybaby Sophia",
+   "parentId": "Victor-2,2",
+   "hitLevels": "h,m,m,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Wall Crush +12g on hit",
+    "Weapon",
+    "Projectile (unparryable)",
+    "Combo from 2nd hit with 8F delay",
+    "Transitions to IAI on hit or block",
+    "Move cannot be delayed",
+    "Input can be delayed by 8F",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-2%2C2%2C2"
+  },
+  {
+   "id": "Victor-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "Cancel to r45 with b,b on frame 42",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-2%2B3"
+  },
+  {
+   "id": "Victor-2+3+4",
+   "input": "2+3+4",
+   "name": "Taunt",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-2%2B3%2B4"
+  },
+  {
+   "id": "Victor-2+4",
+   "input": "2+4",
+   "name": "Je Te Veux",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break: 1 or 2",
+    "Opponent recovery on hit: opp. side FDFT off-axis to the right"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-2%2B4"
+  },
+  {
+   "id": "Victor-3",
+   "input": "3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-3"
+  },
+  {
+   "id": "Victor-3,1+2",
+   "input": "3,1+2",
+   "name": "Good Communication",
+   "parentId": "Victor-3",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 6F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-3%2C1%2B2"
+  },
+  {
+   "id": "Victor-3+4",
+   "input": "3+4",
+   "name": "Iai Stance",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Stays indefinitely in stance",
+    "Cancel to FC r20 with db",
+    "i11 stand guard"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-3%2B4"
+  },
+  {
+   "id": "Victor-4",
+   "input": "4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-4"
+  },
+  {
+   "id": "Victor-4,3",
+   "input": "4,3",
+   "name": null,
+   "parentId": "Victor-4",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 7F delay",
+    "Move can be delayed by 7F",
+    "Input can be delayed by 8F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-4%2C3"
+  },
+  {
+   "id": "Victor-4,3,2",
+   "input": "4,3,2",
+   "name": "Asterism of Benevolence",
+   "parentId": "Victor-4,3",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 57,
+   "hit": "+34d (+13)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Combo from 2nd CH with 10F delay",
+    "7 chip damage on block",
+    "Move can be delayed by 9F",
+    "Input can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-4%2C3%2C2"
+  },
+  {
+   "id": "Victor-b+1",
+   "input": "b+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Transition to PRF r25 with F (-5/+5) with 9F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-b%2B1"
+  },
+  {
+   "id": "Victor-b+1+2",
+   "input": "b+1+2",
+   "name": "Failnaught",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+16cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Forces tech back roll on hit",
+    "7 chip damage on block",
+    "+0 and 10 chip damage on block after attack absorption"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-b%2B1%2B2"
+  },
+  {
+   "id": "Victor-b+1,2",
+   "input": "b+1,2",
+   "name": "Vanity Love",
+   "parentId": "Victor-b+1",
+   "hitLevels": "m,h,th",
+   "lastHit": "th",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH with 10F delay",
+    "Move cannot be interrupted",
+    "Move can be delayed by 9F",
+    "Input can be delayed by 10F",
+    "Side switch after attack throw connects"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-b%2B1%2C2"
+  },
+  {
+   "id": "Victor-b+1+4",
+   "input": "b+1+4",
+   "name": "Dun Stallion",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 26,
+   "block": {
+    "raw": "-21",
+    "value": -21,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+37a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "~i5-6 backsway"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-b%2B1%2B4"
+  },
+  {
+   "id": "Victor-b+2",
+   "input": "b+2",
+   "name": "Strobing Memories",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+5",
+   "counterHit": "+14",
+   "notes": [
+    "Weapon",
+    "Deals recoverable damage only; cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-b%2B2"
+  },
+  {
+   "id": "Victor-b+3",
+   "input": "b+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-b%2B3"
+  },
+  {
+   "id": "Victor-b+3,1",
+   "input": "b+3,1",
+   "name": "Caval",
+   "parentId": "Victor-b+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+21a (+16)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit with 7F delay",
+    "Interrupt with i2 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-b%2B3%2C1"
+  },
+  {
+   "id": "Victor-b+4",
+   "input": "b+4",
+   "name": "Cordial Circuit",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+14",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-b%2B4"
+  },
+  {
+   "id": "Victor-Back throw",
+   "input": "Back throw",
+   "name": "Farewell in Taj Mahal",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [
+    "Throw break: none",
+    "Opponent recovery on hit: FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-Back%20throw"
+  },
+  {
+   "id": "Victor-b,B+2+3",
+   "input": "b,B+2+3",
+   "name": "Montjoie Takemikazuchi",
+   "parentId": null,
+   "hitLevels": "ub(m)",
+   "lastHit": "ub(m)",
+   "startup": 65,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+2a (-8)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-b%2CB%2B2%2B3"
+  },
+  {
+   "id": "Victor-CH.d+4",
+   "input": "CH.d+4",
+   "name": "Guilty Mariko",
+   "parentId": null,
+   "hitLevels": "L,t",
+   "lastHit": "t",
+   "startup": 16,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": null,
+   "counterHit": "+0d",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-CH.d%2B4"
+  },
+  {
+   "id": "Victor-CH.db+4",
+   "input": "CH.db+4",
+   "name": "Musk-Scented Natasha",
+   "parentId": null,
+   "hitLevels": "l,th",
+   "lastHit": "th",
+   "startup": 20,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": null,
+   "counterHit": "+49a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-CH.db%2B4"
+  },
+  {
+   "id": "Victor-d+1",
+   "input": "d+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Cannot be parried (weapon low)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-d%2B1"
+  },
+  {
+   "id": "Victor-d+1,1",
+   "input": "d+1,1",
+   "name": "Concave Cut",
+   "parentId": "Victor-d+1",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st CH",
+    "Jail on 1st hit",
+    "-26 on 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-d%2B1%2C1"
+  },
+  {
+   "id": "Victor-d+1+2",
+   "input": "d+1+2",
+   "name": "Iridescence of Prowess",
+   "parentId": null,
+   "hitLevels": "SM",
+   "lastHit": "SM",
+   "startup": 19,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+17a (+10)",
+   "counterHit": "+35a",
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Projectile",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-d%2B1%2B2"
+  },
+  {
+   "id": "Victor-d+2",
+   "input": "d+2",
+   "name": "Llawfrodedd",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+4c",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +67a (+50)",
+    "Weapon",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-d%2B2"
+  },
+  {
+   "id": "Victor-d+3",
+   "input": "d+3",
+   "name": "Good Manners",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-d%2B3"
+  },
+  {
+   "id": "Victor-d+4",
+   "input": "d+4",
+   "name": "Fine Salute",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-2",
+   "counterHit": "+0d",
+   "notes": [
+    "Perform Guilty Mariko on counter hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-d%2B4"
+  },
+  {
+   "id": "Victor-db+1",
+   "input": "db+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-db%2B1"
+  },
+  {
+   "id": "Victor-db+1,1",
+   "input": "db+1,1",
+   "name": "Emerald Cut",
+   "parentId": "Victor-db+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Transition to PRF with F (-5/+4)",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-db%2B1%2C1"
+  },
+  {
+   "id": "Victor-db+2",
+   "input": "db+2",
+   "name": "Crouch Straight",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-db%2B2"
+  },
+  {
+   "id": "Victor-db+3",
+   "input": "db+3",
+   "name": "Polite Greetings",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+67a (+51a)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-db%2B3"
+  },
+  {
+   "id": "Victor-db+4",
+   "input": "db+4",
+   "name": "Welcome Sweep",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 20,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4c",
+   "counterHit": "+49a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-db%2B4"
+  },
+  {
+   "id": "Victor-df+1",
+   "input": "df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-df%2B1"
+  },
+  {
+   "id": "Victor-df+1,1",
+   "input": "df+1,1",
+   "name": "Trilliant Cut",
+   "parentId": "Victor-df+1",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st hit",
+    "Interrupt with i1 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-df%2B1%2C1"
+  },
+  {
+   "id": "Victor-df+2",
+   "input": "df+2",
+   "name": "Arcadia",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+31a (+21)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Recovers 3f faster on hit (t48 r32)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-df%2B2"
+  },
+  {
+   "id": "Victor-df+3",
+   "input": "df+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-df%2B3"
+  },
+  {
+   "id": "Victor-df+3+4",
+   "input": "df+3+4",
+   "name": "Llamrei",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+16a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Shoulder"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-df%2B3%2B4"
+  },
+  {
+   "id": "Victor-df+3,4",
+   "input": "df+3,4",
+   "name": null,
+   "parentId": "Victor-df+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Combo from 1st CH",
+    "Interrupt with i1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-df%2B3%2C4"
+  },
+  {
+   "id": "Victor-df+3,4,2",
+   "input": "df+3,4,2",
+   "name": "Iridescence of Loyalty",
+   "parentId": "Victor-df+3,4",
+   "hitLevels": "m,m,sm",
+   "lastHit": "sm",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+17a (+10)",
+   "counterHit": "+35a",
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Projectile",
+    "Interrupt with i12 from 2nd block",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-df%2B3%2C4%2C2"
+  },
+  {
+   "id": "Victor-df+4",
+   "input": "df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-df%2B4"
+  },
+  {
+   "id": "Victor-df+4,2",
+   "input": "df+4,2",
+   "name": "Selfish Miranda",
+   "parentId": "Victor-df+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Wall Crush +12cg on hit, 3 chip damage on block",
+    "Weapon",
+    "Projectile",
+    "Combo from 1st hit",
+    "6 chip damage on block",
+    "Interrupt with i1",
+    "Available on hit or block only",
+    "Transitions to IAI r36 (cannot cancel)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-df%2B4%2C2"
+  },
+  {
+   "id": "Victor-f+1+2",
+   "input": "f+1+2",
+   "name": "Durandal",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+1a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Heat Engager",
+    "Heat Dash +5, +67a (+50)",
+    "Weapon",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-f%2B1%2B2"
+  },
+  {
+   "id": "Victor-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-f%2B2"
+  },
+  {
+   "id": "Victor-f+2,2",
+   "input": "f+2,2",
+   "name": null,
+   "parentId": "Victor-f+2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-f%2B2%2C2"
+  },
+  {
+   "id": "Victor-f+2,2,1",
+   "input": "f+2,2,1",
+   "name": null,
+   "parentId": "Victor-f+2,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 2nd CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-f%2B2%2C2%2C1"
+  },
+  {
+   "id": "Victor-f+2,2,1,1",
+   "input": "f+2,2,1,1",
+   "name": "Gorlagon",
+   "parentId": "Victor-f+2,2,1",
+   "hitLevels": "h,h,m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 57,
+   "hit": "+20 (+15)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Combo from 3rd hit",
+    "Combo from 2nd CH",
+    "Hit confirmable if (f22)1 is ch"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-f%2B2%2C2%2C1%2C1"
+  },
+  {
+   "id": "Victor-f+2,2,2",
+   "input": "f+2,2,2",
+   "name": "Radiant Cut",
+   "parentId": "Victor-f+2,2",
+   "hitLevels": "h,h,h,m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": "+20a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Combo from 2nd CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-f%2B2%2C2%2C2"
+  },
+  {
+   "id": "Victor-f+3",
+   "input": "f+3",
+   "name": "Perfumer",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cannot block in stance",
+    "Cancel to r20 cs5~ FC with df",
+    "Block 2F faster with FC cancel",
+    "Punch parry only",
+    "+15~+20 PRF on successful parry",
+    "Can perform Heat Burst and Heat Smash from stance"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-f%2B3"
+  },
+  {
+   "id": "Victor-f+4",
+   "input": "f+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-f%2B4"
+  },
+  {
+   "id": "Victor-f+4,1",
+   "input": "f+4,1",
+   "name": "Carving Cameo",
+   "parentId": "Victor-f+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+18a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Weapon",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-f%2B4%2C1"
+  },
+  {
+   "id": "Victor-f+4,2",
+   "input": "f+4,2",
+   "name": "Carving Intaglio",
+   "parentId": "Victor-f+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+5c",
+   "counterHit": "+7d",
+   "notes": [
+    "Weapon",
+    "Combo from 1st hit",
+    "CH on last hit or wallhit causes FDFA knockdown",
+    "Transition to IAI (-12/+5c/+7a) with D or 3+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-f%2B4%2C2"
+  },
+  {
+   "id": "Victor-f,F+2",
+   "input": "f,F+2",
+   "name": "Carnwennan",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+33a (+23a)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "7 chip damage on block",
+    "Jab evasion from frame 6 to 17?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-f%2CF%2B2"
+  },
+  {
+   "id": "Victor-f,f,F+1+2",
+   "input": "f,f,F+1+2",
+   "name": "Tear Drop Cut",
+   "parentId": null,
+   "hitLevels": "L,L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+4 IAI",
+   "counterHit": "+15g IAI",
+   "notes": [
+    "Weapon",
+    "Transition to IAI r29 on hit (+4/+15g)",
+    "Unparryable (weapon low)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-f%2Cf%2CF%2B1%2B2"
+  },
+  {
+   "id": "Victor-f,f,F+2",
+   "input": "f,f,F+2",
+   "name": "Asterism of Virtue",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+8cg",
+   "counterHit": "+61a (+45a)",
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Transition to IAI r36 with d or 3+4 (+5/+11cg/+64a (+48a))",
+    "Forces tech back roll on hit",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-f%2Cf%2CF%2B2"
+  },
+  {
+   "id": "Victor-H.2+3",
+   "input": "H.2+3",
+   "name": "Élimination Samouraï",
+   "parentId": null,
+   "hitLevels": "L,M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 64,
+   "hit": "+5d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Balcony Break",
+    "Shift to attack throw on 1st hit (39dmg)",
+    "+7a (-3) from 2nd hit",
+    "Alternate input: H.R1",
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-H.2%2B3"
+  },
+  {
+   "id": "Victor-H.db+1+2",
+   "input": "H.db+1+2",
+   "name": "Monsieur Samurai",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+6a (-4)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Transition to IAI",
+    "9 chip damage on block",
+    "Consumes 270F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-H.db%2B1%2B2"
+  },
+  {
+   "id": "Victor-hFC.1+2",
+   "input": "hFC.1+2",
+   "name": "Shangri-La",
+   "parentId": null,
+   "hitLevels": "l,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-23, -13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Not parryable (weapon low and weapon high)",
+    "Can be done from Crouch Level 1",
+    "Transition to PRF (-17 / +6) with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-hFC.1%2B2"
+  },
+  {
+   "id": "Victor-H.IAI.d+2",
+   "input": "H.IAI.d+2",
+   "name": "Longinus",
+   "parentId": null,
+   "hitLevels": "M,M,M,SM,SM",
+   "lastHit": "SM",
+   "startup": 23,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+20 (+2)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Projectile",
+    "Transition to IAI",
+    "10 chip damage on block",
+    "Consumes 210F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-H.IAI.d%2B2"
+  },
+  {
+   "id": "Victor-H.u+1+2",
+   "input": "H.u+1+2",
+   "name": "Excalibur",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 31,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+0a (-1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Victor teleports overhead on frame 10 and descends downward for the rest of the startup; evades some highs and mids but vulnerable on descent (lows, throws, etc. hit)",
+    "15 chip damage on block",
+    "Consumes 450F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-H.u%2B1%2B2"
+  },
+  {
+   "id": "Victor-IAI.1",
+   "input": "IAI.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-IAI.1"
+  },
+  {
+   "id": "Victor-IAI.1,1",
+   "input": "IAI.1,1",
+   "name": "Spumador",
+   "parentId": "Victor-IAI.1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+15g",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit with 9F delay",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 11F",
+    "Opponent recovers crouching on hit",
+    "Transition to PRF with F (-10/+19gc)",
+    "Cancel to IAI with D or 3+4 (-9/+4)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-IAI.1%2C1"
+  },
+  {
+   "id": "Victor-IAI.1,1+2",
+   "input": "IAI.1,1+2",
+   "name": "Chastiefol",
+   "parentId": "Victor-IAI.1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+20a (-6)",
+   "counterHit": "+21a",
+   "notes": [
+    "Homing",
+    "Weapon",
+    "Combo from 1st hit",
+    "Deals 9 chip damage on block",
+    "Hit confirmable 11F",
+    "Opponent is FUFA on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-IAI.1%2C1%2B2"
+  },
+  {
+   "id": "Victor-IAI.1+2",
+   "input": "IAI.1+2",
+   "name": "Hauteclaire",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+20 (-6)",
+   "counterHit": "+21a",
+   "notes": [
+    "Homing",
+    "Weapon",
+    "12 chip damage on block",
+    "Opponent is FUFA on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-IAI.1%2B2"
+  },
+  {
+   "id": "Victor-IAI.1,2",
+   "input": "IAI.1,2",
+   "name": null,
+   "parentId": "Victor-IAI.1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+25a (+10)",
+   "counterHit": "+25a (+10)",
+   "notes": [
+    "Weapon",
+    "Combo from 1st hit",
+    "Hit Confirmable 11F",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-IAI.1%2C2"
+  },
+  {
+   "id": "Victor-IAI.1,2,2",
+   "input": "IAI.1,2,2",
+   "name": "Clarent",
+   "parentId": "Victor-IAI.1,2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-18c",
+    "value": -18,
+    "crouch": true
+   },
+   "damage": 40,
+   "hit": "+8a (-27)",
+   "counterHit": "+8a (-27)",
+   "notes": [
+    "Spike",
+    "Weapon",
+    "Combo from 1st hit",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-IAI.1%2C2%2C2"
+  },
+  {
+   "id": "Victor-IAI.2",
+   "input": "IAI.2",
+   "name": "Almace",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+15 (+5)",
+   "counterHit": "+26a",
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Weapon",
+    "9 chip damage on block",
+    "FUFA knockdown on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-IAI.2"
+  },
+  {
+   "id": "Victor-IAI.3",
+   "input": "IAI.3",
+   "name": "Sequence",
+   "parentId": null,
+   "hitLevels": "m,th(m)",
+   "lastHit": "th(m)",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+25 (+10)",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-IAI.3"
+  },
+  {
+   "id": "Victor-IAI.4",
+   "input": "IAI.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4",
+   "counterHit": "+9",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-IAI.4"
+  },
+  {
+   "id": "Victor-IAI.4,2",
+   "input": "IAI.4,2",
+   "name": "Murgleys",
+   "parentId": "Victor-IAI.4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+26 (+0)",
+   "counterHit": "+55a (+35a)",
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st CH",
+    "Jail from 1st hit",
+    "Interrupt with i7 from 1st block",
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-IAI.4%2C2"
+  },
+  {
+   "id": "Victor-IAI.b",
+   "input": "IAI.b",
+   "name": "Move Backward",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-IAI.b"
+  },
+  {
+   "id": "Victor-IAI.d",
+   "input": "IAI.d",
+   "name": "Take a Bow",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-IAI.d"
+  },
+  {
+   "id": "Victor-IAI.d+1",
+   "input": "IAI.d+1",
+   "name": "Passelande",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "±0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+24a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +42a (+27)",
+    "Balcony Break",
+    "Weapon",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-IAI.d%2B1"
+  },
+  {
+   "id": "Victor-IAI.d+1+2",
+   "input": "IAI.d+1+2",
+   "name": "Espee Aventureuse",
+   "parentId": null,
+   "hitLevels": "l,l",
+   "lastHit": "l",
+   "startup": 20,
+   "block": {
+    "raw": "-29",
+    "value": -29,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Unparryable (weapon low,low)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-IAI.d%2B1%2B2"
+  },
+  {
+   "id": "Victor-IAI.d+2",
+   "input": "IAI.d+2",
+   "name": "Rhongomyniad",
+   "parentId": null,
+   "hitLevels": "M,M,SM",
+   "lastHit": "SM",
+   "startup": 23,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+0 (-7)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Projectile",
+    "Transition to IAI",
+    "Deals 6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-IAI.d%2B2"
+  },
+  {
+   "id": "Victor-IAI.f",
+   "input": "IAI.f",
+   "name": "Move Forward",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Parries low attacks"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-IAI.f"
+  },
+  {
+   "id": "Victor-IAI.P.f",
+   "input": "IAI.P.f",
+   "name": "Gwen",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+60a (+44)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-IAI.P.f"
+  },
+  {
+   "id": "Victor-IAI.u",
+   "input": "IAI.u",
+   "name": "Prydwen",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-IAI.u"
+  },
+  {
+   "id": "Victor-Left throw",
+   "input": "Left throw",
+   "name": "One Night Miracle",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1",
+    "Opponent recovery on hit: FDFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-Left%20throw"
+  },
+  {
+   "id": "Victor-PRF.1",
+   "input": "PRF.1",
+   "name": "Maceration",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+4c",
+   "counterHit": "+14g",
+   "notes": [
+    "Weapon",
+    "Unparryable (weapon low)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-PRF.1"
+  },
+  {
+   "id": "Victor-PRF.1+2",
+   "input": "PRF.1+2",
+   "name": "Hengroen",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 25,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+14a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "7 chip damage on block",
+    "Transition to IAI (+6/+14a) on hit or block with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-PRF.1%2B2"
+  },
+  {
+   "id": "Victor-PRF.2",
+   "input": "PRF.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+1",
+   "counterHit": "+1",
+   "notes": [
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-PRF.2"
+  },
+  {
+   "id": "Victor-PRF.2,2",
+   "input": "PRF.2,2",
+   "name": null,
+   "parentId": "Victor-PRF.2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-4 IAI",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+5 IAI",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st hit",
+    "Transition to IAI (Cannot cancel)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-PRF.2%2C2"
+  },
+  {
+   "id": "Victor-PRF.2,2,1",
+   "input": "PRF.2,2,1",
+   "name": "Top Note",
+   "parentId": "Victor-PRF.2,2",
+   "hitLevels": "m,m,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+12",
+   "counterHit": "+55a",
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 2nd CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-PRF.2%2C2%2C1"
+  },
+  {
+   "id": "Victor-PRF.2,2,1+2",
+   "input": "PRF.2,2,1+2",
+   "name": "Last Note",
+   "parentId": "Victor-PRF.2,2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 53,
+   "hit": "+7d",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 2nd CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-PRF.2%2C2%2C1%2B2"
+  },
+  {
+   "id": "Victor-PRF.3",
+   "input": "PRF.3",
+   "name": "Flying Gentleman",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+15c",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Knee",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-PRF.3"
+  },
+  {
+   "id": "Victor-PRF.3+4",
+   "input": "PRF.3+4",
+   "name": "Iai Stance",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "10?f of intangibility on transition"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-PRF.3%2B4"
+  },
+  {
+   "id": "Victor-PRF.4",
+   "input": "PRF.4",
+   "name": "Cordial Circuit",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+14",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-PRF.4"
+  },
+  {
+   "id": "Victor-PRF.b+2",
+   "input": "PRF.b+2",
+   "name": "Strobing Memories",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+5",
+   "counterHit": "+14",
+   "notes": [
+    "Weapon",
+    "Deals recoverable damage only; cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-PRF.b%2B2"
+  },
+  {
+   "id": "Victor-PRF.df",
+   "input": "PRF.df",
+   "name": "Sillage",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": 21,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Recovers crouched"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-PRF.df"
+  },
+  {
+   "id": "Victor-qcf+2",
+   "input": "qcf+2",
+   "name": "Amour Shaft",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 22,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Wall Crush +12g on hit",
+    "Weapon",
+    "Projectile",
+    "Transition to IAI",
+    "Deals 6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-qcf%2B2"
+  },
+  {
+   "id": "Victor-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Coup de Chevalier",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-R.df%2B1%2B2"
+  },
+  {
+   "id": "Victor-Right throw",
+   "input": "Right throw",
+   "name": "Je Te Veux",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 2",
+    "Opponent recovery on hit: opp. side FDFT off-axis to the right"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-Right%20throw"
+  },
+  {
+   "id": "Victor-SS.1+2",
+   "input": "SS.1+2",
+   "name": "Dandy Blow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+15 (+5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-SS.1%2B2"
+  },
+  {
+   "id": "Victor-u+1+2",
+   "input": "u+1+2",
+   "name": "Caliburnus",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 31,
+   "block": {
+    "raw": "-20c",
+    "value": -20,
+    "crouch": true
+   },
+   "damage": 32,
+   "hit": "+1a",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "9 chip damage on block",
+    "Victor teleports overhead on frame 10 and descends downward for the rest of the startup; evades some highs and mids but vulnerable on descent (lows, throws, etc. hit)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-u%2B1%2B2"
+  },
+  {
+   "id": "Victor-ub+2",
+   "input": "ub+2",
+   "name": "Fancy Cut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+8",
+   "counterHit": "+32a",
+   "notes": [
+    "Weapon",
+    "Balcony Break",
+    "Can be charged",
+    "Has good right sidestep tracking",
+    "Transition to PRF -4 +9 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-ub%2B2"
+  },
+  {
+   "id": "Victor-ub+2*",
+   "input": "ub+2*",
+   "name": "Fancy Cut (charged)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+32a",
+   "counterHit": "+66a (+50)",
+   "notes": [
+    "Weapon",
+    "Balcony Break",
+    "Tornado on CH",
+    "Has good right sidestep tracking",
+    "Transition to PRF +4 +33a with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-ub%2B2*"
+  },
+  {
+   "id": "Victor-ub,b",
+   "input": "ub,b",
+   "name": "Le Blanc",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-ub%2Cb"
+  },
+  {
+   "id": "Victor-uf+1",
+   "input": "uf+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-uf%2B1"
+  },
+  {
+   "id": "Victor-uf+1,1",
+   "input": "uf+1,1",
+   "name": "Gringolet",
+   "parentId": "Victor-uf+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+15gc",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit with 8F delay",
+    "Opponent recovers crouching on hit",
+    "Transition to PRF (-10/+19gc) with F",
+    "Cancel to IAI (-9/+4) with D or 3+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-uf%2B1%2C1"
+  },
+  {
+   "id": "Victor-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Romancing Chaser",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Throw break: 1+2",
+    "Opponent recovery on hit: FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-uf%2B1%2B2"
+  },
+  {
+   "id": "Victor-uf+2",
+   "input": "uf+2",
+   "name": "Marquise Cut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-uf%2B2"
+  },
+  {
+   "id": "Victor-uf+3",
+   "input": "uf+3",
+   "name": "Peaceful Shoes",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+3",
+   "counterHit": "+36d",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-uf%2B3"
+  },
+  {
+   "id": "Victor-uf+4",
+   "input": "uf+4",
+   "name": "Chatoyant Courage",
+   "parentId": null,
+   "hitLevels": "m,sm",
+   "lastHit": "sm",
+   "startup": 15,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+73a (+57a)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Followup available only on 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-uf%2B4"
+  },
+  {
+   "id": "Victor-ws1",
+   "input": "ws1",
+   "name": "Oval Cut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+53a",
+   "counterHit": null,
+   "notes": [
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-ws1"
+  },
+  {
+   "id": "Victor-ws1+2",
+   "input": "ws1+2",
+   "name": "Pearly Gates",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Transition to PRF (-8/+8) with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-ws1%2B2"
+  },
+  {
+   "id": "Victor-ws2",
+   "input": "ws2",
+   "name": "Baguette Cut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+6",
+   "counterHit": "+35a (+25)",
+   "notes": [
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-ws2"
+  },
+  {
+   "id": "Victor-ws3",
+   "input": "ws3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-ws3"
+  },
+  {
+   "id": "Victor-ws3,2",
+   "input": "ws3,2",
+   "name": "Iridescence of Faith",
+   "parentId": "Victor-ws3",
+   "hitLevels": "h,sm",
+   "lastHit": "sm",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+17a (+10a)",
+   "counterHit": "+35a",
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Projectile",
+    "Combo from 1st hit",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-ws3%2C2"
+  },
+  {
+   "id": "Victor-ws4",
+   "input": "ws4",
+   "name": "Praise Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Victor_movelist#Victor-ws4"
+  }
+ ]
+}

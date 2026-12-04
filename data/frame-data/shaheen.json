@@ -1,0 +1,2024 @@
+{
+ "character": "Shaheen",
+ "slug": "shaheen",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Shaheen-1",
+   "input": "1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-1"
+  },
+  {
+   "id": "Shaheen-1,2",
+   "input": "1,2",
+   "name": "Spica",
+   "parentId": "Shaheen-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-1%2C2"
+  },
+  {
+   "id": "Shaheen-1,2,2",
+   "input": "1,2,2",
+   "name": "Spica Gut Punch",
+   "parentId": "Shaheen-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+3",
+   "counterHit": "+58a",
+   "notes": [
+    "Combo from 1st CH or 2nd CH with 10F delay",
+    "Interrupt with i2 from 1st block",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 12F",
+    "Cancel to SNK (-13/-2) with DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-1%2C2%2C2"
+  },
+  {
+   "id": "Shaheen-1,2,3",
+   "input": "1,2,3",
+   "name": "Spica Blinding Sands",
+   "parentId": "Shaheen-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Transition to -1, +10 SNK with DF",
+    "Combo from 1st CH with 7F delay",
+    "Interrupt with i2 from 1st block",
+    "Move can be delayed by 5F",
+    "Input can be delayed by 7F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-1%2C2%2C3"
+  },
+  {
+   "id": "Shaheen-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Shaheen-1,2,4",
+   "input": "1,2,4",
+   "name": "Spica Wheel Spin",
+   "parentId": "Shaheen-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+33a (+18)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st or 2nd CH with 2F delay",
+    "Interrupt with i6 from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 2F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-1%2C2%2C4"
+  },
+  {
+   "id": "Shaheen-1+3",
+   "input": "1+3",
+   "name": "Desert Fang",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw escape: 1 or 2",
+    "Opponent status on hit: FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-1%2B3"
+  },
+  {
+   "id": "Shaheen-2",
+   "input": "2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-2"
+  },
+  {
+   "id": "Shaheen-2,1",
+   "input": "2,1",
+   "name": "Cut In",
+   "parentId": "Shaheen-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-2%2C1"
+  },
+  {
+   "id": "Shaheen-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-2%2B3"
+  },
+  {
+   "id": "Shaheen-2,3",
+   "input": "2,3",
+   "name": "Porrima Blinding Sands",
+   "parentId": "Shaheen-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Transition to -1, +10 SNK with DF",
+    "Combo from 1st hit with 2F delay",
+    "Interrupt with i2 from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 2F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-2%2C3"
+  },
+  {
+   "id": "Shaheen-2+4",
+   "input": "2+4",
+   "name": "Aldebaran",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Floor Break",
+    "Throw escape: 1 or 2",
+    "Opponent status on hit: FUFA",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-2%2B4"
+  },
+  {
+   "id": "Shaheen-3",
+   "input": "3",
+   "name": "Blinding Sands",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Transition to -1, +10 SNK with DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-3"
+  },
+  {
+   "id": "Shaheen-3+4",
+   "input": "3+4",
+   "name": "Wheel Spin",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+19a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-3%2B4"
+  },
+  {
+   "id": "Shaheen-4",
+   "input": "4",
+   "name": "Hallux Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+1",
+   "counterHit": "+1s",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-4"
+  },
+  {
+   "id": "Shaheen-4,1",
+   "input": "4,1",
+   "name": "Hallux Kick > Algenib",
+   "parentId": "Shaheen-4",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "+31a (+24) from 1st CH",
+    "Combo from 1st hit",
+    "Jails attack inputs from 1st block (crouch assist bufferable)",
+    "Duckable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-4%2C1"
+  },
+  {
+   "id": "Shaheen-4,3",
+   "input": "4,3",
+   "name": "Hallux Kick > High Slashing Kick",
+   "parentId": "Shaheen-4",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+26a (+17)",
+   "counterHit": "+71a (51)",
+   "notes": [
+    "Balcony Break",
+    "Crouch assist bufferable",
+    "Interrupt with i11 from 1st block",
+    "Whiffs vs SSR from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-4%2C3"
+  },
+  {
+   "id": "Shaheen-4,4",
+   "input": "4,4",
+   "name": "Hallux Kick > Ra&#039;d",
+   "parentId": "Shaheen-4",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+20d",
+   "counterHit": null,
+   "notes": [
+    "Aerial combo from 1st CH",
+    "When combo from 1st CH:",
+    "Floor Break",
+    "Interrupt with i4 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-4%2C4"
+  },
+  {
+   "id": "Shaheen-b+1",
+   "input": "b+1",
+   "name": "Achernar",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+0c",
+    "value": 0,
+    "crouch": true
+   },
+   "damage": 20,
+   "hit": "+6c",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +67a (+50)",
+    "Transition to +0c, +6c FC with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-b%2B1"
+  },
+  {
+   "id": "Shaheen-b+1+3",
+   "input": "b+1+3",
+   "name": "Silent Death Trap",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Removes Recoverable Health",
+    "Alternate input: b+2+4",
+    "Punch parry",
+    "Hit throw on successful parry",
+    "Side switch on parry"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-b%2B1%2B3"
+  },
+  {
+   "id": "Shaheen-b+2",
+   "input": "b+2",
+   "name": "Dust Storm",
+   "parentId": null,
+   "hitLevels": "m(th)",
+   "lastHit": "m(th)",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "-2d",
+   "counterHit": null,
+   "notes": [
+    "Removes Recoverable Health",
+    "Transition to attack throw on standing front hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-b%2B2"
+  },
+  {
+   "id": "Shaheen-b+3",
+   "input": "b+3",
+   "name": "Heel Strike",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+1c",
+    "value": 1,
+    "crouch": true
+   },
+   "damage": 17,
+   "hit": "+3c",
+   "counterHit": "[[Shaheen_combos#Mini-combos|+14c]]",
+   "notes": [
+    "5 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-b%2B3"
+  },
+  {
+   "id": "Shaheen-b+3+4",
+   "input": "b+3+4",
+   "name": "Elnath",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+19a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "+0 frame advantage and 10 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-b%2B3%2B4"
+  },
+  {
+   "id": "Shaheen-b+4",
+   "input": "b+4",
+   "name": "Broken Mirage",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+4",
+   "counterHit": "+29a (+23)",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-b%2B4"
+  },
+  {
+   "id": "Shaheen-Back throw",
+   "input": "Back throw",
+   "name": "Silent Death",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Removes Recoverable Health",
+    "Throw escape: none",
+    "Opponent status on hit: FUFA",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-Back%20throw"
+  },
+  {
+   "id": "Shaheen-(back to wall).b,b,UB",
+   "input": "(back to wall).b,b,UB",
+   "name": "Wall Jump Backflip",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 35,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+34d",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-(back%20to%20wall).b%2Cb%2CUB"
+  },
+  {
+   "id": "Shaheen-BT.2",
+   "input": "BT.2",
+   "name": "Reverse Edge",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+42a",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-BT.2"
+  },
+  {
+   "id": "Shaheen-d+1",
+   "input": "d+1",
+   "name": "Hermit Needle",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+4",
+   "counterHit": "+28g",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-d%2B1"
+  },
+  {
+   "id": "Shaheen-d+2",
+   "input": "d+2",
+   "name": "Gut Impact",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Jab evasion"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-d%2B2"
+  },
+  {
+   "id": "Shaheen-d+3",
+   "input": "d+3",
+   "name": "Silent Rigel",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Transition to -10, +4 SNK with DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-d%2B3"
+  },
+  {
+   "id": "Shaheen-d+3+4",
+   "input": "d+3+4",
+   "name": "Crouch Shin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "-4c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-d%2B3%2B4"
+  },
+  {
+   "id": "Shaheen-d+4",
+   "input": "d+4",
+   "name": "Vicious Stomp",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-d%2B4"
+  },
+  {
+   "id": "Shaheen-db+1",
+   "input": "db+1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r24 with f at frame 25",
+    "+6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-db%2B1"
+  },
+  {
+   "id": "Shaheen-db+1+2",
+   "input": "db+1+2",
+   "name": "Shaula",
+   "parentId": null,
+   "hitLevels": "ub!(m)",
+   "lastHit": "ub!(m)",
+   "startup": 64,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+42 (+11)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-db%2B1%2B2"
+  },
+  {
+   "id": "Shaheen-db+2",
+   "input": "db+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Transition to SNK with input db+2,DF (-3/+8/+8)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-db%2B2"
+  },
+  {
+   "id": "Shaheen-db+2,1",
+   "input": "db+2,1",
+   "name": "Rapid Strikes",
+   "parentId": "Shaheen-db+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+15c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Combo from 1st hit with 10?F delay",
+    "Interrupt with i2 from 1st block",
+    "Move can be delayed by 8F",
+    "Input can be delayed by 10F",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-db%2B2%2C1"
+  },
+  {
+   "id": "Shaheen-db+3",
+   "input": "db+3",
+   "name": "Snake&#039;s Bite",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-db%2B3"
+  },
+  {
+   "id": "Shaheen-db+3,4",
+   "input": "db+3,4",
+   "name": "Snake&#039;s Bite > Rising Scimitar",
+   "parentId": "Shaheen-db+3",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+68a (+52)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st CH",
+    "Jail from 1st hit",
+    "-36? from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-db%2B3%2C4"
+  },
+  {
+   "id": "Shaheen-db+4",
+   "input": "db+4",
+   "name": "Rising Scimitar",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+28 (+18)",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-db%2B4"
+  },
+  {
+   "id": "Shaheen-df+1",
+   "input": "df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Tracks SSR/SWR completely"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-df%2B1"
+  },
+  {
+   "id": "Shaheen-df+2",
+   "input": "df+2",
+   "name": "Rising Falcon",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "[[Shaheen_combos#Staples|+34a (+24)]]",
+   "counterHit": null,
+   "notes": [
+    "Only launches standing opponents",
+    "+4s on hit against crouching opponents",
+    "Launches crouching on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-df%2B2"
+  },
+  {
+   "id": "Shaheen-df+3",
+   "input": "df+3",
+   "name": "Whirlwind Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+21d",
+   "counterHit": null,
+   "notes": [
+    "Homing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-df%2B3"
+  },
+  {
+   "id": "Shaheen-df+3+4",
+   "input": "df+3+4",
+   "name": "Stealth Step",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transitions to SNK",
+    "Transition to r1? FC with SNK.DB"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-df%2B3%2B4"
+  },
+  {
+   "id": "Shaheen-df+4",
+   "input": "df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-df%2B4"
+  },
+  {
+   "id": "Shaheen-df+4,1",
+   "input": "df+4,1",
+   "name": null,
+   "parentId": "Shaheen-df+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Transition to -2, +9 SNK with DF",
+    "Combo from 1st hit",
+    "Jail from 1st block with ?F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-df%2B4%2C1"
+  },
+  {
+   "id": "Shaheen-df+4,1,3",
+   "input": "df+4,1,3",
+   "name": "Al-Faras",
+   "parentId": "Shaheen-df+4,1",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 51,
+   "hit": "+19a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 3F delay",
+    "Interrupt with i8 from 1st block",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 11F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-df%2B4%2C1%2C3"
+  },
+  {
+   "id": "Shaheen-df+4,3",
+   "input": "df+4,3",
+   "name": "Al-Fard al-Shuja",
+   "parentId": "Shaheen-df+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+23a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-df%2B4%2C3"
+  },
+  {
+   "id": "Shaheen-D*,u+2",
+   "input": "D*,u+2",
+   "name": "Al-Ghul",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+30d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Alternate input: SNK.D",
+    ",u+2",
+    "12 chip damage on block",
+    "FUFA knockdown on hit",
+    "Powered up during Heat",
+    "Read more"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-D*%2Cu%2B2"
+  },
+  {
+   "id": "Shaheen-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-f%2B2"
+  },
+  {
+   "id": "Shaheen-f+2,3",
+   "input": "f+2,3",
+   "name": "Silent Sting",
+   "parentId": "Shaheen-f+2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+21a (+16)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Jail from 1st block with ?F delay",
+    "Combo from 1st hit with 7F delay",
+    "Move can be delayed by 9F",
+    "Input can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-f%2B2%2C3"
+  },
+  {
+   "id": "Shaheen-f+2,4",
+   "input": "f+2,4",
+   "name": null,
+   "parentId": "Shaheen-f+2",
+   "hitLevels": "h,L",
+   "lastHit": "L",
+   "startup": 12,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+2",
+   "counterHit": "+29a",
+   "notes": [
+    "Combo from 1st hit with 3F delay",
+    "Interrupt with i3 from 1st block",
+    "Transition to -11, +4, +31a SNK with DF",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 11F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-f%2B2%2C4"
+  },
+  {
+   "id": "Shaheen-f+2,4,4",
+   "input": "f+2,4,4",
+   "name": "Silent Flow",
+   "parentId": "Shaheen-f+2,4",
+   "hitLevels": "h,L,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+10g",
+   "counterHit": "+14c",
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Aerial combo from 2nd CH",
+    "Interrupt with i7 from 2nd block",
+    "Whiffs vs SSR, SWR from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-f%2B2%2C4%2C4"
+  },
+  {
+   "id": "Shaheen-f+3",
+   "input": "f+3",
+   "name": "Crescent Moon",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+6",
+   "counterHit": "+13c",
+   "notes": [
+    "Good right sidestep tracking",
+    "Transition to SNK (-3/+8/+15c) with DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-f%2B3"
+  },
+  {
+   "id": "Shaheen-f+3+4",
+   "input": "f+3+4",
+   "name": "Skyline",
+   "parentId": null,
+   "hitLevels": "M,M",
+   "lastHit": "M",
+   "startup": 22,
+   "block": {
+    "raw": "+3c",
+    "value": 3,
+    "crouch": true
+   },
+   "damage": 20,
+   "hit": "+11c",
+   "counterHit": null,
+   "notes": [
+    "6 chip damage on block",
+    "Transitions to SNK",
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-f%2B3%2B4"
+  },
+  {
+   "id": "Shaheen-f+4",
+   "input": "f+4",
+   "name": "Piercing Talon",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+13g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Homing",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-f%2B4"
+  },
+  {
+   "id": "Shaheen-f,b+2",
+   "input": "f,b+2",
+   "name": "Hornet",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Removes Recoverable Health",
+    "Transition to attack throw on standing front hit",
+    "Quick input properties during Heat",
+    "See also: f:b+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-f%2Cb%2B2"
+  },
+  {
+   "id": "Shaheen-f:b+2",
+   "input": "f:b+2",
+   "name": "Hornet",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Removes Recoverable Health",
+    "Transition to attack throw on standing front hit",
+    "Quick input properties during Heat",
+    "input must be less or equal to 6 frames",
+    "(example : 2 frames of f, 3 frames of neutral, 1 frame of b, then b+2)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-f%3Ab%2B2"
+  },
+  {
+   "id": "Shaheen-FC.df+2",
+   "input": "FC.df+2",
+   "name": "Janbiya",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+17a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-FC.df%2B2"
+  },
+  {
+   "id": "Shaheen-FC.df+4",
+   "input": "FC.df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Transition to -11, +4 SNK with DF",
+    "-12 with perfect SNK cancel"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-FC.df%2B4"
+  },
+  {
+   "id": "Shaheen-FC.df+4,1",
+   "input": "FC.df+4,1",
+   "name": "Serpens",
+   "parentId": "Shaheen-FC.df+4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+24a (+15)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH",
+    "Interrupt with i7 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-FC.df%2B4%2C1"
+  },
+  {
+   "id": "Shaheen-FC.df,d,DF",
+   "input": "FC.df,d,DF",
+   "name": "Slide Step",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-FC.df%2Cd%2CDF"
+  },
+  {
+   "id": "Shaheen-FC.df,d,DF+3",
+   "input": "FC.df,d,DF+3",
+   "name": "Sand Storm",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-23a",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+7a",
+   "counterHit": null,
+   "notes": [
+    "Transitions to SNK on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-FC.df%2Cd%2CDF%2B3"
+  },
+  {
+   "id": "Shaheen-f,F+3",
+   "input": "f,F+3",
+   "name": "Hunting Falcon Dive",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "[[Shaheen_combos#Staples|+63 (+48)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Alternate input: f,f,F+3",
+    "Hit throw which side switches"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-f%2CF%2B3"
+  },
+  {
+   "id": "Shaheen-f,f,F+2",
+   "input": "f,f,F+2",
+   "name": "Antares",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+13c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "chip damage on block",
+    "Forces tech backroll on hit",
+    "Jab evasion"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-f%2Cf%2CF%2B2"
+  },
+  {
+   "id": "Shaheen-H.2+3",
+   "input": "H.2+3",
+   "name": "Rumh al-Muzaffar",
+   "parentId": null,
+   "hitLevels": "L,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+24a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Heat Smash",
+    "Transition to attack throw on 1st hit",
+    "52dmg and +13a (+3) from 2nd hit",
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-H.2%2B3"
+  },
+  {
+   "id": "Shaheen-H.D*,u+2",
+   "input": "H.D*,u+2",
+   "name": "Al-Ghul Master",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": "[[Shaheen_combos#Mini-combos|+13]]",
+    "value": 13,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+63a (+47)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Guard break",
+    "i57~58 effective startup when unbuffered (Charge takes 40f)",
+    "Consumes 450F of remaining Heat Time",
+    "Read more"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-H.D*%2Cu%2B2"
+  },
+  {
+   "id": "Shaheen-H.f+1+2",
+   "input": "H.f+1+2",
+   "name": "Rumh al-Dawla",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+4c SNK",
+    "value": 4,
+    "crouch": true
+   },
+   "damage": 57,
+   "hit": "+27d (-8)",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Spike",
+    "32 damage with scaling from 1st hit",
+    "+21a from 2nd hit",
+    "Balcony Break from 2nd hit only",
+    "Transition to SNK r27 on hit or block",
+    "Consumes 450F of remaining Heat time",
+    "Opponent recovers in FDFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-H.f%2B1%2B2"
+  },
+  {
+   "id": "Shaheen-Left throw",
+   "input": "Left throw",
+   "name": "Chasm Drop",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw escape: 1",
+    "Opponent status on hit: FUFT",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-Left%20throw"
+  },
+  {
+   "id": "Shaheen-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Najm Alshamal",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation and on hit",
+    "Restores recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-R.df%2B1%2B2"
+  },
+  {
+   "id": "Shaheen-Right throw",
+   "input": "Right throw",
+   "name": "Axel Spinner",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Removes Recoverable Health",
+    "Throw escape: 2",
+    "Opponent status on hit: FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-Right%20throw"
+  },
+  {
+   "id": "Shaheen-SNK.1",
+   "input": "SNK.1",
+   "name": "Blinding Snake",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+5",
+   "counterHit": "[[Shaheen_combos#Mini-combos|+14]]",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-SNK.1"
+  },
+  {
+   "id": "Shaheen-SNK.1+2",
+   "input": "SNK.1+2",
+   "name": "Al-Sayf",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+4c",
+    "value": 4,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "+8c",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +67a (+50)",
+    "Floor Break",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-SNK.1%2B2"
+  },
+  {
+   "id": "Shaheen-SNK.2",
+   "input": "SNK.2",
+   "name": "Crimson Tempest",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+8",
+   "counterHit": "+23a (+6)",
+   "notes": [
+    "Balcony Break On counterhit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-SNK.2"
+  },
+  {
+   "id": "Shaheen-SNK.3",
+   "input": "SNK.3",
+   "name": "Hunting Falcon Dive",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "[[Shaheen_combos#Staples|+63 (+48)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Hit throw which side switches"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-SNK.3"
+  },
+  {
+   "id": "Shaheen-SNK.4",
+   "input": "SNK.4",
+   "name": "Sliding Shave",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+3c",
+   "counterHit": "+14c",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-SNK.4"
+  },
+  {
+   "id": "Shaheen-SNK.df+1",
+   "input": "SNK.df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Good left sidestep tracking"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-SNK.df%2B1"
+  },
+  {
+   "id": "Shaheen-SNK.df+1,2",
+   "input": "SNK.df+1,2",
+   "name": "Flash Hornet",
+   "parentId": "Shaheen-SNK.df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": "0",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Removes Recoverable Health",
+    "Combo from 1st hit with 10F delay",
+    "Interrupt with i1 from 1st block",
+    "Move can be delayed by 9F",
+    "Input can be delayed by 10F",
+    "Transition to attack throw on standing front hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-SNK.df%2B1%2C2"
+  },
+  {
+   "id": "Shaheen-SNK.df+1,3",
+   "input": "SNK.df+1,3",
+   "name": "Flash Deneb",
+   "parentId": "Shaheen-SNK.df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+19a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Balcony Break",
+    "Combo from 1st hit with 1F delay",
+    "Interrupt with i8 from 1st block",
+    "Move can be delayed by 6F",
+    "Input can be delayed by 7F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-SNK.df%2B1%2C3"
+  },
+  {
+   "id": "Shaheen-SS.1+2",
+   "input": "SS.1+2",
+   "name": "Haboob",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+22g",
+   "counterHit": "+35a",
+   "notes": [
+    "Sidestep takes 9f; effective startup i28",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-SS.1%2B2"
+  },
+  {
+   "id": "Shaheen-SS.2",
+   "input": "SS.2",
+   "name": "Nisif Kamar",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+1c",
+   "counterHit": null,
+   "notes": [
+    "Sidestep takes 9f; effective startup i29"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-SS.2"
+  },
+  {
+   "id": "Shaheen-uf+1",
+   "input": "uf+1",
+   "name": "Vega",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+20d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Heat Engager",
+    "Heat Dash +67a (+50)",
+    "10 chip damage on block",
+    "Cancel to FC with input uf+1,D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-uf%2B1"
+  },
+  {
+   "id": "Shaheen-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Wezen",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Throw escape: 1+2",
+    "Opponent status on hit: FUFA",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-uf%2B1%2B2"
+  },
+  {
+   "id": "Shaheen-uf+3",
+   "input": "uf+3",
+   "name": "Crescent Cleaver",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 25,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "[[Shaheen_combos#Staples|+24]]",
+   "counterHit": null,
+   "notes": [
+    "Alternate input: ub+3 or u+3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-uf%2B3"
+  },
+  {
+   "id": "Shaheen-uf+4",
+   "input": "uf+4",
+   "name": "Altair",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "[[Shaheen_combos#Staples|+33 (+23)]]",
+   "counterHit": null,
+   "notes": [
+    "Alternate input: ub+4 or u+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-uf%2B4"
+  },
+  {
+   "id": "Shaheen-uf,n,4",
+   "input": "uf,n,4",
+   "name": "Delayed Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Shaheen_combos#Staples|+32 (+22)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-uf%2Cn%2C4"
+  },
+  {
+   "id": "Shaheen-ws1",
+   "input": "ws1",
+   "name": "Albireo",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4",
+   "counterHit": "[[Shaheen_combos#Mini-combos|+14]]",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-ws1"
+  },
+  {
+   "id": "Shaheen-ws2",
+   "input": "ws2",
+   "name": "Hawk Edge",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "[[Shaheen_combos#Staples|+57]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-ws2"
+  },
+  {
+   "id": "Shaheen-ws3",
+   "input": "ws3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "0",
+   "counterHit": null,
+   "notes": [
+    "Transition to -7, +4 SNK with DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-ws3"
+  },
+  {
+   "id": "Shaheen-ws3,3",
+   "input": "ws3,3",
+   "name": "Double Scorpion",
+   "parentId": "Shaheen-ws3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+11a (+2)",
+   "counterHit": "+43a (-4)",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Jail from 1st block with ?F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-ws3%2C3"
+  },
+  {
+   "id": "Shaheen-ws4",
+   "input": "ws4",
+   "name": "Jaw Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-ws4"
+  }
+ ]
+}

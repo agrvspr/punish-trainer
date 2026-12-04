@@ -1,0 +1,4756 @@
+{
+ "character": "Hwoarang",
+ "slug": "hwoarang",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Hwoarang-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-1"
+  },
+  {
+   "id": "Hwoarang-1,1",
+   "input": "1,1",
+   "name": null,
+   "parentId": "Hwoarang-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-1%2C1"
+  },
+  {
+   "id": "Hwoarang-1,1,3",
+   "input": "1,1,3",
+   "name": null,
+   "parentId": "Hwoarang-1,1",
+   "hitLevels": "h,h,L",
+   "lastHit": "L",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-1%2C1%2C3"
+  },
+  {
+   "id": "Hwoarang-1,1,3,3",
+   "input": "1,1,3,3",
+   "name": "Home Surgery",
+   "parentId": "Hwoarang-1,1,3",
+   "hitLevels": "h,h,L,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Combo from 3rd hit with 1F delay",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-1%2C1%2C3%2C3"
+  },
+  {
+   "id": "Hwoarang-1+2",
+   "input": "1+2",
+   "name": "Disrespect",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to BT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-1%2B2"
+  },
+  {
+   "id": "Hwoarang-1,2",
+   "input": "1,2",
+   "name": "Left Right Combo",
+   "parentId": "Hwoarang-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with 4F delay",
+    "Combo from 1st hit with 4F delay",
+    "Transition to LFS with 3 (+3/+12g?/+12)",
+    "Transition to RFS with 4 (+3/+12g?/+12)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-1%2C2"
+  },
+  {
+   "id": "Hwoarang-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Hwoarang-1,2,f+3",
+   "input": "1,2,f+3",
+   "name": "Rejector",
+   "parentId": "Hwoarang-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Wall Crush +21g on hit",
+    "Combo from 2nd CH with 4F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-1%2C2%2Cf%2B3"
+  },
+  {
+   "id": "Hwoarang-1,2,f+4",
+   "input": "1,2,f+4",
+   "name": "Rejection",
+   "parentId": "Hwoarang-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+35d (+27)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 3F delay",
+    "Move can be delayed by 4F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-1%2C2%2Cf%2B4"
+  },
+  {
+   "id": "Hwoarang-1+3",
+   "input": "1+3",
+   "name": "Pickpocket",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Break: 1 or 2",
+    "Opponent recovery on hit: FDFT",
+    "Sideswap on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-1%2B3"
+  },
+  {
+   "id": "Hwoarang-2",
+   "input": "2",
+   "name": "Right Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+8",
+   "counterHit": "+9",
+   "notes": [
+    "Transition to LFS with 3 (+3/+11g/+12)",
+    "Transition to RFS with 4 (+3/+11g/+12)",
+    "+19, +27, +28 in framedata display (bug?)",
+    "70% scaling on next hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-2"
+  },
+  {
+   "id": "Hwoarang-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-2%2B3"
+  },
+  {
+   "id": "Hwoarang-2+4",
+   "input": "2+4",
+   "name": "Falcon Dice Kick",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "-2d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Homing",
+    "Break: 1 or 2",
+    "Opponent recovery on hit: FDFT off-axis to the left, sideswap"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-2%2B4"
+  },
+  {
+   "id": "Hwoarang-2+4,B",
+   "input": "2+4,B",
+   "name": "Roll and Choke",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-6d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Break: 2",
+    "Opponent recovery on hit: FUFA, sideswap",
+    "Transition to BT on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-2%2B4%2CB"
+  },
+  {
+   "id": "Hwoarang-2,f+3",
+   "input": "2,f+3",
+   "name": "Right Jab Side Kick",
+   "parentId": "Hwoarang-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Wall Crush +21g on hit",
+    "Combo from 1st hit with 1F delay",
+    "Combo from 1st CH with 4F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-2%2Cf%2B3"
+  },
+  {
+   "id": "Hwoarang-2,f+4",
+   "input": "2,f+4",
+   "name": "Right Jab > Spinning Back Kick",
+   "parentId": "Hwoarang-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+35d (+27)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH with 3F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-2%2Cf%2B4"
+  },
+  {
+   "id": "Hwoarang-3",
+   "input": "3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-3"
+  },
+  {
+   "id": "Hwoarang-3,3",
+   "input": "3,3",
+   "name": null,
+   "parentId": "Hwoarang-3",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "-7",
+   "counterHit": "-2",
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 1st CH",
+    "-7c on crouching hit",
+    "Transition to r17 LFS with F (+2/+8/+13)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-3%2C3"
+  },
+  {
+   "id": "Hwoarang-3,3,2",
+   "input": "3,3,2",
+   "name": "Siege Mortar Combo",
+   "parentId": "Hwoarang-3,3",
+   "hitLevels": "h,m,M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+1c",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH with 8F delay",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-3%2C3%2C2"
+  },
+  {
+   "id": "Hwoarang-3,3,3",
+   "input": "3,3,3",
+   "name": "Left Kicks",
+   "parentId": "Hwoarang-3,3",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+32d (+24)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 8F delay",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-3%2C3%2C3"
+  },
+  {
+   "id": "Hwoarang-3,3,4",
+   "input": "3,3,4",
+   "name": "Left Kicks > Right Hook Kick",
+   "parentId": "Hwoarang-3,3",
+   "hitLevels": "h,m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+19g",
+   "counterHit": "+19",
+   "notes": [
+    "Transition to RFS",
+    "Combo from 2nd CH with 8F delay",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-3%2C3%2C4"
+  },
+  {
+   "id": "Hwoarang-3,3,f+4",
+   "input": "3,3,f+4",
+   "name": "Left Kicks > Backlash",
+   "parentId": "Hwoarang-3,3",
+   "hitLevels": "h,m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+40a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "-1 on block on average. Frame advantage may range from -4~+2 on block",
+    "Combo from 2nd CH with 5F delay",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-3%2C3%2Cf%2B4"
+  },
+  {
+   "id": "Hwoarang-3+4",
+   "input": "3+4",
+   "name": "Motion Switch",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to RFF",
+    "Transition to r13? standing block with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-3%2B4"
+  },
+  {
+   "id": "Hwoarang-3~4",
+   "input": "3~4",
+   "name": "Flying Eagle",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+26a (+16)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Input 4 on frames 1 to 5",
+    "Input 4 on frame 1 to power up",
+    "37dmg, +1 oB, +42a (+16) oH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-3~4"
+  },
+  {
+   "id": "Hwoarang-4",
+   "input": "4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-4"
+  },
+  {
+   "id": "Hwoarang-4,3",
+   "input": "4,3",
+   "name": "Right Left Kick Combo",
+   "parentId": "Hwoarang-4",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+5",
+   "counterHit": "+20a (+11)",
+   "notes": [
+    "Balcony Break on CH",
+    "Combo from 1st hit",
+    "+5c on crouching hit",
+    "Cancel the second hit and transition to r8 LFS with F (-6/+5)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-4%2C3"
+  },
+  {
+   "id": "Hwoarang-4,4",
+   "input": "4,4",
+   "name": null,
+   "parentId": "Hwoarang-4",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+10g",
+   "counterHit": "+10",
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 1st hit",
+    "Transition to RFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-4%2C4"
+  },
+  {
+   "id": "Hwoarang-4,4,3",
+   "input": "4,4,3",
+   "name": "Right Kicks > Chainsaw Heel",
+   "parentId": "Hwoarang-4,4",
+   "hitLevels": "h,h,M",
+   "lastHit": "M",
+   "startup": 11,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 47,
+   "hit": "+14d",
+   "counterHit": null,
+   "notes": [
+    "Transition to RFF",
+    "Combo from 2nd CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-4%2C4%2C3"
+  },
+  {
+   "id": "Hwoarang-4,4,4",
+   "input": "4,4,4",
+   "name": null,
+   "parentId": "Hwoarang-4,4",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Transition to RFF",
+    "Combo from 2nd CH with 1F delay",
+    "Cancel and transition to r15 RFS with F (-17/-6)",
+    "Input can be delayed by 1F",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-4%2C4%2C4"
+  },
+  {
+   "id": "Hwoarang-4,4,4,4",
+   "input": "4,4,4,4",
+   "name": "Right Kicks > Raptor Combo",
+   "parentId": "Hwoarang-4,4,4",
+   "hitLevels": "h,h,h,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 64,
+   "hit": "+10cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Combo from 3rd hit with 3F delay",
+    "Input can be delayed by 3F",
+    "Move cannot be delayed",
+    "6 chip damage on block",
+    "Forces tech back roll on hit",
+    "Alternate input:(RFS.u+4),4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-4%2C4%2C4%2C4"
+  },
+  {
+   "id": "Hwoarang-AIR.ub+3+4",
+   "input": "AIR.ub+3+4",
+   "name": "Overhead Kick",
+   "parentId": null,
+   "hitLevels": "th(m)",
+   "lastHit": "th(m)",
+   "startup": 15,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+10d",
+   "counterHit": null,
+   "notes": [
+    "Break: none",
+    "Opponent recovery on hit: FUFA, sideswap",
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-AIR.ub%2B3%2B4"
+  },
+  {
+   "id": "Hwoarang-b+1",
+   "input": "b+1",
+   "name": "Stealth Needle",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Sidesteps to the right"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-b%2B1"
+  },
+  {
+   "id": "Hwoarang-b+1+3",
+   "input": "b+1+3",
+   "name": "Parry",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Parries high and mid punches. Pressing 4 on successful parry gives Shotgun Shuffle"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-b%2B1%2B3"
+  },
+  {
+   "id": "Hwoarang-b+1+3,P.4",
+   "input": "b+1+3,P.4",
+   "name": "Shotgun Shuffle",
+   "parentId": "Hwoarang-b+1+3",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+17a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Pressing 4 after successful parry"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-b%2B1%2B3%2CP.4"
+  },
+  {
+   "id": "Hwoarang-b+2",
+   "input": "b+2",
+   "name": "Right Back Elbow",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+6",
+   "counterHit": "+14c",
+   "notes": [
+    "Elbow",
+    "Good right sidestep tracking"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-b%2B2"
+  },
+  {
+   "id": "Hwoarang-b+3",
+   "input": "b+3",
+   "name": "Left Plasma Blade",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 16,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+35a (+25)",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-b%2B3"
+  },
+  {
+   "id": "Hwoarang-b+4",
+   "input": "b+4",
+   "name": "Nose Bleeder",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+1",
+   "counterHit": "+50a",
+   "notes": [
+    "Transition to RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-b%2B4"
+  },
+  {
+   "id": "Hwoarang-Back throw",
+   "input": "Back throw",
+   "name": "Slaughterhouse",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Break: none",
+    "Opponent recovery on hit: FUFA",
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-Back%20throw"
+  },
+  {
+   "id": "Hwoarang-(Back to wall).b,b,UB",
+   "input": "(Back to wall).b,b,UB",
+   "name": "Wall Jump Attack",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 36,
+   "block": {
+    "raw": "+0c",
+    "value": 0,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "+8a",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-(Back%20to%20wall).b%2Cb%2CUB"
+  },
+  {
+   "id": "Hwoarang-b,B+2+3",
+   "input": "b,B+2+3",
+   "name": "Dynamite Heel",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 61,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+17a",
+   "counterHit": null,
+   "notes": [
+    "Also possible during RFF",
+    "Cancel and transition to r24? LFS at frame 25? with b,b"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-b%2CB%2B2%2B3"
+  },
+  {
+   "id": "Hwoarang-BT.3",
+   "input": "BT.3",
+   "name": "Left Plasma Blade",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+38a (+28)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-BT.3"
+  },
+  {
+   "id": "Hwoarang-BT.4",
+   "input": "BT.4",
+   "name": "Plasma Blade",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+40a (+30)",
+   "counterHit": null,
+   "notes": [
+    "Transition to RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-BT.4"
+  },
+  {
+   "id": "Hwoarang-BT.d+3",
+   "input": "BT.d+3",
+   "name": "Spinning Low Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "-2",
+   "counterHit": "+31a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-BT.d%2B3"
+  },
+  {
+   "id": "Hwoarang-CD.3",
+   "input": "CD.3",
+   "name": "Phalanx",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+25a (+16)",
+   "counterHit": "+57a (+10)",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "8 chip damage on block",
+    "Also possible during RFF",
+    "Transition to LFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-CD.3"
+  },
+  {
+   "id": "Hwoarang-CD.4",
+   "input": "CD.4",
+   "name": "Sky Rocket",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+53a (+43)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-CD.4"
+  },
+  {
+   "id": "Hwoarang-d+1",
+   "input": "d+1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r24 with f at frame 25",
+    "+6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-d%2B1"
+  },
+  {
+   "id": "Hwoarang-d+2",
+   "input": "d+2",
+   "name": "Crouch Straight",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "+7c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-d%2B2"
+  },
+  {
+   "id": "Hwoarang-d+3",
+   "input": "d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "-2c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-d%2B3"
+  },
+  {
+   "id": "Hwoarang-d+3+4",
+   "input": "d+3+4",
+   "name": "Dark Halberd",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 21,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+6 LFS",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Transition to LFS on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-d%2B3%2B4"
+  },
+  {
+   "id": "Hwoarang-d+3,4",
+   "input": "d+3,4",
+   "name": "Smash Low Right",
+   "parentId": "Hwoarang-d+3",
+   "hitLevels": "l,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+8g~+10g",
+    "value": 10,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+14g~+16g",
+   "counterHit": "+19~+21",
+   "notes": [
+    "Transition to RFS",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-d%2B3%2C4"
+  },
+  {
+   "id": "Hwoarang-d+4",
+   "input": "d+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 19,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "-6",
+   "counterHit": "+4s",
+   "notes": [
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-d%2B4"
+  },
+  {
+   "id": "Hwoarang-d+4,4",
+   "input": "d+4,4",
+   "name": "Firecracker",
+   "parentId": "Hwoarang-d+4",
+   "hitLevels": "l,h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+69a (+53)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Jail from 1st normal hit",
+    "Combo from 1st CH",
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-d%2B4%2C4"
+  },
+  {
+   "id": "Hwoarang-db+3",
+   "input": "db+3",
+   "name": "Sweep Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-1",
+   "counterHit": "+17g",
+   "notes": [
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-db%2B3"
+  },
+  {
+   "id": "Hwoarang-db+4",
+   "input": "db+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "-8",
+   "counterHit": "-1",
+   "notes": [
+    "Transition to r20 RFS with F (-1/+3/+10)",
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-db%2B4"
+  },
+  {
+   "id": "Hwoarang-db+4,4",
+   "input": "db+4,4",
+   "name": "Ankle Biter > Crescent Kick",
+   "parentId": "Hwoarang-db+4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-1~+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+24a~+26a",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-db%2B4%2C4"
+  },
+  {
+   "id": "Hwoarang-df+1",
+   "input": "df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-df%2B1"
+  },
+  {
+   "id": "Hwoarang-df+1,3",
+   "input": "df+1,3",
+   "name": "Left Uppercut & Middle Kick",
+   "parentId": "Hwoarang-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Transition to LFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-df%2B1%2C3"
+  },
+  {
+   "id": "Hwoarang-df+2",
+   "input": "df+2",
+   "name": "Right Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+34a (+24)",
+   "counterHit": null,
+   "notes": [
+    "+4s on crouching normal hit",
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-df%2B2"
+  },
+  {
+   "id": "Hwoarang-df+3",
+   "input": "df+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-14~-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-4~-3",
+   "counterHit": null,
+   "notes": [
+    "Cancel and transition to r1 LFS with F_U_D at frame 20 of move startup",
+    "Power up if an attack is absorbed",
+    "Reversal Break",
+    "2 chip damage on block",
+    "-9 on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-df%2B3"
+  },
+  {
+   "id": "Hwoarang-df+3+4",
+   "input": "df+3+4",
+   "name": "Ignition Barrage",
+   "parentId": null,
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+4c",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Jails",
+    "5 chip damage on block",
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-df%2B3%2B4"
+  },
+  {
+   "id": "Hwoarang-df+3,4",
+   "input": "df+3,4",
+   "name": "Double Claymore",
+   "parentId": "Hwoarang-df+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+4a",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 7F delay",
+    "Move can be delayed by 5F",
+    "Input can be delayed by 7F",
+    "Power up if an attack is absorbed by previous hit",
+    "Reversal Break ?",
+    "4 chip damage on block",
+    "-9 on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-df%2B3%2C4"
+  },
+  {
+   "id": "Hwoarang-df+4",
+   "input": "df+4",
+   "name": "Middle Claymore",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-8~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+8~+9",
+   "counterHit": "+18a (+9)",
+   "notes": [
+    "Homing",
+    "Balcony Break on CH",
+    "Transition to RFF",
+    "Wall splats"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-df%2B4"
+  },
+  {
+   "id": "Hwoarang-f+1+2",
+   "input": "f+1+2",
+   "name": "Push Hands",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+2",
+   "counterHit": "+14",
+   "notes": [
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-f%2B1%2B2"
+  },
+  {
+   "id": "Hwoarang-f+2",
+   "input": "f+2",
+   "name": "Rusty Knife",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Transition to RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-f%2B2"
+  },
+  {
+   "id": "Hwoarang-f+2+3",
+   "input": "f+2+3",
+   "name": "Human Cannonball",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Break: 1+2",
+    "Opponent recovery on hit: FUFA, sideswap",
+    "Sideswap on break",
+    "Possible in RFF, LFS and RFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-f%2B2%2B3"
+  },
+  {
+   "id": "Hwoarang-f+3",
+   "input": "f+3",
+   "name": "Left Flamingo Feint",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to LFS",
+    "Sidesteps to the right",
+    "Can move forwards and backwards with F and B",
+    "Can sidestep with U and D",
+    "Cannot block or crouch in stance"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-f%2B3"
+  },
+  {
+   "id": "Hwoarang-f+3~3",
+   "input": "f+3~3",
+   "name": "Cheap Shot Snap Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+7a (-2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Sidesteps to the right"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-f%2B3~3"
+  },
+  {
+   "id": "Hwoarang-f+4",
+   "input": "f+4",
+   "name": "Right Hook Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+7~+13",
+    "value": 13,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+18g~+24g",
+   "counterHit": "+18~+24",
+   "notes": [
+    "+11~+17 guaranteed on CH depending on frame advantage",
+    "Transition to RFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-f%2B4"
+  },
+  {
+   "id": "Hwoarang-f,F+3",
+   "input": "f,F+3",
+   "name": "Spinning Axe Kick",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+6c",
+   "counterHit": null,
+   "notes": [
+    "Transition to RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-f%2CF%2B3"
+  },
+  {
+   "id": "Hwoarang-f,F+4",
+   "input": "f,F+4",
+   "name": "Peacekeeper",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+19a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a (+26)",
+    "Balcony Break",
+    "Also possible during RFF",
+    "Transition to RFF (does not transition on Heat activation or when using Heat Dash)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-f%2CF%2B4"
+  },
+  {
+   "id": "Hwoarang-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Flying Nerichagi",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+23a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "9 chip damage on block",
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Hwoarang-f,f,F+4",
+   "input": "f,f,F+4",
+   "name": "Torpedo Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "11 chip damage on block",
+    "Also possible during RFF",
+    "Sideswaps and leaves opponent backturned on hit",
+    "Transition to BT on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-f%2Cf%2CF%2B4"
+  },
+  {
+   "id": "Hwoarang-f,n,4",
+   "input": "f,n,4",
+   "name": "Right Flamingo Feint",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to RFS",
+    "Sidesteps to the left",
+    "Can move forwards and backwards with F and B",
+    "Can sidestep with U and D",
+    "Cannot block or crouch in stance"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-f%2Cn%2C4"
+  },
+  {
+   "id": "Hwoarang-f,n,d,df",
+   "input": "f,n,d,df",
+   "name": "Shark Step",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cannot be buffered",
+    "Stance moves can be buffered out of heat dash",
+    "Recovers in FC at frame 20",
+    "Cancel to sidestep with u",
+    "Cancel to block with b"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-f%2Cn%2Cd%2Cdf"
+  },
+  {
+   "id": "Hwoarang-f,n,df${justFrame}4",
+   "input": "f,n,df#4",
+   "name": "Lethal Sky Rocket",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+59a (+49)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "3 chip damage on block",
+    "Also possible during RFF.",
+    "The 4 input can be delayed up to 10 frames after df input during RFF."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-f%2Cn%2Cdf%24%7BjustFrame%7D4"
+  },
+  {
+   "id": "Hwoarang-H.2+3",
+   "input": "H.2+3",
+   "name": "Trinity Claymore",
+   "parentId": null,
+   "hitLevels": "m,(t),m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+11",
+    "value": 11,
+    "crouch": false
+   },
+   "damage": 88,
+   "hit": "+13d / +35d (+14)",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Balcony Break",
+    "Jails",
+    "Transition to +13d attack throw on hit",
+    "5 chip damage on block",
+    "Also possible during RFF and LFS",
+    "Transition to RFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-H.2%2B3"
+  },
+  {
+   "id": "Hwoarang-hFC.3",
+   "input": "hFC.3",
+   "name": "Crouch Spin Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [
+    "-6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-hFC.3"
+  },
+  {
+   "id": "Hwoarang-hFC.4",
+   "input": "hFC.4",
+   "name": "Crouch Shin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "-4c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-hFC.4"
+  },
+  {
+   "id": "Hwoarang-H.RFS.f+4",
+   "input": "H.RFS.f+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Remains in RFS",
+    "2 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-H.RFS.f%2B4"
+  },
+  {
+   "id": "Hwoarang-H.RFS.f+4,4",
+   "input": "H.RFS.f+4,4",
+   "name": null,
+   "parentId": "Hwoarang-H.RFS.f+4",
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+39a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st or 2nd hit",
+    "Transition to RFF",
+    "Consumes 300F of remaining Heat time",
+    "Interrupt with i3 from 1st block",
+    "2 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-H.RFS.f%2B4%2C4"
+  },
+  {
+   "id": "Hwoarang-Left throw",
+   "input": "Left throw",
+   "name": "Bring It On",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "-1d",
+   "counterHit": null,
+   "notes": [
+    "Break: 1",
+    "Opponent recovery on hit: FUFT off-axis to the left",
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-Left%20throw"
+  },
+  {
+   "id": "Hwoarang-LFS.1",
+   "input": "LFS.1",
+   "name": "Left Flamingo > Back Hand",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.1"
+  },
+  {
+   "id": "Hwoarang-LFS.1+2",
+   "input": "LFS.1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+4c",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.1%2B2"
+  },
+  {
+   "id": "Hwoarang-LFS.1+2,4",
+   "input": "LFS.1+2,4",
+   "name": "Spinning Axe Combo",
+   "parentId": "Hwoarang-LFS.1+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+5c",
+   "counterHit": "+28d",
+   "notes": [
+    "Spike",
+    "Combos from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.1%2B2%2C4"
+  },
+  {
+   "id": "Hwoarang-LFS.1+4",
+   "input": "LFS.1+4",
+   "name": "Power Blast",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 66,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 80,
+   "hit": "-2a~+1a",
+   "counterHit": null,
+   "notes": [
+    "Cancel with b,b"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.1%2B4"
+  },
+  {
+   "id": "Hwoarang-LFS.2",
+   "input": "LFS.2",
+   "name": "Right Backhand",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Transition to RFF",
+    "Links to 10-hit string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.2"
+  },
+  {
+   "id": "Hwoarang-LFS.2,2",
+   "input": "LFS.2,2",
+   "name": "2nd Hit",
+   "parentId": "Hwoarang-LFS.2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+4",
+   "counterHit": "+9",
+   "notes": [
+    "10-hit combo string",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.2%2C2"
+  },
+  {
+   "id": "Hwoarang-LFS.2,2,3",
+   "input": "LFS.2,2,3",
+   "name": "3rd Hit",
+   "parentId": "Hwoarang-LFS.2,2",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-6~-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "-3~+0",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "Combo from 2nd hit (1st active frame only)",
+    "Combo from 2nd CH",
+    "Interrupt from 2nd block with i3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.2%2C2%2C3"
+  },
+  {
+   "id": "Hwoarang-LFS.2,2,3,4",
+   "input": "LFS.2,2,3,4",
+   "name": "4th Hit",
+   "parentId": "Hwoarang-LFS.2,2,3",
+   "hitLevels": "m,h,h,L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.2%2C2%2C3%2C4"
+  },
+  {
+   "id": "Hwoarang-LFS.2,2,3,4,3",
+   "input": "LFS.2,2,3,4,3",
+   "name": "5th Hit",
+   "parentId": "Hwoarang-LFS.2,2,3,4",
+   "hitLevels": "m,h,h,L,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "-9",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "Interrupt from 4th block with i13"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.2%2C2%2C3%2C4%2C3"
+  },
+  {
+   "id": "Hwoarang-LFS.2,2,3,4,3,4",
+   "input": "LFS.2,2,3,4,3,4",
+   "name": "6th Hit",
+   "parentId": "Hwoarang-LFS.2,2,3,4,3",
+   "hitLevels": "m,h,h,L,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-21",
+    "value": -21,
+    "crouch": false
+   },
+   "damage": 54,
+   "hit": "-10",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "Combo from 5th hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.2%2C2%2C3%2C4%2C3%2C4"
+  },
+  {
+   "id": "Hwoarang-LFS.2,2,3,4,3,4,4",
+   "input": "LFS.2,2,3,4,3,4,4",
+   "name": "7th Hit",
+   "parentId": "Hwoarang-LFS.2,2,3,4,3,4",
+   "hitLevels": "m,h,h,L,m,m,l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-27",
+    "value": -27,
+    "crouch": false
+   },
+   "damage": 61,
+   "hit": "-16",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "Interrupt from 6th block with i18",
+    "Can be sidestepped"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.2%2C2%2C3%2C4%2C3%2C4%2C4"
+  },
+  {
+   "id": "Hwoarang-LFS.2,2,3,4,3,4,4,4",
+   "input": "LFS.2,2,3,4,3,4,4,4",
+   "name": "8th Hit",
+   "parentId": "Hwoarang-LFS.2,2,3,4,3,4,4",
+   "hitLevels": "m,h,h,L,m,m,l,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-28",
+    "value": -28,
+    "crouch": false
+   },
+   "damage": 71,
+   "hit": "+23a (+13)",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "Interrupt from 7th block with i3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.2%2C2%2C3%2C4%2C3%2C4%2C4%2C4"
+  },
+  {
+   "id": "Hwoarang-LFS.2,2,3,4,3,4,4,4,4",
+   "input": "LFS.2,2,3,4,3,4,4,4,4",
+   "name": "9th Hit",
+   "parentId": "Hwoarang-LFS.2,2,3,4,3,4,4,4",
+   "hitLevels": "m,h,h,L,m,m,l,h,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 106,
+   "hit": "-16",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "Airborne combo from 8th hit",
+    "Interrupt from 8th block with i33",
+    "Can be sidestepped"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.2%2C2%2C3%2C4%2C3%2C4%2C4%2C4%2C4"
+  },
+  {
+   "id": "Hwoarang-LFS.2,2,3,4,3,4,4,4,4,3",
+   "input": "LFS.2,2,3,4,3,4,4,4,4,3",
+   "name": "10th Hit",
+   "parentId": "Hwoarang-LFS.2,2,3,4,3,4,4,4,4",
+   "hitLevels": "m,h,h,L,m,m,l,h,m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 169,
+   "hit": "+4a (-6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "10-hit combo string",
+    "Airborne combo from 8th hit",
+    "Combo from 9th hit",
+    "Jail from 9th block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.2%2C2%2C3%2C4%2C3%2C4%2C4%2C4%2C4%2C3"
+  },
+  {
+   "id": "Hwoarang-LFS.3",
+   "input": "LFS.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-7",
+   "counterHit": "-2",
+   "notes": [
+    "Transition to r17 LFS with F (+2/+8/+13)",
+    "-7c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.3"
+  },
+  {
+   "id": "Hwoarang-LFS.3,2",
+   "input": "LFS.3,2",
+   "name": "Flamingo Siege Combo",
+   "parentId": "Hwoarang-LFS.3",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+1c",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH with 9?F delay",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.3%2C2"
+  },
+  {
+   "id": "Hwoarang-LFS.3,3",
+   "input": "LFS.3,3",
+   "name": "Flamingo Kick Combo Middle",
+   "parentId": "Hwoarang-LFS.3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+32d (+24)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH with 9?F delay",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.3%2C3"
+  },
+  {
+   "id": "Hwoarang-LFS.3+4",
+   "input": "LFS.3+4",
+   "name": "Flamingo Switch > Right Flamingo",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to RFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.3%2B4"
+  },
+  {
+   "id": "Hwoarang-LFS.3,4",
+   "input": "LFS.3,4",
+   "name": "Flamingo Side Kick > Right Hook Kick",
+   "parentId": "Hwoarang-LFS.3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+19g",
+   "counterHit": "+19",
+   "notes": [
+    "Transition to RFS",
+    "Combo from 1st CH with 9?F delay",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.3%2C4"
+  },
+  {
+   "id": "Hwoarang-LFS.3,f+4",
+   "input": "LFS.3,f+4",
+   "name": "Flamingo Side Kick > Backlash",
+   "parentId": "Hwoarang-LFS.3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+40a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH with 6?F delay",
+    "-1 on block on average. Frame advantage may range from -4~+2 on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.3%2Cf%2B4"
+  },
+  {
+   "id": "Hwoarang-LFS.4",
+   "input": "LFS.4",
+   "name": "Right Step Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+27a (+18)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Transition to RFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.4"
+  },
+  {
+   "id": "Hwoarang-LFS.4~3",
+   "input": "LFS.4~3",
+   "name": "Lightning Halberd",
+   "parentId": null,
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+24a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "7 chip damage on block",
+    "Jail from 1st block",
+    "i20 actual startup: cancel takes 5f",
+    "Input 4 on frame 1 to power up",
+    "45dmg on hit, 8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.4~3"
+  },
+  {
+   "id": "Hwoarang-LFS.b+1",
+   "input": "LFS.b+1",
+   "name": "Stealth Needle",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Sidesteps to the right"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.b%2B1"
+  },
+  {
+   "id": "Hwoarang-LFS.b+3",
+   "input": "LFS.b+3",
+   "name": "Left Thunderbolt",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+14",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Power up if an attack is absorbed",
+    "Reversal Break",
+    "9 chip damage on block",
+    "-8 on block",
+    "Transition to RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.b%2B3"
+  },
+  {
+   "id": "Hwoarang-LFS.b+4",
+   "input": "LFS.b+4",
+   "name": "Combat Middle",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Transition to RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.b%2B4"
+  },
+  {
+   "id": "Hwoarang-LFS.b+4,3",
+   "input": "LFS.b+4,3",
+   "name": "Flamingo Screw Kick",
+   "parentId": "Hwoarang-LFS.b+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+20a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH",
+    "Jail from 1st block",
+    "6 chip damage on block",
+    "Transition to RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.b%2B4%2C3"
+  },
+  {
+   "id": "Hwoarang-LFS.d+3",
+   "input": "LFS.d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [
+    "-6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.d%2B3"
+  },
+  {
+   "id": "Hwoarang-LFS.d+3,4",
+   "input": "LFS.d+3,4",
+   "name": "Flamingo Low Right",
+   "parentId": "Hwoarang-LFS.d+3",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "+8g~+10g",
+    "value": 10,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+14g~+16g",
+   "counterHit": "+19~+21",
+   "notes": [
+    "Combo from 1st hit with 1F delay",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F",
+    "Transition to RFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.d%2B3%2C4"
+  },
+  {
+   "id": "Hwoarang-LFS.d+4",
+   "input": "LFS.d+4",
+   "name": "Combat Low",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4",
+   "counterHit": "+14d",
+   "notes": [
+    "Transition to RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.d%2B4"
+  },
+  {
+   "id": "Hwoarang-LFS.df+3",
+   "input": "LFS.df+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "Cancel and transition to r1 LFS with F_U_D at frame 20 of move startup",
+    "Power up if an attack is absorbed",
+    "Reversal Break",
+    "2 chip damage on block",
+    "-9 on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.df%2B3"
+  },
+  {
+   "id": "Hwoarang-LFS.df+3,4",
+   "input": "LFS.df+3,4",
+   "name": "Flamingo Double Claymore",
+   "parentId": "Hwoarang-LFS.df+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 7F delay",
+    "Move can be delayed by 5F",
+    "Input can be delayed by 7F",
+    "Power up if an attack is absorbed by previous hit",
+    "Reversal Break ?",
+    "4 chip damage on block",
+    "-9 on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.df%2B3%2C4"
+  },
+  {
+   "id": "Hwoarang-LFS.f+3",
+   "input": "LFS.f+3",
+   "name": "Flamingo Rocket",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+26a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Heat Engager",
+    "Heat Dash +5, +36a (+26)",
+    "Remains in LFS (does not transition on Heat activation or when using Heat Dash)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.f%2B3"
+  },
+  {
+   "id": "Hwoarang-LFS.f+4",
+   "input": "LFS.f+4",
+   "name": "Spinning Hook Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+6",
+   "counterHit": "+16a (+7)",
+   "notes": [
+    "Homing",
+    "Balcony Break on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.f%2B4"
+  },
+  {
+   "id": "Hwoarang-LFS.uf+3",
+   "input": "LFS.uf+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "-7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.uf%2B3"
+  },
+  {
+   "id": "Hwoarang-LFS.uf+3+4",
+   "input": "LFS.uf+3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Jails from 1st block",
+    "Transition to LFS with F (-2/+9)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.uf%2B3%2B4"
+  },
+  {
+   "id": "Hwoarang-LFS.uf+3,4",
+   "input": "LFS.uf+3,4",
+   "name": null,
+   "parentId": "Hwoarang-LFS.uf+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+13",
+   "counterHit": null,
+   "notes": [
+    "Available on hit or block only",
+    "Jail from 1st block",
+    "Combo from 1st hit",
+    "Transition to RFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.uf%2B3%2C4"
+  },
+  {
+   "id": "Hwoarang-LFS.uf+3,4,3",
+   "input": "LFS.uf+3,4,3",
+   "name": "Flamingo Hunting Hawk",
+   "parentId": "Hwoarang-LFS.uf+3,4",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+0c",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.uf%2B3%2C4%2C3"
+  },
+  {
+   "id": "Hwoarang-LFS.uf+3+4,4",
+   "input": "LFS.uf+3+4,4",
+   "name": "Flamingo Flashing Trident",
+   "parentId": "Hwoarang-LFS.uf+3+4",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Transition to RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.uf%2B3%2B4%2C4"
+  },
+  {
+   "id": "Hwoarang-LFS.uf+4",
+   "input": "LFS.uf+4",
+   "name": "Switch Plasma Blade",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+32a (+22)",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-LFS.uf%2B4"
+  },
+  {
+   "id": "Hwoarang-qcb+3",
+   "input": "qcb+3",
+   "name": "Door Mat",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 11,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Break: 1",
+    "Opponent recovery on hit: FUFA, sideswap"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-qcb%2B3"
+  },
+  {
+   "id": "Hwoarang-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Sky Burial",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation and on hit",
+    "Restores recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage",
+    "Possible during RFF, LFS and RFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-R.df%2B1%2B2"
+  },
+  {
+   "id": "Hwoarang-RFF.1",
+   "input": "RFF.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Remains in RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.1"
+  },
+  {
+   "id": "Hwoarang-RFF.1,1",
+   "input": "RFF.1,1",
+   "name": "Migraine",
+   "parentId": "Hwoarang-RFF.1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 4F delay",
+    "Input can be delayed by 4F",
+    "Move can be delayed by 3F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.1%2C1"
+  },
+  {
+   "id": "Hwoarang-RFF.1+3",
+   "input": "RFF.1+3",
+   "name": "Jackknife",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Break: 1+2",
+    "Opponent recovery on hit: FUFA, sideswap"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.1%2B3"
+  },
+  {
+   "id": "Hwoarang-RFF.2",
+   "input": "RFF.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Remains in RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.2"
+  },
+  {
+   "id": "Hwoarang-RFF.2,1",
+   "input": "RFF.2,1",
+   "name": null,
+   "parentId": "Hwoarang-RFF.2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with 2F delay",
+    "Combo from 1st hit with 2F delay",
+    "Remains in RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.2%2C1"
+  },
+  {
+   "id": "Hwoarang-RFF.2,1,1",
+   "input": "RFF.2,1,1",
+   "name": "Big Fists",
+   "parentId": "Hwoarang-RFF.2,1",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 4F delay",
+    "Input can be delayed by 4F",
+    "Move can be delayed by 3F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.2%2C1%2C1"
+  },
+  {
+   "id": "Hwoarang-RFF.2,3",
+   "input": "RFF.2,3",
+   "name": "Hawk Strike",
+   "parentId": "Hwoarang-RFF.2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+20g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Forces crouch on hit",
+    "Combo from 1st hit with 2F delay",
+    "Input can be delayed by 2F",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.2%2C3"
+  },
+  {
+   "id": "Hwoarang-RFF.2,4",
+   "input": "RFF.2,4",
+   "name": null,
+   "parentId": "Hwoarang-RFF.2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+3g",
+   "counterHit": "+3",
+   "notes": [
+    "Jail from 1st block with 2F delay",
+    "Combo from 1st hit with 2F delay",
+    "Input can be delayed by 2F",
+    "Move cannot be delayed",
+    "Remains in RFF",
+    "Transition to RFS with F_B_D_U (+4/+16g/+16)",
+    "i14 RFS? guaranteed on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.2%2C4"
+  },
+  {
+   "id": "Hwoarang-RFF.2,4,3",
+   "input": "RFF.2,4,3",
+   "name": "Chainsaw Kick Combo",
+   "parentId": "Hwoarang-RFF.2,4",
+   "hitLevels": "h,h,M",
+   "lastHit": "M",
+   "startup": 10,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 35,
+   "hit": "+14d",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH with 2F delay",
+    "Move can be delayed by 10F",
+    "Remains in RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.2%2C4%2C3"
+  },
+  {
+   "id": "Hwoarang-RFF.2,4,4",
+   "input": "RFF.2,4,4",
+   "name": "Right Reverse Kick Combo",
+   "parentId": "Hwoarang-RFF.2,4",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+41a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 2nd block with no delay",
+    "Does not jail from 2nd hit",
+    "Combo from 2nd CH with 9F delay",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.2%2C4%2C4"
+  },
+  {
+   "id": "Hwoarang-RFF.3",
+   "input": "RFF.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.3"
+  },
+  {
+   "id": "Hwoarang-RFF.3+4",
+   "input": "RFF.3+4",
+   "name": "Motion Switch > Left Foot Forward",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to LFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.3%2B4"
+  },
+  {
+   "id": "Hwoarang-RFF.3,4",
+   "input": "RFF.3,4",
+   "name": "Volcannon",
+   "parentId": "Hwoarang-RFF.3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "+10g~+11g",
+    "value": 11,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+21g~+22g",
+   "counterHit": "+11~+12",
+   "notes": [
+    "Combo from 1st hit",
+    "Transition to RFS",
+    "Cancel and transition to r8? RFS with F (-12/-1)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.3%2C4"
+  },
+  {
+   "id": "Hwoarang-RFF.3~4",
+   "input": "RFF.3~4",
+   "name": "Backlash",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 27,
+   "block": {
+    "raw": "+4~+7",
+    "value": 7,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+46a~+49",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Homing",
+    "Balcony Break",
+    "Clean hit, 35dmg",
+    "Input 4 on frames 1~4",
+    "10 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.3~4"
+  },
+  {
+   "id": "Hwoarang-RFF.4",
+   "input": "RFF.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Remains in RFF",
+    "Transition to RFS with F_B_D_U (+4/+16g/+16)",
+    "i13 RFS followups guaranteed on CH?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.4"
+  },
+  {
+   "id": "Hwoarang-RFF.4,3",
+   "input": "RFF.4,3",
+   "name": "Chainsaw Kick",
+   "parentId": "Hwoarang-RFF.4",
+   "hitLevels": "h,M",
+   "lastHit": "M",
+   "startup": 12,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 29,
+   "hit": "+14d",
+   "counterHit": null,
+   "notes": [
+    "Remains in RFF",
+    "Combo from 1st CH with 2F delay",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.4%2C3"
+  },
+  {
+   "id": "Hwoarang-RFF.4,4",
+   "input": "RFF.4,4",
+   "name": "Right Reverse Kick",
+   "parentId": "Hwoarang-RFF.4",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+41a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 1st block with no delay",
+    "Combo from 1st CH with 9F delay",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.4%2C4"
+  },
+  {
+   "id": "Hwoarang-RFF.b+1",
+   "input": "RFF.b+1",
+   "name": "Left Back Elbow",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+6",
+   "counterHit": "+14c",
+   "notes": [
+    "Elbow",
+    "Has good left sidestep tracking"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.b%2B1"
+  },
+  {
+   "id": "Hwoarang-RFF.b+2",
+   "input": "RFF.b+2",
+   "name": "Blast Fist",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+4~+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+6c~+7c",
+   "counterHit": "+25d~+26d",
+   "notes": [
+    "5 chip damage on block",
+    "Remains in RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.b%2B2"
+  },
+  {
+   "id": "Hwoarang-RFF.b+3",
+   "input": "RFF.b+3",
+   "name": "Nose Bleeder",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+1",
+   "counterHit": "+50a",
+   "notes": [
+    "Sidesteps to the right"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.b%2B3"
+  },
+  {
+   "id": "Hwoarang-RFF.b+4",
+   "input": "RFF.b+4",
+   "name": "Spin Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+12g",
+   "counterHit": "+13c",
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.b%2B4"
+  },
+  {
+   "id": "Hwoarang-RFF.d+3",
+   "input": "RFF.d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Transition to BT",
+    "+0c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.d%2B3"
+  },
+  {
+   "id": "Hwoarang-RFF.d+3+4",
+   "input": "RFF.d+3+4",
+   "name": "Heel Screw",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+5",
+   "counterHit": "+15g",
+   "notes": [
+    "Remains in RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.d%2B3%2B4"
+  },
+  {
+   "id": "Hwoarang-RFF.d+3,4",
+   "input": "RFF.d+3,4",
+   "name": "Triumph Low Right",
+   "parentId": "Hwoarang-RFF.d+3",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "+8g~+10g",
+    "value": 10,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+14g~+16g",
+   "counterHit": "+19~+21",
+   "notes": [
+    "Combo from 1st hit",
+    "Transition to RFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.d%2B3%2C4"
+  },
+  {
+   "id": "Hwoarang-RFF.df+2+3",
+   "input": "RFF.df+2+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "Power up if an attack is absorbed",
+    "Reversal Break",
+    "2 chip damage on block",
+    "-9 on block",
+    "Cancel and transition to r1 LFS with F_U_D at frame 20 of move startup"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.df%2B2%2B3"
+  },
+  {
+   "id": "Hwoarang-RFF.df+2+3,4",
+   "input": "RFF.df+2+3,4",
+   "name": "Double Claymore",
+   "parentId": "Hwoarang-RFF.df+2+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Power up if an attack is absorbed by previous hit",
+    "Reversal Break ?",
+    "4 chip damage on block",
+    "-9 on block",
+    "Combo from 1st hit with 7F delay",
+    "Move can be delayed by 5F",
+    "Input can be delayed by 7F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.df%2B2%2B3%2C4"
+  },
+  {
+   "id": "Hwoarang-RFF.df+3",
+   "input": "RFF.df+3",
+   "name": "Black Kite",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Remains in RFF (transitions to LFF on Heat activation or when using Heat Dash)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.df%2B3"
+  },
+  {
+   "id": "Hwoarang-RFF.df+4",
+   "input": "RFF.df+4",
+   "name": "Right Sidekick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+1g",
+   "counterHit": "+1",
+   "notes": [
+    "Remains in RFF",
+    "Transition to RFS with F_B_D_U (+4/+13g/+13)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.df%2B4"
+  },
+  {
+   "id": "Hwoarang-RFF.f+1",
+   "input": "RFF.f+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.f%2B1"
+  },
+  {
+   "id": "Hwoarang-RFF.f+1,2",
+   "input": "RFF.f+1,2",
+   "name": "Left Right Combo",
+   "parentId": "Hwoarang-RFF.f+1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block with 4F delay",
+    "Combo from 1st hit with 4F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.f%2B1%2C2"
+  },
+  {
+   "id": "Hwoarang-RFF.f+3",
+   "input": "RFF.f+3",
+   "name": "Cheap Shot",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+12~+15",
+    "value": 15,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+23~+26",
+   "counterHit": null,
+   "notes": [
+    "Transition to LFS",
+    "Transition to r44? BT with B (-11~-8/+0~+3)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.f%2B3"
+  },
+  {
+   "id": "Hwoarang-RFF.f+4",
+   "input": "RFF.f+4",
+   "name": "Right Flamingo Feint",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to RFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.f%2B4"
+  },
+  {
+   "id": "Hwoarang-RFF.f+4~4",
+   "input": "RFF.f+4~4",
+   "name": "Plasma Blade",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+41a (+31)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Remains in RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.f%2B4~4"
+  },
+  {
+   "id": "Hwoarang-RFF.f,F+3",
+   "input": "RFF.f,F+3",
+   "name": "Hunting Heel",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 22,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+19d",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFF.f%2CF%2B3"
+  },
+  {
+   "id": "Hwoarang-RFS.1",
+   "input": "RFS.1",
+   "name": "Left Punch",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Links to 10-hit string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.1"
+  },
+  {
+   "id": "Hwoarang-RFS.2",
+   "input": "RFS.2",
+   "name": "Right Flamingo > Back Hand",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Transition to RFF",
+    "Links to RFF.2 extensions"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.2"
+  },
+  {
+   "id": "Hwoarang-RFS.3",
+   "input": "RFS.3",
+   "name": "Left Step Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+27a (+18)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Transition to LFS",
+    "Sidesteps to the left",
+    "7 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.3"
+  },
+  {
+   "id": "Hwoarang-RFS.3+4",
+   "input": "RFS.3+4",
+   "name": "Flamingo Switch > Left Flamingo",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to LFS",
+    "r24 LFS when canceling to movement in LFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.3%2B4"
+  },
+  {
+   "id": "Hwoarang-RFS.3~4",
+   "input": "RFS.3~4",
+   "name": "Flying Eagle",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+42a (+16)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 1st block",
+    "9 chip damage on block in heat",
+    "Input 4 on frames 1 to 7",
+    "Input 4 on frame 1 to power up",
+    "37dmg on hit, +1 on block",
+    "14 chip damage on block in heat",
+    "+26a (+16) on 2nd hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.3~4"
+  },
+  {
+   "id": "Hwoarang-RFS.4",
+   "input": "RFS.4",
+   "name": "Right Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Transition to RFF",
+    "5 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.4"
+  },
+  {
+   "id": "Hwoarang-RFS.4,3",
+   "input": "RFS.4,3",
+   "name": "Double Phalanx",
+   "parentId": "Hwoarang-RFS.4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+25a (+16)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Transition to LFS",
+    "Combo from 1st CH with 1F delay",
+    "Combo from 1st hit during heat",
+    "Does not combo when 3 is input on frame 14 or 15 (bug)",
+    "Move cannot be interrupted",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F",
+    "4 chip damage on block in heat",
+    "Consumes 180F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.4%2C3"
+  },
+  {
+   "id": "Hwoarang-RFS.b+3",
+   "input": "RFS.b+3",
+   "name": "Left Heel Lance",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +42a (+27)",
+    "6 chip damage on block in heat",
+    "Recovers 6F faster on hit (t42 r25)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.b%2B3"
+  },
+  {
+   "id": "Hwoarang-RFS.b+4",
+   "input": "RFS.b+4",
+   "name": "Right Thunderbolt",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+14g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "-8 block advantage and 9 chip damage on block after attack absorption",
+    "6 chip damage on block in heat",
+    "Recovers 5F slower on block (t54 r32)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.b%2B4"
+  },
+  {
+   "id": "Hwoarang-RFS.d+3",
+   "input": "RFS.d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "-5",
+   "counterHit": "+2",
+   "notes": [
+    "Transition to RFF",
+    "3 chip damage on block in heat",
+    "cs10~19 crush state when canceled into followup"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.d%2B3"
+  },
+  {
+   "id": "Hwoarang-RFS.d+3,3",
+   "input": "RFS.d+3,3",
+   "name": "Teaser",
+   "parentId": "Hwoarang-RFS.d+3",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+34a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH with 4F delay",
+    "Opponent can buffer crouch assist on 1st normal hit (Input moves with df_d_db inputs)",
+    "Interrupt with i9 from 1st block",
+    "Whiffs vs SSR from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 4F",
+    "11 chip damage on block",
+    "14 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.d%2B3%2C3"
+  },
+  {
+   "id": "Hwoarang-RFS.d+4",
+   "input": "RFS.d+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+7c",
+   "counterHit": null,
+   "notes": [
+    "Transition to RFF",
+    "Stagger low",
+    "4 chip damage on block during Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.d%2B4"
+  },
+  {
+   "id": "Hwoarang-RFS.d+4,3",
+   "input": "RFS.d+4,3",
+   "name": null,
+   "parentId": "Hwoarang-RFS.d+4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "-1 / +20a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Airborne combo from 1st CH or 1st normal hit during Heat (+20a (+13))",
+    "3 chip damage on block during Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.d%2B4%2C3"
+  },
+  {
+   "id": "Hwoarang-RFS.d+4,3,4",
+   "input": "RFS.d+4,3,4",
+   "name": "Predator Bardiche",
+   "parentId": "Hwoarang-RFS.d+4,3",
+   "hitLevels": "L,h,h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 65,
+   "hit": "+28a (+2) / +10a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH",
+    "Airborne combo from 1st CH (+10a (+9))",
+    "Interrupt with i4 from 2nd block",
+    "Power up in Heat: 25dmg and 7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.d%2B4%2C3%2C4"
+  },
+  {
+   "id": "Hwoarang-RFS.d+4,H.3",
+   "input": "RFS.d+4,H.3",
+   "name": null,
+   "parentId": "Hwoarang-RFS.d+4",
+   "hitLevels": "L",
+   "lastHit": null,
+   "startup": 20,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Consumes 600F of remaining Heat time",
+    "Airborne combo from 1st hit in heat (+20a (+13))",
+    "3 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.d%2B4%2CH.3"
+  },
+  {
+   "id": "Hwoarang-RFS.d+4,H.3,4",
+   "input": "RFS.d+4,H.3,4",
+   "name": null,
+   "parentId": "Hwoarang-RFS.d+4,H.3",
+   "hitLevels": "L",
+   "lastHit": null,
+   "startup": 20,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd hit",
+    "Airborne combo from 1st hit (+10a (+9))",
+    "Interrupt with i4 from 2nd block",
+    "9 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.d%2B4%2CH.3%2C4"
+  },
+  {
+   "id": "Hwoarang-RFS.df+4",
+   "input": "RFS.df+4",
+   "name": "Snap Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+8c",
+   "counterHit": "+26a",
+   "notes": [
+    "4 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.df%2B4"
+  },
+  {
+   "id": "Hwoarang-RFS.f+3",
+   "input": "RFS.f+3",
+   "name": "Screw Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+5",
+   "counterHit": "+15a (+6)",
+   "notes": [
+    "Homing",
+    "5 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.f%2B3"
+  },
+  {
+   "id": "Hwoarang-RFS.f+4",
+   "input": "RFS.f+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 8,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+2",
+   "counterHit": "+5",
+   "notes": [
+    "Jail from 1st block",
+    "+6 on 2nd CH",
+    "Remains in RFS",
+    "Power up during Heat (Loses CH launch property)",
+    "t40 r22 when canceling to movement in RFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.f%2B4"
+  },
+  {
+   "id": "Hwoarang-RFS.f+4,4",
+   "input": "RFS.f+4,4",
+   "name": "Right Viper Combo > Right Sword",
+   "parentId": "Hwoarang-RFS.f+4",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 8,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+75a (+59)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st or 2nd CH",
+    "+39a on hit during heat",
+    "Interrupt with i3 from 1st block",
+    "Transition to RFF",
+    "2 chip damage on block during Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.f%2B4%2C4"
+  },
+  {
+   "id": "Hwoarang-RFS.u+4",
+   "input": "RFS.u+4",
+   "name": "Raptor Claw",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 25,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Transition to RFF",
+    "Link to LFF.(4,4,4),4 extension",
+    "5 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.u%2B4"
+  },
+  {
+   "id": "Hwoarang-RFS.u+4,4",
+   "input": "RFS.u+4,4",
+   "name": "Right Kicks > Raptor Combo",
+   "parentId": "Hwoarang-RFS.u+4",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 25,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+10cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Combo from 3rd hit with 3F delay",
+    "Input can be delayed by 3F",
+    "Move cannot be delayed",
+    "6 chip damage on block",
+    "Forces tech back roll on hit",
+    "Alternate input:(RFS.u+4),4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.u%2B4%2C4"
+  },
+  {
+   "id": "Hwoarang-RFS.uf+3",
+   "input": "RFS.uf+3",
+   "name": "Flamingo Hunting Heel",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 24,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+19d",
+   "counterHit": null,
+   "notes": [
+    "6 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.uf%2B3"
+  },
+  {
+   "id": "Hwoarang-RFS.uf+4",
+   "input": "RFS.uf+4",
+   "name": "Air Blade",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+30a (+20)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Transition to RFF",
+    "6 chip damage on block in heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-RFS.uf%2B4"
+  },
+  {
+   "id": "Hwoarang-Right throw",
+   "input": "Right throw",
+   "name": "Dead-End",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+8d",
+   "counterHit": null,
+   "notes": [
+    "Break: 2",
+    "Opponent recovery on hit: FDFT off-axis to the right",
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-Right%20throw"
+  },
+  {
+   "id": "Hwoarang-SS.3",
+   "input": "SS.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "-1",
+   "counterHit": "+5s",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-SS.3"
+  },
+  {
+   "id": "Hwoarang-SS.3,3",
+   "input": "SS.3,3",
+   "name": "Eruption",
+   "parentId": "Hwoarang-SS.3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+14g",
+   "counterHit": "+14",
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 1st hit",
+    "+34a (+27) on 1st CH",
+    "Transition to LFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-SS.3%2C3"
+  },
+  {
+   "id": "Hwoarang-SS.4",
+   "input": "SS.4",
+   "name": "Spinning Trip Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 19,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+5c",
+   "counterHit": "+31a",
+   "notes": [
+    "Transition to RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-SS.4"
+  },
+  {
+   "id": "Hwoarang-u+2",
+   "input": "u+2",
+   "name": "Knife Hand Strike",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+15g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Homing",
+    "Also possible during RFF",
+    "Sidesteps to the left",
+    "Wall splats"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-u%2B2"
+  },
+  {
+   "id": "Hwoarang-u+3",
+   "input": "u+3",
+   "name": "Jump Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+44a (+38)",
+   "counterHit": null,
+   "notes": [
+    "Also possible during RFF",
+    "Transition to LFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-u%2B3"
+  },
+  {
+   "id": "Hwoarang-u+3+4",
+   "input": "u+3+4",
+   "name": "Bloody Guillotine",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 25,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+24a",
+   "counterHit": null,
+   "notes": [
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-u%2B3%2B4"
+  },
+  {
+   "id": "Hwoarang-u+4",
+   "input": "u+4",
+   "name": "Scorpion Side Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+11g",
+   "counterHit": "+11",
+   "notes": [
+    "Also possible during RFF",
+    "Transition to RFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-u%2B4"
+  },
+  {
+   "id": "Hwoarang-ub+4",
+   "input": "ub+4",
+   "name": "Fade-Away Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+10",
+   "counterHit": null,
+   "notes": [
+    "Opponent recovers non-guarding on hit (situational guaranteed follow-up)",
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-ub%2B4"
+  },
+  {
+   "id": "Hwoarang-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Leg Hook Throw",
+   "parentId": null,
+   "hitLevels": "th(h)",
+   "lastHit": "th(h)",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Break: 1+2",
+    "Opponent recovery on hit: FUFA",
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-uf%2B1%2B2"
+  },
+  {
+   "id": "Hwoarang-uf+2",
+   "input": "uf+2",
+   "name": "Bone Stinger",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 26,
+   "block": {
+    "raw": "+5c",
+    "value": 5,
+    "crouch": true
+   },
+   "damage": 22,
+   "hit": "+6c",
+   "counterHit": "+28d",
+   "notes": [
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-uf%2B2"
+  },
+  {
+   "id": "Hwoarang-uf+3",
+   "input": "uf+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "-7",
+   "counterHit": null,
+   "notes": [
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-uf%2B3"
+  },
+  {
+   "id": "Hwoarang-uf+3+4",
+   "input": "uf+3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Also possible during RFF",
+    "Transition to LFS with F (-2/+9)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-uf%2B3%2B4"
+  },
+  {
+   "id": "Hwoarang-uf+3,4",
+   "input": "uf+3,4",
+   "name": null,
+   "parentId": "Hwoarang-uf+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+13",
+   "counterHit": null,
+   "notes": [
+    "Available on hit or block only",
+    "Jail from 1st block",
+    "Combo from 1st hit",
+    "Also possible during RFF",
+    "Transition to RFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-uf%2B3%2C4"
+  },
+  {
+   "id": "Hwoarang-uf+3,4,3",
+   "input": "uf+3,4,3",
+   "name": "Hunting Hawk",
+   "parentId": "Hwoarang-uf+3,4",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+0c",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-uf%2B3%2C4%2C3"
+  },
+  {
+   "id": "Hwoarang-uf+3+4,4",
+   "input": "uf+3+4,4",
+   "name": "Flashing Trident",
+   "parentId": "Hwoarang-uf+3+4",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Also possible during RFF",
+    "Transition to RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-uf%2B3%2B4%2C4"
+  },
+  {
+   "id": "Hwoarang-uf+4",
+   "input": "uf+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 22,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Also possible during RFF",
+    "Transition to RFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-uf%2B4"
+  },
+  {
+   "id": "Hwoarang-uf+4,4",
+   "input": "uf+4,4",
+   "name": null,
+   "parentId": "Hwoarang-uf+4",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Also possible during RFF",
+    "Transition to RFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-uf%2B4%2C4"
+  },
+  {
+   "id": "Hwoarang-uf+4,4,4",
+   "input": "uf+4,4,4",
+   "name": "Air Raid",
+   "parentId": "Hwoarang-uf+4,4",
+   "hitLevels": "h,m,L",
+   "lastHit": "L",
+   "startup": 22,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH",
+    "Also possible during RFF",
+    "Transition to RFS",
+    "Third hit is not low parryable if the first two hits connect. Parryable if the first two hits whiff."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-uf%2B4%2C4%2C4"
+  },
+  {
+   "id": "Hwoarang-uf,n,4",
+   "input": "uf,n,4",
+   "name": "Delayed Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+32a (+22)",
+   "counterHit": null,
+   "notes": [
+    "Also possible during RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-uf%2Cn%2C4"
+  },
+  {
+   "id": "Hwoarang-ws1",
+   "input": "ws1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-ws1"
+  },
+  {
+   "id": "Hwoarang-ws1,4",
+   "input": "ws1,4",
+   "name": "Twin Mustang",
+   "parentId": "Hwoarang-ws1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Transition to RFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-ws1%2C4"
+  },
+  {
+   "id": "Hwoarang-ws2",
+   "input": "ws2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+4s",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-ws2"
+  },
+  {
+   "id": "Hwoarang-ws2,3",
+   "input": "ws2,3",
+   "name": "Chonsan Spin",
+   "parentId": "Hwoarang-ws2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+72a (+56) / +10",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit",
+    "+72a (+56) from 1st hit",
+    "Balcony Break from 1st hit",
+    "Transition to LFS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-ws2%2C3"
+  },
+  {
+   "id": "Hwoarang-ws3",
+   "input": "ws3",
+   "name": "Iron Heel",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+14c",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-ws3"
+  },
+  {
+   "id": "Hwoarang-ws3+4",
+   "input": "ws3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Alternate input: f,n,d,df+3+4 (CD.3+4)",
+    "Transition to BT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-ws3%2B4"
+  },
+  {
+   "id": "Hwoarang-ws3+4,3",
+   "input": "ws3+4,3",
+   "name": "Spinning Scythe > Axe Heel",
+   "parentId": "Hwoarang-ws3+4",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+5c~+10c",
+   "counterHit": "+29d",
+   "notes": [
+    "Combo from 1st hit with 7F delay",
+    "Input can be delayed by 7F",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-ws3%2B4%2C3"
+  },
+  {
+   "id": "Hwoarang-ws4",
+   "input": "ws4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-ws4"
+  },
+  {
+   "id": "Hwoarang-ws4,4",
+   "input": "ws4,4",
+   "name": "Tsunami Kick",
+   "parentId": "Hwoarang-ws4",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 11,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+4c",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 1st hit",
+    "Recovers 3 frames faster on hit (r21 t52)",
+    "Transition to RFF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-ws4%2C4"
+  }
+ ]
+}

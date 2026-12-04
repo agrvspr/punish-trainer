@@ -1,0 +1,4043 @@
+{
+ "character": "Steve",
+ "slug": "steve",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "EXD.1+2",
+   "input": "EXD.1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#EXD.1%2B2"
+  },
+  {
+   "id": "EXD.1+2,1+2",
+   "input": "EXD.1+2,1+2",
+   "name": null,
+   "parentId": "EXD.1+2",
+   "hitLevels": "m,m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Jail from 1st block?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#EXD.1%2B2%2C1%2B2"
+  },
+  {
+   "id": "EXD.1+2,1+2,1+2",
+   "input": "EXD.1+2,1+2,1+2",
+   "name": null,
+   "parentId": "EXD.1+2,1+2",
+   "hitLevels": "m,m,m,m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Jail from 1st block?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#EXD.1%2B2%2C1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Steve-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-1"
+  },
+  {
+   "id": "Steve-1,1",
+   "input": "1,1",
+   "name": "Double Jab",
+   "parentId": "Steve-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 4F delay",
+    "Jails from 1st block with 2F delay",
+    "Move can be delayed by 4F",
+    "Transition to LWV with 3 (-6/+0)",
+    "Transition to RWV with 4 (-6/+0)",
+    "Transition to SWY with b+3_4 (-6/+0)",
+    "Transition to r20? DCK with f+3_4 (-2/+4)",
+    "r22? DCK FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-1%2C1"
+  },
+  {
+   "id": "Steve-1,1,2",
+   "input": "1,1,2",
+   "name": "Lightning Combo",
+   "parentId": "Steve-1,1",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 3F delay",
+    "Jail from 1st block with 3F delay",
+    "Move can be delayed by 3F",
+    "Transition to LWV with 3 (-5/+6)",
+    "Transition to RWV with 4 (-5/+6)",
+    "Transition to SWY with b+3_4 (-5/+6)",
+    "Transition to r20? DCK with f+3_4 (-3/+8)",
+    "r22? DCK FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-1%2C1%2C2"
+  },
+  {
+   "id": "Steve-1,1,d+1",
+   "input": "1,1,d+1",
+   "name": "Double Jab > Body Blow",
+   "parentId": "Steve-1,1",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+0",
+   "counterHit": "+5",
+   "notes": [
+    "Transition to r18? FLK with b (+0/+6/+11)",
+    "r18? FLK FC cancel?",
+    "Interrupt with i6 from 1st block",
+    "Move can be delayed by 3F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-1%2C1%2Cd%2B1"
+  },
+  {
+   "id": "Steve-1+2",
+   "input": "1+2",
+   "name": "Sonic Fang",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+18a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-1%2B2"
+  },
+  {
+   "id": "Steve-1,2",
+   "input": "1,2",
+   "name": "Left Right",
+   "parentId": "Steve-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Jail from 1st block",
+    "Transition to LWV with 3 (-4/+7)",
+    "Transition to RWV with 4 (-4/+7)",
+    "Transition to SWY with b+3_4 (-4/+7)",
+    "Transition to r20? DCK with f+3_4 (-2/+9)",
+    "r22? DCK FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-1%2C2"
+  },
+  {
+   "id": "Steve-1,2,1",
+   "input": "1,2,1",
+   "name": null,
+   "parentId": "Steve-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH or 2nd CH",
+    "Jail from 1st block",
+    "Transition to r19? PAB with f (-2/+4)",
+    "Transition to r18? FLK with b (-1/+5)",
+    "r18? PAB/FLK FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-1%2C2%2C1"
+  },
+  {
+   "id": "Steve-1,2,1,2",
+   "input": "1,2,1,2",
+   "name": "British Edge Combo",
+   "parentId": "Steve-1,2,1",
+   "hitLevels": "h,h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+16a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 3rd CH",
+    "Move cannot be interrupted",
+    "Transition to LWV with 3 (-6/+20a (+11))",
+    "Transition to RWV with 4 (-6/+20a (+11))",
+    "Transition to SWY with b+3_4 (-6/+20a (+11))",
+    "Transition to r20? DCK with f+3_4 (-4/+22a (+13))",
+    "r22? DCK FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-1%2C2%2C1%2C2"
+  },
+  {
+   "id": "Steve-1,2,1,d+2",
+   "input": "1,2,1,d+2",
+   "name": "British Edge Combo 2",
+   "parentId": "Steve-1,2,1",
+   "hitLevels": "h,h,h,l",
+   "lastHit": "l",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 49,
+   "hit": "+1c",
+   "counterHit": "+14d",
+   "notes": [
+    "Transition to r30 FC with d_db",
+    "Interrupt with i9 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-1%2C2%2C1%2Cd%2B2"
+  },
+  {
+   "id": "Steve-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Steve-1+2+4",
+   "input": "1+2+4",
+   "name": "Taunt",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-1%2B2%2B4"
+  },
+  {
+   "id": "Steve-1+3",
+   "input": "1+3",
+   "name": "Gut Wrencher",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "Opponent left FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-1%2B3"
+  },
+  {
+   "id": "Steve-1,d+1",
+   "input": "1,d+1",
+   "name": "Jab > Body Blow",
+   "parentId": "Steve-1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+0",
+   "counterHit": "+5",
+   "notes": [
+    "Transition to r18? FLK with b (+0/+6/+11)",
+    "r18? FLK FC cancel?",
+    "Interrupt with i7 from 1st block",
+    "Move can be delayed by 3F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-1%2Cd%2B1"
+  },
+  {
+   "id": "Steve-2",
+   "input": "2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-2"
+  },
+  {
+   "id": "Steve-2,1",
+   "input": "2,1",
+   "name": null,
+   "parentId": "Steve-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Jail from 1st block",
+    "Transition to r15? PAB with f (+2/+13g/+13)",
+    "Transition to r14? FLK with b (+3/+14g/+14)",
+    "r14? PAB/FLK FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-2%2C1"
+  },
+  {
+   "id": "Steve-2,1,2",
+   "input": "2,1,2",
+   "name": "Vanguard Rush",
+   "parentId": "Steve-2,1",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+13a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 3?F delay",
+    "Interrupt with i6 from 1st block",
+    "Move can be delayed by 10?F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-2%2C1%2C2"
+  },
+  {
+   "id": "Steve-2,2",
+   "input": "2,2",
+   "name": "Cromwell Combination",
+   "parentId": "Steve-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit",
+    "Interrupt with i2 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-2%2C2"
+  },
+  {
+   "id": "Steve-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-2%2B3"
+  },
+  {
+   "id": "Steve-2+4",
+   "input": "2+4",
+   "name": "Brain Pulverizer",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Floor Break",
+    "Throw break 1 or 2",
+    "Sideswitch",
+    "Opponent left FDFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-2%2B4"
+  },
+  {
+   "id": "Steve-3",
+   "input": "3",
+   "name": "Ducking Left",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Actionable for 21F",
+    "Transition to r15 SWY with b+3_4 after 7F with 14F delay",
+    "Transition to r1 DCK with f+3_4 after 7F with 14F delay",
+    "Transition to r8 RWV with d+3_4 (steps right) after 20F",
+    "Can cancel into r1 block when transitioning from attacks that transition to LWV",
+    "SWY transition notes:",
+    "Transition is t45? r15 cs1~36? and actionable for 21F.",
+    "Can transition from SWY into LWV/RWV after 10F with 10F delay?",
+    "Can transition from SWY into DCK after 25F",
+    "DCK transition notes:",
+    "Transition is t60? r15 cs1~35? and actionable for 35F.",
+    "Can transition from DCK into LWV/RWV after 25?F",
+    "Can transition from DCK into SWY after 35?F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-3"
+  },
+  {
+   "id": "Steve-3+4",
+   "input": "3+4",
+   "name": "Quick Spin",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition into ALB",
+    "Transition to r10 PAB with F after 20F",
+    "Transition into i13 ALB.d_u with d_u after 24F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-3%2B4"
+  },
+  {
+   "id": "Steve-4",
+   "input": "4",
+   "name": "Ducking Right",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Actionable for 21F",
+    "Transition to r15 SWY with b+3_4 after 7F with 14F delay",
+    "Transition to r1 DCK with f+3_4 after 7F with 14F delay",
+    "Transition to r8 LWV with u+3_4 (steps left) after 20F",
+    "Can cancel into r1 block when transitioning from attacks that transition to RWV",
+    "SWY transition notes:",
+    "Transition is t45? r15 cs1~36? and actionable for 21F.",
+    "Can transition from SWY into LWV/RWV after 10F with 10F delay?",
+    "Can transition from SWY into DCK after 25F",
+    "DCK transition notes:",
+    "Transition is t60? r15 cs1~35? and actionable for 35F.",
+    "Can transition from DCK into LWV/RWV after 25?F",
+    "Can transition from DCK into SWY after 35?F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-4"
+  },
+  {
+   "id": "Steve-after-2steps+1",
+   "input": "after_2steps+1",
+   "name": "Sliding Low Punch",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+17d",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-after-2steps%2B1"
+  },
+  {
+   "id": "Steve-ALB.2",
+   "input": "ALB.2",
+   "name": "Cyclone Punch",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+16a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash (+36a (+26))",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-ALB.2"
+  },
+  {
+   "id": "Steve-ALB.d",
+   "input": "ALB.d",
+   "name": "Cyclone Left (Right)",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": 13,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to r10 PAB with F after 20F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-ALB.d"
+  },
+  {
+   "id": "Steve-ALB.d,1",
+   "input": "ALB.d,1",
+   "name": "Double Cyclone Punch",
+   "parentId": "Steve-ALB.d",
+   "hitLevels": "sp,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+16a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "ALB.d_u takes 37 frames, effective startup is i49~50"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-ALB.d%2C1"
+  },
+  {
+   "id": "Steve-ALB.d+2",
+   "input": "ALB.d+2",
+   "name": "Cyclone Knee Clip",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 34,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+1c",
+   "counterHit": "+14d",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-ALB.d%2B2"
+  },
+  {
+   "id": "Steve-ALB.d,d+1",
+   "input": "ALB.d,d+1",
+   "name": "Double Cyclone Knee Punch",
+   "parentId": "Steve-ALB.d",
+   "hitLevels": "sp,l",
+   "lastHit": "l",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+14d",
+   "counterHit": null,
+   "notes": [
+    "ALB.d_u takes 37 frames, effective startup time is i59~60"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-ALB.d%2Cd%2B1"
+  },
+  {
+   "id": "Steve-b+1",
+   "input": "b+1",
+   "name": "Quick Hook",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+2",
+   "counterHit": "[[Steve_combos#Staples|+61a]]",
+   "notes": [
+    "Transition to FLK r16 with B (-1/+10/+69)",
+    "Cannot block i12 on block (must cancel into FC to block)",
+    "Recovers 5F faster on hit (t38 r24)",
+    "4f timestop on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-b%2B1"
+  },
+  {
+   "id": "Steve-b+1+2",
+   "input": "b+1+2",
+   "name": "Fox Fury",
+   "parentId": null,
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+19d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 1st attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-b%2B1%2B2"
+  },
+  {
+   "id": "Steve-b+1,2",
+   "input": "b+1,2",
+   "name": "Quick Draw",
+   "parentId": "Steve-b+1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Strong Aerial Tailspin",
+    "Transition to LNH",
+    "Combo from 1st hit",
+    "Interrupt with i1 from 1st block",
+    "Transition to standing r34 with b (-1/+4)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-b%2B1%2C2"
+  },
+  {
+   "id": "Steve-b+1,2~1",
+   "input": "b+1,2~1",
+   "name": "Swindler",
+   "parentId": "Steve-b+1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+4",
+   "counterHit": "+63a",
+   "notes": [
+    "Interrupt with i14 from 1st block",
+    "Interrupt with i3 from 1st hit",
+    "4f timestop on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-b%2B1%2C2~1"
+  },
+  {
+   "id": "Steve-b+1+2,H.1+2",
+   "input": "b+1+2,H.1+2",
+   "name": "Five Fox Fury",
+   "parentId": null,
+   "hitLevels": "m,h,m,h,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+36a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 1st block",
+    "Combo from 1st hit",
+    "Transition to FLK r22 with B (+3/+43a (+17))",
+    "Consumes 300F of remaining heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-b%2B1%2B2%2CH.1%2B2"
+  },
+  {
+   "id": "Steve-b+1+3",
+   "input": "b+1+3",
+   "name": "Parry",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Parry h and m punches",
+    "+7? on successful parry",
+    "Press 1 on successful parry for follow-up",
+    "i14,30dmg (-12/+24a (+18)/+26a (+16))"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-b%2B1%2B3"
+  },
+  {
+   "id": "Steve-b+1,d+2",
+   "input": "b+1,d+2",
+   "name": null,
+   "parentId": "Steve-b+1",
+   "hitLevels": "h,l",
+   "lastHit": "l",
+   "startup": 13,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i10 from 1st block",
+    "Transition to r25? PAB with f (-9/+2)",
+    "r25? PAB FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-b%2B1%2Cd%2B2"
+  },
+  {
+   "id": "Steve-b+1,d+2,1",
+   "input": "b+1,d+2,1",
+   "name": "Frigate Combo",
+   "parentId": "Steve-b+1,d+2",
+   "hitLevels": "h,l,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+35a (+20a)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 2nd CH",
+    "Interrupt with i6 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-b%2B1%2Cd%2B2%2C1"
+  },
+  {
+   "id": "Steve-b+2",
+   "input": "b+2",
+   "name": "Body Bomb",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Steve_combos#Mini-combos|+14]]",
+   "counterHit": null,
+   "notes": [
+    "Can evade highs"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-b%2B2"
+  },
+  {
+   "id": "Steve-b+3+4",
+   "input": "b+3+4",
+   "name": "Flicker Stance",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to FLK",
+    "i16 standing block from manual transition",
+    "Cancel to r1 FC with db",
+    "Cancel to r6 DCK with f+3_4",
+    "Cancel to r10 SWY with b+3_4",
+    "Transition to r8 LWV with 3",
+    "Transition to r8 RWV with 4",
+    "Stance moves can be delayed by 55F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-b%2B3%2B4"
+  },
+  {
+   "id": "Steve-b+3_4",
+   "input": "b+3_4",
+   "name": "Swaying",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to SWY",
+    "Actionable for 15F",
+    "Transition to r25 cs1?~25? LWV with u+3_4 after 5F with 10F delay",
+    "Transition to r25 cs1?~25? RWV with d+3_4 after 5F with 10F delay",
+    "Transition to r6 DCK with f+3_4 after 20F in SWY",
+    "WV transition notes:",
+    "Transition is t45 r25 cs1~25 and actionable for 14F.",
+    "Can immediately transition into r15 SWY with 14F delay?",
+    "Can immediately transition into r1 DCK with 14F delay?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-b%2B3_4"
+  },
+  {
+   "id": "Steve-Back throw",
+   "input": "Back throw",
+   "name": "Schoolyard Bully",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+5d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable",
+    "Sideswitch",
+    "Opponent left FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-Back%20throw"
+  },
+  {
+   "id": "Steve-d+1",
+   "input": "d+1",
+   "name": "Knee Blaster",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-d%2B1"
+  },
+  {
+   "id": "Steve-d+2",
+   "input": "d+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 17,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "-5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-d%2B2"
+  },
+  {
+   "id": "Steve-d+2,1",
+   "input": "d+2,1",
+   "name": null,
+   "parentId": "Steve-d+2",
+   "hitLevels": "l,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "-5",
+   "counterHit": "+0",
+   "notes": [
+    "Combo from 1st CH with 13F delay",
+    "Move cannot be interrupted from 1st block or hit",
+    "Move can be delayed by 13F",
+    "Transition to r22 LWV with 3 (-6/+0/+5)",
+    "Transition to r22 RWV with 4 (-6/+0/+5)",
+    "Transition to r22 SWY with b+3_4 (-6/+0/+5)",
+    "Transition to r20 DCK with f+3_4 (-4/+2/+7)",
+    "r22? DCK FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-d%2B2%2C1"
+  },
+  {
+   "id": "Steve-d+2,1,2",
+   "input": "d+2,1,2",
+   "name": "Wildman Combo",
+   "parentId": "Steve-d+2,1",
+   "hitLevels": "l,m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+27a (+18)",
+   "counterHit": "+56a",
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH",
+    "Interrupt with i6 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-d%2B2%2C1%2C2"
+  },
+  {
+   "id": "Steve-db+1",
+   "input": "db+1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing with f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-db%2B1"
+  },
+  {
+   "id": "Steve-db+1+2",
+   "input": "db+1+2",
+   "name": "Stun Gun",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+29a (+21)",
+   "counterHit": null,
+   "notes": [
+    "-9 frame advantage and 8 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-db%2B1%2B2"
+  },
+  {
+   "id": "Steve-db+2",
+   "input": "db+2",
+   "name": "Knee Clipper",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 26,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+1c",
+   "counterHit": "+14d",
+   "notes": [
+    "Transition to r30 FC with d_db"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-db%2B2"
+  },
+  {
+   "id": "Steve-db+3",
+   "input": "db+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-db%2B3"
+  },
+  {
+   "id": "Steve-db+3,2",
+   "input": "db+3,2",
+   "name": "Foot Stomp Right Hook",
+   "parentId": "Steve-db+3",
+   "hitLevels": "l,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "-27 on block after blocking first hit",
+    "Transition to LNH",
+    "Transition to r34 standing with b (-31/-10/+4)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-db%2B3%2C2"
+  },
+  {
+   "id": "Steve-DCK.1",
+   "input": "DCK.1",
+   "name": "Fox Hunt",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+58a (+27)",
+   "counterHit": "+34a (+24)",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-DCK.1"
+  },
+  {
+   "id": "Steve-DCK.1+2",
+   "input": "DCK.1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-DCK.1%2B2"
+  },
+  {
+   "id": "Steve-DCK.1+2,1+2",
+   "input": "DCK.1+2,1+2",
+   "name": null,
+   "parentId": "Steve-DCK.1+2",
+   "hitLevels": "m,m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Jail from 1st block?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-DCK.1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Steve-DCK.1+2,1+2,1+2",
+   "input": "DCK.1+2,1+2,1+2",
+   "name": null,
+   "parentId": "Steve-DCK.1+2,1+2",
+   "hitLevels": "m,m,m,m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Jail from 1st block?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-DCK.1%2B2%2C1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Steve-DCK.1+2,1+2,1+2,1+2",
+   "input": "DCK.1+2,1+2,1+2,1+2",
+   "name": "Gatling Gun",
+   "parentId": "Steve-DCK.1+2,1+2,1+2",
+   "hitLevels": "m,m,m,m,m,m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+32a (+22)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Jail from 1st block?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-DCK.1%2B2%2C1%2B2%2C1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Steve-DCK.2",
+   "input": "DCK.2",
+   "name": "Skyscraper",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "[[Steve_combos#Staples|+35a (+25)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-DCK.2"
+  },
+  {
+   "id": "Steve-DCK.f+2",
+   "input": "DCK.f+2",
+   "name": "Punisher",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+14c",
+   "counterHit": "+55a",
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Transition to standing (+1/+10c/+51a) with B",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-DCK.f%2B2"
+  },
+  {
+   "id": "Steve-DCK.f+2~1",
+   "input": "DCK.f+2~1",
+   "name": "Swindler",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4",
+   "counterHit": "+63a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-DCK.f%2B2~1"
+  },
+  {
+   "id": "Steve-DCK.f+3_4",
+   "input": "DCK.f+3_4",
+   "name": "Ducking In",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to EXD",
+    "Actionable for 19F",
+    "Input u+3_4 to r18 cs1~25 LWV after 9F with 10F delay",
+    "Input d+3_4 to r18 cs1~25 RWV after 9F with 10F delay",
+    "Input b+3_4 to r10 SWY after 14F with 5F delay",
+    "Input db to r15 FC with db after 9F with 10F delay",
+    "WV transition notes:",
+    "Transition is t38 r18 cs1~18 and actionable for 14F.",
+    "Can immediately transition into r15 SWY with 14F delay?",
+    "Can immediately transition into r1 DCK with 14F delay?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-DCK.f%2B3_4"
+  },
+  {
+   "id": "Steve-df+1",
+   "input": "df+1",
+   "name": "Left Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Transition to LWV with 3 (-7/0)",
+    "Transition to RWV with 4 (-7/0)",
+    "Transition to SWY with b+3_4 (-7/0)",
+    "Transition to r20? DCK with f+3_4 (-5/+2)",
+    "r22? DCK FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-df%2B1"
+  },
+  {
+   "id": "Steve-df+1,2",
+   "input": "df+1,2",
+   "name": "Uppercut Cross Combo",
+   "parentId": "Steve-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+3",
+   "counterHit": "+5",
+   "notes": [
+    "Combo from 1st hit",
+    "Cancel to r16? LWV with 3 (-16/-9) at frame 17",
+    "Cancel to r16? RWV with 4 (-16/-9) at frame 17",
+    "Cancel to r16? SWY with b+3_4 (-16/-9) at frame 17",
+    "Cancel to r14? DCK with f+3_4 (-14/-7) at frame 17",
+    "r15? DCK FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-df%2B1%2C2"
+  },
+  {
+   "id": "Steve-df+1,2~1",
+   "input": "df+1,2~1",
+   "name": "Uppercut Psyche-out Hook",
+   "parentId": "Steve-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+2",
+   "counterHit": "+61a",
+   "notes": [
+    "Transition to r14? FLK with b (+0/+4/+63a)",
+    "r14? FLK FC cancel?",
+    "Interrupt with i11 from 1st block",
+    "Interrupt with i4 from 1st hit",
+    "Whiffs vs SS, SW from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-df%2B1%2C2~1"
+  },
+  {
+   "id": "Steve-df+1,2~2",
+   "input": "df+1,2~2",
+   "name": "Uppercut Psyche-out Body",
+   "parentId": "Steve-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "[[Steve_combos#Mini-combos|+36d (+28)]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i18 from 1st block",
+    "Interrupt with i11 from 1st hit",
+    "Whiffs vs SSR, SWR from 1st block or hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-df%2B1%2C2~2"
+  },
+  {
+   "id": "Steve-df+1,2~f+1+2",
+   "input": "df+1,2~f+1+2",
+   "name": "Uppercut Psyche-out Left Right Combo",
+   "parentId": "Steve-df+1",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+0",
+   "counterHit": "+3",
+   "notes": [
+    "Interrupt with i15 from 1st block",
+    "Interrupt with i8 from 1st hit",
+    "Whiffs vs SW from 1st block",
+    "Transition to r22? LWV with 3 (-4/-1/+2)",
+    "Transition to r22? RWV with 4 (-4/-1/+2)",
+    "Transition to r22? SWY with b+3_4 (-4/-1/+2)",
+    "Transition to r20? DCK with f+3_4 (-2/+1/+4)",
+    "r22? DCK FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-df%2B1%2C2~f%2B1%2B2"
+  },
+  {
+   "id": "Steve-df+1,2~f+1+2,1",
+   "input": "df+1,2~f+1+2,1",
+   "name": "3rd hit",
+   "parentId": "Steve-df+1,2~f+1+2",
+   "hitLevels": "m,h,h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "-8",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "Combo from 2nd CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-df%2B1%2C2~f%2B1%2B2%2C1"
+  },
+  {
+   "id": "Steve-df+1,2~f+1+2,1,1",
+   "input": "df+1,2~f+1+2,1,1",
+   "name": "4th hit",
+   "parentId": "Steve-df+1,2~f+1+2,1",
+   "hitLevels": "m,h,h,m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-25",
+    "value": -25,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "-17",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "Combo from 3rd hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-df%2B1%2C2~f%2B1%2B2%2C1%2C1"
+  },
+  {
+   "id": "Steve-df+1,2~f+1+2,1,1,2",
+   "input": "df+1,2~f+1+2,1,1,2",
+   "name": "5th hit",
+   "parentId": "Steve-df+1,2~f+1+2,1,1",
+   "hitLevels": "m,h,h,m,m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "-8",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "Combo from 4th hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-df%2B1%2C2~f%2B1%2B2%2C1%2C1%2C2"
+  },
+  {
+   "id": "Steve-df+1,2~f+1+2,1,1,2,1",
+   "input": "df+1,2~f+1+2,1,1,2,1",
+   "name": "6th hit",
+   "parentId": "Steve-df+1,2~f+1+2,1,1,2",
+   "hitLevels": "m,h,h,m,m,m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 63,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-df%2B1%2C2~f%2B1%2B2%2C1%2C1%2C2%2C1"
+  },
+  {
+   "id": "Steve-df+2",
+   "input": "df+2",
+   "name": "Crescent Hook",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+6",
+   "counterHit": "+10c",
+   "notes": [
+    "Transition to r22? LWV with 3 (-7/+10/+14c)",
+    "Transition to r22? RWV with 4 (-7/+10/+14c)",
+    "Transition to r22? SWY with b+3_4 (-7/+10/+14c)",
+    "Transition to r18? DCK with f+3_4 (-3/+14g/+18c~+19c)",
+    "r19? DCK FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-df%2B2"
+  },
+  {
+   "id": "Steve-EXD.1",
+   "input": "EXD.1",
+   "name": "Power Fox Hunt",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "[[Steve_combos#Mini-combos|+44d (+36)]]",
+   "counterHit": "+41a (+31)",
+   "notes": [
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-EXD.1"
+  },
+  {
+   "id": "Steve-EXD.2",
+   "input": "EXD.2",
+   "name": "Power Skyscraper",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+61a (+51)",
+   "counterHit": null,
+   "notes": [
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-EXD.2"
+  },
+  {
+   "id": "Steve-EXD.f+2",
+   "input": "EXD.f+2",
+   "name": "Power Punisher",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "[[Steve_combos#Staples|+56a]]",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Transition to standing (+1/+52a) with B",
+    "11 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-EXD.f%2B2"
+  },
+  {
+   "id": "Steve-EXD.f+2~1",
+   "input": "EXD.f+2~1",
+   "name": "Swindler",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4",
+   "counterHit": "+63a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-EXD.f%2B2~1"
+  },
+  {
+   "id": "Steve-f+1+2",
+   "input": "f+1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-f%2B1%2B2"
+  },
+  {
+   "id": "Steve-f+1+2,2",
+   "input": "f+1+2,2",
+   "name": "Shotgun Combination",
+   "parentId": "Steve-f+1+2",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd hit",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-f%2B1%2B2%2C2"
+  },
+  {
+   "id": "Steve-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-f%2B2"
+  },
+  {
+   "id": "Steve-f+2,1",
+   "input": "f+2,1",
+   "name": "Ducking Body Blow > Left Hook",
+   "parentId": "Steve-f+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 21,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 7F delay",
+    "Move cannot be interrupted",
+    "Move can be delayed by 16F",
+    "Transition to r15? PAB with f (+0/+4)",
+    "Transition to r14? FLK with b (+1/+5)",
+    "r14? PAB/FLK FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-f%2B2%2C1"
+  },
+  {
+   "id": "Steve-f+2,1~2",
+   "input": "f+2,1~2",
+   "name": "Ducking Psyche-out Body",
+   "parentId": "Steve-f+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "[[Steve_combos#Mini-combos|+36d (+28)]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i16 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-f%2B2%2C1~2"
+  },
+  {
+   "id": "Steve-f+2,2",
+   "input": "f+2,2",
+   "name": null,
+   "parentId": "Steve-f+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+11g",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 6F delay",
+    "Jail from 1st block with ?F delay",
+    "Move can be delayed by 16F",
+    "Transition to LNH",
+    "Transition to r29? standing with b (-10/+7)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-f%2B2%2C2"
+  },
+  {
+   "id": "Steve-f+2,2,1+2",
+   "input": "f+2,2,1+2",
+   "name": "Conqueror Combination",
+   "parentId": "Steve-f+2,2",
+   "hitLevels": "m,m,m,m,m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 59,
+   "hit": "+5c",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH",
+    "Move cannot be interrupted",
+    "Spike",
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-f%2B2%2C2%2C1%2B2"
+  },
+  {
+   "id": "Steve-f+3+4",
+   "input": "f+3+4",
+   "name": "Peekaboo",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to PAB",
+    "i21? auto high/mid block",
+    "Can move forward with f after 20F",
+    "Can transition to r1 FC with db after 20F",
+    "Can transition to r1 standing with f+3+4 after 20F",
+    "Stance moves and the following transitions can be performed instantly after inputting f+3+4:",
+    "Transition to r7? LWV with 3 (laterally evasive)",
+    "Transition to r7? RWV with 4 (laterally evasive)",
+    "Transition to r1? ALB with 3+4",
+    "Transition to r6 DCK with f+3_4",
+    "Transition to r10 SWY with b+3_4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-f%2B3%2B4"
+  },
+  {
+   "id": "Steve-f+3_4",
+   "input": "f+3_4",
+   "name": "Ducking",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to DCK",
+    "Actionable for 19F",
+    "Input u+3_4 to r25 cs1~25 LWV after 9F with 10F delay",
+    "Input d+3_4 to r25 cs1~25 RWV after 9F with 10F delay",
+    "Input b+3_4 to r10 SWY after 14F with 5F delay",
+    "Input f+3_4 to r6 EXD after 19F",
+    "Transition to r15 FC with db after 9F with 10F delay",
+    "WV transition notes:",
+    "Transition is t45 r25 cs1~25 and actionable for 14F.",
+    "Can immediately transition into r15 SWY with 14F delay?",
+    "Can immediately transition into r1 DCK with 14F delay?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-f%2B3_4"
+  },
+  {
+   "id": "Steve-FC.df+2",
+   "input": "FC.df+2",
+   "name": "Finishing Blow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Steve_combos#Staples|+34a (+24)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-FC.df%2B2"
+  },
+  {
+   "id": "Steve-f,F+2",
+   "input": "f,F+2",
+   "name": "Beat Down",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13c",
+    "value": -13,
+    "crouch": true
+   },
+   "damage": 24,
+   "hit": "+12d",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-f%2CF%2B2"
+  },
+  {
+   "id": "Steve-f,f,F+2",
+   "input": "f,f,F+2",
+   "name": "Eraser",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+10d",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash (+5, +67a (+50))",
+    "Balcony Break",
+    "Spike",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-f%2Cf%2CF%2B2"
+  },
+  {
+   "id": "Steve-FLK.1",
+   "input": "FLK.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Transition to r20 FLK with b (-1/+10g/+10)",
+    "Transition to r2 ALB with 3+4 (+17g/+28g/+28)",
+    "ALB Transition can be delayed by 62F when transitioning into FLK"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-FLK.1"
+  },
+  {
+   "id": "Steve-FLK.1,1",
+   "input": "FLK.1,1",
+   "name": null,
+   "parentId": "Steve-FLK.1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH with 3F delay",
+    "Jails attack inputs from 1st block with 3F delay",
+    "Duckable",
+    "Transition to r20 FLK with b (-4/+5)",
+    "Transition to r2 ALB with 3+4 (+14g/+23g/+23)",
+    "ALB Transition can be delayed by 62F when transitioning into FLK"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-FLK.1%2C1"
+  },
+  {
+   "id": "Steve-FLK.1,1,1",
+   "input": "FLK.1,1,1",
+   "name": null,
+   "parentId": "Steve-FLK.1,1",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH with 1F delay",
+    "Jails from 2nd hit with 1F delay",
+    "Jails attack inputs from 2nd block with 1F delay",
+    "Duckable",
+    "Transition to r20 FLK with b (-4/+5)",
+    "Transition to r2 ALB with 3+4 (+14g/+23)",
+    "ALB Transition can be delayed by 62F when transitioning into FLK"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-FLK.1%2C1%2C1"
+  },
+  {
+   "id": "Steve-FLK.1,1,1,2",
+   "input": "FLK.1,1,1,2",
+   "name": "Spiteful Combination",
+   "parentId": "Steve-FLK.1,1,1",
+   "hitLevels": "h,h,h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": "+17a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 3rd hit with 1F delay",
+    "Interrupt with i4 from 3rd block",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-FLK.1%2C1%2C1%2C2"
+  },
+  {
+   "id": "Steve-FLK.1,1,2",
+   "input": "FLK.1,1,2",
+   "name": null,
+   "parentId": "Steve-FLK.1,1",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+17a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 2nd CH",
+    "Interrupt with i3 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-FLK.1%2C1%2C2"
+  },
+  {
+   "id": "Steve-FLK.1,1,d+1",
+   "input": "FLK.1,1,d+1",
+   "name": null,
+   "parentId": "Steve-FLK.1,1",
+   "hitLevels": "h,h",
+   "lastHit": null,
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 10F delay",
+    "Jail from 2nd hit with 11F delay",
+    "Jails attack inputs from 2nd block with 1F delay (crouch assist bufferable)",
+    "Duckable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-FLK.1%2C1%2Cd%2B1"
+  },
+  {
+   "id": "Steve-FLK.1,1,f+1",
+   "input": "FLK.1,1,f+1",
+   "name": null,
+   "parentId": "Steve-FLK.1,1",
+   "hitLevels": "h,h",
+   "lastHit": null,
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 2nd CH with 10F delay",
+    "Jails attack inputs from 2nd block with 1F delay",
+    "Move can be delayed by 11F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-FLK.1%2C1%2Cf%2B1"
+  },
+  {
+   "id": "Steve-FLK.1+2",
+   "input": "FLK.1+2",
+   "name": "Griffin Throw",
+   "parentId": null,
+   "hitLevels": "th",
+   "lastHit": "th",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "1+2 for throw break",
+    "Side switch",
+    "Opponent recovers FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-FLK.1%2B2"
+  },
+  {
+   "id": "Steve-FLK.1,2",
+   "input": "FLK.1,2",
+   "name": null,
+   "parentId": "Steve-FLK.1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+17a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st CH",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-FLK.1%2C2"
+  },
+  {
+   "id": "Steve-FLK.1,d+1",
+   "input": "FLK.1,d+1",
+   "name": "Power Hook Combo",
+   "parentId": "Steve-FLK.1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+18g",
+   "counterHit": "+42a",
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH with 14F delay",
+    "Jail from 1st hit with 14F delay",
+    "Jails attack inputs from 1st block with 4F delay (crouch assist bufferable)",
+    "Duckable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-FLK.1%2Cd%2B1"
+  },
+  {
+   "id": "Steve-FLK.1,f+1",
+   "input": "FLK.1,f+1",
+   "name": "Tempest Combo",
+   "parentId": "Steve-FLK.1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+0c",
+   "counterHit": "+10d",
+   "notes": [
+    "Spike",
+    "Combo from 1st CH with 14F delay",
+    "Jails attack inputs from 1st block with 4F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-FLK.1%2Cf%2B1"
+  },
+  {
+   "id": "Steve-FLK.2",
+   "input": "FLK.2",
+   "name": "Fly Swatter",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-5c",
+    "value": -5,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "[[Steve_combos#Mini-combos|+7a]]",
+   "counterHit": "[[Steve_combos#Staples|+42a]]",
+   "notes": [
+    "Spike",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-FLK.2"
+  },
+  {
+   "id": "Steve-FLK.b+2",
+   "input": "FLK.b+2",
+   "name": "British Lancer",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "[[Steve_combos#Mini-combos|+35d (+27)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "+0 frame advantage and 8 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-FLK.b%2B2"
+  },
+  {
+   "id": "Steve-FLK.u+2",
+   "input": "FLK.u+2",
+   "name": "Dreadnought Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "[[Steve_combos#Staples|+34a (+24)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Jab evasion (frames 11 to 14?)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-FLK.u%2B2"
+  },
+  {
+   "id": "Steve-H.2+3",
+   "input": "H.2+3",
+   "name": "Bretwalda",
+   "parentId": null,
+   "hitLevels": "m,th",
+   "lastHit": "th",
+   "startup": 16,
+   "block": {
+    "raw": "+8 LNH",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Floor Break",
+    "Spike",
+    "Cancel to standing on block with B (-9)",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-H.2%2B3"
+  },
+  {
+   "id": "Steve-H.df+3+4",
+   "input": "H.df+3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to r13 EXD",
+    "Transition to r25 FC with db",
+    "Consumes 150F of remaining heat time",
+    "Auto low parry effect"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-H.df%2B3%2B4"
+  },
+  {
+   "id": "Steve-H.EXD.1+3",
+   "input": "H.EXD.1+3",
+   "name": "Two-Faced (TFA)",
+   "parentId": null,
+   "hitLevels": "h (th)",
+   "lastHit": "h (th)",
+   "startup": 18,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Unbreakable",
+    "Transition to TFA",
+    "Can buffer TFA.1 or TFA.2 throw breaks from frames 20-35 of TFA recovery"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-H.EXD.1%2B3"
+  },
+  {
+   "id": "Steve-H.EXDThrow.1",
+   "input": "TFA.1",
+   "name": "Dominion Rush",
+   "parentId": null,
+   "hitLevels": "th",
+   "lastHit": "th",
+   "startup": null,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+14",
+   "counterHit": null,
+   "notes": [
+    "Press 1 for throw break",
+    "15F throw break window",
+    "10F throw break window on CH",
+    "Consumes 240F of remaining heat time on successful throw",
+    "Consumes 120F of Heat time on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-H.EXDThrow.1"
+  },
+  {
+   "id": "Steve-H.EXDThrow.2",
+   "input": "TFA.2",
+   "name": "Debutante Ball",
+   "parentId": null,
+   "hitLevels": "th",
+   "lastHit": "th",
+   "startup": null,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 110,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Press 2 for throw break",
+    "15F throw break window",
+    "1F throw break window on CH (bug)",
+    "Consumes 480F of remaining heat time on successful throw",
+    "Consumes 240F of Heat time on break",
+    "60 damage on wall splat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-H.EXDThrow.2"
+  },
+  {
+   "id": "Steve-H.LNH.P",
+   "input": "H.LNH.P",
+   "name": "Two-Faced",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Parries high and mid punches and kicks?",
+    "Active after LNH is actionable",
+    "Transition to TFA after successful parry",
+    "Throws received are unbreakable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-H.LNH.P"
+  },
+  {
+   "id": "Steve-Left throw",
+   "input": "Left throw",
+   "name": "Choke Slam",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1",
+    "Opponent left FUFR?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-Left%20throw"
+  },
+  {
+   "id": "Steve-LNH.1",
+   "input": "LNH.1",
+   "name": "Vigilant Blow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+15g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Homing",
+    "Transition to r18 FLK (-3/+21g) with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-LNH.1"
+  },
+  {
+   "id": "Steve-LNH.1+2",
+   "input": "LNH.1+2",
+   "name": "Swingfire Advance",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "[[Steve combos#Mini-combos|+12]]",
+    "value": 12,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+51a (+31)",
+   "counterHit": null,
+   "notes": [
+    "Guard Break",
+    "Reversal Break",
+    "Balcony Break",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-LNH.1%2B2"
+  },
+  {
+   "id": "Steve-LNH.2",
+   "input": "LNH.2",
+   "name": "Bloodhound",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "[[Steve_combos#Staples|+61a (+51)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-LNH.2"
+  },
+  {
+   "id": "Steve-LWV.1",
+   "input": "LWV.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Input b to r18? FLK (-3/+8/+8)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-LWV.1"
+  },
+  {
+   "id": "Steve-LWV.1,1",
+   "input": "LWV.1,1",
+   "name": "Double Stinger",
+   "parentId": "Steve-LWV.1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+28a (+19)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Combo from 1st hit with 5F delay",
+    "Interrupt with i4 from 1st block",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-LWV.1%2C1"
+  },
+  {
+   "id": "Steve-LWV.1+2",
+   "input": "LWV.1+2",
+   "name": "Nemesis Hook",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+8",
+   "counterHit": "+35d (+27)",
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-LWV.1%2B2"
+  },
+  {
+   "id": "Steve-LWV.1,2",
+   "input": "LWV.1,2",
+   "name": "Bee Sting Combo",
+   "parentId": "Steve-LWV.1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Homing",
+    "Combo from 1st hit with 7F delay",
+    "Interrupt with i2 from 1st block",
+    "Move can be delayed by 10F",
+    "Transition to LNH",
+    "Input b to cancel LNH at r34? (-1/+4/+4)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-LWV.1%2C2"
+  },
+  {
+   "id": "Steve-LWV.1,2~1",
+   "input": "LWV.1,2~1",
+   "name": "Swindler",
+   "parentId": "Steve-LWV.1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+4",
+   "counterHit": "+63a",
+   "notes": [
+    "Input 1 at frame 17 of LWV.1,2",
+    "Interrupt with i15 from 1st block",
+    "Interrupt with i4 from 1st hit",
+    "Whiffs vs SWL from 1st block (must perform delayed sidewalk by performing SSL -> SWL)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-LWV.1%2C2~1"
+  },
+  {
+   "id": "Steve-LWV.1,f+1",
+   "input": "LWV.1,f+1",
+   "name": null,
+   "parentId": "Steve-LWV.1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 10F delay",
+    "Jail from 1st block with 1F delay",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-LWV.1%2Cf%2B1"
+  },
+  {
+   "id": "Steve-LWV.1,f+1,1",
+   "input": "LWV.1,f+1,1",
+   "name": "Centurion Rush",
+   "parentId": "Steve-LWV.1,f+1",
+   "hitLevels": "m,m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+7",
+   "counterHit": "+68a",
+   "notes": [
+    "Combo from 1st or 2nd hit",
+    "Transition to r14? FLK with b (+4/+8/+69a)",
+    "r14? FLK FC cancel?",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-LWV.1%2Cf%2B1%2C1"
+  },
+  {
+   "id": "Steve-LWV.2",
+   "input": "LWV.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Shoulder",
+    "Transition to r10? PAB with f (-1/+8)",
+    "r10? PAB FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-LWV.2"
+  },
+  {
+   "id": "Steve-LWV.2,1",
+   "input": "LWV.2,1",
+   "name": "Right Shoulder Rush > Billy Club",
+   "parentId": "Steve-LWV.2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+4c",
+   "counterHit": "+7d",
+   "notes": [
+    "Spike",
+    "Combo from 1st CH with 5F delay",
+    "Interrupt with i2 from 1st block",
+    "Move can be delayed by 11F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-LWV.2%2C1"
+  },
+  {
+   "id": "Steve-OTG.d+1+2",
+   "input": "OTG.d+1+2",
+   "name": "Cheapshot",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 17,
+   "block": {
+    "raw": "-11c",
+    "value": -11,
+    "crouch": true
+   },
+   "damage": 28,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "+0d (-8) on grounded hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-OTG.d%2B1%2B2"
+  },
+  {
+   "id": "Steve-PAB.1",
+   "input": "PAB.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.1"
+  },
+  {
+   "id": "Steve-PAB.1+2",
+   "input": "PAB.1+2",
+   "name": "Ten Count",
+   "parentId": null,
+   "hitLevels": "th",
+   "lastHit": "th",
+   "startup": 11,
+   "block": {
+    "raw": "0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "1+2 for throw break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.1%2B2"
+  },
+  {
+   "id": "Steve-PAB.1,2",
+   "input": "PAB.1,2",
+   "name": null,
+   "parentId": "Steve-PAB.1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Jail from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.1%2C2"
+  },
+  {
+   "id": "Steve-PAB.1,2,1",
+   "input": "PAB.1,2,1",
+   "name": "Albion Combination",
+   "parentId": "Steve-PAB.1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+8c",
+   "counterHit": "+44a",
+   "notes": [
+    "Spike",
+    "Combo from 2nd CH with 8F delay",
+    "Jail from 1st block with no delay",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.1%2C2%2C1"
+  },
+  {
+   "id": "Steve-PAB.2",
+   "input": "PAB.2",
+   "name": "Spite Hook",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+14c",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Transition to standing with B (+1/+10c)",
+    "Punch parry",
+    "+0d and 25 damage on a successful parry",
+    "5 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.2"
+  },
+  {
+   "id": "Steve-PAB.2~1",
+   "input": "PAB.2~1",
+   "name": "Swindler",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 27,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4",
+   "counterHit": "+63a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.2~1"
+  },
+  {
+   "id": "Steve-PAB.b+1",
+   "input": "PAB.b+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.b%2B1"
+  },
+  {
+   "id": "Steve-PAB.b+1,1",
+   "input": "PAB.b+1,1",
+   "name": null,
+   "parentId": "Steve-PAB.b+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 11F delay",
+    "Move cannot be interrupted",
+    "Move can be delayed by 13F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.b%2B1%2C1"
+  },
+  {
+   "id": "Steve-PAB.b+1,1,2",
+   "input": "PAB.b+1,1,2",
+   "name": null,
+   "parentId": "Steve-PAB.b+1,1",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "-5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH with 4F delay",
+    "Move cannot be interrupted",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.b%2B1%2C1%2C2"
+  },
+  {
+   "id": "Steve-PAB.b+1,1,2,1",
+   "input": "PAB.b+1,1,2,1",
+   "name": "Lancaster Combination",
+   "parentId": "Steve-PAB.b+1,1,2",
+   "hitLevels": "m,h,m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 58,
+   "hit": "+16a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 3rd hit",
+    "Jails attack inputs from 3rd block",
+    "Transition to r18? FLK with b (-3/+23a (+14))",
+    "r18? FLK FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.b%2B1%2C1%2C2%2C1"
+  },
+  {
+   "id": "Steve-PAB.b+2",
+   "input": "PAB.b+2",
+   "name": "Swaying Hook",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+11a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Backswing Blow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.b%2B2"
+  },
+  {
+   "id": "Steve-PAB.d+1",
+   "input": "PAB.d+1",
+   "name": "Patella Smash",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Alternate input: FC df1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.d%2B1"
+  },
+  {
+   "id": "Steve-PAB.d+2",
+   "input": "PAB.d+2",
+   "name": "Knuckle Plow",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 28,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+7",
+   "counterHit": "+32a",
+   "notes": [
+    "Cancel into FC with DB"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.d%2B2"
+  },
+  {
+   "id": "Steve-PAB.df+1",
+   "input": "PAB.df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.df%2B1"
+  },
+  {
+   "id": "Steve-PAB.df+1,1",
+   "input": "PAB.df+1,1",
+   "name": null,
+   "parentId": "Steve-PAB.df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 7F delay",
+    "Interrupt with i2 from 1st block",
+    "Move can be delayed by 12f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.df%2B1%2C1"
+  },
+  {
+   "id": "Steve-PAB.df+1,1,2",
+   "input": "PAB.df+1,1,2",
+   "name": null,
+   "parentId": "Steve-PAB.df+1,1",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH with 5F delay",
+    "Interrupt with i4 from 2nd block",
+    "Whiffs vs SSR, SWR from 2nd block",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.df%2B1%2C1%2C2"
+  },
+  {
+   "id": "Steve-PAB.df+1,1,2,1",
+   "input": "PAB.df+1,1,2,1",
+   "name": "Argos Rush",
+   "parentId": "Steve-PAB.df+1,1,2",
+   "hitLevels": "m,m,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 58,
+   "hit": "+17d",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 3rd hit with 2F delay",
+    "Jail from 3rd block with no delay",
+    "Move can be delayed by 2F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.df%2B1%2C1%2C2%2C1"
+  },
+  {
+   "id": "Steve-PAB.df+1,2",
+   "input": "PAB.df+1,2",
+   "name": "Cross Cut",
+   "parentId": "Steve-PAB.df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Homing",
+    "Combo from 1st hit with 8F delay",
+    "Transition to LNH",
+    "Transition to standing with B (-1/+4)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.df%2B1%2C2"
+  },
+  {
+   "id": "Steve-PAB.df+1,2~1",
+   "input": "PAB.df+1,2~1",
+   "name": "Swindler",
+   "parentId": "Steve-PAB.df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+4",
+   "counterHit": "+63a",
+   "notes": [
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.df%2B1%2C2~1"
+  },
+  {
+   "id": "Steve-PAB.df+2",
+   "input": "PAB.df+2",
+   "name": "Cutting Elbow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "[[Steve_combos#Staples|+31a (+21)]]",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.df%2B2"
+  },
+  {
+   "id": "Steve-PAB.f+1+2",
+   "input": "PAB.f+1+2",
+   "name": "Nimrod Combination",
+   "parentId": null,
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+24a (+15)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.f%2B1%2B2"
+  },
+  {
+   "id": "Steve-PAB.f+2",
+   "input": "PAB.f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "[[Steve_combos#Mini-combos|+31a (+16)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.f%2B2"
+  },
+  {
+   "id": "Steve-PAB.f+2,1",
+   "input": "PAB.f+2,1",
+   "name": "Straight Punch Combination",
+   "parentId": "Steve-PAB.f+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+24a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Interrupt with i15 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.f%2B2%2C1"
+  },
+  {
+   "id": "Steve-PAB.uf+2",
+   "input": "PAB.uf+2",
+   "name": "Dreadnought Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "[[Steve_combos#Staples|+34a (+24)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-PAB.uf%2B2"
+  },
+  {
+   "id": "Steve-qcb+2+4",
+   "input": "qcb+2+4",
+   "name": "Spinning Elbow Drop",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "2 Throw break",
+    "Opponent left FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-qcb%2B2%2B4"
+  },
+  {
+   "id": "Steve-qcf+1",
+   "input": "qcf+1",
+   "name": "Rocket Launcher",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+16a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash (+5, +36a (+26)",
+    "Balcony Break",
+    "Transition to r18? FLK with B (-3/+23a (+14)/+23a (+14))",
+    "r18? FLK FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-qcf%2B1"
+  },
+  {
+   "id": "Steve-qcf+2",
+   "input": "qcf+2",
+   "name": "Low Cross Blaster",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 19,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Transition to r36? PAB with F (-18/+2c)",
+    "r36? FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-qcf%2B2"
+  },
+  {
+   "id": "Steve-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Dear Land of Hope",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-R.df%2B1%2B2"
+  },
+  {
+   "id": "Steve-Right throw",
+   "input": "Right throw",
+   "name": "Throw Down",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2",
+    "Opponent left FUFL?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-Right%20throw"
+  },
+  {
+   "id": "Steve-RWV.1",
+   "input": "RWV.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-5~-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+4~+6",
+   "counterHit": null,
+   "notes": [
+    "Shoulder",
+    "Transition to r10? PAB with f (-1~+1/+8~+10)",
+    "r10? PAB FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-RWV.1"
+  },
+  {
+   "id": "Steve-RWV.1,2",
+   "input": "RWV.1,2",
+   "name": "Hawk Swoop Combo",
+   "parentId": "Steve-RWV.1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Homing",
+    "Combo from 1st hit with 2F delay",
+    "Interrupt with i5 from 1st block",
+    "Move can be delayed by 11F",
+    "Transition into LNH",
+    "Input b to cancel LNH at r34? (-1/+4/+4)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-RWV.1%2C2"
+  },
+  {
+   "id": "Steve-RWV.1,2~1",
+   "input": "RWV.1,2~1",
+   "name": "Swindler",
+   "parentId": "Steve-RWV.1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+4",
+   "counterHit": "+63a",
+   "notes": [
+    "Input 1 at frame 17 of RWV.1,2",
+    "Interrupt with i18 from 1st block",
+    "Interrupt with i9 from 1st hit",
+    "Whiffs vs SSL, SWL from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-RWV.1%2C2~1"
+  },
+  {
+   "id": "Steve-RWV.2",
+   "input": "RWV.2",
+   "name": "Gut Drill",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+10a (+1)",
+   "counterHit": "+31a (+5)",
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-RWV.2"
+  },
+  {
+   "id": "Steve-SWY.1",
+   "input": "SWY.1",
+   "name": "Billy Club",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-1c~+0c",
+    "value": 0,
+    "crouch": true
+   },
+   "damage": 26,
+   "hit": "[[Steve_combos#Mini-combos|+14c~+15c]]",
+   "counterHit": null,
+   "notes": [
+    "Can be +15c at farther ranges",
+    "10 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-SWY.1"
+  },
+  {
+   "id": "Steve-SWY.1+2",
+   "input": "SWY.1+2",
+   "name": "Position Change",
+   "parentId": null,
+   "hitLevels": "th",
+   "lastHit": "th",
+   "startup": 10,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+1 / +10~17wc",
+   "counterHit": null,
+   "notes": [
+    "3 damage on wall crush",
+    "+10 when opponent hits the wall, if the throw is successful",
+    "Frame advantage on wall crush increases up to +17 the further the opponent is from the wall",
+    "Throw break 1+2",
+    "10F throw break window for NH and CH SWY.1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-SWY.1%2B2"
+  },
+  {
+   "id": "Steve-SWY.1+2~b_u_d",
+   "input": "SWY.1+2~b_u_d",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "th",
+   "lastHit": "th",
+   "startup": 10,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+1 / +13~23?wc",
+   "counterHit": null,
+   "notes": [
+    "3 damage on wall crush",
+    "+13 when opponent hits the wall after being rotated by 90 degrees",
+    "+23? when opponent hits the wall after being rotated by 180 degrees?",
+    "Frame advantage on wall crush increases up to +23? the further the opponent is from the wall",
+    "Throw break 1+2",
+    "14F? throw break window for NH and CH SWY.1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-SWY.1%2B2~b_u_d"
+  },
+  {
+   "id": "Steve-SWY.2",
+   "input": "SWY.2",
+   "name": "Snake Charmer",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "[[Steve_combos#Staples|+36a]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-SWY.2"
+  },
+  {
+   "id": "Steve-u+2",
+   "input": "u+2",
+   "name": "Dreadnought Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "[[Steve_combos#Staples|+34a (+24)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Jab evasion (frames 11 to 14?)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-u%2B2"
+  },
+  {
+   "id": "Steve-ub+1+2",
+   "input": "ub+1+2",
+   "name": "Hellfire",
+   "parentId": null,
+   "hitLevels": "ub(m)",
+   "lastHit": "ub(m)",
+   "startup": 66,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 70,
+   "hit": "+12a (+1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-ub%2B1%2B2"
+  },
+  {
+   "id": "Steve-ub+2",
+   "input": "ub+2",
+   "name": "Bounty Hunter",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "[[Steve_combos#Mini-combos|+14c]]",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Homing",
+    "5 chip damage on block",
+    "Transition into LNH",
+    "Transition to r30 standing with b (+1/+10c)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-ub%2B2"
+  },
+  {
+   "id": "Steve-ub+2~1",
+   "input": "ub+2~1",
+   "name": "Swindler",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 30,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4",
+   "counterHit": "+63a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-ub%2B2~1"
+  },
+  {
+   "id": "Steve-ub+3",
+   "input": "ub+3",
+   "name": "Lion Heart",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to LNH",
+    "Actionable for 120F",
+    "Transition to LWV with 3 (steps left)",
+    "Transition to RWV with 4 (steps right)",
+    "Transition to DCK with f+3_4",
+    "Transition to SWY b+3_4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-ub%2B3"
+  },
+  {
+   "id": "Steve-uf+1",
+   "input": "uf+1",
+   "name": "Over the Top",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-uf%2B1"
+  },
+  {
+   "id": "Steve-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Armlock Throw",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "1+2 Throw break",
+    "Sideswitch",
+    "Opponent left FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-uf%2B1%2B2"
+  },
+  {
+   "id": "Steve-uf+2",
+   "input": "uf+2",
+   "name": "Burst Hammer",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Steve_combos#Staples|+52a]]",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-uf%2B2"
+  },
+  {
+   "id": "Steve-uf+3",
+   "input": "uf+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 36,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-uf%2B3"
+  },
+  {
+   "id": "Steve-uf+3,2",
+   "input": "uf+3,2",
+   "name": "Jump-in Foot Stomp Right Hook",
+   "parentId": "Steve-uf+3",
+   "hitLevels": "l,h",
+   "lastHit": "h",
+   "startup": 36,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "-27 on block after blocking 1st hit",
+    "Transition to r34? standing with b (-31/-10/+4)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-uf%2B3%2C2"
+  },
+  {
+   "id": "Steve-uf+4",
+   "input": "uf+4",
+   "name": "Jumping Duck Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+22a (+5)",
+   "counterHit": "+36a (+26)",
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-uf%2B4"
+  },
+  {
+   "id": "Steve-WS.1",
+   "input": "WS.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+3",
+   "counterHit": "+8",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-WS.1"
+  },
+  {
+   "id": "Steve-WS.1,1",
+   "input": "WS.1,1",
+   "name": "Eagle Jab",
+   "parentId": "Steve-WS.1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Combo from 1st CH with 11F delay",
+    "Move can be delayed by 11F",
+    "Jails attack inputs with ?F from 1st block (movement bufferable)",
+    "Duckable",
+    "Transition to r22? LWV with 3 (-6/+0)",
+    "Transition to r22? RWV with 4 (-6/+0)",
+    "Transition to r22? SWY with b+3_4 (-6/+0)",
+    "Transition to r20? DCK with f+3_4 (-2/+4)",
+    "r22? DCK FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-WS.1%2C1"
+  },
+  {
+   "id": "Steve-WS.1,2",
+   "input": "WS.1,2",
+   "name": "Wildman",
+   "parentId": "Steve-WS.1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+3c",
+   "counterHit": "+23d",
+   "notes": [
+    "Spike",
+    "Combo from 1st hit with 1F delay",
+    "Combo from 1st CH with 11F delay",
+    "Jail from 1st block with 3F delay",
+    "Move can be delayed by 11F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-WS.1%2C2"
+  },
+  {
+   "id": "Steve-WS.2",
+   "input": "WS.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Transition to r22? LWV with 3 (-7/+4)",
+    "Transition to r22? RWV with 4 (-7/+4)",
+    "Transition to r22? SWY with b+3_4 (-7/+4)",
+    "Transition to r20? DCK with f+3_4 (-5/+6)",
+    "r22? DCK FC cancel?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-WS.2"
+  },
+  {
+   "id": "Steve-WS.2,2",
+   "input": "WS.2,2",
+   "name": "Nighthawk Combination",
+   "parentId": "Steve-WS.2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+11",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 5F delay",
+    "Jail from 1st block with no delay",
+    "Move can be delayed by 5F",
+    "Transition to LNH",
+    "Input b to cancel LNH at r29? (-10/+7)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Steve_movelist#Steve-WS.2%2C2"
+  }
+ ]
+}

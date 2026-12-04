@@ -1,0 +1,20 @@
+{
+  "character": "Kunimitsu",
+  "slug": "kunimitsu",
+  "comment": "Best punish per frame window, ordered fastest to slowest. Damage and frames are read from data/frame-data/kunimitsu.json; 'label' is shown in the answer options. Edit freely: if two entries share a startup, either counts as correct.",
+  "standing": [
+    { "moveId": "Kunimitsu-1,2,2", "label": "Natural 3-hit combo" },
+    { "moveId": "Kunimitsu-4,2", "label": "Natural combo, ends back-turned" },
+    { "moveId": "Kunimitsu-f+2,3", "label": "Natural combo, knocks airborne" },
+    { "moveId": "Kunimitsu-f,d,df+2", "label": "Launcher (f,n,df+2)" },
+    { "moveId": "Kunimitsu-df+2", "label": "Launcher" },
+    { "moveId": "Kunimitsu-uf+3", "label": "Knee launcher" }
+  ],
+  "crouching": [
+    { "moveId": "Kunimitsu-hFC.1", "label": "Crouch jab" },
+    { "moveId": "Kunimitsu-ws4", "label": "While-standing kick" },
+    { "moveId": "Kunimitsu-ws1,1", "label": "While-standing combo" },
+    { "moveId": "Kunimitsu-ws2,1", "label": "Heat Engager, knocks airborne" },
+    { "moveId": "Kunimitsu-ws3", "label": "While-standing launcher" }
+  ]
+}

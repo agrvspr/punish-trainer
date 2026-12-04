@@ -1,0 +1,2319 @@
+{
+ "character": "Claudio",
+ "slug": "claudio",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Claudio-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-1"
+  },
+  {
+   "id": "Claudio-1+2",
+   "input": "1+2",
+   "name": "Crimson Delta Edge",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-1%2B2"
+  },
+  {
+   "id": "Claudio-1,2",
+   "input": "1,2",
+   "name": "Scattered Ashes",
+   "parentId": "Claudio-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack with 5f delay",
+    "Input can be delayed 5f",
+    "Move can be delayed 4f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-1%2C2"
+  },
+  {
+   "id": "Claudio-1+2,1+2",
+   "input": "1+2,1+2",
+   "name": null,
+   "parentId": "Claudio-1+2",
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 17,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Only comes out on standing hit",
+    "Doesn&#039;t work at tip range",
+    "Doesn&#039;t work in the side or back",
+    "Not a timed input"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Claudio-1+2,1+2,2",
+   "input": "1+2,1+2,2",
+   "name": "Crimson Delta Edge to Starburst",
+   "parentId": "Claudio-1+2,1+2",
+   "hitLevels": "m,t,t",
+   "lastHit": "t",
+   "startup": 17,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "-5d or +0d",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Gain STB on hit",
+    "-5d vs FUFT when gaining STB",
+    "+0d vs FUFA if already STB",
+    "Deals 20 damage with input b,f+2",
+    "Not a timed input",
+    "Transition to r101 STB on hit without STB"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-1%2B2%2C1%2B2%2C2"
+  },
+  {
+   "id": "Claudio-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can&#039;t block for 5 seconds",
+    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
+    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Attacks taken will be CH for 5 seconds"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Claudio-1+3",
+   "input": "1+3",
+   "name": "Punishment",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "Opponent recovers in FUFT on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-1%2B3"
+  },
+  {
+   "id": "Claudio-1,3",
+   "input": "1,3",
+   "name": "Absolve",
+   "parentId": "Claudio-1",
+   "hitLevels": "h,l",
+   "lastHit": "l",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH with 3f delay",
+    "Interrupt with i4 from 1st block",
+    "Input can be delayed 5f",
+    "Move can be delayed 4f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-1%2C3"
+  },
+  {
+   "id": "Claudio-2",
+   "input": "2",
+   "name": "Right Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-2"
+  },
+  {
+   "id": "Claudio-2,1",
+   "input": "2,1",
+   "name": null,
+   "parentId": "Claudio-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 2f delay",
+    "Interrupt with i2 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-2%2C1"
+  },
+  {
+   "id": "Claudio-2,1,2",
+   "input": "2,1,2",
+   "name": "Circle of Judgment",
+   "parentId": "Claudio-2,1",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+12a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +62a (+42)",
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Combo from 2nd CH with 14f delay",
+    "Interrupt with i1 from 1st block",
+    "Input can be delayed 15f",
+    "Move can be delayed 10f",
+    "Transition to r65 STB on hit without STB",
+    "-10a (-1) upon STB gain on an airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-2%2C1%2C2"
+  },
+  {
+   "id": "Claudio-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-2%2B3"
+  },
+  {
+   "id": "Claudio-2+4",
+   "input": "2+4",
+   "name": "Roche Limit",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "Side switch on hit",
+    "Both players transition to FUFA on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-2%2B4"
+  },
+  {
+   "id": "Claudio-3",
+   "input": "3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Tracks sidestep right and sidewalk right completely?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-3"
+  },
+  {
+   "id": "Claudio-3,2",
+   "input": "3,2",
+   "name": "Requiescat",
+   "parentId": "Claudio-3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+25a (+16)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Transition to r55 STB on hit without STB",
+    "-6a (-13) upon STB gain on an airborne hit",
+    "Interrupt with i5 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-3%2C2"
+  },
+  {
+   "id": "Claudio-3+4",
+   "input": "3+4",
+   "name": "Rolling Strike",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 24,
+   "block": {
+    "raw": "-11c",
+    "value": -11,
+    "crouch": true
+   },
+   "damage": 28,
+   "hit": "+4a",
+   "counterHit": null,
+   "notes": [
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-3%2B4"
+  },
+  {
+   "id": "Claudio-4",
+   "input": "4",
+   "name": "High Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+5",
+   "counterHit": "+9s",
+   "notes": [
+    "Pseudo homing to sidestep left and sidewalk left?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-4"
+  },
+  {
+   "id": "Claudio-4,3",
+   "input": "4,3",
+   "name": "Battle Scars",
+   "parentId": "Claudio-4",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+15g",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Combo from 1st hit with 1f delay",
+    "+22a (+15) if the 1st hit counterhits",
+    "Interrupt with i6 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-4%2C3"
+  },
+  {
+   "id": "Claudio-4,STB.2",
+   "input": "4,STB.2",
+   "name": "Aurora Pactum",
+   "parentId": "Claudio-4",
+   "hitLevels": "h,sm",
+   "lastHit": "sm",
+   "startup": 12,
+   "block": {
+    "raw": "-19~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+27a (+1)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit with 1f delay",
+    "6 chip damage on block",
+    "Consumes STB",
+    "Consumes 240F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-4%2CSTB.2"
+  },
+  {
+   "id": "Claudio-b+1",
+   "input": "b+1",
+   "name": "Vanishing Storm",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+9a",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-b%2B1"
+  },
+  {
+   "id": "Claudio-b+1+2",
+   "input": "b+1+2",
+   "name": "Judgment Claw",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+15a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "-9 frame advantage and 10 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-b%2B1%2B2"
+  },
+  {
+   "id": "Claudio-b+2",
+   "input": "b+2",
+   "name": "Spinning Skies",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+9a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Pseudo homing?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-b%2B2"
+  },
+  {
+   "id": "Claudio-b+3",
+   "input": "b+3",
+   "name": "Burning Core",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Completely homing to SSL/SSR/SWR?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-b%2B3"
+  },
+  {
+   "id": "Claudio-b+3+4",
+   "input": "b+3+4",
+   "name": "Eternal Moon",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 29,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+9a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Backswing blow",
+    "Max distance from opponent when performed from tip range: 3.07-3.09 (frames 10-13?)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-b%2B3%2B4"
+  },
+  {
+   "id": "Claudio-b+3,n,3",
+   "input": "b+3,n,3",
+   "name": "Crescent Heel",
+   "parentId": "Claudio-b+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+9c",
+   "counterHit": "+14",
+   "notes": [
+    "Spike",
+    "Combo from 1st CH with 6f delay",
+    "Interrupt with i5 from 1st block",
+    "Input can be delayed 9f",
+    "Move can be delayed 8f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-b%2B3%2Cn%2C3"
+  },
+  {
+   "id": "Claudio-b+4",
+   "input": "b+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [
+    "Increased tracking when b4,2 is input with delayed buffer?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-b%2B4"
+  },
+  {
+   "id": "Claudio-b+4,1",
+   "input": "b+4,1",
+   "name": "Shining Wind",
+   "parentId": "Claudio-b+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony break on airborne hit",
+    "Combo from 1st hit with no delay",
+    "Combo from 1st CH with 10f delay",
+    "Move cannot be interrupted",
+    "Input can be delayed 12F",
+    "5 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-b%2B4%2C1"
+  },
+  {
+   "id": "Claudio-b+4,2",
+   "input": "b+4,2",
+   "name": "Shining Ray",
+   "parentId": "Claudio-b+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+29a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a (+26)",
+    "Balcony Break",
+    "Combo from 1st hit with no delay",
+    "Combo from 1st CH with 10f delay",
+    "Trade with i1 from 1st block?",
+    "Input can be delayed 12F",
+    "Transition to r45 STB on hit without STB and Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-b%2B4%2C2"
+  },
+  {
+   "id": "Claudio-b+4,3",
+   "input": "b+4,3",
+   "name": "Axial Ray",
+   "parentId": "Claudio-b+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "-4",
+   "counterHit": "+1",
+   "notes": [
+    "Homing",
+    "Combo from 1st hit with no delay",
+    "Combo from 1st CH with 8f delay",
+    "Interrupt with i2 from 1st block",
+    "Input can be delayed 12F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-b%2B4%2C3"
+  },
+  {
+   "id": "Claudio-b+4,3,2",
+   "input": "b+4,3,2",
+   "name": "Avaritia",
+   "parentId": "Claudio-b+4,3",
+   "hitLevels": "m,h,M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+16a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Combo from 2nd CH",
+    "Interrupt with i5 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-b%2B4%2C3%2C2"
+  },
+  {
+   "id": "Claudio-b+4,3,STB.2",
+   "input": "b+4,3,STB.2",
+   "name": "Avaritia Burst",
+   "parentId": "Claudio-b+4,3",
+   "hitLevels": "m,h,M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-1c",
+    "value": -1,
+    "crouch": true
+   },
+   "damage": 62,
+   "hit": "43a (+33)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Combo from 2nd CH",
+    "Interrupt with i5 from 2nd block",
+    "7 chip damage on block",
+    "Consumes STB",
+    "Consumes 240F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-b%2B4%2C3%2CSTB.2"
+  },
+  {
+   "id": "Claudio-b+4,4",
+   "input": "b+4,4",
+   "name": "Lunar Ray",
+   "parentId": "Claudio-b+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "[[Claudio_combos#Staples|+30a (+20)]]",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st CH with 2f delay",
+    "Input can be delayed 12F",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SS, SW from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-b%2B4%2C4"
+  },
+  {
+   "id": "Claudio-Back throw",
+   "input": "Back throw",
+   "name": "Sudden Shadow",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable",
+    "Side switch on hit",
+    "Opponent recovers in FDFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-Back%20throw"
+  },
+  {
+   "id": "Claudio-(back to wall).b,b,ub",
+   "input": "(back to wall).b,b,ub",
+   "name": "Wall Jump Attack",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 36,
+   "block": {
+    "raw": "+0c",
+    "value": 0,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "+8a",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-(back%20to%20wall).b%2Cb%2Cub"
+  },
+  {
+   "id": "Claudio-b,B+2+3",
+   "input": "b,B+2+3",
+   "name": "Big Bang",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 72,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+15a (-11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-b%2CB%2B2%2B3"
+  },
+  {
+   "id": "Claudio-d+1",
+   "input": "d+1",
+   "name": "Axion",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-d%2B1"
+  },
+  {
+   "id": "Claudio-d+1+2",
+   "input": "d+1+2",
+   "name": "Superbia",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+7a (-2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Shoulder"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-d%2B1%2B2"
+  },
+  {
+   "id": "Claudio-d+1,2",
+   "input": "d+1,2",
+   "name": "Mystic Ray",
+   "parentId": "Claudio-d+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st CH",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SSL, SWL from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-d%2B1%2C2"
+  },
+  {
+   "id": "Claudio-d+1,STB.2",
+   "input": "d+1,STB.2",
+   "name": "Mystic Ray Burst",
+   "parentId": "Claudio-d+1",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+28a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit",
+    "4 chip damage on block",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SSL, SWL from 1st block",
+    "Consumes STB",
+    "Consumes 240F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-d%2B1%2CSTB.2"
+  },
+  {
+   "id": "Claudio-d+2",
+   "input": "d+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-d%2B2"
+  },
+  {
+   "id": "Claudio-d+2,2",
+   "input": "d+2,2",
+   "name": "Gravity Hole",
+   "parentId": "Claudio-d+2",
+   "hitLevels": "L,L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-d%2B2%2C2"
+  },
+  {
+   "id": "Claudio-d+3",
+   "input": "d+3",
+   "name": "Crouch Spin Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [
+    "-6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-d%2B3"
+  },
+  {
+   "id": "Claudio-d+4",
+   "input": "d+4",
+   "name": "Crouch Shin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "-4c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-d%2B4"
+  },
+  {
+   "id": "Claudio-db+1",
+   "input": "db+1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r24 with f at frame 25",
+    "+6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-db%2B1"
+  },
+  {
+   "id": "Claudio-db+1+2",
+   "input": "db+1+2",
+   "name": "Blue Moon",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+8a (-9)",
+   "counterHit": "+62a (+46)",
+   "notes": [
+    "Tornado",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-db%2B1%2B2"
+  },
+  {
+   "id": "Claudio-db+2",
+   "input": "db+2",
+   "name": "Crouch Straight",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "+7c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-db%2B2"
+  },
+  {
+   "id": "Claudio-db+2,1",
+   "input": "db+2,1",
+   "name": "Twin Claws",
+   "parentId": "Claudio-db+2",
+   "hitLevels": "sl,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-db%2B2%2C1"
+  },
+  {
+   "id": "Claudio-db+3",
+   "input": "db+3",
+   "name": "Acedia",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 21,
+   "block": {
+    "raw": "-15~-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+3c",
+   "counterHit": "[[Claudio_combos#Mini-combos#Staples|+13c]]",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-db%2B3"
+  },
+  {
+   "id": "Claudio-db+4",
+   "input": "db+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Pseudo homing to SSL/SWL side?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-db%2B4"
+  },
+  {
+   "id": "Claudio-db+4,3",
+   "input": "db+4,3",
+   "name": "Lagrange Needle",
+   "parentId": "Claudio-db+4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 1f delay",
+    "-30 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-db%2B4%2C3"
+  },
+  {
+   "id": "Claudio-df+1",
+   "input": "df+1",
+   "name": "Quick Upper",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Cannot be sidestepped or sidewalked right?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-df%2B1"
+  },
+  {
+   "id": "Claudio-df+1,2",
+   "input": "df+1,2",
+   "name": "Sky&#039;s Arc",
+   "parentId": "Claudio-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "[[Claudio_combos#Staples|+31a (+21)]]",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 1f delay",
+    "Interrupt with i4 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-df%2B1%2C2"
+  },
+  {
+   "id": "Claudio-df+2",
+   "input": "df+2",
+   "name": "Chaos Fist",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+5",
+   "counterHit": "[[Claudio_combos#Staples|+57a]]",
+   "notes": [
+    "Gain STB on counterhit",
+    "Completely homing to SSL/SWL?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-df%2B2"
+  },
+  {
+   "id": "Claudio-df+3",
+   "input": "df+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Completely homing to SSR/SWR?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-df%2B3"
+  },
+  {
+   "id": "Claudio-df+3,1",
+   "input": "df+3,1",
+   "name": "Dispel Magic",
+   "parentId": "Claudio-df+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+29a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit with 14f delay",
+    "Interrupt with i3 from 1st block",
+    "Input can be delayed 14f",
+    "Move can be delayed 8f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-df%2B3%2C1"
+  },
+  {
+   "id": "Claudio-df+3,2",
+   "input": "df+3,2",
+   "name": "Dispel Force",
+   "parentId": "Claudio-df+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 14f delay",
+    "Move cannot be interrupted",
+    "Input can be delayed 14f",
+    "Move can be delayed 9f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-df%2B3%2C2"
+  },
+  {
+   "id": "Claudio-df+4",
+   "input": "df+4",
+   "name": "Front Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-df%2B4"
+  },
+  {
+   "id": "Claudio-f+1+2",
+   "input": "f+1+2",
+   "name": "Cross Arm Strike",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "-7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2B1%2B2"
+  },
+  {
+   "id": "Claudio-f+1+2,1+2",
+   "input": "f+1+2,1+2",
+   "name": "Cross Arm Impact",
+   "parentId": "Claudio-f+1+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+4a",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 11f delay",
+    "Jail from 1st block with no delay",
+    "Input can be delayed 11f",
+    "Move can be delayed 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2B1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Claudio-f+1+2,STB.1+2",
+   "input": "f+1+2,STB.1+2",
+   "name": "Cross Arm Impact Burst",
+   "parentId": "Claudio-f+1+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+64a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 1st attack with 1f delay",
+    "Combo from 1st hit with 11f delay",
+    "Input can be delayed 11f",
+    "Move can be delayed 10f",
+    "3 chip damage on block",
+    "Consumes STB",
+    "Consumes 600F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2B1%2B2%2CSTB.1%2B2"
+  },
+  {
+   "id": "Claudio-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Homing to sidestep left and sidewalk left?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2B2"
+  },
+  {
+   "id": "Claudio-f+2,1",
+   "input": "f+2,1",
+   "name": null,
+   "parentId": "Claudio-f+2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+6c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Combo from 1st hit",
+    "Jail from 1st block with ?F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2B2%2C1"
+  },
+  {
+   "id": "Claudio-f+2,1,1+2",
+   "input": "f+2,1,1+2",
+   "name": "Trinity of Pain",
+   "parentId": "Claudio-f+2,1",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+7a (-2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Shoulder",
+    "Combo from 1st CH with 16F delay",
+    "Move cannot be interrupted",
+    "Input can be delayed 16F",
+    "Move can be delayed 12F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2B2%2C1%2C1%2B2"
+  },
+  {
+   "id": "Claudio-f+2,2",
+   "input": "f+2,2",
+   "name": "Deadly Sin",
+   "parentId": "Claudio-f+2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+18a (-13)",
+   "counterHit": null,
+   "notes": [
+    "Balcony break on airborne hit",
+    "Combo from 1st hit",
+    "Jail from 1st block with ?F delay",
+    "Transition to r67 STB on hit without STB",
+    "Tremendous backstep on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2B2%2C2"
+  },
+  {
+   "id": "Claudio-f+3",
+   "input": "f+3",
+   "name": "Sacred Edge",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+15g",
+   "counterHit": "[[Claudio_combos#Mini-combos|+14]]",
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "+22a (+13) on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2B3"
+  },
+  {
+   "id": "Claudio-f+3+4",
+   "input": "f+3+4",
+   "name": "Above the Storm",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+19a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "3 chip damage on block",
+    "Has good right sidestep tracking"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2B3%2B4"
+  },
+  {
+   "id": "Claudio-f+4",
+   "input": "f+4",
+   "name": "Into the Abyss",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+4c",
+    "value": 4,
+    "crouch": true
+   },
+   "damage": 23,
+   "hit": "+4c",
+   "counterHit": "[[Claudio_combos#Mini-combos|+28d]]",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2B4"
+  },
+  {
+   "id": "Claudio-f,F+2",
+   "input": "f,F+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "-7",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "i15 fastest startup when buffered during blockstun. i17 fastest startup when unbuffered"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2CF%2B2"
+  },
+  {
+   "id": "Claudio-f,F+2,1+2",
+   "input": "f,F+2,1+2",
+   "name": "Bringer of Justice",
+   "parentId": "Claudio-f,F+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+10a (+1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 10f delay",
+    "Interrupt with i3 from 1st block",
+    "Input can be delayed 13f",
+    "Move can be delayed 10f",
+    "Transition to r57 STB on hit without STB",
+    "Frame advantage -14a (-23) on STB gain"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2CF%2B2%2C1%2B2"
+  },
+  {
+   "id": "Claudio-f,F+2,2",
+   "input": "f,F+2,2",
+   "name": "Dual Guns",
+   "parentId": "Claudio-f,F+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-2c",
+    "value": -2,
+    "crouch": true
+   },
+   "damage": 34,
+   "hit": "+6c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st hit with 13f delay",
+    "Interrupt with i2 from 1st block",
+    "Input can be delayed 13f",
+    "Move can be delayed 6f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2CF%2B2%2C2"
+  },
+  {
+   "id": "Claudio-f,F+3",
+   "input": "f,F+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2CF%2B3"
+  },
+  {
+   "id": "Claudio-f,F+3,2",
+   "input": "f,F+3,2",
+   "name": "Purgatorio",
+   "parentId": "Claudio-f,F+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+22a (+17)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "2 chip damage on block",
+    "Can be charged",
+    "Has roughly 5 levels of charge",
+    "Combos from 1st hit if uncharged",
+    "Jail from 1st block with ?F of charge"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2CF%2B3%2C2"
+  },
+  {
+   "id": "Claudio-f,F+3,2*",
+   "input": "f,F+3,2*",
+   "name": "Purgatorio (full charge)",
+   "parentId": "Claudio-f,F+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+14cg",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "6 chip damage on block",
+    "Gain STB on hit or block",
+    "Interrupt with i16 from 1st block",
+    "Whiffs vs SS, SW (SSR preferred with shorter charge inputs)",
+    "Forces tech back roll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2CF%2B3%2C2*"
+  },
+  {
+   "id": "Claudio-f,F+3,STB.2",
+   "input": "f,F+3,STB.2",
+   "name": "Purgatorio Burst",
+   "parentId": "Claudio-f,F+3",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+22a (+17)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break on airborne hit only",
+    "Can be charged",
+    "Roughly 5 levels of charge",
+    "6 chip damage on block",
+    "Consumes STB",
+    "Consumes 240F of remaining Heat time",
+    "Combo from 1st if uncharged",
+    "Jail from 1st block with ?F of charge time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2CF%2B3%2CSTB.2"
+  },
+  {
+   "id": "Claudio-f,F+3,STB.2*",
+   "input": "f,F+3,STB.2*",
+   "name": "Purgatorio Burst (full charge)",
+   "parentId": "Claudio-f,F+3",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+12",
+    "value": 12,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+67a (+51)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Guard Break",
+    "Instant Tornado on hit",
+    "7 chip damage on block",
+    "Consumes STB",
+    "Consumes 240F of remaining Heat time",
+    "Interrupt with i16 from 1st block",
+    "Whiffs vs SS, SW from 1st block (SSR preferred on shorter charge durations)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2CF%2B3%2CSTB.2*"
+  },
+  {
+   "id": "Claudio-f,F+4",
+   "input": "f,F+4",
+   "name": "Invidia",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-1~+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+6~+8",
+   "counterHit": "+13~+15",
+   "notes": [
+    "Knee",
+    "i16 startup when buffering f,n. i18 fastest startup when unbuffered"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2CF%2B4"
+  },
+  {
+   "id": "Claudio-f,f,F+2",
+   "input": "f,f,F+2",
+   "name": "Ira",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+24a (+19)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a (+26)",
+    "Balcony Break",
+    "Transition to r51 STB without STB and Heat",
+    "Frame advantage +1a (-4) on STB gain",
+    "8 chip damage on block",
+    "Cannot be buffered"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-f%2Cf%2CF%2B2"
+  },
+  {
+   "id": "Claudio-H.2+3",
+   "input": "H.2+3",
+   "name": "Stella Cadente",
+   "parentId": null,
+   "hitLevels": "L,M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 107,
+   "hit": "+11d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Reversal Break",
+    "Balcony Break",
+    "Transition to attack throw on 1st or 2nd hit (40dmg or 36dmg)",
+    "5 damage on wall splat (45dmg total)",
+    "8 chip damage on block",
+    "Pseudo homing low?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-H.2%2B3"
+  },
+  {
+   "id": "Claudio-Left Throw",
+   "input": "Left throw",
+   "name": "Avalanche Throw",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1",
+    "Opponent recovers in FUFR"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-Left%20Throw"
+  },
+  {
+   "id": "Claudio-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "La Luce Di Sirio",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-R.df%2B1%2B2"
+  },
+  {
+   "id": "Claudio-Right Throw",
+   "input": "Right throw",
+   "name": "Prayer into the Void",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2",
+    "Transition to FC on hit",
+    "Side switch on hit",
+    "Opponent recovers in FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-Right%20Throw"
+  },
+  {
+   "id": "Claudio-SS.4",
+   "input": "SS.4",
+   "name": "Luxuria",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+6c",
+   "counterHit": null,
+   "notes": [
+    "Side step takes 9f, effective startup i29",
+    "Tracking and range notes:",
+    "Assuming i29 startup with 9f left sidestep",
+    "SSL4 range: 2.45",
+    "SSR4 range: 2.39",
+    "Pseudo homing low?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-SS.4"
+  },
+  {
+   "id": "Claudio-STB.db+1+2",
+   "input": "STB.db+1+2",
+   "name": "Blue Moon Burst",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+62a (+46)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "5 chip damage on block",
+    "Consumes STB",
+    "Consumes 240F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-STB.db%2B1%2B2"
+  },
+  {
+   "id": "Claudio-STB.f,f,F+1+2",
+   "input": "STB.f,f,F+1+2",
+   "name": "Anima",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+8g~+11g",
+    "value": 11,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+28a (+18)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "22 chip damage on block",
+    "Consumes STB",
+    "Consumes 300F of remaining Heat time",
+    "Assuming i19 startup from buffered manual input (temporary tracking score result)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-STB.f%2Cf%2CF%2B1%2B2"
+  },
+  {
+   "id": "Claudio-ub+2",
+   "input": "ub+2",
+   "name": "Orbit Slice",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+20d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Gain STB on hit (+4d r49)",
+    "20f timestop on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-ub%2B2"
+  },
+  {
+   "id": "Claudio-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Gula",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2",
+    "Side switch on hit",
+    "Opponent recovers in FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-uf%2B1%2B2"
+  },
+  {
+   "id": "Claudio-uf+2",
+   "input": "uf+2",
+   "name": "Meteor Storm",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "+4c",
+    "value": 4,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "+20a",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +67a (+50)",
+    "Balcony Break",
+    "Spike",
+    "Transition to r49 STB on hit without STB and Heat",
+    "Transition to FC r30 with D",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-uf%2B2"
+  },
+  {
+   "id": "Claudio-uf+3",
+   "input": "uf+3",
+   "name": "Ground Slash Nova",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+23d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "20 damage with input ub+3",
+    "21 damage with input u+3",
+    "Linear move?",
+    "No tracking to SSL/SWL side?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-uf%2B3"
+  },
+  {
+   "id": "Claudio-uf+3+4",
+   "input": "uf+3+4",
+   "name": "Pollux",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "First hit can be parried"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-uf%2B3%2B4"
+  },
+  {
+   "id": "Claudio-uf+3+4,2",
+   "input": "uf+3+4,2",
+   "name": "Orion&#039;s Belt",
+   "parentId": "Claudio-uf+3+4",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+30a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Gain STB on hit (+21a (-5) r50)",
+    "Combo from 1st hit",
+    "20f timestop on hit",
+    "Interrupt with i1 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-uf%2B3%2B4%2C2"
+  },
+  {
+   "id": "Claudio-uf+4",
+   "input": "uf+4",
+   "name": "Sky Slash Nova",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "[[Claudio_combos#Staples|+33a (+23)]]",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-uf%2B4"
+  },
+  {
+   "id": "Claudio-uf,n,4",
+   "input": "uf,n,4",
+   "name": "Delayed Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+32a (+22a)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-uf%2Cn%2C4"
+  },
+  {
+   "id": "Claudio-ws1",
+   "input": "ws1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-ws1"
+  },
+  {
+   "id": "Claudio-ws1,1",
+   "input": "ws1,1",
+   "name": "Noble Step",
+   "parentId": "Claudio-ws1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+19g c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Transition to STB on hit without STB",
+    "Frame advantage +44g on STB gain",
+    "Combo from 1st hit with 1f delay",
+    "Interrupt with i1 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-ws1%2C1"
+  },
+  {
+   "id": "Claudio-ws1,2",
+   "input": "ws1,2",
+   "name": "Malefic Draw",
+   "parentId": "Claudio-ws1",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit with 1f delay",
+    "Interrupt with i9 from 1st block",
+    "Whiffs vs SSL, SWL from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-ws1%2C2"
+  },
+  {
+   "id": "Claudio-ws1,STB.2",
+   "input": "ws1,STB.2",
+   "name": "Malefic Draw Burst",
+   "parentId": "Claudio-ws1",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 12,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+28a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit with 1f delay",
+    "Interrupt with i9 from 1st block",
+    "Whiffs vs SSL, SWL from 1st block",
+    "4 chip damage on block",
+    "Consumes STB",
+    "Consumes 240F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-ws1%2CSTB.2"
+  },
+  {
+   "id": "Claudio-ws2",
+   "input": "ws2",
+   "name": "Sylvia",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[Claudio_combos#Staples|+26a (+16)]]",
+   "counterHit": null,
+   "notes": [
+    "Transition to r39 STB on hit without STB",
+    "Frame advantage +24a (+14) on STB gain"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-ws2"
+  },
+  {
+   "id": "Claudio-ws3",
+   "input": "ws3",
+   "name": "Piercing Wind",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+11a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-ws3"
+  },
+  {
+   "id": "Claudio-ws4",
+   "input": "ws4",
+   "name": "Holy Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-ws4"
+  }
+ ]
+}

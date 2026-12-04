@@ -1,0 +1,4508 @@
+{
+ "character": "Jack-8",
+ "slug": "jack-8",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Jack-8-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+6",
+   "counterHit": "+9",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-1"
+  },
+  {
+   "id": "Jack-8-1,1",
+   "input": "1,1",
+   "name": "Jab > Jackhammer",
+   "parentId": "Jack-8-1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 32,
+   "hit": "+4c",
+   "counterHit": "+19d",
+   "notes": [
+    "Elbow",
+    "Combo from 1st hit with 9F delay",
+    "Interrupt with i4 from 1st block",
+    "Transition to GMH with D",
+    "(+4 oB, +8c oH, +23d cH)",
+    "Input can be delayed by 9F",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-1%2C1"
+  },
+  {
+   "id": "Jack-8-1+2",
+   "input": "1+2",
+   "name": "Tornado Punch",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+67a (+51)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Homing",
+    "Instant Tornado",
+    "High evasion from frames 4? to 12?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-1%2B2"
+  },
+  {
+   "id": "Jack-8-1,2",
+   "input": "1,2",
+   "name": "Jab > Stunning Hook",
+   "parentId": "Jack-8-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+30a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit CH with 9F delay",
+    "Interrupt with i9 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block",
+    "Input can be delayed by 9F",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-1%2C2"
+  },
+  {
+   "id": "Jack-8-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Jack-8-1+3",
+   "input": "1+3",
+   "name": "Rotary Catapult",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw Break 1 or 2",
+    "Swaps positions on break",
+    "Transition to BT on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-1%2B3"
+  },
+  {
+   "id": "Jack-8-1+4",
+   "input": "1+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": 22,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Alternate input hcf",
+    "Can be held for up to 5 spins"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-1%2B4"
+  },
+  {
+   "id": "Jack-8-1+4*,1",
+   "input": "1+4*,1",
+   "name": "Gigaton Punch (2/3/4/5 spins)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "!",
+    "value": null,
+    "crouch": false
+   },
+   "damage": 334,
+   "hit": "+70d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Unblockable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-1%2B4*%2C1"
+  },
+  {
+   "id": "Jack-8-1+4,1",
+   "input": "1+4,1",
+   "name": "Gigaton Punch",
+   "parentId": "Jack-8-1+4",
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+21g",
+    "value": 21,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+7a (-2)",
+   "counterHit": "+39d (-8)",
+   "notes": [
+    "Balcony Break",
+    "Alternate input hcf,1 to power up",
+    "Chip damage on block (7)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-1%2B4%2C1"
+  },
+  {
+   "id": "Jack-8-1+4,df+1",
+   "input": "1+4,df+1",
+   "name": "Windup Uppercut",
+   "parentId": "Jack-8-1+4",
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 22,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+52a (+42)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Non just frame version of 1+4:df+1",
+    "Alternate input hcf,df+1 to power up"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-1%2B4%2Cdf%2B1"
+  },
+  {
+   "id": "Jack-8-1+4:df+1",
+   "input": "1+4:df+1",
+   "name": "Prime Windup Uppercut",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+66a (+50)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Instant Tornado",
+    "Just frame version of 1+4,df+1",
+    "Alternate input hcf:df+1 to power up"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-1%2B4%3Adf%2B1"
+  },
+  {
+   "id": "Jack-8-2",
+   "input": "2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t29 r18)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-2"
+  },
+  {
+   "id": "Jack-8-2,1",
+   "input": "2,1",
+   "name": null,
+   "parentId": "Jack-8-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Combo from 1st hit",
+    "Jail from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-2%2C1"
+  },
+  {
+   "id": "Jack-8-2,1,1+2",
+   "input": "2,1,1+2",
+   "name": "Piston Gun Fusillade",
+   "parentId": "Jack-8-2,1",
+   "hitLevels": "h,m,h,h,h,h,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 70,
+   "hit": "+13d",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i7 from 1st block",
+    "Jails from 3rd block",
+    "Duckable",
+    "Chip damage on block (10)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-2%2C1%2C1%2B2"
+  },
+  {
+   "id": "Jack-8-2,1,2",
+   "input": "2,1,2",
+   "name": "Jab Elbow Smash",
+   "parentId": "Jack-8-2,1",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+29a (+19)",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i7 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-2%2C1%2C2"
+  },
+  {
+   "id": "Jack-8-2,1,uf",
+   "input": "2,1,uf",
+   "name": "Flying Fortress",
+   "parentId": "Jack-8-2,1",
+   "hitLevels": "h,m",
+   "lastHit": null,
+   "startup": 11,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Recover in crouch",
+    "Move can be delayed by 4F",
+    "Input can be delayed by 14F",
+    "Can cancel into Make Some Noise by pressing 1+2 (uf,n,1+2)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-2%2C1%2Cuf"
+  },
+  {
+   "id": "Jack-8-2,1,uf+1+2",
+   "input": "2,1,uf+1+2",
+   "name": "Make Some Noise",
+   "parentId": "Jack-8-2,1",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "+5 GMH",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+17c GMH",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Transition to GMH on hit or block",
+    "Interrupt with i13 from 1st block",
+    "Interrupt with i8 from 1st hit",
+    "Whiffs vs SS, SWR from 1st block",
+    "Whiffs vs SSR from 1st hit",
+    "Input can be delayed by 14F",
+    "Move cannot be delayed",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-2%2C1%2Cuf%2B1%2B2"
+  },
+  {
+   "id": "Jack-8-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-2%2B3"
+  },
+  {
+   "id": "Jack-8-2,3",
+   "input": "2,3",
+   "name": "Mimesis Savage Knee",
+   "parentId": "Jack-8-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+5",
+   "counterHit": "+30d (+22)",
+   "notes": [
+    "Knee",
+    "Balcony Break on airborne hit or CH",
+    "Combo from 1st hit",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-2%2C3"
+  },
+  {
+   "id": "Jack-8-2+4",
+   "input": "2+4",
+   "name": "Piston Gun Back Breaker",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw Break 1 or 2",
+    "Swaps positions on break",
+    "Side Switch"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-2%2B4"
+  },
+  {
+   "id": "Jack-8-3",
+   "input": "3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Transition to GMH with D",
+    "(+2 oB, +16g oH, +16 ch)",
+    "Alternate input f+3 or ws3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-3"
+  },
+  {
+   "id": "Jack-8-3,1+2",
+   "input": "3,1+2",
+   "name": "Machine Press",
+   "parentId": "Jack-8-3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-11c",
+    "value": -11,
+    "crouch": true
+   },
+   "damage": 40,
+   "hit": "+2d",
+   "counterHit": "+48a",
+   "notes": [
+    "Combos from 1st hit CH",
+    "Interrupt with i4 from 1st block",
+    "Alternate input f+3,1+2 or ws3,1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-3%2C1%2B2"
+  },
+  {
+   "id": "Jack-8-3,2",
+   "input": "3,2",
+   "name": "Two-Step Die",
+   "parentId": "Jack-8-3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+18cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combos from 1st hit",
+    "Interrupt with i2 from 1st block",
+    "Forces tech back roll on hit",
+    "Alternate input f+3,2 or ws3,2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-3%2C2"
+  },
+  {
+   "id": "Jack-8-3+4",
+   "input": "3+4",
+   "name": "Gamma Howl (Gamma Charge)",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "When timed with opponent attack, or absorbing an attack, gain GMC and recover in t35? r15 GMH",
+    "Recover recoverable health when absorbing an attack",
+    "GMC is always in effect during Heat",
+    "Alternate input: ws3+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-3%2B4"
+  },
+  {
+   "id": "Jack-8-4",
+   "input": "4",
+   "name": "Right Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+7",
+   "counterHit": "+32a (+22)",
+   "notes": [
+    "Balcony Break on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-4"
+  },
+  {
+   "id": "Jack-8-b+1",
+   "input": "b+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-b%2B1"
+  },
+  {
+   "id": "Jack-8-b+1+2",
+   "input": "b+1+2",
+   "name": "Tyulpan Blast",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "-1d (-10)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d(+35)",
+    "Balcony Break",
+    "Gain GMC on Heat activation"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-b%2B1%2B2"
+  },
+  {
+   "id": "Jack-8-b+1,2",
+   "input": "b+1,2",
+   "name": "Double Biceps",
+   "parentId": "Jack-8-b+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 34,
+   "hit": "+15d",
+   "counterHit": "+47a",
+   "notes": [
+    "Elbow",
+    "Combo from 1st hit with 5F delay",
+    "Combo from 1st CH with 11F delay",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SSR from 1st block",
+    "Move can be delayed by 7F",
+    "Input can be delayed by 11F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-b%2B1%2C2"
+  },
+  {
+   "id": "Jack-8-b+2",
+   "input": "b+2",
+   "name": "Piston Gun Assault",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+2a",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a(+26)",
+    "Balcony Break",
+    "Gain GMC on Heat activation",
+    "Can be charged to power up"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-b%2B2"
+  },
+  {
+   "id": "Jack-8-b+2*",
+   "input": "b+2*",
+   "name": "Piston Gun Assault (charged)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 35,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+17a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a(+26)",
+    "Balcony Break",
+    "Wall Crush +5g on block and 3 chip damage",
+    "Gain GMC on hit or block",
+    "16 chip damage on block",
+    "Gain GMC on Heat activation"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-b%2B2*"
+  },
+  {
+   "id": "Jack-8-b+3",
+   "input": "b+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-b%2B3"
+  },
+  {
+   "id": "Jack-8-b+3,2",
+   "input": "b+3,2",
+   "name": null,
+   "parentId": "Jack-8-b+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i3 from 1st block",
+    "Whiffs vs SSR from 1st block",
+    "Transition to GMH with D",
+    "(+0 oB, +5 oH)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-b%2B3%2C2"
+  },
+  {
+   "id": "Jack-8-b+3,2,2",
+   "input": "b+3,2,2",
+   "name": "Mad Dozer",
+   "parentId": "Jack-8-b+3,2",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+18cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i5 from 2nd block",
+    "Whiffs vs SSR from 1st block",
+    "Can be charged to power up",
+    "Forces tech back roll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-b%2B3%2C2%2C2"
+  },
+  {
+   "id": "Jack-8-b+3,2,2*",
+   "input": "b+3,2,2*",
+   "name": "Mad Dozer (charged)",
+   "parentId": "Jack-8-b+3,2",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 67,
+   "hit": "+13d (+5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Wall Crush +3 on block",
+    "Gain GMC on hit or block",
+    "Interrupt with i47 from 2nd block",
+    "Interrupt with i42 from 2nd hit",
+    "Whiffs vs SS, SW from 2nd hit or block",
+    "16 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-b%2B3%2C2%2C2*"
+  },
+  {
+   "id": "Jack-8-b+3+4",
+   "input": "b+3+4",
+   "name": "Mimesis Rusty Nail",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 25,
+   "block": {
+    "raw": "+4c",
+    "value": 4,
+    "crouch": true
+   },
+   "damage": 24,
+   "hit": "+12c",
+   "counterHit": null,
+   "notes": [
+    "Head"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-b%2B3%2B4"
+  },
+  {
+   "id": "Jack-8-b+4",
+   "input": "b+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "-2",
+   "counterHit": "-2s",
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-b%2B4"
+  },
+  {
+   "id": "Jack-8-b+4,4",
+   "input": "b+4,4",
+   "name": "Sherman Stomp",
+   "parentId": "Jack-8-b+4",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 13,
+   "block": {
+    "raw": "-4c",
+    "value": -4,
+    "crouch": true
+   },
+   "damage": 37,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH",
+    "When comboing from 1st CH:",
+    "Floor Break",
+    "-8d on hit",
+    "Interrupt with i10 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-b%2B4%2C4"
+  },
+  {
+   "id": "Jack-8-Back Throw 1+3",
+   "input": "Back Throw 1+3",
+   "name": "Spinal Crush",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "!",
+    "value": null,
+    "crouch": false
+   },
+   "damage": 70,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable",
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-Back%20Throw%201%2B3"
+  },
+  {
+   "id": "Jack-8-Back Throw 2+4",
+   "input": "Back Throw 2+4",
+   "name": "Throw Away",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "!",
+    "value": null,
+    "crouch": false
+   },
+   "damage": 70,
+   "hit": "+17d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Unbreakable",
+    "80 damage on wall splat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-Back%20Throw%202%2B4"
+  },
+  {
+   "id": "Jack-8-b,db,d,df+1",
+   "input": "b,db,d,df+1",
+   "name": "Debugger",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 29,
+   "block": {
+    "raw": "-37",
+    "value": -37,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+18d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Alternate input df+1+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-b%2Cdb%2Cd%2Cdf%2B1"
+  },
+  {
+   "id": "Jack-8-b,db,d,df+2",
+   "input": "b,db,d,df+2",
+   "name": "Megaton Blast",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+31d (-5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Alternate input df+2+3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-b%2Cdb%2Cd%2Cdf%2B2"
+  },
+  {
+   "id": "Jack-8-d+1",
+   "input": "d+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-d%2B1"
+  },
+  {
+   "id": "Jack-8-d+1+2",
+   "input": "d+1+2",
+   "name": "Double Axe",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 27,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+42a (+32)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-d%2B1%2B2"
+  },
+  {
+   "id": "Jack-8-d+1+3",
+   "input": "d+1+3",
+   "name": "Gun Bomb",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "!",
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Crouch Throw (Unbreakable)",
+    "Floor Break",
+    "Can be done from crouch",
+    "Alternate input GMH.1+3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-d%2B1%2B3"
+  },
+  {
+   "id": "Jack-8-d+2",
+   "input": "d+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Alternate input FC.2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-d%2B2"
+  },
+  {
+   "id": "Jack-8-d+2,1",
+   "input": "d+2,1",
+   "name": null,
+   "parentId": "Jack-8-d+2",
+   "hitLevels": "sl,l",
+   "lastHit": "l",
+   "startup": 11,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [
+    "Alternate input FC.2,1",
+    "Combos from 1st hit",
+    "First two hits of 10 hit combo"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-d%2B2%2C1"
+  },
+  {
+   "id": "Jack-8-d+2+4",
+   "input": "d+2+4",
+   "name": "Iron Gunman",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "!",
+    "value": null,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+6d",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Cannot Heat Dash",
+    "Crouch Throw (Unbreakable)",
+    "Can be done from crouch",
+    "Alternate input GMH.2+4",
+    "Gain GMC on Heat activation"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-d%2B2%2B4"
+  },
+  {
+   "id": "Jack-8-d+3",
+   "input": "d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 20,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [
+    "Alternate input FC.d+3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-d%2B3"
+  },
+  {
+   "id": "Jack-8-d+3+4",
+   "input": "d+3+4",
+   "name": "Sit Down",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transitions to SIT (Sit Down)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-d%2B3%2B4"
+  },
+  {
+   "id": "Jack-8-d+4",
+   "input": "d+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "Alternate input FC.d+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-d%2B4"
+  },
+  {
+   "id": "Jack-8-db+1",
+   "input": "db+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-db%2B1"
+  },
+  {
+   "id": "Jack-8-db+1,1",
+   "input": "db+1,1",
+   "name": null,
+   "parentId": "Jack-8-db+1",
+   "hitLevels": "l,l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit",
+    "Jails from 1st block with ?F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-db%2B1%2C1"
+  },
+  {
+   "id": "Jack-8-db+1,1,1",
+   "input": "db+1,1,1",
+   "name": null,
+   "parentId": "Jack-8-db+1,1",
+   "hitLevels": "l,l,l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit (even on 2nd whiff) or 2nd hit with ?F delay",
+    "Whiffs from 1st or 2nd block (-28)",
+    "May whiff from 1st hit (-31)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-db%2B1%2C1%2C1"
+  },
+  {
+   "id": "Jack-8-db+1,1,1,2",
+   "input": "db+1,1,1,2",
+   "name": "Machinegun Blast",
+   "parentId": "Jack-8-db+1,1,1",
+   "hitLevels": "l,l,l,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+43a (-4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i16 from 2nd block",
+    "Interrupt with i19 from 1st hit",
+    "Whiffs vs SSR, SWR from 2nd block or 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-db%2B1%2C1%2C1%2C2"
+  },
+  {
+   "id": "Jack-8-db1+2",
+   "input": "db+1+2",
+   "name": "Megaton Earthquake",
+   "parentId": null,
+   "hitLevels": "l,l",
+   "lastHit": "l",
+   "startup": 18,
+   "block": {
+    "raw": "-70",
+    "value": -70,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-db1%2B2"
+  },
+  {
+   "id": "Jack-8-db+2",
+   "input": "db+2",
+   "name": "Power Shovel",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 22,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+3c",
+   "counterHit": "+33d",
+   "notes": [
+    "Can be charged to power up"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-db%2B2"
+  },
+  {
+   "id": "Jack-8-db+2*",
+   "input": "db+2*",
+   "name": "Power Shovel (charged)",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 35,
+   "block": {
+    "raw": "-33",
+    "value": -33,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+17d",
+   "counterHit": null,
+   "notes": [
+    "Gain GMC on hit or block",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-db%2B2*"
+  },
+  {
+   "id": "Jack-8-db+2+3",
+   "input": "db+2+3",
+   "name": "Body Smash",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+14c",
+   "counterHit": null,
+   "notes": [
+    "Throw Break 2",
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-db%2B2%2B3"
+  },
+  {
+   "id": "Jack-8-db+3",
+   "input": "db+3",
+   "name": "Cossack Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 21,
+   "block": {
+    "raw": "-20",
+    "value": -20,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "-9",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-db%2B3"
+  },
+  {
+   "id": "Jack-8-db+3,1+2",
+   "input": "db+3, ... 1+2",
+   "name": "Cossack Smash",
+   "parentId": "Jack-8-db+3",
+   "hitLevels": "l,h",
+   "lastHit": "h",
+   "startup": 21,
+   "block": {
+    "raw": "+14g",
+    "value": 14,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+17cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i14 from 1st block",
+    "Interrupt with i3 from 1st hit",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-db%2B3%2C1%2B2"
+  },
+  {
+   "id": "Jack-8-db+3,4",
+   "input": "db+3,4",
+   "name": null,
+   "parentId": "Jack-8-db+3",
+   "hitLevels": "l,l",
+   "lastHit": "l",
+   "startup": 21,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "-9",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i7 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-db%2B3%2C4"
+  },
+  {
+   "id": "Jack-8-db+3,4,3",
+   "input": "db+3,4,3",
+   "name": null,
+   "parentId": "Jack-8-db+3,4",
+   "hitLevels": "l,l,l",
+   "lastHit": "l",
+   "startup": 21,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "-8",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i7 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-db%2B3%2C4%2C3"
+  },
+  {
+   "id": "Jack-8-db+3,4,3,4",
+   "input": "db+3,4,3,4",
+   "name": null,
+   "parentId": "Jack-8-db+3,4,3",
+   "hitLevels": "l,l,l,l",
+   "lastHit": "l",
+   "startup": 21,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 51,
+   "hit": "-5",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i7 from 3rd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-db%2B3%2C4%2C3%2C4"
+  },
+  {
+   "id": "Jack-8-db+3,4,3,4,3",
+   "input": "db+3,4,3,4,3",
+   "name": null,
+   "parentId": "Jack-8-db+3,4,3,4",
+   "hitLevels": "l,l,l,l,l",
+   "lastHit": "l",
+   "startup": 21,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 63,
+   "hit": "-8",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i7 from 4th block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-db%2B3%2C4%2C3%2C4%2C3"
+  },
+  {
+   "id": "Jack-8-db+3,4,3,4,3,4",
+   "input": "db+3,4,3,4,3,4",
+   "name": "Cossack Kicks",
+   "parentId": "Jack-8-db+3,4,3,4,3",
+   "hitLevels": "l,l,l,l,l,l",
+   "lastHit": "l",
+   "startup": 21,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 75,
+   "hit": "-5",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i7 from 5th block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-db%2B3%2C4%2C3%2C4%2C3%2C4"
+  },
+  {
+   "id": "Jack-8-db+3,d+1+2",
+   "input": "db+3, ... d+1+2",
+   "name": "Cossack Compactor",
+   "parentId": "Jack-8-db+3",
+   "hitLevels": "l,m (th)",
+   "lastHit": "m (th)",
+   "startup": 21,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "0",
+   "counterHit": null,
+   "notes": [
+    "Crouch throw (Unbreakable)",
+    "Can be executed after any hit of Cossack Kicks (DB+3,4,3...)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-db%2B3%2Cd%2B1%2B2"
+  },
+  {
+   "id": "Jack-8-db+4",
+   "input": "db+4",
+   "name": "Big Boot",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-db%2B4"
+  },
+  {
+   "id": "Jack-8-db,n,f+1+2",
+   "input": "db,n,f+1+2",
+   "name": "Pile Driver",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "-1d",
+   "counterHit": null,
+   "notes": [
+    "Throw Break 1+2",
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-db%2Cn%2Cf%2B1%2B2"
+  },
+  {
+   "id": "Jack-8-df+1",
+   "input": "df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+3",
+   "counterHit": "+5",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-df%2B1"
+  },
+  {
+   "id": "Jack-8-df+1,1",
+   "input": "df+1,1",
+   "name": "Overheat",
+   "parentId": "Jack-8-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+21cg",
+   "counterHit": "+72a (+56)",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combos from 1st hit CH",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SSL, SWL from 1st block",
+    "Delayable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-df%2B1%2C1"
+  },
+  {
+   "id": "Jack-8-df+1,2",
+   "input": "df+1,2",
+   "name": null,
+   "parentId": "Jack-8-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit CH",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block",
+    "Delayable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-df%2B1%2C2"
+  },
+  {
+   "id": "Jack-8-df+1,2,1",
+   "input": "df+1,2,1",
+   "name": null,
+   "parentId": "Jack-8-df+1,2",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Jail from 2nd block with ?F delay",
+    "On air hit +22a (+15)",
+    "Combos from 2nd hit",
+    "Combos from 1st hit CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-df%2B1%2C2%2C1"
+  },
+  {
+   "id": "Jack-8-df+1,2,1,2",
+   "input": "df+1,2,1,2",
+   "name": "Overdrive",
+   "parentId": "Jack-8-df+1,2,1",
+   "hitLevels": "m,h,h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+35d (-23)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 2nd block with ?F delay",
+    "On air hit +12 (+5)",
+    "Combos from 2nd hit",
+    "Combos from 1st hit CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-df%2B1%2C2%2C1%2C2"
+  },
+  {
+   "id": "Jack-8-df+1+3",
+   "input": "df+1+3",
+   "name": "Body Press",
+   "parentId": null,
+   "hitLevels": "SM",
+   "lastHit": "SM",
+   "startup": 30,
+   "block": {
+    "raw": "-18c~+1c",
+    "value": 1,
+    "crouch": true
+   },
+   "damage": 20,
+   "hit": "+0a~+19a",
+   "counterHit": null,
+   "notes": [
+    "Transition to 25dmg +3d high attack throw on close range standing hit",
+    "-12c~-10c on block on average"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-df%2B1%2B3"
+  },
+  {
+   "id": "Jack-8-df+1+4",
+   "input": "df+1+4",
+   "name": "Debugger",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 34,
+   "block": {
+    "raw": "-37",
+    "value": -37,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+18d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Alternate input b,db,d,df+1 to power up",
+    "28dmg",
+    "i29~30",
+    "Alternate input is completely bufferable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-df%2B1%2B4"
+  },
+  {
+   "id": "Jack-8-df+2",
+   "input": "df+2",
+   "name": "Programmed Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+31a (+21)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-df%2B2"
+  },
+  {
+   "id": "Jack-8-df+2,1",
+   "input": "df+2,1",
+   "name": "Cosmic Sweeper",
+   "parentId": "Jack-8-df+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-32",
+    "value": -32,
+    "crouch": false
+   },
+   "damage": 53,
+   "hit": "+40a (+22)",
+   "counterHit": null,
+   "notes": [
+    "Transition to GMH with D",
+    "(+45a (+27) oH)",
+    "16 damage with scaling from 1st hit",
+    "Can be charged to power up"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-df%2B2%2C1"
+  },
+  {
+   "id": "Jack-8-df+2,1*",
+   "input": "df+2,1*",
+   "name": "Cosmic Sweeper (charged)",
+   "parentId": "Jack-8-df+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-46",
+    "value": -46,
+    "crouch": false
+   },
+   "damage": 67,
+   "hit": "+69a (+53)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Transition to GMH with D",
+    "Gain GMC on hit",
+    "(+70a (+54) oH))",
+    "28 damage with scaling from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-df%2B2%2C1*"
+  },
+  {
+   "id": "Jack-8-df+2+3",
+   "input": "df+2+3",
+   "name": "Megaton Blast",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+31d (-5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Alternate input b,db,d,df+2 to power up",
+    "31dmg",
+    "Alternate input is completely bufferable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-df%2B2%2B3"
+  },
+  {
+   "id": "Jack-8-df+2+4",
+   "input": "df+2+4",
+   "name": "Volcano",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+26a",
+   "counterHit": null,
+   "notes": [
+    "Throw Break 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-df%2B2%2B4"
+  },
+  {
+   "id": "Jack-8-df+3",
+   "input": "df+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-df%2B3"
+  },
+  {
+   "id": "Jack-8-df+3,2",
+   "input": "df+3,2",
+   "name": "Combine Harvester",
+   "parentId": "Jack-8-df+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+25d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-df%2B3%2C2"
+  },
+  {
+   "id": "Jack-8-df+3+4",
+   "input": "df+3+4",
+   "name": "Dump Truck",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+10a (+1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Shoulder"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-df%2B3%2B4"
+  },
+  {
+   "id": "Jack-8-df+4",
+   "input": "df+4",
+   "name": "Mimesis Wrench Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+5",
+   "counterHit": "+14c",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-df%2B4"
+  },
+  {
+   "id": "Jack-8-df,DF+2+4",
+   "input": "df,DF+2+4",
+   "name": "Volcano Blaster",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 14,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+54a",
+   "counterHit": null,
+   "notes": [
+    "Throw Break 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-df%2CDF%2B2%2B4"
+  },
+  {
+   "id": "Jack-8-(During Enemy wall stun) 1+3",
+   "input": "(During Enemy wall stun) 1+3",
+   "name": "Twin Drivers",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "!",
+    "value": null,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Wall throw (Unbreakable)",
+    "Alternate input 2+4 or uf+1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-(During%20Enemy%20wall%20stun)%201%2B3"
+  },
+  {
+   "id": "Jack-8-f+1",
+   "input": "f+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Effectively homing?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2B1"
+  },
+  {
+   "id": "Jack-8-f+1,1",
+   "input": "f+1,1",
+   "name": "Impact Driver",
+   "parentId": "Jack-8-f+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+8d (-1)",
+   "counterHit": "+40d (-7)",
+   "notes": [
+    "Combos from 1st hit",
+    "Interrupt with i6 from 1st block",
+    "Whiffs vs SSR from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2B1%2C1"
+  },
+  {
+   "id": "Jack-8-f+1+2",
+   "input": "f+1+2",
+   "name": "Rolling Death Crusher",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 27,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+32d (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "-6 and 12 chip damage on block after attack absorption"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2B1%2B2"
+  },
+  {
+   "id": "Jack-8-f+1,2",
+   "input": "f+1,2",
+   "name": null,
+   "parentId": "Jack-8-f+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combos from 1st hit",
+    "Interrupt with i3 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2B1%2C2"
+  },
+  {
+   "id": "Jack-8-f+1,2,1",
+   "input": "f+1,2,1",
+   "name": "Drilling Engine",
+   "parentId": "Jack-8-f+1,2",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+65a (+49)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Instant Tornado",
+    "Interrupt with i7 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2B1%2C2%2C1"
+  },
+  {
+   "id": "Jack-8-f+1,2,2",
+   "input": "f+1,2,2",
+   "name": "Piston Gun Blaster",
+   "parentId": "Jack-8-f+1,2",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+3a",
+   "counterHit": null,
+   "notes": [
+    "Can be charged to power up",
+    "Interrupt with i14 from 2nd block",
+    "Interrupt with i3 from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2B1%2C2%2C2"
+  },
+  {
+   "id": "Jack-8-f+1,2,2*",
+   "input": "f+1,2,2*",
+   "name": "Piston Gun Blaster (charged)",
+   "parentId": "Jack-8-f+1,2",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 65,
+   "hit": "+13d (-13)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Wall Crush +0g on block; 3 additional chip damage",
+    "Gain GMC on hit or block",
+    "Interrupt with i42 from 2nd block",
+    "Interrupt with i30 from 2nd hit",
+    "Whiffs vs SS, SW from 2nd block or hit",
+    "16 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2B1%2C2%2C2*"
+  },
+  {
+   "id": "Jack-8-f+2",
+   "input": "f+2",
+   "name": "Pinpoint Assault",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+5",
+   "counterHit": "+32a (+24)",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2B2"
+  },
+  {
+   "id": "Jack-8-f+3+4",
+   "input": "f+3+4",
+   "name": "Merkabah Headbutt",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+9c",
+   "counterHit": null,
+   "notes": [
+    "Head",
+    "Transition to GMH with D",
+    "(-3 oB, +15c oH)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2B3%2B4"
+  },
+  {
+   "id": "Jack-8-f+4",
+   "input": "f+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+7",
+   "counterHit": "+32a (+22)",
+   "notes": [
+    "Balcony Break on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2B4"
+  },
+  {
+   "id": "Jack-8-f+4~1",
+   "input": "f+4~1",
+   "name": "Dark Greeting",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 65,
+   "block": {
+    "raw": "!",
+    "value": null,
+    "crouch": false
+   },
+   "damage": 80,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Unblockable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2B4~1"
+  },
+  {
+   "id": "Jack-8-f+4~1,2",
+   "input": "f+4~1,2",
+   "name": "Sudden Elbow",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2B4~1%2C2"
+  },
+  {
+   "id": "Jack-8-FC.df+1",
+   "input": "FC.df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-21",
+    "value": -21,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "-11c",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-FC.df%2B1"
+  },
+  {
+   "id": "Jack-8-FC.df+1,2",
+   "input": "FC.df+1,2",
+   "name": null,
+   "parentId": "Jack-8-FC.df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-21",
+    "value": -21,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "-11c",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit",
+    "Jail from 1st block with ?F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-FC.df%2B1%2C2"
+  },
+  {
+   "id": "Jack-8-FC.df+1,2,1",
+   "input": "FC.df+1,2,1",
+   "name": null,
+   "parentId": "Jack-8-FC.df+1,2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+16cs",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit",
+    "Jail from 1st block with ?F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-FC.df%2B1%2C2%2C1"
+  },
+  {
+   "id": "Jack-8-FC.df+1,2,1,1",
+   "input": "FC.df+1,2,1,1",
+   "name": "Windmill Punches",
+   "parentId": "Jack-8-FC.df+1,2,1",
+   "hitLevels": "m,m,m,h",
+   "lastHit": "h",
+   "startup": 23,
+   "block": {
+    "raw": "+15",
+    "value": 15,
+    "crouch": false
+   },
+   "damage": 54,
+   "hit": "+13BT",
+   "counterHit": null,
+   "notes": [
+    "Guard Break",
+    "Interrupt with i9 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-FC.df%2B1%2C2%2C1%2C1"
+  },
+  {
+   "id": "Jack-8-FC.df+2",
+   "input": "FC.df+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-FC.df%2B2"
+  },
+  {
+   "id": "Jack-8-FC.df+2,1",
+   "input": "FC.df+2,1",
+   "name": null,
+   "parentId": "Jack-8-FC.df+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit with ?F delay",
+    "Interrupt with i9 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-FC.df%2B2%2C1"
+  },
+  {
+   "id": "Jack-8-FC.df+2,1,2",
+   "input": "FC.df+2,1,2",
+   "name": "Swing R Knuckle",
+   "parentId": "Jack-8-FC.df+2,1",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+29a (+19)",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit CH",
+    "Interrupt with i8 from 2nd block",
+    "Whiffs vs SSR, SWR from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-FC.df%2B2%2C1%2C2"
+  },
+  {
+   "id": "Jack-8-FC.df+2,d+1",
+   "input": "FC.df+2,d+1",
+   "name": "Swing R Knuckle Low",
+   "parentId": "Jack-8-FC.df+2",
+   "hitLevels": "m,l",
+   "lastHit": "l",
+   "startup": 17,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combos from 1st hit",
+    "Interrupt with i5 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-FC.df%2B2%2Cd%2B1"
+  },
+  {
+   "id": "Jack-8-FC.df+2,f+1",
+   "input": "FC.df+2,f+1",
+   "name": "Swing R Knuckle High",
+   "parentId": "Jack-8-FC.df+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+32a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combos from 1st hit",
+    "Interrupt with i2 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-FC.df%2B2%2Cf%2B1"
+  },
+  {
+   "id": "Jack-8-FC.df+3+4",
+   "input": "FC.df+3+4",
+   "name": "Atomic Shoulder Tackle",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+6cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Shoulder",
+    "Can be charged to power up"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-FC.df%2B3%2B4"
+  },
+  {
+   "id": "Jack-8-FC.df+3+4*",
+   "input": "FC.df+3+4*",
+   "name": "Atomic Shoulder Tackle (charged)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 30,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+21d (+13d)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Reversal Break",
+    "Shoulder",
+    "Gain GMC on hit or block",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-FC.df%2B3%2B4*"
+  },
+  {
+   "id": "Jack-8-FC.df+3+4,uf",
+   "input": "FC.df+3+4,uf",
+   "name": "Flying Fortress",
+   "parentId": "Jack-8-FC.df+3+4",
+   "hitLevels": "m",
+   "lastHit": null,
+   "startup": 21,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+14g",
+   "counterHit": null,
+   "notes": [
+    "Recover in crouch",
+    "Can cancel into Make Some Noise by pressing 1+2 (uf,n,1+2)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-FC.df%2B3%2B4%2Cuf"
+  },
+  {
+   "id": "Jack-8-FC.df+3+4*,uf",
+   "input": "FC.df+3+4*,uf",
+   "name": "Flying Fortress",
+   "parentId": "Jack-8-FC.df+3+4*",
+   "hitLevels": "m",
+   "lastHit": null,
+   "startup": 30,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+29d (+21d)",
+   "counterHit": null,
+   "notes": [
+    "Recover in crouch",
+    "Can cancel into Make Some Noise by pressing 1+2 (uf,n,1+2)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-FC.df%2B3%2B4*%2Cuf"
+  },
+  {
+   "id": "Jack-8-FC.df+3+4,uf+1+2",
+   "input": "FC.df+3+4,uf+1+2",
+   "name": "Make Some Noise",
+   "parentId": "Jack-8-FC.df+3+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "+5 GMH",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+17c GMH",
+   "counterHit": null,
+   "notes": [
+    "Transition to GMH on hit or block",
+    "Interrupt with i15 from 1st block",
+    "Whiffs vs SS, SW from 1st block",
+    "Input can be delayed by 14F",
+    "Move cannot be delayed",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-FC.df%2B3%2B4%2Cuf%2B1%2B2"
+  },
+  {
+   "id": "Jack-8-FC.df+3+4*,uf+1+2",
+   "input": "FC.df+3+4*,uf+1+2",
+   "name": "Make Some Noise",
+   "parentId": "Jack-8-FC.df+3+4*",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 30,
+   "block": {
+    "raw": "+5 GMH",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": "+17c GMH",
+   "counterHit": null,
+   "notes": [
+    "Transition to GMH on hit or block",
+    "Combo from 1st hit",
+    "Interrupt with i10 from 1st block",
+    "WHiffs vs SSR from 1st block",
+    "Input can be delayed by 14F",
+    "Move cannot be delayed",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-FC.df%2B3%2B4*%2Cuf%2B1%2B2"
+  },
+  {
+   "id": "Jack-8-FC.df+4",
+   "input": "FC.df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-FC.df%2B4"
+  },
+  {
+   "id": "Jack-8-FC.df+4,2",
+   "input": "FC.df+4,2",
+   "name": "Mimesis Spike Press",
+   "parentId": "Jack-8-FC.df+4",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 12,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+4c",
+   "counterHit": "+19d",
+   "notes": [
+    "Elbow",
+    "Combo from 1st hit with ?F delay",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-FC.df%2B4%2C2"
+  },
+  {
+   "id": "Jack-8-f,F+1",
+   "input": "f,F+1",
+   "name": "Jackhammer",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+8c",
+   "counterHit": "+23d",
+   "notes": [
+    "Elbow",
+    "Transition to GMH with D",
+    "(+4 oB, +8c oH, +23d cH)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2CF%2B1"
+  },
+  {
+   "id": "Jack-8-f,F+1+2",
+   "input": "f,F+1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+22cs",
+   "counterHit": null,
+   "notes": [
+    "Homing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2CF%2B1%2B2"
+  },
+  {
+   "id": "Jack-8-f,F+1+2,1+2",
+   "input": "f,F+1+2,1+2",
+   "name": "High and Low Cross Cut",
+   "parentId": "Jack-8-f,F+1+2",
+   "hitLevels": "m,l",
+   "lastHit": "l",
+   "startup": 15,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+13d",
+   "counterHit": null,
+   "notes": [
+    "Airborne combo from 1st hit",
+    "Interrupt with i9 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2CF%2B1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Jack-8-f,F+1+2,2",
+   "input": "f,F+1+2,2",
+   "name": "Cross Cut Blast",
+   "parentId": "Jack-8-f,F+1+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+11a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Airborne Combos from 1st hit",
+    "Interrupt with i13 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2CF%2B1%2B2%2C2"
+  },
+  {
+   "id": "Jack-8-f,F+1+4",
+   "input": "f,F+1+4",
+   "name": "Sliding Attack",
+   "parentId": null,
+   "hitLevels": "M (L)",
+   "lastHit": "M (L)",
+   "startup": 21,
+   "block": {
+    "raw": "-82~-73",
+    "value": -73,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "-88~-79",
+   "counterHit": null,
+   "notes": [
+    "i31~40 Low attack on landing",
+    "(-110~-101 oB, -65~-56 oH)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2CF%2B1%2B4"
+  },
+  {
+   "id": "Jack-8-f,F+2",
+   "input": "f,F+2",
+   "name": "Rocket Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+53a (+43)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin ?",
+    "Can be charged to power up"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2CF%2B2"
+  },
+  {
+   "id": "Jack-8-f,F+2*",
+   "input": "f,F+2*",
+   "name": "Rocket Uppercut (charged)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": null,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+61a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Gain GMC on hit or block",
+    "14 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2CF%2B2*"
+  },
+  {
+   "id": "Jack-8-f,F+3",
+   "input": "f,F+3",
+   "name": "Granite Stomping",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 26,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+9c",
+   "counterHit": "+22a",
+   "notes": [
+    "Transition to FC with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2CF%2B3"
+  },
+  {
+   "id": "Jack-8-f,F+4",
+   "input": "f,F+4",
+   "name": "Rocket Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+15d (+5)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Chip damage on block (12)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2CF%2B4"
+  },
+  {
+   "id": "Jack-8-f,f,F+1+2",
+   "input": "f,f,F+1+2",
+   "name": "Mimesis Charging Tackle",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+7a (-2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Shoulder",
+    "Chip damage on block (10)",
+    "Alternate input wr1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2Cf%2CF%2B1%2B2"
+  },
+  {
+   "id": "Jack-8-f,f,F+2",
+   "input": "f,f,F+2",
+   "name": "Cemaho Chop",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+10",
+   "counterHit": null,
+   "notes": [
+    "Chip damage on block (7)",
+    "Guarantees i10 moves on hit",
+    "Unparryable (running attack)",
+    "Alternate input wr2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-f%2Cf%2CF%2B2"
+  },
+  {
+   "id": "Jack-8-FUFT.d+1+2",
+   "input": "FUFT.d+1+2",
+   "name": "Get Up Punch",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "+18g",
+    "value": 18,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+39d",
+   "counterHit": null,
+   "notes": [
+    "Recovers in SIT, then stands up"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-FUFT.d%2B1%2B2"
+  },
+  {
+   "id": "Jack-8-GMC.1",
+   "input": "GMC.1",
+   "name": "Juggernaut Hook - Gamma",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+73a (+57)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Homing",
+    "Partially uses remaining Heat time",
+    "Chip damage on block (4)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-GMC.1"
+  },
+  {
+   "id": "Jack-8-GMC.2",
+   "input": "GMC.2",
+   "name": "Exaton Blast - Gamma",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "+11",
+    "value": 11,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+31a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Guard Break",
+    "Reversal Break",
+    "Balcony Break",
+    "Partially uses remaining Heat time",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-GMC.2"
+  },
+  {
+   "id": "Jack-8-GMC.3+4",
+   "input": "GMC.3+4",
+   "name": "Particle Barrier - Gamma",
+   "parentId": null,
+   "hitLevels": "sm",
+   "lastHit": "sm",
+   "startup": 20,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+14c",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a(+26)",
+    "Balcony Break",
+    "Partially uses remaining Heat time",
+    "Consumes GMC upon use",
+    "7 chip damage on block",
+    "Gain GMC on Heat activation",
+    "Forces backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-GMC.3%2B4"
+  },
+  {
+   "id": "Jack-8-GMH.1",
+   "input": "GMH.1",
+   "name": "Juggernaut Hook",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+25d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-GMH.1"
+  },
+  {
+   "id": "Jack-8-GMH.1+2",
+   "input": "GMH.1+2",
+   "name": "Mimesis Overkill",
+   "parentId": null,
+   "hitLevels": "th",
+   "lastHit": "th",
+   "startup": 16,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 102,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "57 Damage if opponent hits the wall",
+    "Throw Break 1+2",
+    "Swaps positions on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-GMH.1%2B2"
+  },
+  {
+   "id": "Jack-8-GMH.1+3",
+   "input": "GMH.1+3",
+   "name": "Gun Bomb",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 15,
+   "block": {
+    "raw": "!",
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Crouch Throw (Unbreakable)",
+    "Floor Break",
+    "Alternate input d+1+3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-GMH.1%2B3"
+  },
+  {
+   "id": "Jack-8-GMH.2",
+   "input": "GMH.2",
+   "name": "Exaton Blast",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "+11g",
+    "value": 11,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+21d (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-GMH.2"
+  },
+  {
+   "id": "Jack-8-GMH.2+4",
+   "input": "GMH.2+4",
+   "name": "Iron Gunman",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 15,
+   "block": {
+    "raw": "!",
+    "value": null,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+6d",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Cannot Heat Dash",
+    "Crouch Throw (Unbreakable)",
+    "Alternate input d+2+4",
+    "Gain GMC on Heat activation"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-GMH.2%2B4"
+  },
+  {
+   "id": "Jack-8-GMH.3",
+   "input": "GMH.3",
+   "name": "Granite Stomp",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 24,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+9c",
+   "counterHit": "+22a",
+   "notes": [
+    "Floor Break",
+    "Transition to FC with D",
+    "(+7 oH, +2 oB)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-GMH.3"
+  },
+  {
+   "id": "Jack-8-GMH.3+4",
+   "input": "GMH.3+4",
+   "name": "Particle Barrier",
+   "parentId": null,
+   "hitLevels": "SM",
+   "lastHit": "SM",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+14c",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "6 chip damage on block when absorbing an attack",
+    "Gain GMC on Heat activation",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-GMH.3%2B4"
+  },
+  {
+   "id": "Jack-8-GMH.4",
+   "input": "GMH.4",
+   "name": "Full Metal Deathblow",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+21d (+11)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "9 chip damage on block",
+    "Gain GMC on Heat activation"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-GMH.4"
+  },
+  {
+   "id": "Jack-8-GMH.f",
+   "input": "GMH.f",
+   "name": "Walking Fortress",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-GMH.f"
+  },
+  {
+   "id": "Jack-8-GMH.f+1",
+   "input": "GMH.f+1",
+   "name": "Prime Windup Uppercut",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+66a (+50)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Instant Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-GMH.f%2B1"
+  },
+  {
+   "id": "Jack-8-GMH.f+2",
+   "input": "GMH.f+2",
+   "name": "Megalodriller",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+30a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-GMH.f%2B2"
+  },
+  {
+   "id": "Jack-8-GMH.ub",
+   "input": "GMH.ub",
+   "name": "Breakout Fortress",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Recover in crouch"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-GMH.ub"
+  },
+  {
+   "id": "Jack-8-GMH.uf",
+   "input": "GMH.uf",
+   "name": "Flying Fortress",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Recover in crouch",
+    "Can cancel into Make Some Noise by pressing 1+2 (uf,n,1+2)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-GMH.uf"
+  },
+  {
+   "id": "Jack-8-GMH.uf+1+2",
+   "input": "GMH.uf+1+2",
+   "name": "Make Some Noise",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "+5 GMH",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+17c GMH",
+   "counterHit": null,
+   "notes": [
+    "Transition to GMH on hit or block",
+    "Input can be delayed by 14F",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-GMH.uf%2B1%2B2"
+  },
+  {
+   "id": "Jack-8-H.2+3",
+   "input": "H.2+3",
+   "name": "Meteor Raid",
+   "parentId": null,
+   "hitLevels": "h,m,t",
+   "lastHit": "t",
+   "startup": 10,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "-2d (-12)",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Balcony Break",
+    "10 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-H.2%2B3"
+  },
+  {
+   "id": "Jack-8-hcf",
+   "input": "HCF",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": 22,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Alternate input 1+4",
+    "Can be looped together in 360 motions for up to 5 spins"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-hcf"
+  },
+  {
+   "id": "Jack-8-hcf,1",
+   "input": "HCF,1",
+   "name": "Gigaton Punch",
+   "parentId": "Jack-8-hcf",
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+21g",
+    "value": 21,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+7a (-2)",
+   "counterHit": "+39d (-8)",
+   "notes": [
+    "Balcony Break",
+    "Alternate input 1+4,1",
+    "Chip damage on block (9)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-hcf%2C1"
+  },
+  {
+   "id": "Jack-8-hcf,df+1",
+   "input": "HCF,df+1",
+   "name": "Windup Uppercut",
+   "parentId": "Jack-8-hcf",
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 22,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+52a (+42)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Non blue spark version, for a just frame version search \"EMGF\"",
+    "Alternate input 1+4,df+1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-hcf%2Cdf%2B1"
+  },
+  {
+   "id": "Jack-8-hcf:df+1",
+   "input": "HCF:df+1",
+   "name": "Prime Windup Uppercut",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+66a (+50)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Instant Tornado",
+    "Just frame version of hcf,df+1, for a normal version search \"one\"",
+    "Alternate input 1+4:df+1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-hcf%3Adf%2B1"
+  },
+  {
+   "id": "Jack-8-H.f+3+4",
+   "input": "H.f+3+4",
+   "name": "Hyper Merkabah Headbutt",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+9c",
+   "counterHit": null,
+   "notes": [
+    "Head",
+    "Transition to GMH with D",
+    "(+8 oB, +17c oH)",
+    "Partially uses remaining heat time",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-H.f%2B3%2B4"
+  },
+  {
+   "id": "Jack-8-hFC.1",
+   "input": "hFC.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Can be done from Crouch Level 1",
+    "+3c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-hFC.1"
+  },
+  {
+   "id": "Jack-8-hFC.1,1",
+   "input": "hFC.1,1",
+   "name": "Double Low Hammer",
+   "parentId": "Jack-8-hFC.1",
+   "hitLevels": "L,L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-12~-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+4~+6",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i14 from 1st block",
+    "Interrupt with i4 from 1st hit",
+    "Move cannot be delayed",
+    "Input can be delayed by 2F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-hFC.1%2C1"
+  },
+  {
+   "id": "Jack-8-hFC.1+2",
+   "input": "hFC.1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 24,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+13d",
+   "counterHit": null,
+   "notes": [
+    "Alternate input FC.db+1+2",
+    "Can be done from Crouch Level 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-hFC.1%2B2"
+  },
+  {
+   "id": "Jack-8-hFC.1,2",
+   "input": "hFC.1,2",
+   "name": "Megaton Strike",
+   "parentId": "Jack-8-hFC.1",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+11a (+2)",
+   "counterHit": "+43a (-4)",
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i15 from 1st block",
+    "Interrupt with i4 from 1st hit",
+    "Whiffs vs SS, SW from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-hFC.1%2C2"
+  },
+  {
+   "id": "Jack-8-hFC.1+2,1+2",
+   "input": "hFC.1+2,1+2",
+   "name": "Low Cross Combo",
+   "parentId": "Jack-8-hFC.1+2",
+   "hitLevels": "l,m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+42a (+32)",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit",
+    "Interrupt with i22 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-hFC.1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Jack-8-hFC.2",
+   "input": "hFC.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Alternate input d+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-hFC.2"
+  },
+  {
+   "id": "Jack-8-hFC.2,1",
+   "input": "hFC.2,1",
+   "name": null,
+   "parentId": "Jack-8-hFC.2",
+   "hitLevels": "sl,l",
+   "lastHit": "l",
+   "startup": 11,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [
+    "Alternate input d+2,1",
+    "Combos from 1st hit",
+    "First two hits of 10 hit combo",
+    "Interrupt with i4 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-hFC.2%2C1"
+  },
+  {
+   "id": "Jack-8-hFC.3",
+   "input": "hFC.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 20,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [
+    "Alternate input d+3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-hFC.3"
+  },
+  {
+   "id": "Jack-8-hFC.4",
+   "input": "hFC.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 16,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "Alternate input d+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-hFC.4"
+  },
+  {
+   "id": "Jack-8-hFC.db+1",
+   "input": "hFC.db+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 14,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Can be done from Crouch Level 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-hFC.db%2B1"
+  },
+  {
+   "id": "Jack-8-hFC.db+1,1",
+   "input": "hFC.db+1,1",
+   "name": null,
+   "parentId": "Jack-8-hFC.db+1",
+   "hitLevels": "l,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Interrupt with i5 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-hFC.db%2B1%2C1"
+  },
+  {
+   "id": "Jack-8-hFC.db+1,1,1",
+   "input": "hFC.db+1,1,1",
+   "name": "Pulverizer",
+   "parentId": "Jack-8-hFC.db+1,1",
+   "hitLevels": "l,m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+9a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i4 from 2nd block",
+    "Can be charged to power up"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-hFC.db%2B1%2C1%2C1"
+  },
+  {
+   "id": "Jack-8-hFC.db+1,1,1*",
+   "input": "hFC.db+1,1,1*",
+   "name": "Pulverizer (charged)",
+   "parentId": "Jack-8-hFC.db+1,1",
+   "hitLevels": "l,m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 54,
+   "hit": "+15a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Gain GMC on hit or block",
+    "Interrupt with i18 from 2nd block",
+    "Interrupt with i7 from 2nd hit",
+    "Whiffs vs SS, SW from 2nd block",
+    "Whiffs vs SSR, SWR from 2nd hit",
+    "12 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-hFC.db%2B1%2C1%2C1*"
+  },
+  {
+   "id": "Jack-8-H.uf+3",
+   "input": "H.uf+3",
+   "name": "Hyper Terrapulser",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+8c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Only deals recoverable damage",
+    "Cannot K.O.",
+    "Automatically transitions to GMH on hit",
+    "Partially uses remaining heat time",
+    "3 chip damage on block",
+    "Unparryable",
+    "u+3/ub+3: less forward movement"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-H.uf%2B3"
+  },
+  {
+   "id": "Jack-8-Left Throw",
+   "input": "Left Throw",
+   "name": "Side Left Bomb",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Throw Break 1",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-Left%20Throw"
+  },
+  {
+   "id": "Jack-8-qcb+2",
+   "input": "qcb+2",
+   "name": "Back Breaker",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+5d",
+   "counterHit": null,
+   "notes": [
+    "Throw Break 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-qcb%2B2"
+  },
+  {
+   "id": "Jack-8-qcf+1",
+   "input": "qcf+1",
+   "name": "Pyramid Driver",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-2d",
+   "counterHit": null,
+   "notes": [
+    "Throw Break 1",
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-qcf%2B1"
+  },
+  {
+   "id": "Jack-8-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Terraforming Cannon",
+   "parentId": null,
+   "hitLevels": "M,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-R.df%2B1%2B2"
+  },
+  {
+   "id": "Jack-8-Right Throw",
+   "input": "Right Throw",
+   "name": "Father&#039;s Love",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw Break 2",
+    "Side Swap"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-Right%20Throw"
+  },
+  {
+   "id": "Jack-8-SIT.1",
+   "input": "SIT.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 19,
+   "block": {
+    "raw": "-48",
+    "value": -48,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-37",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-SIT.1"
+  },
+  {
+   "id": "Jack-8-SIT.1+2",
+   "input": "SIT.1+2",
+   "name": "Ground Assault",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "-44",
+    "value": -44,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "-12d",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-SIT.1%2B2"
+  },
+  {
+   "id": "Jack-8-SIT.1,2",
+   "input": "SIT.1,2",
+   "name": null,
+   "parentId": "Jack-8-SIT.1",
+   "hitLevels": "l,l",
+   "lastHit": "l",
+   "startup": 19,
+   "block": {
+    "raw": "-47",
+    "value": -47,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "-36",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit",
+    "Interrupt with i1 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-SIT.1%2C2"
+  },
+  {
+   "id": "Jack-8-SIT.1,2,1",
+   "input": "SIT.1,2,1",
+   "name": null,
+   "parentId": "Jack-8-SIT.1,2",
+   "hitLevels": "l,l,l",
+   "lastHit": "l",
+   "startup": 19,
+   "block": {
+    "raw": "-47",
+    "value": -47,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "-36",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit",
+    "Interrupt with i1 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-SIT.1%2C2%2C1"
+  },
+  {
+   "id": "Jack-8-SIT.1,2,1,2",
+   "input": "SIT.1,2,1,2",
+   "name": "Sit Punches",
+   "parentId": "Jack-8-SIT.1,2,1",
+   "hitLevels": "l,l,l,l",
+   "lastHit": "l",
+   "startup": 19,
+   "block": {
+    "raw": "-47",
+    "value": -47,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-36",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st hit",
+    "Interrupt with i1 from 3rd block",
+    "Alternate input SIT.2,1,2,1",
+    "String moves recover 4 frames faster with alternate input"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-SIT.1%2C2%2C1%2C2"
+  },
+  {
+   "id": "Jack-8-SIT.3+4",
+   "input": "SIT.3+4",
+   "name": "Extra Pancake Press",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 54,
+   "block": {
+    "raw": "+13cg",
+    "value": 13,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+20d",
+   "counterHit": null,
+   "notes": [
+    "Can access other SIT moves on recovery.",
+    "Cannot access SIT3+4 on recovery."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-SIT.3%2B4"
+  },
+  {
+   "id": "Jack-8-SIT.b",
+   "input": "SIT.b",
+   "name": "Backward Roll",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-SIT.b"
+  },
+  {
+   "id": "Jack-8-SIT.f",
+   "input": "SIT.f",
+   "name": "Forward Roll",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-SIT.f"
+  },
+  {
+   "id": "Jack-8-ss1",
+   "input": "ss1",
+   "name": "Discharger",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 32,
+   "block": {
+    "raw": "+6c",
+    "value": 6,
+    "crouch": true
+   },
+   "damage": 23,
+   "hit": "+59a",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-ss1"
+  },
+  {
+   "id": "Jack-8-ss2",
+   "input": "ss2",
+   "name": "Piston Gun Snipe",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+35d (+27)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Transition to GMH with D",
+    "(+9 oB, +35d (+27) oH)",
+    "Chip damage on block (6)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-ss2"
+  },
+  {
+   "id": "Jack-8-u+1+2",
+   "input": "u+1+2",
+   "name": "Patriot Fist",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+49a (+39)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-u%2B1%2B2"
+  },
+  {
+   "id": "Jack-8-u+3+4",
+   "input": "u+3+4",
+   "name": "Giant Foot Stomp",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 94,
+   "block": {
+    "raw": "!",
+    "value": null,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+17d",
+   "counterHit": null,
+   "notes": [
+    "Unblockable",
+    "Can input additional 3+4 (up to 4 times) to fly farther and deal more damage",
+    "Alternate input ub+3+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-u%2B3%2B4"
+  },
+  {
+   "id": "Jack-8-u+4",
+   "input": "u+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 25,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+15a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Alternate input ub+4, uf+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-u%2B4"
+  },
+  {
+   "id": "Jack-8-ub+1+2",
+   "input": "ub+1+2",
+   "name": "Barrel Jacket Hammer",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+23d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Homing",
+    "-2 and 12 chip damage on block after attack absorption"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-ub%2B1%2B2"
+  },
+  {
+   "id": "Jack-8-uf+1",
+   "input": "uf+1",
+   "name": "Sky Sweeper",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+71a (+55)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Only hits airborne opponents",
+    "Transition to GMH with D",
+    "(+75a (+59))",
+    "Can be charged to power up",
+    "Alternate input ub+1, u+1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-uf%2B1"
+  },
+  {
+   "id": "Jack-8-uf+1*",
+   "input": "uf+1*",
+   "name": "Sky Sweeper (charged)",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 35,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+69a (+53)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Only hits airborne opponents",
+    "Transition to GMH with D",
+    "(+70a (+54))",
+    "Gain GMC on hit",
+    "Alternate input ub+1",
+    ", u+1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-uf%2B1*"
+  },
+  {
+   "id": "Jack-8-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Ground Zero",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "-10d",
+   "counterHit": null,
+   "notes": [
+    "Throw Break 1+2",
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-uf%2B1%2B2"
+  },
+  {
+   "id": "Jack-8-uf+1+2,d,df+2",
+   "input": "uf+1+2,d,df+2",
+   "name": "Lift Up Megaton Hit",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+19a (-7)",
+   "counterHit": null,
+   "notes": [
+    "Throw Break 1+2",
+    "Balcony Break",
+    "Wallsplats opponent",
+    "Opponent can block followup with B on frame 60",
+    "If blocked, does 20 chip dmg and is -2 oB"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-uf%2B1%2B2%2Cd%2Cdf%2B2"
+  },
+  {
+   "id": "Jack-8-uf+2",
+   "input": "uf+2",
+   "name": "Reactor Elbow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "+4c",
+    "value": 4,
+    "crouch": true
+   },
+   "damage": 25,
+   "hit": "+13c",
+   "counterHit": "+11d",
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-uf%2B2"
+  },
+  {
+   "id": "Jack-8-uf+3",
+   "input": "uf+3",
+   "name": "Terrapulser",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 23,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+8c GMH",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Only deals recoverable damage",
+    "Cannot K.O.",
+    "Only spikes when hit up close",
+    "Automatically transitions to GMH on hit",
+    "Unparryable",
+    "u+3/ub+3: less forward movement"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-uf%2B3"
+  },
+  {
+   "id": "Jack-8-uf+3+4",
+   "input": "uf+3+4",
+   "name": "Pancake Press",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 34,
+   "block": {
+    "raw": "+13cg",
+    "value": 13,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+20d",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Automatically transitions to SIT on hit or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-uf%2B3%2B4"
+  },
+  {
+   "id": "Jack-8-uf,n,2",
+   "input": "uf,n,2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 32,
+   "block": {
+    "raw": "-1c",
+    "value": -1,
+    "crouch": true
+   },
+   "damage": 28,
+   "hit": "+10c",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-uf%2Cn%2C2"
+  },
+  {
+   "id": "Jack-8-ws1",
+   "input": "ws1",
+   "name": "Killing Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+34a (+24)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-ws1"
+  },
+  {
+   "id": "Jack-8-ws1+2",
+   "input": "ws1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+26a (+16)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-ws1%2B2"
+  },
+  {
+   "id": "Jack-8-ws1+2,1+2",
+   "input": "ws1+2,1+2",
+   "name": null,
+   "parentId": "Jack-8-ws1+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+15d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Combos from 1st hit",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-ws1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Jack-8-ws1+2,1+2,1+2",
+   "input": "ws1+2,1+2,1+2",
+   "name": "Double Hammer Thrash",
+   "parentId": "Jack-8-ws1+2,1+2",
+   "hitLevels": "m,m,l",
+   "lastHit": "l",
+   "startup": 20,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+6d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combos from 1st hit",
+    "Interrupt with i9 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-ws1%2B2%2C1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Jack-8-ws2",
+   "input": "ws2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-ws2"
+  },
+  {
+   "id": "Jack-8-ws2,1",
+   "input": "ws2,1",
+   "name": "V-Twin",
+   "parentId": "Jack-8-ws2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 27,
+   "hit": "+3d",
+   "counterHit": "+49a",
+   "notes": [
+    "Combos from 1st hit",
+    "Interrupt with i2 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-ws2%2C1"
+  },
+  {
+   "id": "Jack-8-ws2,4",
+   "input": "ws2,4",
+   "name": "V-Deathblow",
+   "parentId": "Jack-8-ws2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+21a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combos from 1st hit",
+    "Interrupt with i3 from 1st block",
+    "Chip damage on block (7)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-ws2%2C4"
+  },
+  {
+   "id": "Jack-8-ws4",
+   "input": "ws4",
+   "name": "Toe Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jack-8_movelist#Jack-8-ws4"
+  }
+ ]
+}

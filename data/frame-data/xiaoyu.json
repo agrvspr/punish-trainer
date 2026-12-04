@@ -1,0 +1,3974 @@
+{
+ "character": "Xiaoyu",
+ "slug": "xiaoyu",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Xiaoyu-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-1"
+  },
+  {
+   "id": "Xiaoyu-1+2",
+   "input": "1+2",
+   "name": "Birds Flock",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+20a",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-1%2B2"
+  },
+  {
+   "id": "Xiaoyu-1,2",
+   "input": "1,2",
+   "name": "Bayonet",
+   "parentId": "Xiaoyu-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 4F delay",
+    "Jail from 1st block with 4F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-1%2C2"
+  },
+  {
+   "id": "Xiaoyu-1,2,1",
+   "input": "1,2,1",
+   "name": "Bayonet Thruster",
+   "parentId": "Xiaoyu-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+14a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 10F delay",
+    "Jail from 2nd block with 3F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-1%2C2%2C1"
+  },
+  {
+   "id": "Xiaoyu-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Xiaoyu-1+3",
+   "input": "1+3",
+   "name": "Jade",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-1%2B3"
+  },
+  {
+   "id": "Xiaoyu-1+3+4",
+   "input": "1+3+4",
+   "name": "False Salute",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-1%2B3%2B4"
+  },
+  {
+   "id": "Xiaoyu-1,d+2",
+   "input": "1,d+2",
+   "name": "Fan Dance",
+   "parentId": "Xiaoyu-1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+8",
+   "counterHit": "+10",
+   "notes": [
+    "Combo from 1st hit with 5F delay",
+    "Interrupt with i1 from 1st block",
+    "3rd and 4th active frames are inactive when transitioning to BT or HYP (i20~21 actual startup)",
+    "Move can be delayed by 10F",
+    "Transition to standing t53 r20 with 1,D+2 or F_DF_DB_U_UF (-4/+7/+9)",
+    "Transition to HYP r20 with B_UB (-2/+9/+11)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-1%2Cd%2B2"
+  },
+  {
+   "id": "Xiaoyu-1,d+2,1+2",
+   "input": "1,d+2,1+2",
+   "name": "Fan Dance > Birds Flock",
+   "parentId": "Xiaoyu-1,d+2",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+17a",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd hit CH",
+    "Interrupt with i11 from 2nd block",
+    "Whiffs vs SSL, SWL from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-1%2Cd%2B2%2C1%2B2"
+  },
+  {
+   "id": "Xiaoyu-2",
+   "input": "2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-2"
+  },
+  {
+   "id": "Xiaoyu-2,1",
+   "input": "2,1",
+   "name": "April Showers",
+   "parentId": "Xiaoyu-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH",
+    "Jail from 1st block",
+    "Transition to standing by holding any direction (-4, +7)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-2%2C1"
+  },
+  {
+   "id": "Xiaoyu-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-2%2B3"
+  },
+  {
+   "id": "Xiaoyu-2+3+4",
+   "input": "2+3+4",
+   "name": "Greetings",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-2%2B3%2B4"
+  },
+  {
+   "id": "Xiaoyu-2+4",
+   "input": "2+4",
+   "name": "Ruby",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "Side swap"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-2%2B4"
+  },
+  {
+   "id": "Xiaoyu-3",
+   "input": "3",
+   "name": "Cloud Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+22a",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-3"
+  },
+  {
+   "id": "Xiaoyu-3+4",
+   "input": "3+4",
+   "name": "Crescent Moon Kick",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 23,
+   "block": {
+    "raw": "-1c",
+    "value": -1,
+    "crouch": true
+   },
+   "damage": 23,
+   "hit": "+3c",
+   "counterHit": "+19a",
+   "notes": [
+    "Spike",
+    "Transition to AOP r30 with D (+0/+4c/+20a)",
+    "AOP transition is r32 on whiff"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-3%2B4"
+  },
+  {
+   "id": "Xiaoyu-4",
+   "input": "4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+8",
+   "counterHit": "+33a",
+   "notes": [
+    "Balcony Break on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-4"
+  },
+  {
+   "id": "Xiaoyu-AOP.1",
+   "input": "AOP.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to HYP r21 with B (-2/+9)",
+    "+6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.1"
+  },
+  {
+   "id": "Xiaoyu-AOP.1+2",
+   "input": "AOP.1+2",
+   "name": "Phoenix Cannon",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+19a (+10)",
+   "counterHit": "+64a",
+   "notes": [
+    "Tornado",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.1%2B2"
+  },
+  {
+   "id": "Xiaoyu-AOP.1,2",
+   "input": "AOP.1,2",
+   "name": "Double Serving",
+   "parentId": "Xiaoyu-AOP.1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+30g",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 9F delay",
+    "Interrupt with i2 from 1st block",
+    "Move can be delayed by 11F",
+    "Input can be delayed by 12F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.1%2C2"
+  },
+  {
+   "id": "Xiaoyu-AOP.1+3",
+   "input": "AOP.1+3",
+   "name": "Feng Huang Zhuan Wu",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Actual startup: i32",
+    "AOP.1+3: Xiaoyu rolls to her left and throws (Throw break 1)",
+    "AOP.2+4: Xiaoyu rolls to her right and throws (Throw break 2)",
+    "Cancel to r40 FC with D at frame 30"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.1%2B3"
+  },
+  {
+   "id": "Xiaoyu-AOP.1,4",
+   "input": "AOP.1,4",
+   "name": "Twin Mandarin Blows",
+   "parentId": "Xiaoyu-AOP.1",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+15d (-2)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 1st hit with 5F delay",
+    "Interrupt with i6 from 1st block",
+    "Move can be delayed by 11F",
+    "Input can be delayed by 12F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.1%2C4"
+  },
+  {
+   "id": "Xiaoyu-AOP.2",
+   "input": "AOP.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.2"
+  },
+  {
+   "id": "Xiaoyu-AOP.2,1",
+   "input": "AOP.2,1",
+   "name": "Phoenix Double Palm",
+   "parentId": "Xiaoyu-AOP.2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+13a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Balcony Break",
+    "Combo from 1st hit with 8F delay",
+    "Interrupt with i2 from 1st block",
+    "Move can be delayed by 12F",
+    "Cancel to BT r32 with B at frame 19 (-14/-3)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.2%2C1"
+  },
+  {
+   "id": "Xiaoyu-AOP.3",
+   "input": "AOP.3",
+   "name": "Piercing Spear Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 25,
+   "block": {
+    "raw": "-16~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+0~+5",
+   "counterHit": "+27a",
+   "notes": [
+    "4f timestop on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.3"
+  },
+  {
+   "id": "Xiaoyu-AOP.3+4",
+   "input": "AOP.3+4",
+   "name": "Sliding Firecracker",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 23,
+   "block": {
+    "raw": "-33",
+    "value": -33,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+1d FC",
+   "counterHit": null,
+   "notes": [
+    "Transition to FC r53 on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.3%2B4"
+  },
+  {
+   "id": "Xiaoyu-AOP.4",
+   "input": "AOP.4",
+   "name": "Rising Front Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Inconsistent grounded hit (more consistent on side hit)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.4"
+  },
+  {
+   "id": "Xiaoyu-AOP.d",
+   "input": "AOP.d",
+   "name": "Butterfly",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Xiaoyu ducks lower",
+    "will evade most mids especially at frames 6~21"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.d"
+  },
+  {
+   "id": "Xiaoyu-AOP.d+1",
+   "input": "AOP.d+1",
+   "name": "Phoenix Swipe",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "-1",
+   "counterHit": "+0d",
+   "notes": [
+    "Floor Break",
+    "Shift to attack throw on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.d%2B1"
+  },
+  {
+   "id": "Xiaoyu-AOP.d+1+2",
+   "input": "AOP.d+1+2",
+   "name": "Wave Crest",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 26,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+42a (+32)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.d%2B1%2B2"
+  },
+  {
+   "id": "Xiaoyu-AOP.f+2",
+   "input": "AOP.f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Transition to FC BT with DF_D_DB"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.f%2B2"
+  },
+  {
+   "id": "Xiaoyu-AOP.f+2,1",
+   "input": "AOP.f+2,1",
+   "name": "Lotus Twist",
+   "parentId": "Xiaoyu-AOP.f+2",
+   "hitLevels": "L,l",
+   "lastHit": "l",
+   "startup": 19,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+5c",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Jail from 1st block with ?F delay",
+    "Transition to FC BT with DF_D_DB"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.f%2B2%2C1"
+  },
+  {
+   "id": "Xiaoyu-AOP.f+3+4",
+   "input": "AOP.f+3+4",
+   "name": "Roll Ball",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to AOP r44 with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.f%2B3%2B4"
+  },
+  {
+   "id": "Xiaoyu-AOP.f+4",
+   "input": "AOP.f+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Transition to AOP",
+    "i18~19 when AOP.f+4,4 is input."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.f%2B4"
+  },
+  {
+   "id": "Xiaoyu-AOP.f+4,4",
+   "input": "AOP.f+4,4",
+   "name": "Flower Garden",
+   "parentId": "Xiaoyu-AOP.f+4",
+   "hitLevels": "L,L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH",
+    "Interrupt with i8 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.f%2B4%2C4"
+  },
+  {
+   "id": "Xiaoyu-AOP.uf",
+   "input": "AOP.uf",
+   "name": "Jumping",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Alternate input AOP.ub AOP.u"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.uf"
+  },
+  {
+   "id": "Xiaoyu-AOP.uf+3",
+   "input": "AOP.uf+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+27a (+17)",
+   "counterHit": null,
+   "notes": [
+    "Alternate input AOP.ub+3, AOP.u+3",
+    "AOP.u+3: No forward momentum",
+    "AOP.ub+3: Backwards momentum"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.uf%2B3"
+  },
+  {
+   "id": "Xiaoyu-AOP.uf+3,1",
+   "input": "AOP.uf+3,1",
+   "name": "Alley-Oop",
+   "parentId": "Xiaoyu-AOP.uf+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 51,
+   "hit": "+7c~+8c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Airborne combo from 1st hit with 5F delay (+9a)",
+    "Interrupt with i8 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.uf%2B3%2C1"
+  },
+  {
+   "id": "Xiaoyu-AOP.uf+3,4",
+   "input": "AOP.uf+3,4",
+   "name": "Double Scissor Kick",
+   "parentId": "Xiaoyu-AOP.uf+3",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "-3",
+   "counterHit": "+22g",
+   "notes": [
+    "Alternate input AOP.ub+3,4 AOP.u+3,4",
+    "Interrupt with i6 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.uf%2B3%2C4"
+  },
+  {
+   "id": "Xiaoyu-AOP.uf+4",
+   "input": "AOP.uf+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Transition to AOP with D (-12, +0)",
+    "Transition to BT with B (-15, -3)",
+    "Alternate input AOP.u+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.uf%2B4"
+  },
+  {
+   "id": "Xiaoyu-AOP.uf+4,4",
+   "input": "AOP.uf+4,4",
+   "name": "Flower Power",
+   "parentId": "Xiaoyu-AOP.uf+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit only AOP.uf+4 connects on frame 21 or later",
+    "Interrupt with i14 from 1st block",
+    "Alternate input AOP.u+4,4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.uf%2B4%2C4"
+  },
+  {
+   "id": "Xiaoyu-AOP.While in the Air 3",
+   "input": "While in the air 3",
+   "name": "Jumping Pirouette",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-4~+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+29d",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Transition to AOP with D (-3, +28)",
+    "Typically connects on frame 14 at -2/+29d",
+    "Jump for 6~15F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-AOP.While%20in%20the%20Air%203"
+  },
+  {
+   "id": "Xiaoyu-b+1",
+   "input": "b+1",
+   "name": "Great Wall Left",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 8,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+1~+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to BT r29 on hit",
+    "Transition to standing r26 on hit with B+1 (-1~+4)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-b%2B1"
+  },
+  {
+   "id": "Xiaoyu-b+1+2",
+   "input": "b+1+2",
+   "name": "Cross Lifting Palms",
+   "parentId": null,
+   "hitLevels": "M,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+29a (+19)",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2F faster on hit (t53 r30)",
+    "Pseudo homing (strong realign properties)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-b%2B1%2B2"
+  },
+  {
+   "id": "Xiaoyu-b+1+3",
+   "input": "b+1+3",
+   "name": "High Mid Parry",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to BT r39 on successful parry",
+    "Alternate input b+2+4",
+    "Also possible during HYP and BT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-b%2B1%2B3"
+  },
+  {
+   "id": "Xiaoyu-b+2",
+   "input": "b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Transition to BT",
+    "+5c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-b%2B2"
+  },
+  {
+   "id": "Xiaoyu-b+2,2",
+   "input": "b+2,2",
+   "name": "Seven Star Fist",
+   "parentId": "Xiaoyu-b+2",
+   "hitLevels": "m,L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+4",
+   "counterHit": "+22a",
+   "notes": [
+    "Transition to BT",
+    "Combo from 1st hit with 8F delay",
+    "Interrupt with i6 from 1st block",
+    "+4c on crouching hit",
+    "i25~26 effective startup",
+    "Move can be delayed by 6F",
+    "Input can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-b%2B2%2C2"
+  },
+  {
+   "id": "Xiaoyu-b+3",
+   "input": "b+3",
+   "name": "Peacock Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+8c",
+   "counterHit": "+32d",
+   "notes": [
+    "Transition to BT",
+    "Unparryable by standard kick parries (backturned heel?)",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-b%2B3"
+  },
+  {
+   "id": "Xiaoyu-b+3+4",
+   "input": "b+3+4",
+   "name": "Rain Dance",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to BT",
+    "BT.b+3+4: t40 r25 BT (spins backwards)",
+    "AOP.b+3+4: t25 r15 BT cs1~15"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-b%2B3%2B4"
+  },
+  {
+   "id": "Xiaoyu-b+4",
+   "input": "b+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-b%2B4"
+  },
+  {
+   "id": "Xiaoyu-b+4,1",
+   "input": "b+4,1",
+   "name": "Moonhare Palm",
+   "parentId": "Xiaoyu-b+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+14cg",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Balcony Break",
+    "Combo from 1st hit with 7F delay",
+    "Interrupt with i3 from 1st block",
+    "Forces tech back roll on hit",
+    "i29~30 effective startup",
+    "Move can be delayed by 5F",
+    "Input can be delayed by 7F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-b%2B4%2C1"
+  },
+  {
+   "id": "Xiaoyu-Back Throw",
+   "input": "Back Throw",
+   "name": "Crank up",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-Back%20Throw"
+  },
+  {
+   "id": "Xiaoyu-(back to wall).b,b,UB",
+   "input": "(back to wall).b,b,UB",
+   "name": "Wall Jump Backflip",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 35,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+34d",
+   "counterHit": null,
+   "notes": [
+    "Transition to BT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-(back%20to%20wall).b%2Cb%2CUB"
+  },
+  {
+   "id": "Xiaoyu-BT.1",
+   "input": "BT.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4",
+   "counterHit": "+64a",
+   "notes": [
+    "Elbow",
+    "Jab evasion",
+    "Transition to BT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.1"
+  },
+  {
+   "id": "Xiaoyu-BT.1+2",
+   "input": "BT.1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.1%2B2"
+  },
+  {
+   "id": "Xiaoyu-BT.1,2",
+   "input": "BT.1,2",
+   "name": "Waking Prominence",
+   "parentId": "Xiaoyu-BT.1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+17a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Interrupt with i6 from 1st block",
+    "i26~27 effective startup",
+    "Move is delayed 2F",
+    "Move cannot be delayed",
+    "Cancel to FC r33 with D at frame 18 (-16/-7/+53a)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.1%2C2"
+  },
+  {
+   "id": "Xiaoyu-BT.1+2,1+2",
+   "input": "BT.1+2,1+2",
+   "name": "Battering Winds",
+   "parentId": "Xiaoyu-BT.1+2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+8d",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 15F delay",
+    "Move cannot be interrupted",
+    "Move can be delayed by 8F",
+    "Input can be delayed by 15F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Xiaoyu-BT.1+2,4",
+   "input": "BT.1+2,4",
+   "name": "Battering Storm",
+   "parentId": "Xiaoyu-BT.1+2",
+   "hitLevels": "m,m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+19a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +62a (+42)",
+    "Balcony Break",
+    "Combo from 1st hit with 14F delay",
+    "Interrupt with i6 from 1st block",
+    "Whiffs vs SSR from 1st block",
+    "Move can be delayed by 8F",
+    "Input can be delayed by 15F",
+    "6 chip damage on block",
+    "Transition to BT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.1%2B2%2C4"
+  },
+  {
+   "id": "Xiaoyu-BT.2",
+   "input": "BT.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to BT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.2"
+  },
+  {
+   "id": "Xiaoyu-BT.2,1",
+   "input": "BT.2,1",
+   "name": null,
+   "parentId": "Xiaoyu-BT.2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+6",
+   "counterHit": "+10",
+   "notes": [
+    "Transition to HYP r41 with B (-2, +5)",
+    "Combo from 1st hit",
+    "Jail from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.2%2C1"
+  },
+  {
+   "id": "Xiaoyu-BT.2,1,4",
+   "input": "BT.2,1,4",
+   "name": "Dark & Stormy",
+   "parentId": "Xiaoyu-BT.2,1",
+   "hitLevels": "h,h,M",
+   "lastHit": "M",
+   "startup": 12,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+33a (+23)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH with 11F delay",
+    "Jail from 2nd block with no delay",
+    "Move can be delayed by 14F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.2%2C1%2C4"
+  },
+  {
+   "id": "Xiaoyu-BT.2,2",
+   "input": "BT.2,2",
+   "name": null,
+   "parentId": "Xiaoyu-BT.2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Combos from 1st CH",
+    "Interrupt with i1 from 1st block",
+    "Transition to BT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.2%2C2"
+  },
+  {
+   "id": "Xiaoyu-BT.2,2,1",
+   "input": "BT.2,2,1",
+   "name": "Turn of Fortune",
+   "parentId": "Xiaoyu-BT.2,2",
+   "hitLevels": "h,m,m,M,M",
+   "lastHit": "M",
+   "startup": 12,
+   "block": {
+    "raw": "-14~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+3c~+9c",
+   "counterHit": null,
+   "notes": [
+    "Transition to FC",
+    "Transition to AOP with D (-10, +5c)",
+    "Combos from 2nd hit",
+    "Frame advantage on block is character-dependent (-13 on bigger characters down to -10 on smaller ones)",
+    "-11 on block and +4c on hit on average",
+    "Jail from 2nd block with ?F delay",
+    "This move can become more minus if the final hit whiffs",
+    "Standing (-20~-18/-7~-5))",
+    "AOP (-17~-15/-6~-4)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.2%2C2%2C1"
+  },
+  {
+   "id": "Xiaoyu-BT.3",
+   "input": "BT.3",
+   "name": "Peg Leg",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 16,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+12",
+   "counterHit": null,
+   "notes": [
+    "+21d on backturned hit",
+    "Transition to BT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.3"
+  },
+  {
+   "id": "Xiaoyu-BT.3+4",
+   "input": "BT.3+4",
+   "name": "Monkey Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+10a (+1)",
+   "counterHit": "+33a",
+   "notes": [
+    "Balcony Break",
+    "Transition to BT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.3%2B4"
+  },
+  {
+   "id": "Xiaoyu-BT.4",
+   "input": "BT.4",
+   "name": "Mistrust",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 13,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+33a (+23)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.4"
+  },
+  {
+   "id": "Xiaoyu-BT.b+1+2",
+   "input": "BT.b+1+2",
+   "name": "Scorched Feather Tackle",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+21a (+16)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Shoulder",
+    "-9 and 10 chip damage on block after attack absorption"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.b%2B1%2B2"
+  },
+  {
+   "id": "Xiaoyu-BT.b+1+3",
+   "input": "BT.b+1+3",
+   "name": "High Mid Parry",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to BT on successful parry",
+    "Alternate input BT.b+2+4",
+    "Also possible front-facing and during HYP"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.b%2B1%2B3"
+  },
+  {
+   "id": "Xiaoyu-BT.d+1+3",
+   "input": "BT.d+1+3",
+   "name": "Reverse Low Parry",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+51a (+35)",
+   "counterHit": null,
+   "notes": [
+    "Low Parry from BT",
+    "Alternate input BT.d+2+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.d%2B1%2B3"
+  },
+  {
+   "id": "Xiaoyu-BT.d+3",
+   "input": "BT.d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+7c",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.d%2B3"
+  },
+  {
+   "id": "Xiaoyu-BT.d+3+4",
+   "input": "BT.d+3+4",
+   "name": "Spin Tornado Up (Down)",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Xiaoyu spins and steps to the right",
+    "Alternate input BT.u+3+4 (steps to the left)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.d%2B3%2B4"
+  },
+  {
+   "id": "Xiaoyu-BT.d+3,4",
+   "input": "BT.d+3,4",
+   "name": "Spinning Crane",
+   "parentId": "Xiaoyu-BT.d+3",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+20a (+11)",
+   "counterHit": "+37a",
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Combo from 1st CH with 12F delay",
+    "Interrupt with i1 from 1st block",
+    "i21~22 effective startup",
+    "Move is delayed 2F",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 12F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.d%2B3%2C4"
+  },
+  {
+   "id": "Xiaoyu-BT.d+4",
+   "input": "BT.d+4",
+   "name": "Hou Sao Tui",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "-1",
+   "counterHit": "+27d",
+   "notes": [
+    "Instant Tornado",
+    "Clean hit damage: 20",
+    "+27d on clean hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.d%2B4"
+  },
+  {
+   "id": "Xiaoyu-BT.db+4",
+   "input": "BT.db+4",
+   "name": "Reverse Knee Cracker",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "+2c",
+    "value": 2,
+    "crouch": true
+   },
+   "damage": 0,
+   "hit": "+2c",
+   "counterHit": "+14",
+   "notes": [
+    "Alternate input BT.df+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.db%2B4"
+  },
+  {
+   "id": "Xiaoyu-BT.f+1+2",
+   "input": "BT.f+1+2",
+   "name": "Spinning Push Hands",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+3",
+   "counterHit": "+5",
+   "notes": [
+    "Sabaki punch parry",
+    "50 damage, +20d",
+    "Transition to BT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.f%2B1%2B2"
+  },
+  {
+   "id": "Xiaoyu-BT.f+1+3",
+   "input": "BT.f+1+3",
+   "name": "Bei Shen Zhuan Wu",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 31,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw Break 1",
+    "Alternate input BT.f+2+4 (Throw Break 2)",
+    "Cancel to r40 FC with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.f%2B1%2B3"
+  },
+  {
+   "id": "Xiaoyu-BT.f+2+3",
+   "input": "BT.f+2+3",
+   "name": "Wang&#039;s Waning Moon (BT)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 31,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+20a",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break",
+    "Throw Break 1+2",
+    "16 additional damage on wall splat",
+    "Cancel to r40 FC with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.f%2B2%2B3"
+  },
+  {
+   "id": "Xiaoyu-BT.f+3+4",
+   "input": "BT.f+3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to FC BT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.f%2B3%2B4"
+  },
+  {
+   "id": "Xiaoyu-BT.f+3+4,3+4",
+   "input": "BT.f+3+4,3+4",
+   "name": "Cyclone Left",
+   "parentId": "Xiaoyu-BT.f+3+4",
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": null,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+40a (+30)",
+   "counterHit": null,
+   "notes": [
+    "\"Cali Roll\""
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.f%2B3%2B4%2C3%2B4"
+  },
+  {
+   "id": "Xiaoyu-BT.f,F+3+4",
+   "input": "BT.f,F+3+4",
+   "name": "Back Layout",
+   "parentId": null,
+   "hitLevels": "M (t)",
+   "lastHit": "M (t)",
+   "startup": 39,
+   "block": {
+    "raw": "-3~+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+38a~+50a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Shift to unbreakable attack throw (+0d) when connecting at close range on front standing block/hit (i44+?)",
+    "Sideswitch",
+    "Opponent recovers FDFT",
+    "Typically connects on i43~48 at +1~+6 on block and +42a~+47a",
+    "+2 to +4? on block on average",
+    "Transition to BT FC r1 with D at frame 55",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.f%2CF%2B3%2B4"
+  },
+  {
+   "id": "Xiaoyu-BT.uf+1",
+   "input": "BT.uf+1",
+   "name": "Silver Needle",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 33,
+   "block": {
+    "raw": "-7~-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+12c~+14c",
+   "counterHit": null,
+   "notes": [
+    "Transition to AOP",
+    "Cancel to FC r42 with D at frame 27"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-BT.uf%2B1"
+  },
+  {
+   "id": "Xiaoyu-CH AOP.d+1",
+   "input": "CH AOP.d+1",
+   "name": "Return to the Nest",
+   "parentId": null,
+   "hitLevels": "L,t",
+   "lastHit": "t",
+   "startup": 19,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": null,
+   "counterHit": "+0d",
+   "notes": [
+    "Floor Break",
+    "Attack throw on CH",
+    "i19~20 on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-CH%20AOP.d%2B1"
+  },
+  {
+   "id": "Xiaoyu-d+1",
+   "input": "d+1",
+   "name": "Sunset Fan",
+   "parentId": null,
+   "hitLevels": "m,m,M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-9~-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+7c~13c",
+   "counterHit": null,
+   "notes": [
+    "Transition to AOP r26 cs4~ with D+1 (-13~-7/+3c~+9c)",
+    "Typically -8~-6 on block and +8c on hit",
+    "This move can become more minus if the final hit whiffs",
+    "Standing (-14~-12/-3c~-1c)",
+    "AOP (-18~-16/-7c~-1c)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-d%2B1"
+  },
+  {
+   "id": "Xiaoyu-d+1+2",
+   "input": "d+1+2",
+   "name": "Phoenix",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to AOP",
+    "Stays in stance indefinitely",
+    "Cannot block in stance",
+    "Transition to r10 FC with AOP.u",
+    "i11 block",
+    "Can move forwards or backwards with f or b",
+    "Transition to r5 BT when performing an action while facing away from the opponent",
+    "BT.d+1+2: r20 AOP"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-d%2B1%2B2"
+  },
+  {
+   "id": "Xiaoyu-d+2",
+   "input": "d+2",
+   "name": "Crouch Straight",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "+7c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-d%2B2"
+  },
+  {
+   "id": "Xiaoyu-d+3",
+   "input": "d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-3",
+   "counterHit": "+1",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-d%2B3"
+  },
+  {
+   "id": "Xiaoyu-d+3+4",
+   "input": "d+3+4",
+   "name": "Spinner",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Sidesteps to the foreground",
+    "u+3+4: Sidesteps to the background"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-d%2B3%2B4"
+  },
+  {
+   "id": "Xiaoyu-d+3,4",
+   "input": "d+3,4",
+   "name": "Giant Slayer",
+   "parentId": "Xiaoyu-d+3",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+26a (+17)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH with 1F delay",
+    "Interrupt with i9 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block",
+    "i29~30 effective startup",
+    "Move is delayed 4F",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-d%2B3%2C4"
+  },
+  {
+   "id": "Xiaoyu-d+4",
+   "input": "d+4",
+   "name": "Crouch Shin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "-4c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-d%2B4"
+  },
+  {
+   "id": "Xiaoyu-db+1",
+   "input": "db+1",
+   "name": "Storming Flower",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+14a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a (+26)",
+    "Balcony Break",
+    "Clean hit damage: 30",
+    "20f timeestop on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-db%2B1"
+  },
+  {
+   "id": "Xiaoyu-db+1+2",
+   "input": "db+1+2",
+   "name": "Hypnotist",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to HYP",
+    "db+1+2: perform Hypnotist right",
+    "ub+1+2: perform Hypnotist left",
+    "Actionable for 70F",
+    "Stance move properties change with amount of time spent in stance:",
+    "1 step: 20~25F",
+    "2 steps: 45~50F",
+    "3 steps: 70~90F",
+    "Cannot block during stance",
+    "Transition to r1 standing with b_db_u_uf_f_df or 1 at frame 40",
+    "Transition to HYP r20 (reverse direction) with 1+2",
+    "Can be performed at frame 25 of manual stance transition",
+    "Punch parry (+9 HYP, opponent BT)",
+    "Alternate input ub+1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-db%2B1%2B2"
+  },
+  {
+   "id": "Xiaoyu-db+2",
+   "input": "db+2",
+   "name": "Feathered Fan",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+5c",
+   "counterHit": "+12",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-db%2B2"
+  },
+  {
+   "id": "Xiaoyu-db+3",
+   "input": "db+3",
+   "name": "Knee Cracker",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "+2c",
+    "value": 2,
+    "crouch": true
+   },
+   "damage": 0,
+   "hit": "+2c",
+   "counterHit": "+14",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-db%2B3"
+  },
+  {
+   "id": "Xiaoyu-db+4",
+   "input": "db+4",
+   "name": "Nutcracker",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+4c",
+   "counterHit": "+14",
+   "notes": [
+    "This move is +20 on a traded hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-db%2B4"
+  },
+  {
+   "id": "Xiaoyu-df+1",
+   "input": "df+1",
+   "name": "Belly Chop",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r23 by holding any direction (-4/+7)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-df%2B1"
+  },
+  {
+   "id": "Xiaoyu-df+2",
+   "input": "df+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-df%2B2"
+  },
+  {
+   "id": "Xiaoyu-df+2,1+2",
+   "input": "df+2,1+2",
+   "name": "Moon Scorched Feather Tackle",
+   "parentId": "Xiaoyu-df+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+21a (+16)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Shoulder",
+    "Combo from 1st hit with 7F delay",
+    "Interrupt with i7 from 1st block",
+    "Move can be delayed by 6F",
+    "Input can be delayed by 9F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-df%2B2%2C1%2B2"
+  },
+  {
+   "id": "Xiaoyu-df+2,3",
+   "input": "df+2,3",
+   "name": "Moon Swallow",
+   "parentId": "Xiaoyu-df+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+35a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Cancel to r32 FC with DB, D, or DF at frame 15 (-3, -16)",
+    "Combo from 1st hit with 8F delay",
+    "Interrupt with i6 from 1st block",
+    "Move can be delayed by 6F",
+    "Input can be delayed by 9F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-df%2B2%2C3"
+  },
+  {
+   "id": "Xiaoyu-df+2+4",
+   "input": "df+2+4",
+   "name": "Dragon Fall",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw Break 2",
+    "Floor Break",
+    "Side Swap"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-df%2B2%2B4"
+  },
+  {
+   "id": "Xiaoyu-df+3",
+   "input": "df+3",
+   "name": "Phoenix Tail",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 29,
+   "block": {
+    "raw": "-23",
+    "value": -23,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+71a (+55)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Instant Tornado",
+    "Homing",
+    "Cancel to BT r31 with B at frame 16",
+    "Transition to AOP r32 cs1~ with D at frame 32 on hit or whiff",
+    "Snake Edge"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-df%2B3"
+  },
+  {
+   "id": "Xiaoyu-df+4",
+   "input": "df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-df%2B4"
+  },
+  {
+   "id": "Xiaoyu-f+1+2",
+   "input": "f+1+2",
+   "name": "Clouded Peak",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+15d (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Shoulder"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2B1%2B2"
+  },
+  {
+   "id": "Xiaoyu-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2B2"
+  },
+  {
+   "id": "Xiaoyu-f+2,1",
+   "input": "f+2,1",
+   "name": null,
+   "parentId": "Xiaoyu-f+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+5",
+   "counterHit": "+7",
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 1st hit",
+    "Transition to HYP r21 with B (+0/+11/+13)",
+    "r19 +0/+11 when performing HYP.2",
+    "-2/+9/+11 effective frame advantage when performing other stance actions (framedata display bug?)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2B2%2C1"
+  },
+  {
+   "id": "Xiaoyu-f+2,1,4",
+   "input": "f+2,1,4",
+   "name": "Bai Yang Zhuan Wu",
+   "parentId": "Xiaoyu-f+2,1",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+17a (+8)",
+   "counterHit": "+62a (+42)",
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 6F delay",
+    "Interrupt with i6 from 1st block",
+    "Whiffs vs SWL from 1st block",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2B2%2C1%2C4"
+  },
+  {
+   "id": "Xiaoyu-f+2,1,H.2",
+   "input": "f+2,1,H.2",
+   "name": "Bai Yang Yan Di Po",
+   "parentId": "Xiaoyu-f+2,1",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+23a",
+   "counterHit": "+50a",
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Consumes 240F of remaining Heat time",
+    "Combo from 1st hit with no delay",
+    "Combo from 2nd CH with 6F delay",
+    "Interrupt with i6 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block",
+    "Move can be delayed by 10F (Cannot be delayed by 1-4F)",
+    "Transition to standing r27 with F (+4/+21a/+47a)",
+    "js9~27, fs28~30",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2B2%2C1%2CH.2"
+  },
+  {
+   "id": "Xiaoyu-f+2+3",
+   "input": "f+2+3",
+   "name": "Wang&#039;s Waning Moon",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 14,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+20a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Throw Break 1+2",
+    "16 additional damage on wall splat",
+    "Side Swap"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2B2%2B3"
+  },
+  {
+   "id": "Xiaoyu-f+3",
+   "input": "f+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Doesn&#039;t hit grounded if opponent is on-axis in FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2B3"
+  },
+  {
+   "id": "Xiaoyu-f+3,1",
+   "input": "f+3,1",
+   "name": null,
+   "parentId": "Xiaoyu-f+3",
+   "hitLevels": "M,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i3 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2B3%2C1"
+  },
+  {
+   "id": "Xiaoyu-f+3,1,1+2",
+   "input": "f+3,1,1+2",
+   "name": "Wings of Fury",
+   "parentId": "Xiaoyu-f+3,1",
+   "hitLevels": "M,m,m,M",
+   "lastHit": "M",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+7c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 2nd CH",
+    "Jail from 2nd block with ?F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2B3%2C1%2C1%2B2"
+  },
+  {
+   "id": "Xiaoyu-f+3,1,4",
+   "input": "f+3,1,4",
+   "name": "Talons of Fury",
+   "parentId": "Xiaoyu-f+3,1",
+   "hitLevels": "M,m,M",
+   "lastHit": "M",
+   "startup": 16,
+   "block": {
+    "raw": "-22",
+    "value": -22,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+62a (+46)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Instant Tornado",
+    "Combo from 2nd hit CH",
+    "Interrupt with i8 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2B3%2C1%2C4"
+  },
+  {
+   "id": "Xiaoyu-f+3+4",
+   "input": "f+3+4",
+   "name": "Forward Roll",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to AOP with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2B3%2B4"
+  },
+  {
+   "id": "Xiaoyu-f+3+4,3+4",
+   "input": "f+3+4,3+4",
+   "name": "Forward Roll > Phoenix Talon",
+   "parentId": "Xiaoyu-f+3+4",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": null,
+   "block": {
+    "raw": "+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+2d",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2B3%2B4%2C3%2B4"
+  },
+  {
+   "id": "Xiaoyu-f+4",
+   "input": "f+4",
+   "name": "Swivel Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+13",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Chip on block [4]"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2B4"
+  },
+  {
+   "id": "Xiaoyu-FC.db+3+4",
+   "input": "hdb+3+4",
+   "name": "Low Back Turn",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to BT FC"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-FC.db%2B3%2B4"
+  },
+  {
+   "id": "Xiaoyu-FC.df+2",
+   "input": "FC.df+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Transition to FC BT with DF_D_DB"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-FC.df%2B2"
+  },
+  {
+   "id": "Xiaoyu-FC.df+2,1",
+   "input": "FC.df+2,1",
+   "name": "Lotus Twist",
+   "parentId": "Xiaoyu-FC.df+2",
+   "hitLevels": "L,l",
+   "lastHit": "l",
+   "startup": 19,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+5c",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Jail from 1st block with ?F delay",
+    "Transition to FC BT with DF_D_DB"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-FC.df%2B2%2C1"
+  },
+  {
+   "id": "Xiaoyu-FC.df+4",
+   "input": "FC.df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Transition to AOP",
+    "Alternate input AOP.f+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-FC.df%2B4"
+  },
+  {
+   "id": "Xiaoyu-FC.df+4,4",
+   "input": "FC.df+4,4",
+   "name": "Flower Garden",
+   "parentId": "Xiaoyu-FC.df+4",
+   "hitLevels": "L,L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit CH",
+    "Interrupt with i8 from 1st block",
+    "Alternate input AOP.f+4,4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-FC.df%2B4%2C4"
+  },
+  {
+   "id": "Xiaoyu-f,F+1",
+   "input": "f,F+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+7c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Transition to AOP r24 cs1~ with D (-5/+13c)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2CF%2B1"
+  },
+  {
+   "id": "Xiaoyu-f,F+1+2",
+   "input": "f,F+1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2CF%2B1%2B2"
+  },
+  {
+   "id": "Xiaoyu-f,F+1+2,1+2",
+   "input": "f,F+1+2,1+2",
+   "name": "X Marks the Spot",
+   "parentId": "Xiaoyu-f,F+1+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+7c",
+   "counterHit": "+43a",
+   "notes": [
+    "Spike",
+    "Combo from 1st hit with 6F delay",
+    "Jail from 1st block with no delay",
+    "Move can be delayed by 14F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2CF%2B1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Xiaoyu-f,F+1,3",
+   "input": "f,F+1,3",
+   "name": "Poison Flower",
+   "parentId": "Xiaoyu-f,F+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+20a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Interrupt with i1 from 1st block",
+    "i21~22 effective startup",
+    "Move is delayed 3F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2CF%2B1%2C3"
+  },
+  {
+   "id": "Xiaoyu-f,F+1,4",
+   "input": "f,F+1,4",
+   "name": "Eclipsing Moon",
+   "parentId": "Xiaoyu-f,F+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+22a",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH",
+    "Interrupt with i4 from 1st block",
+    "i24~25 effective startup",
+    "Move is delayed 3F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2CF%2B1%2C4"
+  },
+  {
+   "id": "Xiaoyu-f,F+1,H.2",
+   "input": "f,F+1,H.2",
+   "name": "Bai Lian Yan Di Po",
+   "parentId": "Xiaoyu-f,F+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+23a~+25a",
+   "counterHit": "+49a~+51a",
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Interrupt with i9 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block",
+    "Typically +24a from 1st hit",
+    "i29~30 effective startup",
+    "Move is delayed 3F",
+    "Transition to standing r27 with F (+4/+21a/+47a)",
+    "js9~27, fs28~30",
+    "Consumes 240F of remaining Heat time",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2CF%2B1%2CH.2"
+  },
+  {
+   "id": "Xiaoyu-f,F+2",
+   "input": "f,F+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2CF%2B2"
+  },
+  {
+   "id": "Xiaoyu-f,F+2,1",
+   "input": "f,F+2,1",
+   "name": "Fortune",
+   "parentId": "Xiaoyu-f,F+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+16a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 3F delay",
+    "Interrupt with i7 from 1st block",
+    "20f timestop on hit",
+    "Move can be delayed by 12F",
+    "Cancel to BT r38 with B (-19/-8) at frame 25"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2CF%2B2%2C1"
+  },
+  {
+   "id": "Xiaoyu-f,F+3",
+   "input": "f,F+3",
+   "name": "Raccoon Swing",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-5~-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+6~+7",
+   "counterHit": "+12~+13",
+   "notes": [
+    "+6c~+7c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2CF%2B3"
+  },
+  {
+   "id": "Xiaoyu-f,F+3+4",
+   "input": "f,F+3+4",
+   "name": "Front Layout",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 37,
+   "block": {
+    "raw": "-5~+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+36a~+44a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Typically -5~-2 on block and +37a~+39a on hit",
+    "9 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2CF%2B3%2B4"
+  },
+  {
+   "id": "Xiaoyu-f,F+4",
+   "input": "f,F+4",
+   "name": "Soaring Blaze",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+13cg",
+   "counterHit": "+58a (+38)",
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Transition to HYP r34 on hit or block",
+    "r30 when performing HYP.2+3 (+13/+17cg)",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2CF%2B4"
+  },
+  {
+   "id": "Xiaoyu-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Diving Falcon",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "+7g~+14g",
+    "value": 14,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+29a (+19)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Transition to AOP",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Xiaoyu-H.2+3",
+   "input": "H.2+3",
+   "name": "Divine Shooting Star",
+   "parentId": null,
+   "hitLevels": "m,m,m,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 100,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Balcony Break",
+    "Shift to attack throw on 1st hit (50 damage)",
+    "+9a (-8) BT or +5a (-12) standing from 2nd hit",
+    "20f timestop on 4th hit",
+    "Transition to standing r42 with F_B_U_D (+5 oB)",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-H.2%2B3"
+  },
+  {
+   "id": "Xiaoyu-H.BT.2+3",
+   "input": "H.BT.2+3",
+   "name": "Innumerable Moons",
+   "parentId": null,
+   "hitLevels": "m,m,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+9",
+    "value": 9,
+    "crouch": false
+   },
+   "damage": 51,
+   "hit": "+20g",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Spike",
+    "Transition to HYP 2nd step",
+    "20f timestop on hit",
+    "Can be +10 on block against smaller characters",
+    "Transition to standing r48 with F (+3/+5)",
+    "Opponent blockstun extended by 9F (r46 -> r55)",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-H.BT.2%2B3"
+  },
+  {
+   "id": "Xiaoyu-hFC.1",
+   "input": "hFC.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-hFC.1"
+  },
+  {
+   "id": "Xiaoyu-hFC.2",
+   "input": "hFC.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-hFC.2"
+  },
+  {
+   "id": "Xiaoyu-hFC.3",
+   "input": "hFC.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-hFC.3"
+  },
+  {
+   "id": "Xiaoyu-hFC.3,2",
+   "input": "hFC.3,2",
+   "name": null,
+   "parentId": "Xiaoyu-hFC.3",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit CH",
+    "Interrupt with i3 from 1st block",
+    "Whiffs vs SSL, SWL from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-hFC.3%2C2"
+  },
+  {
+   "id": "Xiaoyu-hFC.3,2,1",
+   "input": "hFC.3,2,1",
+   "name": null,
+   "parentId": "Xiaoyu-hFC.3,2",
+   "hitLevels": "L,h,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+6",
+   "counterHit": "+10",
+   "notes": [
+    "Transition to HYP with B (-2, +5)",
+    "Combo from 2nd hit",
+    "Jail from 2nd block with ?F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-hFC.3%2C2%2C1"
+  },
+  {
+   "id": "Xiaoyu-hFC.3,2,1,4",
+   "input": "hFC.3,2,1,4",
+   "name": "Fire Dancer",
+   "parentId": "Xiaoyu-hFC.3,2,1",
+   "hitLevels": "L,h,h,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+33a (+23)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 3rd hit CH with 11F delay",
+    "Jail from 3rd block with no delay",
+    "Move can be delayed by 14F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-hFC.3%2C2%2C1%2C4"
+  },
+  {
+   "id": "Xiaoyu-hFC.4",
+   "input": "hFC.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-hFC.4"
+  },
+  {
+   "id": "Xiaoyu-HYP.1+2",
+   "input": "HYP.1+2",
+   "name": "Hypnotist",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Starts taking steps in the opposite direction",
+    "Can be performed at frame 25 of manual stance transition"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-HYP.1%2B2"
+  },
+  {
+   "id": "Xiaoyu-HYP.2",
+   "input": "HYP.2",
+   "name": "Spin Sticker",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+22a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +36a (+26)",
+    "Balcony Break",
+    "Powered Up Based on the number of steps taken in HYP: HYP.2 damage increases and becomes plus on block. See the charts in th HYP section for more details. up when in Heat or based on the number of steps taken.",
+    "Consumes 240?F of heat timer during heat",
+    "9 chip damage on block (2 steps)",
+    "14 chip damage on block (3 steps)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-HYP.2"
+  },
+  {
+   "id": "Xiaoyu-HYP.2+3",
+   "input": "HYP.2+3",
+   "name": "Thunder Strike",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 61,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+10a",
+   "counterHit": null,
+   "notes": [
+    "Unblockable",
+    "High evasion",
+    "20F timestop on hit",
+    "Cancel to BT FC r56 with b,b at frame 30",
+    "Cannot buffer stance moves"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-HYP.2%2B3"
+  },
+  {
+   "id": "Xiaoyu-HYP.3",
+   "input": "HYP.3",
+   "name": "Blue Luan Sweep",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+7c",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Powered Up Based on the number of steps taken in HYP: HYP.3 damage increases and becomes more plus on hit. See the charts in th HYP section for more details. up when in Heat or based on the number of steps taken.",
+    "Consumes 600F of heat timer during heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-HYP.3"
+  },
+  {
+   "id": "Xiaoyu-HYP.3+4",
+   "input": "HYP.3+4",
+   "name": "Deadly Orchid",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 25,
+   "block": {
+    "raw": "+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+30a",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Cancel to BT r40 (js1~8 fs9~11) with B at frame 19",
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-HYP.3%2B4"
+  },
+  {
+   "id": "Xiaoyu-HYP.4",
+   "input": "HYP.4",
+   "name": "Falling Tiger Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+57a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-HYP.4"
+  },
+  {
+   "id": "Xiaoyu-Left Throw",
+   "input": "Left Throw",
+   "name": "Arm Flip",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-Left%20Throw"
+  },
+  {
+   "id": "Xiaoyu-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Wang&#039;s Celestial Epic",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-R.df%2B1%2B2"
+  },
+  {
+   "id": "Xiaoyu-Right Throw",
+   "input": "Right Throw",
+   "name": "Dump the Bucket",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-Right%20Throw"
+  },
+  {
+   "id": "Xiaoyu-ss4",
+   "input": "SS.4",
+   "name": "Street Sweeper",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "-2",
+   "counterHit": "+29a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-ss4"
+  },
+  {
+   "id": "Xiaoyu-u+1+2",
+   "input": "u+1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+0c",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-u%2B1%2B2"
+  },
+  {
+   "id": "Xiaoyu-u+1+2,2",
+   "input": "u+1+2,2",
+   "name": null,
+   "parentId": "Xiaoyu-u+1+2",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH",
+    "Interrupt with i7 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-u%2B1%2B2%2C2"
+  },
+  {
+   "id": "Xiaoyu-u+1+2,2,1",
+   "input": "u+1+2,2,1",
+   "name": "Fortune Cookie",
+   "parentId": "Xiaoyu-u+1+2,2",
+   "hitLevels": "m,m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+16a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd hit",
+    "Combo from 1st CH",
+    "Interrupt with i7 from 1st block",
+    "Cancel to BT r38 with B (-19/-8) at frame 25"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-u%2B1%2B2%2C2%2C1"
+  },
+  {
+   "id": "Xiaoyu-u+4",
+   "input": "u+4",
+   "name": "1st Hit",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+4c",
+   "counterHit": "+24a",
+   "notes": [
+    "Spike",
+    "Transition to FC with D (-7, +4c, +24a)",
+    "Transition with AOP with d+1+2 (-9, +2c, +22)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-u%2B4"
+  },
+  {
+   "id": "Xiaoyu-u+4,1",
+   "input": "u+4,1",
+   "name": "2nd Hit",
+   "parentId": "Xiaoyu-u+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 23,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "-4",
+   "counterHit": "-1",
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-u%2B4%2C1"
+  },
+  {
+   "id": "Xiaoyu-u+4,1,2",
+   "input": "u+4,1,2",
+   "name": "3rd Hit",
+   "parentId": "Xiaoyu-u+4,1",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 23,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "Combo from 2nd hit",
+    "Jail from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-u%2B4%2C1%2C2"
+  },
+  {
+   "id": "Xiaoyu-ub+3",
+   "input": "ub+3",
+   "name": "From the Ashes",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+36a (+26)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Transition to AOP"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-ub%2B3"
+  },
+  {
+   "id": "Xiaoyu-ub+4",
+   "input": "ub+4",
+   "name": "Born of Fire",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 22,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+13a (-4)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "-9 and 5 chip damage on block after attack absorption"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-ub%2B4"
+  },
+  {
+   "id": "Xiaoyu-uf+1",
+   "input": "uf+1",
+   "name": "Silver Needle",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 33,
+   "block": {
+    "raw": "-7~-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+10c~+12c",
+   "counterHit": null,
+   "notes": [
+    "Transition to AOP",
+    "Cancel to FC r42 with D at frame 27"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-uf%2B1"
+  },
+  {
+   "id": "Xiaoyu-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Dislocator",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw Break 1+2",
+    "Side swap"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-uf%2B1%2B2"
+  },
+  {
+   "id": "Xiaoyu-uf+2",
+   "input": "uf+2",
+   "name": "Phoenix Flight",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 26,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+7c",
+   "counterHit": "+49a",
+   "notes": [
+    "Spike",
+    "Transition to standing with F (+4, +5c, +47a)",
+    "Alternate input u+2",
+    "Chip on block [6]"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-uf%2B2"
+  },
+  {
+   "id": "Xiaoyu-uf+3",
+   "input": "uf+3",
+   "name": "Bolting Rabbit",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+29a (+19)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-uf%2B3"
+  },
+  {
+   "id": "Xiaoyu-uf+3+4",
+   "input": "uf+3+4",
+   "name": "Shooting Star",
+   "parentId": null,
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+4d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Transition to BT on block or whiff",
+    "Transition to standing on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-uf%2B3%2B4"
+  },
+  {
+   "id": "Xiaoyu-uf+4",
+   "input": "uf+4",
+   "name": "Flare Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+4c",
+   "counterHit": "+24a",
+   "notes": [
+    "Spike",
+    "Transition to FC with D (-7, +4c, +24a)",
+    "Transition with AOP with d+1+2 (-9, +2c, +22)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-uf%2B4"
+  },
+  {
+   "id": "Xiaoyu-uf,n,4",
+   "input": "uf,n,4",
+   "name": "Delayed Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+27a (+17)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-uf%2Cn%2C4"
+  },
+  {
+   "id": "Xiaoyu-While in the air 4",
+   "input": "While landing 4",
+   "name": "Crane Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 8,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+23a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jump for 6~15F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-While%20in%20the%20air%204"
+  },
+  {
+   "id": "Xiaoyu-While landing 3",
+   "input": "While landing 3",
+   "name": "Sky Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+27a",
+   "counterHit": null,
+   "notes": [
+    "i46 effective startup (Jump takes 31F)",
+    "Jump for 16~31F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-While%20landing%203"
+  },
+  {
+   "id": "Xiaoyu-ws1",
+   "input": "ws1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-ws1"
+  },
+  {
+   "id": "Xiaoyu-ws+1+2",
+   "input": "ws1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-ws%2B1%2B2"
+  },
+  {
+   "id": "Xiaoyu-ws+1+2,1+2",
+   "input": "ws1+2,1+2",
+   "name": "X Marks the Spot",
+   "parentId": "Xiaoyu-ws+1+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+7c",
+   "counterHit": "+43a",
+   "notes": [
+    "Spike",
+    "Combo from 1st hit with 6F delay",
+    "Jail from 1st block with no delay",
+    "Move can be delayed by 14F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-ws%2B1%2B2%2C1%2B2"
+  },
+  {
+   "id": "Xiaoyu-ws1,4",
+   "input": "ws1,4",
+   "name": "Whirlwind Cross Kick",
+   "parentId": "Xiaoyu-ws1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+12g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 7F delay",
+    "Interrupt with i3 from 1st block",
+    "Move can be delayed by 7F",
+    "Input can be delayed by 8F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-ws1%2C4"
+  },
+  {
+   "id": "Xiaoyu-ws2",
+   "input": "ws2",
+   "name": "Sunflower",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+7",
+   "counterHit": "+38a (+28)",
+   "notes": [
+    "Transition to r22 standing by holding down any direction (-4, +6, +37a (+27))"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-ws2"
+  },
+  {
+   "id": "Xiaoyu-ws2*",
+   "input": "ws2*",
+   "name": "Jasmine Blossom",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+38a (+28)",
+   "counterHit": null,
+   "notes": [
+    "Transition to r22 standing by holding down any direction (-4, +37a (+27))"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-ws2*"
+  },
+  {
+   "id": "Xiaoyu-ws3",
+   "input": "ws3",
+   "name": "Rising Axe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+6c",
+   "counterHit": "+51a",
+   "notes": [
+    "Transition to FC +3 +6c with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-ws3"
+  },
+  {
+   "id": "Xiaoyu-ws4",
+   "input": "ws4",
+   "name": "Skyscraper Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+20a (+13)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-ws4"
+  }
+ ]
+}

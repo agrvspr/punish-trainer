@@ -1,0 +1,3327 @@
+{
+ "character": "Azucena",
+ "slug": "azucena",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Azucena-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-1"
+  },
+  {
+   "id": "Azucena-1,1",
+   "input": "1,1",
+   "name": "High Mountain Combo",
+   "parentId": "Azucena-1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+8",
+   "counterHit": "+18a",
+   "notes": [
+    "Combo from 1st hit with 1f delay",
+    "Transition to LIB on standing hit only",
+    "Interrupt with i5 from 1st block",
+    "Move can be delayed 8f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-1%2C1"
+  },
+  {
+   "id": "Azucena-1+2",
+   "input": "1+2",
+   "name": "Boomerang Scythe",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+13g",
+   "counterHit": "+56a",
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-1%2B2"
+  },
+  {
+   "id": "Azucena-1,2",
+   "input": "1,2",
+   "name": "High Roast Combo",
+   "parentId": "Azucena-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 4f delay",
+    "Interrupt with i1 from 1st block",
+    "Transition to BT with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-1%2C2"
+  },
+  {
+   "id": "Azucena-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can&#039;t block for 5 seconds",
+    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
+    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Attacks taken will be CH for 5 seconds"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Azucena-1+2+3+4,3+4",
+   "input": "1+2+3+4,3+4",
+   "name": "Black Ivory Talon",
+   "parentId": "Azucena-1+2+3+4",
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 54,
+   "hit": "-8a",
+   "counterHit": null,
+   "notes": [
+    "Base damage is 45"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-1%2B2%2B3%2B4%2C3%2B4"
+  },
+  {
+   "id": "Azucena-1+3",
+   "input": "1+3",
+   "name": "Amaru Head Squeeze",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-1%2B3"
+  },
+  {
+   "id": "Azucena-1+3+4",
+   "input": "1+3+4",
+   "name": "Taunt",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-1%2B3%2B4"
+  },
+  {
+   "id": "Azucena-1+3+4*",
+   "input": "1+3+4*",
+   "name": "Shuffle Recital",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Regenerates heat",
+    "Heat meter won&#039;t disappear, even if it fully depletes"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-1%2B3%2B4*"
+  },
+  {
+   "id": "Azucena-2",
+   "input": "2",
+   "name": "Right Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-2"
+  },
+  {
+   "id": "Azucena-2,1",
+   "input": "2,1",
+   "name": null,
+   "parentId": "Azucena-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 4f delay",
+    "Jail from 1st attack with 2f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-2%2C1"
+  },
+  {
+   "id": "Azucena-2,1,2",
+   "input": "2,1,2",
+   "name": "Andes Mountain Uppercut Combo",
+   "parentId": "Azucena-2,1",
+   "hitLevels": "h,m,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+20a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 2nd CH with 5f delay",
+    "Interrupt with i4 from 1st block",
+    "Move can be delayed 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-2%2C1%2C2"
+  },
+  {
+   "id": "Azucena-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "Cancel to r45 with b,b on frame 42",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-2%2B3"
+  },
+  {
+   "id": "Azucena-2+3+4",
+   "input": "2+3+4",
+   "name": "Coffee Break",
+   "parentId": null,
+   "hitLevels": "h!",
+   "lastHit": "h!",
+   "startup": 45,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-2%2B3%2B4"
+  },
+  {
+   "id": "Azucena-2+4",
+   "input": "2+4",
+   "name": "El Dorado Neck Snap",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "Side switch on hit and break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-2%2B4"
+  },
+  {
+   "id": "Azucena-3",
+   "input": "3",
+   "name": "Left Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-3"
+  },
+  {
+   "id": "Azucena-3,2",
+   "input": "3,2",
+   "name": "Groovy Strike",
+   "parentId": "Azucena-3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+23g",
+   "counterHit": "+13c",
+   "notes": [
+    "Combo from 1st hit with 7f delay",
+    "Interrupt with i3 from 1st block",
+    "Move can be delayed 10f",
+    "Cancel to LIB r37 ps35~ at frame 18 (-18/-7)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-3%2C2"
+  },
+  {
+   "id": "Azucena-3,3",
+   "input": "3,3",
+   "name": "Groovy Punalada",
+   "parentId": "Azucena-3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+17cg",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Balcony Break",
+    "Combo from 1st hit with 6f delay",
+    "Interrupt with i4 from 1st block",
+    "Forces tech back roll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-3%2C3"
+  },
+  {
+   "id": "Azucena-4",
+   "input": "4",
+   "name": "Right Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+3",
+   "counterHit": "+8",
+   "notes": [
+    "Has good left sidestep tracking"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-4"
+  },
+  {
+   "id": "Azucena-4,1",
+   "input": "4,1",
+   "name": "Guapuño",
+   "parentId": "Azucena-4",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+4",
+   "counterHit": "+6~+7",
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i2 from 1st block",
+    "Unparryable by traditional punch parries (bug?)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-4%2C1"
+  },
+  {
+   "id": "Azucena-4,3",
+   "input": "4,3",
+   "name": "Delfin Patadas",
+   "parentId": "Azucena-4",
+   "hitLevels": "h,M",
+   "lastHit": "M",
+   "startup": 12,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+37a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH with 8f delay",
+    "Interrupt with i7 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block",
+    "Move can be delayed 12f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-4%2C3"
+  },
+  {
+   "id": "Azucena-b+1",
+   "input": "b+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-b%2B1"
+  },
+  {
+   "id": "Azucena-b+1,1",
+   "input": "b+1,1",
+   "name": null,
+   "parentId": "Azucena-b+1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH hit with 6f delay",
+    "Jail from 1st block with 1f delay",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-b%2B1%2C1"
+  },
+  {
+   "id": "Azucena-b+1,1,2",
+   "input": "b+1,1,2",
+   "name": "Double Blend Tempestad",
+   "parentId": "Azucena-b+1,1",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+17a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH",
+    "Combo from 2nd CH with 6f delay",
+    "Input can be delayed 9f",
+    "Move can be delayed 7f",
+    "Interrupt with i6 from 1st block",
+    "6 chip damage on block",
+    "Cancel to BT -21 -10 r18 with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-b%2B1%2C1%2C2"
+  },
+  {
+   "id": "Azucena-b+2",
+   "input": "b+2",
+   "name": "Mil Nudillo",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+22a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Homing",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-b%2B2"
+  },
+  {
+   "id": "Azucena-b+3",
+   "input": "b+3",
+   "name": "Tacón Plunger",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+2c",
+    "value": 2,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "+8c",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +67a (+50)",
+    "Spike",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-b%2B3"
+  },
+  {
+   "id": "Azucena-b+3+4",
+   "input": "b+3+4",
+   "name": "Hopping Turn",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-b%2B3%2B4"
+  },
+  {
+   "id": "Azucena-b+3+4*",
+   "input": "b+3+4*",
+   "name": "Shuffle Carnival",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Regenerates heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-b%2B3%2B4*"
+  },
+  {
+   "id": "Azucena-b+4",
+   "input": "b+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-b%2B4"
+  },
+  {
+   "id": "Azucena-b+4,3",
+   "input": "b+4,3",
+   "name": null,
+   "parentId": "Azucena-b+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Combo from 1st hit with 6f delay",
+    "Interrupt with i4 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-b%2B4%2C3"
+  },
+  {
+   "id": "Azucena-b+4,3,4",
+   "input": "b+4,3,4",
+   "name": null,
+   "parentId": "Azucena-b+4,3",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Combo from 2nd CH with 10f delay",
+    "Interrupt with i2 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-b%2B4%2C3%2C4"
+  },
+  {
+   "id": "Azucena-b+4,3,4,3",
+   "input": "b+4,3,4,3",
+   "name": "Seattle Skipper",
+   "parentId": "Azucena-b+4,3,4",
+   "hitLevels": "m,m,m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 59,
+   "hit": "+13cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 6f delay",
+    "Combo from 3rd hit with 2f delay",
+    "Interrupt with i5 from 3rd block",
+    "Whiffs vs SSR, SWR from 3rd block",
+    "Forces tech back roll on hit",
+    "Move can be delayed 6f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-b%2B4%2C3%2C4%2C3"
+  },
+  {
+   "id": "Azucena-Back throw",
+   "input": "Back throw",
+   "name": "Caffeine Abduction",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable",
+    "Side switch"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-Back%20throw"
+  },
+  {
+   "id": "Azucena-(Back to wall).b,b,UB",
+   "input": "(Back to wall).b,b,UB",
+   "name": "Wall Jump Attack",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 27,
+   "block": {
+    "raw": "+1~+7",
+    "value": 7,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+7a (-3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-(Back%20to%20wall).b%2Cb%2CUB"
+  },
+  {
+   "id": "Azucena-BT.1",
+   "input": "BT.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 9,
+   "hit": "+6",
+   "counterHit": "+8",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-BT.1"
+  },
+  {
+   "id": "Azucena-BT.1+2",
+   "input": "BT.1+2",
+   "name": "Golpe Affogato",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+3",
+   "counterHit": "+58a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-BT.1%2B2"
+  },
+  {
+   "id": "Azucena-BT.1,2",
+   "input": "BT.1,2",
+   "name": "Mocha Attaque Matari",
+   "parentId": "Azucena-BT.1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+19a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 2f delay",
+    "Combo from 1st CH with 4f delay",
+    "Interrupt with i1 from 1st block",
+    "Move can be delayed 10f",
+    "6 chip damage on block",
+    "Cancel to LIB -19 -13 r37 with F at frame 17"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-BT.1%2C2"
+  },
+  {
+   "id": "Azucena-BT.1,4",
+   "input": "BT.1,4",
+   "name": "Mocha Attaque Sidamo",
+   "parentId": "Azucena-BT.1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+8",
+   "counterHit": "+53a",
+   "notes": [
+    "Combo from 1st hit",
+    "Combo from 1st CH with 2f delay",
+    "Interrupt with i3 from 1st block",
+    "Move can be delayed 10f",
+    "Will not combo if the kick impacts on i25"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-BT.1%2C4"
+  },
+  {
+   "id": "Azucena-BT.2",
+   "input": "BT.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Transition to attack throw on front standing hit by inputting 2 on frames 10~16"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-BT.2"
+  },
+  {
+   "id": "Azucena-BT.2,2",
+   "input": "BT.2&#58;2",
+   "name": "Qhapaq Ñan",
+   "parentId": "Azucena-BT.2",
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 17,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Transition to attack throw on front standing hit by inputting 2 on frames 10~16"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-BT.2%2C2"
+  },
+  {
+   "id": "Azucena-BT.3",
+   "input": "BT.3",
+   "name": "Calf Reaper",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+4 LIB",
+   "counterHit": "[[Azucena combos#Mini-combos|+14c]]",
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony break on airborne hit",
+    "Transition to LIB on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-BT.3"
+  },
+  {
+   "id": "Azucena-BT.3+4",
+   "input": "BT.3+4",
+   "name": "Foo Fighter",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 27,
+   "block": {
+    "raw": "-5c~-3c",
+    "value": -3,
+    "crouch": true
+   },
+   "damage": 23,
+   "hit": "+20a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "6 chip damage on block",
+    "Evasive, can evade mids and some highs"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-BT.3%2B4"
+  },
+  {
+   "id": "Azucena-BT.4",
+   "input": "BT.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-BT.4"
+  },
+  {
+   "id": "Azucena-BT.4,3",
+   "input": "BT.4,3",
+   "name": "Upbeat Patadas",
+   "parentId": "Azucena-BT.4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+16a (-1)",
+   "counterHit": "+70a (+54)",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 1st hit with 6f delay",
+    "Interrupt with i2 from 1st block",
+    "Move can be delayed 10f",
+    "Only hits grounded when up-close and off-axis"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-BT.4%2C3"
+  },
+  {
+   "id": "Azucena-BT.b+1+2",
+   "input": "BT.b+1+2",
+   "name": "Runaway",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Parries all mids"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-BT.b%2B1%2B2"
+  },
+  {
+   "id": "Azucena-BT.b+3",
+   "input": "BT.b+3",
+   "name": "Shuffle Walk",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-BT.b%2B3"
+  },
+  {
+   "id": "Azucena-BT.b+3+4",
+   "input": "BT.b+3+4",
+   "name": "Hide Turn",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-BT.b%2B3%2B4"
+  },
+  {
+   "id": "Azucena-BT.f+3+4",
+   "input": "BT.f+3+4",
+   "name": "Libertador (Regreso)",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-BT.f%2B3%2B4"
+  },
+  {
+   "id": "Azucena-d+1",
+   "input": "d+1",
+   "name": "Hand Drip Hammer",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+7c",
+   "counterHit": "+44a",
+   "notes": [
+    "Spike",
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-d%2B1"
+  },
+  {
+   "id": "Azucena-d+1+2",
+   "input": "d+1+2",
+   "name": "UFO Roll",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 25,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Transition to throw on front standing hit only",
+    "18 damage to Azucena when hitting crouching opponent (block)",
+    "Damage on hit and block is recoverable health",
+    "Cannot KO Azucena when blocked",
+    "r41 FC on whiff"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-d%2B1%2B2"
+  },
+  {
+   "id": "Azucena-d+1+3",
+   "input": "d+1+3",
+   "name": "Smell the Coffee",
+   "parentId": null,
+   "hitLevels": "t(m)",
+   "lastHit": "t(m)",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Crouch throw",
+    "Unbreakable",
+    "Can&#039;t Heat Dash cancel"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-d%2B1%2B3"
+  },
+  {
+   "id": "Azucena-d+2",
+   "input": "d+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-d%2B2"
+  },
+  {
+   "id": "Azucena-d+2,3",
+   "input": "d+2,3",
+   "name": "La Niña Kick Combo",
+   "parentId": "Azucena-d+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+16g",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Combo from 1st hit with 7f delay",
+    "Interrupt with i3 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-d%2B2%2C3"
+  },
+  {
+   "id": "Azucena-d+3",
+   "input": "d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-d%2B3"
+  },
+  {
+   "id": "Azucena-d+3,3",
+   "input": "d+3,3",
+   "name": null,
+   "parentId": "Azucena-d+3",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH with 7f delay",
+    "Move can be delayed 10f",
+    "Interrupt with i3 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-d%2B3%2C3"
+  },
+  {
+   "id": "Azucena-d+3,3,4",
+   "input": "d+3,3,4",
+   "name": "Passionate Kick Combo",
+   "parentId": "Azucena-d+3,3",
+   "hitLevels": "L,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+15a (-2)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 2nd CH with 10f delay",
+    "Interrupt with i3 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-d%2B3%2C3%2C4"
+  },
+  {
+   "id": "Azucena-d+4",
+   "input": "d+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-d%2B4"
+  },
+  {
+   "id": "Azucena-d+4,1",
+   "input": "d+4,1",
+   "name": "Roast Knuckle Combo",
+   "parentId": "Azucena-d+4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH with 2f delay",
+    "Move can be delayed 10f",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SS, SW from 1st block",
+    "Cancel to LIB -20 -9 r38 with F at frame 20"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-d%2B4%2C1"
+  },
+  {
+   "id": "Azucena-d+4,1~2",
+   "input": "d+4,1~2",
+   "name": "Full City Roast Knuckle Combo",
+   "parentId": "Azucena-d+4",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+20a (+11)",
+   "counterHit": "+59a",
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Interrupt with i17 from 1st block",
+    "Interrupt with i7 from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-d%2B4%2C1~2"
+  },
+  {
+   "id": "Azucena-db+1",
+   "input": "db+1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Can recover standing with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-db%2B1"
+  },
+  {
+   "id": "Azucena-db+1+2",
+   "input": "db+1+2",
+   "name": "Kilimanjaro Uppercut",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-21",
+    "value": -21,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+33a (+23)",
+   "counterHit": null,
+   "notes": [
+    "Steel pedal"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-db%2B1%2B2"
+  },
+  {
+   "id": "Azucena-db+2",
+   "input": "db+2",
+   "name": "Crouch Straight",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-db%2B2"
+  },
+  {
+   "id": "Azucena-db+3",
+   "input": "db+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-db%2B3"
+  },
+  {
+   "id": "Azucena-db+3+4",
+   "input": "db+3+4",
+   "name": "El Cóndor Pasa",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 26,
+   "block": {
+    "raw": "-16~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+15a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Backswing blow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-db%2B3%2B4"
+  },
+  {
+   "id": "Azucena-db+3,4",
+   "input": "db+3,4",
+   "name": "Borrasca Kick Combo",
+   "parentId": "Azucena-db+3",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+66a (+50)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Jails from first hit",
+    "Combo from 1st CH",
+    "Interrupt with i5 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-db%2B3%2C4"
+  },
+  {
+   "id": "Azucena-db+4",
+   "input": "db+4",
+   "name": "Bitter Low Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "-3",
+   "counterHit": "+12g",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-db%2B4"
+  },
+  {
+   "id": "Azucena-df+1",
+   "input": "df+1",
+   "name": "Mid Check",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-df%2B1"
+  },
+  {
+   "id": "Azucena-df+1,4",
+   "input": "df+1,4",
+   "name": null,
+   "parentId": "Azucena-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 1st hit",
+    "Enter BT -5 +6 r23 with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-df%2B1%2C4"
+  },
+  {
+   "id": "Azucena-df+1,4,1",
+   "input": "df+1,4,1",
+   "name": "Grande Combo",
+   "parentId": "Azucena-df+1,4",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+18cg",
+   "counterHit": "+56a",
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 7f delay",
+    "Move can be delayed 8f delay",
+    "Interrupt with i3 from 1st block",
+    "Whiffs vs SSR from 1st block",
+    "Cancel to LIB r35 with F at frame 15 (-17/-6)",
+    "Forces tech back roll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-df%2B1%2C4%2C1"
+  },
+  {
+   "id": "Azucena-df+1,4,1~2",
+   "input": "df+1,4,1~2",
+   "name": "Full Body Grande Combo",
+   "parentId": "Azucena-df+1,4",
+   "hitLevels": "m,h,M",
+   "lastHit": "M",
+   "startup": 13,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+12c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Interrupt with i14 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-df%2B1%2C4%2C1~2"
+  },
+  {
+   "id": "Azucena-df+2",
+   "input": "df+2",
+   "name": "Mount Rainier",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+28a (+18)",
+   "counterHit": null,
+   "notes": [
+    "Launches crouching opponent"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-df%2B2"
+  },
+  {
+   "id": "Azucena-df+3",
+   "input": "df+3",
+   "name": "Rodilla Shot",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+5",
+   "counterHit": "+59a",
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-df%2B3"
+  },
+  {
+   "id": "Azucena-df+4",
+   "input": "df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-df%2B4"
+  },
+  {
+   "id": "Azucena-df+4,1",
+   "input": "df+4,1",
+   "name": "Blue Mountain Combo",
+   "parentId": "Azucena-df+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+20a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 1st hit with 6f delay",
+    "Move can be delayed 10f",
+    "Interrupt with i2 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-df%2B4%2C1"
+  },
+  {
+   "id": "Azucena-f+1+2",
+   "input": "f+1+2",
+   "name": "Aero Press Pegar",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+23a (+18)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "+0 frame advantage and 10 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-f%2B1%2B2"
+  },
+  {
+   "id": "Azucena-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-f%2B2"
+  },
+  {
+   "id": "Azucena-f+2,1",
+   "input": "f+2,1",
+   "name": null,
+   "parentId": "Azucena-f+2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 7f delay",
+    "Interrupt with i3 from 1st block",
+    "Move can be delayed 8f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-f%2B2%2C1"
+  },
+  {
+   "id": "Azucena-f+2,1,4",
+   "input": "f+2,1,4",
+   "name": "Danza Del Cóndor",
+   "parentId": "Azucena-f+2,1",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 54,
+   "hit": "+19a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 10f delay",
+    "Interrupt with i4 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-f%2B2%2C1%2C4"
+  },
+  {
+   "id": "Azucena-f+3",
+   "input": "f+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Has good right sidestep tracking"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-f%2B3"
+  },
+  {
+   "id": "Azucena-f+3,2",
+   "input": "f+3,2",
+   "name": "Sumatra Back Knuckle",
+   "parentId": "Azucena-f+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "[[Azucena combos#Mini-combos|+22a]]",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 8f delay",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-f%2B3%2C2"
+  },
+  {
+   "id": "Azucena-f+3+4",
+   "input": "f+3+4",
+   "name": "Libertador",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Completely evades all high/low attacks",
+    "Stays indefinitely in stance",
+    "Cancel to r20 with DB"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-f%2B3%2B4"
+  },
+  {
+   "id": "Azucena-f+3+4*",
+   "input": "f+3+4*",
+   "name": "Shuffle Jamboree",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Restores 120F, 150F and 240F of remaining Heat time",
+    "Heat meter won&#039;t disappear, even if it fully depletes"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-f%2B3%2B4*"
+  },
+  {
+   "id": "Azucena-f+3,4",
+   "input": "f+3,4",
+   "name": "Sumatra Patadas",
+   "parentId": "Azucena-f+3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+8",
+   "counterHit": "+52a",
+   "notes": [
+    "Combo from 1st hit with 6f delay",
+    "Interrupt with i3 from 1st block",
+    "Input can be delayed for 8f",
+    "Move can be delayed for 7f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-f%2B3%2C4"
+  },
+  {
+   "id": "Azucena-f+4",
+   "input": "f+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Homing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-f%2B4"
+  },
+  {
+   "id": "Azucena-f+4,4",
+   "input": "f+4,4",
+   "name": "Tifón Patear",
+   "parentId": "Azucena-f+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+19a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Interrupt with i3 from 1st block",
+    "Cancel 2nd hit into BT -19 -10 r39 with B at frame 19"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-f%2B4%2C4"
+  },
+  {
+   "id": "Azucena-f+4,4~2",
+   "input": "f+4,4~2",
+   "name": "Tifón Trueno",
+   "parentId": "Azucena-f+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+52a",
+   "counterHit": null,
+   "notes": [
+    "6 chip damage on block",
+    "Input can be delayed by 18F",
+    "Move cannot be delayed",
+    "i42~43 effective startup (Cancel takes 19f)",
+    "Interrupt with i21 from 1st block",
+    "Whiffs vs SS, SW from 1st block",
+    "Interrupt with i11 from 1st hit",
+    "Whiffs vs SSR, SWR from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-f%2B4%2C4~2"
+  },
+  {
+   "id": "Azucena-f+4,4~3",
+   "input": "f+4,4~3",
+   "name": "Tifón Cañón",
+   "parentId": "Azucena-f+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9~-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+15a (+6)",
+   "counterHit": "+70a (+54)",
+   "notes": [
+    "Balcony Break",
+    "Tornado on CH",
+    "Interrupt with i19 from 1st block",
+    "Interrupt with i10 from 1st hit",
+    "i40~41 effective startup (Cancel takes 19f)",
+    "Whiffs vs SSR, SW from 1st block",
+    "Whiffs vs SWL from 1st hit",
+    "Input can be delayed by 18F",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-f%2B4%2C4~3"
+  },
+  {
+   "id": "Azucena-FC.d+1",
+   "input": "FC.d+1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Can recover standing with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-FC.d%2B1"
+  },
+  {
+   "id": "Azucena-FC.d+2",
+   "input": "FC.d+2",
+   "name": "Crouch Straight",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-FC.d%2B2"
+  },
+  {
+   "id": "Azucena-FC.d+3",
+   "input": "FC.d+3",
+   "name": "Crouch Spin Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-FC.d%2B3"
+  },
+  {
+   "id": "Azucena-FC.d+4",
+   "input": "FC.d+4",
+   "name": "Crouch Shin Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-FC.d%2B4"
+  },
+  {
+   "id": "Azucena-FC.df+3",
+   "input": "FC.df+3",
+   "name": "Cosecha Látigo",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+3c",
+   "counterHit": "[[Azucena combos#Mini-combos|+13c]]",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-FC.df%2B3"
+  },
+  {
+   "id": "Azucena-FC.df+4",
+   "input": "FC.df+4",
+   "name": "Etching Blade",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 17,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+5",
+   "counterHit": "+24d",
+   "notes": [
+    "Transition to r33 LIB on hit only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-FC.df%2B4"
+  },
+  {
+   "id": "Azucena-f,F+3",
+   "input": "f,F+3",
+   "name": "Luna Llena",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-14~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+35a (+25)",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-f%2CF%2B3"
+  },
+  {
+   "id": "Azucena-f,F+4",
+   "input": "f,F+4",
+   "name": "Demitasse Molino",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 25,
+   "block": {
+    "raw": "+0c~+2c",
+    "value": 2,
+    "crouch": true
+   },
+   "damage": 25,
+   "hit": "[[Azucena combos#Mini-combos|+13c~+15c]]",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Guaranteed 13f or faster mid on hit",
+    "70% scaling on combo",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-f%2CF%2B4"
+  },
+  {
+   "id": "Azucena-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-9",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Azucena-f,f,F+3,2",
+   "input": "f,f,F+3,2",
+   "name": "Espresso Agresión",
+   "parentId": "Azucena-f,f,F+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+25a (-1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Jail from 1st attack",
+    "8 chip damage on block",
+    "Available only as combo from 1st hit",
+    "Transition to LIB r37 with F on frame 22 (+3/+28a (+2))"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-f%2Cf%2CF%2B3%2C2"
+  },
+  {
+   "id": "Azucena-H.2+3",
+   "input": "H.2+3",
+   "name": "Azucena Speciality",
+   "parentId": null,
+   "hitLevels": "m,m,t",
+   "lastHit": "t",
+   "startup": 15,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 53,
+   "hit": "+0a",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Reversal Break",
+    "Balcony Break",
+    "7 chip damage on block",
+    "Transition to attack throw on hit",
+    "Enter LIB +6 automatically on block/whiff",
+    "+15a if only the last hit connects",
+    "+30a (+20) if only the last two hits connect",
+    "2nd hit damage 9 > 15 if 1st hit whiffs",
+    "3rd hit damage 29 > 30 if 1st hit whiffs",
+    "Hit level becomes m,h,m on block/whiff",
+    "Spike on the last hit if the first two whiff",
+    "Jab evasion (frames 7 to 10?)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-H.2%2B3"
+  },
+  {
+   "id": "Azucena-H.2+3+4",
+   "input": "H.2+3+4",
+   "name": "Coffee Break",
+   "parentId": null,
+   "hitLevels": "h!",
+   "lastHit": "h!",
+   "startup": 45,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+35a",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-H.2%2B3%2B4"
+  },
+  {
+   "id": "Azucena-H.b+1,1,2,F",
+   "input": "H.b+1,1,2,F",
+   "name": "Double Blend Tempestad > Nuevo Libertador",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+26a",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Consumes 210F of remaining Heat time",
+    "70% scaling on combo",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-H.b%2B1%2C1%2C2%2CF"
+  },
+  {
+   "id": "Azucena-H.b+2,F",
+   "input": "H.b+2,F",
+   "name": "Mil Nudillo > Nuevo Libertador",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+26a",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Homing",
+    "70% scaling on combo",
+    "Consumes 210f of remaining Heat time",
+    "7 Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-H.b%2B2%2CF"
+  },
+  {
+   "id": "Azucena-H.f+3+4",
+   "input": "H.f+3+4",
+   "name": "Libertador Revolución",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Parries all high or low attacks",
+    "Consumes 120F of remaining Heat time",
+    "Cancel to r20 with DB"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-H.f%2B3%2B4"
+  },
+  {
+   "id": "Azucena-hFC.1+2",
+   "input": "hFC.1+2",
+   "name": "Ultimate Tackle",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 32,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2 in a 6f window, frames 1~6",
+    "Reverse tackle with 1+2 in a 17f window, frames 7~23, then 1+2 in a 2f window, frames 24~25",
+    "Works on standing and crouching opponent",
+    "Can be done from Crouch Level 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-hFC.1%2B2"
+  },
+  {
+   "id": "Azucena-H.LIB.1,2,F",
+   "input": "H.LIB.1,2,F",
+   "name": "Blend Tempestad > Nuevo Libertador",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+26a",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Consumes 210F of remaining Heat time",
+    "70% scaling on combo",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-H.LIB.1%2C2%2CF"
+  },
+  {
+   "id": "Azucena-H.LIB.d+3+4",
+   "input": "H.LIB.d+3+4",
+   "name": "One Drip Cielo",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 16,
+   "block": {
+    "raw": "+4~+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+22a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Consumes 210F of remaining Heat time",
+    "Transition to FC with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-H.LIB.d%2B3%2B4"
+  },
+  {
+   "id": "Azucena-H.LIB.P (High)",
+   "input": "H.LIB.P (High)",
+   "name": "Puño de Fuego Evitacion",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "[[Azucena combos#Mini-combos|+32a]]",
+   "counterHit": null,
+   "notes": [
+    "Restores 5 recoverable health on successful parry",
+    "Opponent recovers FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-H.LIB.P%20(High)"
+  },
+  {
+   "id": "Azucena-H.LIB.P (Low)",
+   "input": "H.LIB.P (Low)",
+   "name": "One Drip Cielo Evitacion",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+58a (+42)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Restores 5 recoverable health on successful parry"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-H.LIB.P%20(Low)"
+  },
+  {
+   "id": "Azucena-Left Throw",
+   "input": "Left throw",
+   "name": "Urubamba Neck Lock",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-Left%20Throw"
+  },
+  {
+   "id": "Azucena-LIB.1",
+   "input": "LIB.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.1"
+  },
+  {
+   "id": "Azucena-LIB.1+2",
+   "input": "LIB.1+2",
+   "name": "Rana Barista",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+38a (+28)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Cancel to r20 BT with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.1%2B2"
+  },
+  {
+   "id": "Azucena-LIB.1,2",
+   "input": "LIB.1,2",
+   "name": "Blend Tempestad",
+   "parentId": "Azucena-LIB.1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+17a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 6f delay",
+    "Input can be delayed 9f",
+    "Move can be delayed 7f",
+    "Move cannot be interrupted",
+    "6 chip damage on block",
+    "Cancel to BT -15 -10 r40 with B at frame 20"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.1%2C2"
+  },
+  {
+   "id": "Azucena-LIB.2",
+   "input": "LIB.2",
+   "name": "Golpe Cappuccino",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+21~22cg",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.2"
+  },
+  {
+   "id": "Azucena-LIB.3",
+   "input": "LIB.3",
+   "name": "Acerbic Low Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.3"
+  },
+  {
+   "id": "Azucena-LIB.3,1",
+   "input": "LIB.3,1",
+   "name": "Blend Reganar",
+   "parentId": "Azucena-LIB.3",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "[[Azucena combos#Mini-combos|+21d]]",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st CH with 7f delay",
+    "Move can be delayed 8f",
+    "Interrupt with i3 from 1st block",
+    "On block only regular i10 punishers are guaranteed, even though she is backturned"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.3%2C1"
+  },
+  {
+   "id": "Azucena-LIB.3+4",
+   "input": "LIB.3+4",
+   "name": "El Niño High Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "[[Azucena combos#Mini-combos|+32a]]",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Homing",
+    "Balcony Break",
+    "7 chip damage on block",
+    "+3 frame advantage and 10 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.3%2B4"
+  },
+  {
+   "id": "Azucena-LIB.4",
+   "input": "LIB.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+10",
+   "counterHit": "+10a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.4"
+  },
+  {
+   "id": "Azucena-LIB.4,1",
+   "input": "LIB.4,1",
+   "name": null,
+   "parentId": "Azucena-LIB.4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+5",
+   "counterHit": "+10",
+   "notes": [
+    "Combo from 1st hit with 9f delay",
+    "Launches from first counter hit",
+    "Interrupt with i1 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.4%2C1"
+  },
+  {
+   "id": "Azucena-LIB.4,1,2",
+   "input": "LIB.4,1,2",
+   "name": "Blend Asaltar",
+   "parentId": "Azucena-LIB.4,1",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+67a (+51)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 2nd CH with 1f delay",
+    "Move can be delayed 10f",
+    "Interrupt with i9 from 2nd block",
+    "Whiffs vs SS, SW from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.4%2C1%2C2"
+  },
+  {
+   "id": "Azucena-LIB.4,2",
+   "input": "LIB.4,2",
+   "name": "Blend Martillo",
+   "parentId": "Azucena-LIB.4",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+16a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Combo from 1st hit with 5f delay",
+    "Interrupt with i3 from 1st block",
+    "Will not wall splat when the first hit is a counter hit due to float state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.4%2C2"
+  },
+  {
+   "id": "Azucena-LIB.B",
+   "input": "LIB.B",
+   "name": "Salida Castillo",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Completely evades high or low attacks"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.B"
+  },
+  {
+   "id": "Azucena-LIB.b,b",
+   "input": "LIB.b,b",
+   "name": "Caer Back Funnel",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can be canceled at r20 with b+1 or uf+1, performs the same attack as uf+1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.b%2Cb"
+  },
+  {
+   "id": "Azucena-LIB.d+3",
+   "input": "LIB.d+3",
+   "name": "Pedalada Tron",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+13a",
+   "counterHit": "+38a",
+   "notes": [
+    "Balcony Break",
+    "Floor Break on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.d%2B3"
+  },
+  {
+   "id": "Azucena-LIB.d+4",
+   "input": "LIB.d+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-31",
+    "value": -31,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.d%2B4"
+  },
+  {
+   "id": "Azucena-LIB.d+4,4",
+   "input": "LIB.d+4,4",
+   "name": "Blend Cortar",
+   "parentId": "Azucena-LIB.d+4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+14a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.d%2B4%2C4"
+  },
+  {
+   "id": "Azucena-LIB.F",
+   "input": "LIB.F",
+   "name": "Azucena Admission",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Completely evades high or low attacks"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.F"
+  },
+  {
+   "id": "Azucena-LIB.f,f",
+   "input": "LIB.f,f",
+   "name": "Libertador (Varios)",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.f%2Cf"
+  },
+  {
+   "id": "Azucena-LIB.P (High)",
+   "input": "LIB.P (High)",
+   "name": "Crema Petalo",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Restores recoverable health",
+    "Frame advantage depends on the move that gets evaded"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.P%20(High)"
+  },
+  {
+   "id": "Azucena-LIB.P (Low)",
+   "input": "LIB.P (Low)",
+   "name": "Flush Valve Gracia",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 7,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Restores recoverable health",
+    "Will cause a juggle on lows with float properties"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.P%20(Low)"
+  },
+  {
+   "id": "Azucena-LIB.U_D",
+   "input": "LIB.U_D",
+   "name": "Milagros Show",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Completely evades high or low attacks"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-LIB.U_D"
+  },
+  {
+   "id": "Azucena-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Alegría del Café",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation and on hit",
+    "Restores recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-R.df%2B1%2B2"
+  },
+  {
+   "id": "Azucena-Right Throw",
+   "input": "Right throw",
+   "name": "Giratorio Sleeper Throw",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-Right%20Throw"
+  },
+  {
+   "id": "Azucena-SS.4",
+   "input": "SS.4",
+   "name": "Mowing Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+0",
+   "counterHit": "+13g",
+   "notes": [
+    "Sidestep adds 9f, effective startup i29"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-SS.4"
+  },
+  {
+   "id": "Azucena-Tackle.1+2",
+   "input": "Tackle.1+2",
+   "name": "Arm Breaker",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-Tackle.1%2B2"
+  },
+  {
+   "id": "Azucena-Tackle.2,1,2,1",
+   "input": "Tackle.2,1,2,1",
+   "name": "Ultimate Punch",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1 for right punches",
+    "Throw break 2 for left punches",
+    "Only 1st and 4th hits can be blocked",
+    "Inputs are reversed for tackle from behind",
+    "Can cancel the last punch to Arm Breaker with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-Tackle.2%2C1%2C2%2C1"
+  },
+  {
+   "id": "Azucena-UB,b",
+   "input": "UB,b",
+   "name": "Volterador",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to r28 LIB with F (js17~36, fs37~39, cs47~63)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-UB%2Cb"
+  },
+  {
+   "id": "Azucena-uf+1",
+   "input": "uf+1",
+   "name": "Eye Opener",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+7 +15w",
+   "counterHit": null,
+   "notes": [
+    "Wall Crush +15g on hit",
+    "Balcony break on airborne hit",
+    "Punch Sabaki, parries high or mid punches"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-uf%2B1"
+  },
+  {
+   "id": "Azucena-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Inti Raymi Necklace",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2",
+    "side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-uf%2B1%2B2"
+  },
+  {
+   "id": "Azucena-uf+1,P",
+   "input": "uf+1,P",
+   "name": "Close Encounter",
+   "parentId": "Azucena-uf+1",
+   "hitLevels": "h,t",
+   "lastHit": "t",
+   "startup": 18,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "-4d",
+   "counterHit": null,
+   "notes": [
+    "Opponent recovers FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-uf%2B1%2CP"
+  },
+  {
+   "id": "Azucena-uf+2",
+   "input": "uf+2",
+   "name": "Rhythmic Hook",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+14c",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Guaranteed 14f or faster follow-up mid on hit",
+    "70% scaling on combo",
+    "Sidesteps to the right"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-uf%2B2"
+  },
+  {
+   "id": "Azucena-uf+3",
+   "input": "uf+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 21,
+   "block": {
+    "raw": "-16a",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+36a",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-uf%2B3"
+  },
+  {
+   "id": "Azucena-uf+3+4",
+   "input": "uf+3+4",
+   "name": "Ortiz Molino",
+   "parentId": null,
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 21,
+   "block": {
+    "raw": "+4~+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+8c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Transition to BT r33 with B",
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-uf%2B3%2B4"
+  },
+  {
+   "id": "Azucena-uf+3,4",
+   "input": "uf+3,4",
+   "name": "Daylight Disk",
+   "parentId": "Azucena-uf+3",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+15a (+6)",
+   "counterHit": "+55a",
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Combo from 1st hit with 11f delay",
+    "Interrupt with i5 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-uf%2B3%2C4"
+  },
+  {
+   "id": "Azucena-uf+4",
+   "input": "uf+4",
+   "name": "Tacones Drip",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 24,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+21a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "20 damage when u+4 or ub+4 input is used"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-uf%2B4"
+  },
+  {
+   "id": "Azucena-ws1",
+   "input": "ws1",
+   "name": "Gold Mountain Fist",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+6",
+   "counterHit": "+32a (+26)",
+   "notes": [
+    "Only hits grounded up-close and off-axis"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-ws1"
+  },
+  {
+   "id": "Azucena-ws2",
+   "input": "ws2",
+   "name": "Rainbow Mountain Swing",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+32a (+22)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-ws2"
+  },
+  {
+   "id": "Azucena-ws3",
+   "input": "ws3",
+   "name": "Viento Fuerte",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+16cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "6 chip damage on block",
+    "Opponent recovers crouching"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-ws3"
+  },
+  {
+   "id": "Azucena-ws4",
+   "input": "ws4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-ws4"
+  },
+  {
+   "id": "Azucena-ws4,1",
+   "input": "ws4,1",
+   "name": null,
+   "parentId": "Azucena-ws4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 6f delay",
+    "Interrupt with i2 from 1st block",
+    "Enter LIB +0 +8 r21 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-ws4%2C1"
+  },
+  {
+   "id": "Azucena-ws4,1,3",
+   "input": "ws4,1,3",
+   "name": "Combo de Cantuta",
+   "parentId": "Azucena-ws4,1",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 51,
+   "hit": "+10a (+1)",
+   "counterHit": "[[Azucena combos#Mini-combos|+27a]]",
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 7f delay",
+    "Move can be delayed 10f",
+    "Move cannot be interrupted",
+    "Cancel to BT -16 -8 r20 with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-ws4%2C1%2C3"
+  }
+ ]
+}

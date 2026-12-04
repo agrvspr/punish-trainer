@@ -1,0 +1,3754 @@
+{
+ "character": "Anna",
+ "slug": "anna",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Anna-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-1"
+  },
+  {
+   "id": "Anna-1+2",
+   "input": "1+2",
+   "name": "Open Sesame",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+9",
+   "counterHit": "+14",
+   "notes": [
+    "Homing",
+    "Enter TOM +3 +8 with F on hit only",
+    "100% recoverable damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-1%2B2"
+  },
+  {
+   "id": "Anna-1,2",
+   "input": "1,2",
+   "name": "Left Right Slap",
+   "parentId": "Anna-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack with 4f delay",
+    "Enter HAM +0 +11 r19 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-1%2C2"
+  },
+  {
+   "id": "Anna-1,2,1",
+   "input": "1,2,1",
+   "name": "Left Right Left",
+   "parentId": "Anna-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack with 3f delay",
+    "Combo from 1st hit with 4f delay",
+    "Input can be delayed 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-1%2C2%2C1"
+  },
+  {
+   "id": "Anna-1,2,1,2",
+   "input": "1,2,1,2",
+   "name": "Roasted with Love",
+   "parentId": "Anna-1,2,1",
+   "hitLevels": "h,h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-14~+35",
+    "value": 35,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+21a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 3rd CH",
+    "Interrupt with i1",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-1%2C2%2C1%2C2"
+  },
+  {
+   "id": "Anna-1,2,1,4",
+   "input": "1,2,1,4",
+   "name": "Frost Combination",
+   "parentId": "Anna-1,2,1",
+   "hitLevels": "h,h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+32a (+22)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Chip damage on block",
+    "String jails vs hits (string duckable)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-1%2C2%2C1%2C4"
+  },
+  {
+   "id": "Anna-1,2,1,H.2",
+   "input": "1,2,1,H.2",
+   "name": "Roasted with Eternal Love",
+   "parentId": "Anna-1,2,1",
+   "hitLevels": "h,h,h,m,m,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-2~+47g",
+    "value": 47,
+    "crouch": false
+   },
+   "damage": 51,
+   "hit": "+9a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 3rd CH",
+    "Interrupt with i1 from 3rd block",
+    "Jails from 4th block",
+    "Consumes 300F of remaining Heat time",
+    "+13a (+8) on average?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-1%2C2%2C1%2CH.2"
+  },
+  {
+   "id": "Anna-1,2,2",
+   "input": "1,2,2",
+   "name": "Left Right Stinger",
+   "parentId": "Anna-1,2",
+   "hitLevels": "h,h,M",
+   "lastHit": "M",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+12",
+   "counterHit": "+76a (+60)",
+   "notes": [
+    "Transition to HAM on hit automatically",
+    "Interrupt with i11",
+    "Whiffs vs SSR from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-1%2C2%2C2"
+  },
+  {
+   "id": "Anna-1,2,4",
+   "input": "1,2,4",
+   "name": "Bermuda Triangle",
+   "parentId": "Anna-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+20a (+11)",
+   "counterHit": "+49a",
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 8F delay",
+    "Interrupt with i2",
+    "Move can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-1%2C2%2C4"
+  },
+  {
+   "id": "Anna-1,2,uf+1+2",
+   "input": "1,2,uf+1+2",
+   "name": "Left Right Fried Love",
+   "parentId": "Anna-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-14~+10",
+    "value": 10,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+33a (+18)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 2nd CH with 9f delay",
+    "Input can be delayed 10f",
+    "Move can be delayed 5f",
+    "Chip damage on block",
+    "Recovers 7f slower on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-1%2C2%2Cuf%2B1%2B2"
+  },
+  {
+   "id": "Anna-1+3",
+   "input": "1+3",
+   "name": "Cruel Punishment",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-1%2B3"
+  },
+  {
+   "id": "Anna-1,4",
+   "input": "1,4",
+   "name": "Reverse PDK Combo",
+   "parentId": "Anna-1",
+   "hitLevels": "h,L",
+   "lastHit": "L",
+   "startup": 10,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "-2",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-1%2C4"
+  },
+  {
+   "id": "Anna-2",
+   "input": "2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Enter HAM +1 +7 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-2"
+  },
+  {
+   "id": "Anna-2,2",
+   "input": "2,2",
+   "name": "Quick Stinger",
+   "parentId": "Anna-2",
+   "hitLevels": "h,M",
+   "lastHit": "M",
+   "startup": 10,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+12",
+   "counterHit": "+76a (+60)",
+   "notes": [
+    "High evasion",
+    "Interrupt with i11 from 1st block",
+    "Whiffs vs SSR from 1st block",
+    "Input can be delayed 5f",
+    "Transition to HAM on hit automatically"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-2%2C2"
+  },
+  {
+   "id": "Anna-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "46f timestop at frame 14 of activation (t92)",
+    "Cancel to r87 with b,b on frame 42 (frame 28 of timestop)",
+    "t41 r27 effective recovery",
+    "20f timestop on block or hit",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-2%2B3"
+  },
+  {
+   "id": "Anna-2,3",
+   "input": "2,3",
+   "name": "Straight Face Wash",
+   "parentId": "Anna-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+8",
+   "counterHit": "+12",
+   "notes": [
+    "Jail from 1st block with no delay",
+    "Combo from 1st hit with 2f delay",
+    "Move can be delayed 2f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-2%2C3"
+  },
+  {
+   "id": "Anna-2+4",
+   "input": "2+4",
+   "name": "Losing Face",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-2%2B4"
+  },
+  {
+   "id": "Anna-2,4",
+   "input": "2,4",
+   "name": "Jab Roundhouse",
+   "parentId": "Anna-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+20a (+11)",
+   "counterHit": "+49a",
+   "notes": [
+    "Balcony Break",
+    "Interrupt with i2",
+    "Move can be delayed 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-2%2C4"
+  },
+  {
+   "id": "Anna-2,uf+1+2",
+   "input": "2,uf+1+2",
+   "name": "Quick Fried Love",
+   "parentId": "Anna-2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-14~+10",
+    "value": 10,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+33a (+18)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Input can be delayed 10f",
+    "Move can be delayed 5f",
+    "2 chip damage on block",
+    "Recovers 7f slower on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-2%2Cuf%2B1%2B2"
+  },
+  {
+   "id": "Anna-3",
+   "input": "3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-3"
+  },
+  {
+   "id": "Anna-3,2",
+   "input": "3,2",
+   "name": "Serval Cleaver",
+   "parentId": "Anna-3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-11c",
+    "value": -11,
+    "crouch": true
+   },
+   "damage": 37,
+   "hit": "+4c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-3%2C2"
+  },
+  {
+   "id": "Anna-3+4",
+   "input": "3+4",
+   "name": "Aphrodite&#039;s Scorn",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+9a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Hip",
+    "CJM.3+4: i13 t49"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-3%2B4"
+  },
+  {
+   "id": "Anna-4",
+   "input": "4",
+   "name": "Right High Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+7",
+   "counterHit": "+7s",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-4"
+  },
+  {
+   "id": "Anna-4,2",
+   "input": "4,2",
+   "name": null,
+   "parentId": "Anna-4",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH",
+    "Interrupt with i5",
+    "Whiffs vs SSR from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-4%2C2"
+  },
+  {
+   "id": "Anna-4,2,1+2",
+   "input": "4,2,1+2",
+   "name": "Blonde Bomb Blitz",
+   "parentId": "Anna-4,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+8a (-1)",
+   "counterHit": "+28d (+20)",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 2nd hit",
+    "Airborne combo from 1st CH",
+    "Interrupt with i1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-4%2C2%2C1%2B2"
+  },
+  {
+   "id": "Anna-b+1",
+   "input": "b+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-b%2B1"
+  },
+  {
+   "id": "Anna-b+1+2",
+   "input": "b+1+2",
+   "name": "Weeping Slap",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+20a (+15)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "-8 frame advantage and 9 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-b%2B1%2B2"
+  },
+  {
+   "id": "Anna-b+1,2",
+   "input": "b+1,2",
+   "name": null,
+   "parentId": "Anna-b+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Jails from 1st attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-b%2B1%2C2"
+  },
+  {
+   "id": "Anna-b+1,2,2",
+   "input": "b+1,2,2",
+   "name": "Cross Cut Saw",
+   "parentId": "Anna-b+1,2",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+20a (+15)",
+   "counterHit": "+29d (+21)",
+   "notes": [
+    "Balcony Break (airborne)",
+    "Elbow",
+    "Combo from 1st CH",
+    "Combo from 2nd CH with 9f delay",
+    "Input can be delayed 15f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-b%2B1%2C2%2C2"
+  },
+  {
+   "id": "Anna-b+1+3",
+   "input": "b+1+3",
+   "name": "Attack Reversal",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "Parries high or mid punches or kicks",
+    "Can side switch depending on the parried attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-b%2B1%2B3"
+  },
+  {
+   "id": "Anna-b+2",
+   "input": "b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Homing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-b%2B2"
+  },
+  {
+   "id": "Anna-b+2,2",
+   "input": "b+2,2",
+   "name": "Double Slap",
+   "parentId": "Anna-b+2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Combo from 1st hit",
+    "Female characters can slap back with 2 on hit",
+    "Jails from 1st attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-b%2B2%2C2"
+  },
+  {
+   "id": "Anna-b+3",
+   "input": "b+3",
+   "name": "Chaos Judgement",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Actionable after 16f",
+    "i3? low parry: parries all lows (including Heat Smash lows)",
+    "i3? throw parry: +0d and 25 damage",
+    "Transition to r13 HAM with f+3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-b%2B3"
+  },
+  {
+   "id": "Anna-b+4",
+   "input": "b+4",
+   "name": "Leopard Swipe",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+11g",
+   "counterHit": "+17g",
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Homing",
+    "Balcony Break on CH",
+    "Transition to r24 HAM on hit automatically"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-b%2B4"
+  },
+  {
+   "id": "Anna-Back throw",
+   "input": "Back throw",
+   "name": "Overhead Triangle Lock",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-Back%20throw"
+  },
+  {
+   "id": "Anna-BT.1",
+   "input": "BT.1",
+   "name": "Twist Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 8,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Links to 1 jab extensions",
+    "Combo into extensions on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-BT.1"
+  },
+  {
+   "id": "Anna-CJM.1",
+   "input": "CJM.1",
+   "name": "Infernal Storm",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+7",
+   "counterHit": "+14",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-CJM.1"
+  },
+  {
+   "id": "Anna-CJM.1+2",
+   "input": "CJM.1+2",
+   "name": "Caracal",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "+2c",
+    "value": 2,
+    "crouch": true
+   },
+   "damage": 23,
+   "hit": "+8c",
+   "counterHit": "+23d",
+   "notes": [
+    "Spike",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-CJM.1%2B2"
+  },
+  {
+   "id": "Anna-CJM.2",
+   "input": "CJM.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-CJM.2"
+  },
+  {
+   "id": "Anna-CJM.2,1",
+   "input": "CJM.2,1",
+   "name": "Carmine Hands",
+   "parentId": "Anna-CJM.2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+24a (+19)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Combo from 1st hit with 6f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-CJM.2%2C1"
+  },
+  {
+   "id": "Anna-CJM.3",
+   "input": "CJM.3",
+   "name": "Picking Heel",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-CJM.3"
+  },
+  {
+   "id": "Anna-CJM.3,2",
+   "input": "CJM.3,2",
+   "name": "Baked with Love",
+   "parentId": "Anna-CJM.3",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-14~+35",
+    "value": 35,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+21a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st hit",
+    "Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-CJM.3%2C2"
+  },
+  {
+   "id": "Anna-CJM.3,H.2",
+   "input": "CJM.3,H.2",
+   "name": "Baked with Eternal Love",
+   "parentId": "Anna-CJM.3",
+   "hitLevels": "m,m,m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-2~+47g",
+    "value": 47,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+26a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st hit",
+    "Jails from 2nd hit",
+    "Chip damage on block",
+    "Consumes 300F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-CJM.3%2CH.2"
+  },
+  {
+   "id": "Anna-CJM.4",
+   "input": "CJM.4",
+   "name": "Queen Heel",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+10a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "-9 frame advantage and 9 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-CJM.4"
+  },
+  {
+   "id": "Anna-CJM.d+3",
+   "input": "CJM.d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-CJM.d%2B3"
+  },
+  {
+   "id": "Anna-CJM.d+3,3",
+   "input": "CJM.d+3,3",
+   "name": "Dendrobates Azureus",
+   "parentId": "Anna-CJM.d+3",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "-31 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-CJM.d%2B3%2C3"
+  },
+  {
+   "id": "Anna-CJM.df",
+   "input": "CJM.df",
+   "name": "Forward Roll (ROLL)",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to r40 FC with no input"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-CJM.df"
+  },
+  {
+   "id": "Anna-CJM.f+3",
+   "input": "CJM.f+3",
+   "name": "Hammer Chance",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to r10 FC with db",
+    "Transition to r16 CJM with b+3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-CJM.f%2B3"
+  },
+  {
+   "id": "Anna-CJM.P",
+   "input": "CJM.P",
+   "name": "Stryx",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+29a (+19)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Tornado launch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-CJM.P"
+  },
+  {
+   "id": "Anna-CJM.uf+1",
+   "input": "CJM.uf+1",
+   "name": "Flying Fascinator",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-11~+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+9a (-1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "5 chip damage on block",
+    "Unpunishable on block due to pushback",
+    "Fragile debuff on hit or block, opponent receives chip damage from any attack, removed when land a hit on you"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-CJM.uf%2B1"
+  },
+  {
+   "id": "Anna-CJM.uf+2",
+   "input": "CJM.uf+2",
+   "name": "Flying Penetrator",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-11~+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+3a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "7 chip damage on block",
+    "Unpunishable on block due to pushback"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-CJM.uf%2B2"
+  },
+  {
+   "id": "Anna-CJM.uf+3",
+   "input": "CJM.uf+3",
+   "name": "Sudden Storm",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+27d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-CJM.uf%2B3"
+  },
+  {
+   "id": "Anna-CJM.uf+4",
+   "input": "CJM.uf+4",
+   "name": "Stryx",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+30a (+20)",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-CJM.uf%2B4"
+  },
+  {
+   "id": "Anna-d+1",
+   "input": "d+1",
+   "name": "Low Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Can recover standing with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-d%2B1"
+  },
+  {
+   "id": "Anna-d+1+2",
+   "input": "d+1+2",
+   "name": "Pooka&#039;s Misfortune",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 24,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+6c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Weapon",
+    "Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-d%2B1%2B2"
+  },
+  {
+   "id": "Anna-d+1,4",
+   "input": "d+1,4",
+   "name": "Low Jab Rising Kick",
+   "parentId": "Anna-d+1",
+   "hitLevels": "sl,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-d%2B1%2C4"
+  },
+  {
+   "id": "Anna-d+2",
+   "input": "d+2",
+   "name": "Ice Sickle",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1c",
+    "value": 1,
+    "crouch": true
+   },
+   "damage": 17,
+   "hit": "+7c",
+   "counterHit": "+24d",
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-d%2B2"
+  },
+  {
+   "id": "Anna-d+3",
+   "input": "d+3",
+   "name": "Left Spin Low Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": null,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-d%2B3"
+  },
+  {
+   "id": "Anna-d+3,2",
+   "input": "d+3,2",
+   "name": "Left Spin Low Kick > Right Upper",
+   "parentId": "Anna-d+3",
+   "hitLevels": "L,m",
+   "lastHit": "m",
+   "startup": null,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+14~+16",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-d%2B3%2C2"
+  },
+  {
+   "id": "Anna-d+3,4",
+   "input": "d+3,4",
+   "name": null,
+   "parentId": "Anna-d+3",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": null,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-d%2B3%2C4"
+  },
+  {
+   "id": "Anna-d+3,4,1",
+   "input": "d+3,4,1",
+   "name": "Left Spin Low Kick > B Slap Combo",
+   "parentId": "Anna-d+3,4",
+   "hitLevels": "L,h,m",
+   "lastHit": "m",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+5c",
+   "counterHit": "+21a",
+   "notes": [
+    "Spike",
+    "Combo from 2nd hit",
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-d%2B3%2C4%2C1"
+  },
+  {
+   "id": "Anna-d+4",
+   "input": "d+4",
+   "name": "Right Low Kick",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-d%2B4"
+  },
+  {
+   "id": "Anna-d+4,1",
+   "input": "d+4,1",
+   "name": "Right Low Kick > Back Spin Chop",
+   "parentId": "Anna-d+4",
+   "hitLevels": "l,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+6",
+   "counterHit": "+11",
+   "notes": [
+    "Combo from 1st CH with 5f delay",
+    "Input can be delayed 9f",
+    "Cancel to SS -13 -2 r32 with U_D on frame 23",
+    "Cannot block i21 moves?",
+    "Cancel to CJM -10 +1 r29 with B on frame 14",
+    "r38 when blocking after SS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-d%2B4%2C1"
+  },
+  {
+   "id": "Anna-d+4,1~4",
+   "input": "d+4,1~4",
+   "name": "Sudden Severe Drop",
+   "parentId": "Anna-d+4",
+   "hitLevels": "l,M",
+   "lastHit": "M",
+   "startup": 12,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 26,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Move cancel takes 6f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-d%2B4%2C1~4"
+  },
+  {
+   "id": "Anna-db+1",
+   "input": "db+1",
+   "name": "Scarlet Rain",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Transition to FC with DB_D_DF"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-db%2B1"
+  },
+  {
+   "id": "Anna-db+1+2",
+   "input": "db+1+2",
+   "name": "Queen&#039;s Reward",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-db%2B1%2B2"
+  },
+  {
+   "id": "Anna-db+1,2",
+   "input": "db+1,2",
+   "name": "Scarlet Ray",
+   "parentId": "Anna-db+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Combo from 1st CH with 8f delay",
+    "Input can be delayed 15f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-db%2B1%2C2"
+  },
+  {
+   "id": "Anna-db+1,4",
+   "input": "db+1,4",
+   "name": "Scarlet Splatter",
+   "parentId": "Anna-db+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+10a (+1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH with 9f delay",
+    "Input can be delayed 15f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-db%2B1%2C4"
+  },
+  {
+   "id": "Anna-db+2",
+   "input": "db+2",
+   "name": "Ocelot Claw",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+8g",
+   "counterHit": "+36a",
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Transition to TOM r31 on hit automatically",
+    "+13a (+4) on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-db%2B2"
+  },
+  {
+   "id": "Anna-db+3",
+   "input": "db+3",
+   "name": "Mudslide",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 30,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+68a (+52)",
+   "counterHit": null,
+   "notes": [
+    "Stagger on block",
+    "Instant Tornado on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-db%2B3"
+  },
+  {
+   "id": "Anna-db+3+4",
+   "input": "db+3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 24,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [
+    "Clean hit -4 on hit, +3 damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-db%2B3%2B4"
+  },
+  {
+   "id": "Anna-db+3+4,4",
+   "input": "db+3+4,4",
+   "name": "Stalker Repellant Alter",
+   "parentId": "Anna-db+3+4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 24,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+14a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit on clean hit",
+    "Combo from 1st CH with no clean hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-db%2B3%2B4%2C4"
+  },
+  {
+   "id": "Anna-db+4",
+   "input": "db+4",
+   "name": "Scorned Mistress",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to r26 HAM on hit automatically",
+    "Cancel HAM transition -13 +1 with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-db%2B4"
+  },
+  {
+   "id": "Anna-df+1",
+   "input": "df+1",
+   "name": "Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B1"
+  },
+  {
+   "id": "Anna-df+1,2",
+   "input": "df+1,2",
+   "name": "Uppercut Jab",
+   "parentId": "Anna-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Jail from 1st block",
+    "Transition to HAM +0 +7 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B1%2C2"
+  },
+  {
+   "id": "Anna-df+1,2,3",
+   "input": "df+1,2,3",
+   "name": "Uppercut Jab > Radiant Arch",
+   "parentId": "Anna-df+1,2",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+19a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Move can be delayed by 10F",
+    "Cancel to CJM -17 -10 -3 r35 with B on frame 20"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B1%2C2%2C3"
+  },
+  {
+   "id": "Anna-df+1,2,4",
+   "input": "df+1,2,4",
+   "name": "Uppercut Jab > Cutting Crescent",
+   "parentId": "Anna-df+1,2",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+20a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Input can be delayed 10f",
+    "Move can be delayed 8f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B1%2C2%2C4"
+  },
+  {
+   "id": "Anna-df+2",
+   "input": "df+2",
+   "name": "Step-in Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+32a (+22)",
+   "counterHit": null,
+   "notes": [
+    "Launches crouching opponent"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B2"
+  },
+  {
+   "id": "Anna-df+3",
+   "input": "df+3",
+   "name": "Middle Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+0",
+   "counterHit": "+1",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B3"
+  },
+  {
+   "id": "Anna-df+3,1",
+   "input": "df+3,1",
+   "name": "Leg Slicer",
+   "parentId": "Anna-df+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH",
+    "Move can be delayed by 10F",
+    "Interrupt with i11 from 1st block",
+    "Cancel to CJM -15 -4 -3 r33 with B on frame 14",
+    "Cancel to SS -10 +1 +2 r37 with U_D on frame 28",
+    "r43 when blocking after SS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B3%2C1"
+  },
+  {
+   "id": "Anna-df+3,1,1",
+   "input": "df+3,1,1",
+   "name": "Twisting Fascinator",
+   "parentId": "Anna-df+3,1",
+   "hitLevels": "m,h,M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-11~+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+9a (-1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Fragile debuff on hit or block, opponent receives chip damage from any attack, removed when land a hit on you",
+    "Unpunishable on block due to pushback",
+    "Interrupt with i12 from 2nd block",
+    "5 Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B3%2C1%2C1"
+  },
+  {
+   "id": "Anna-df+3,1,2",
+   "input": "df+3,1,2",
+   "name": "Twisting Penetrator",
+   "parentId": "Anna-df+3,1",
+   "hitLevels": "m,h,M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-11~+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 58,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Fragile debuff on hit or block, opponent receives chip damage from any attack, removed when land a hit on you",
+    "Unpunishable on block due to pushback",
+    "Interrupt with i12 from 2nd block",
+    "7 Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B3%2C1%2C2"
+  },
+  {
+   "id": "Anna-df+3,1,4",
+   "input": "df+3,1,4",
+   "name": "Twisting Combo",
+   "parentId": "Anna-df+3,1",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH",
+    "Combo from 2nd hit with 10f delay",
+    "Input can be delayed 10f",
+    "Move can be delayed 8f",
+    "Jail from 2nd attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B3%2C1%2C4"
+  },
+  {
+   "id": "Anna-df+3,2",
+   "input": "df+3,2",
+   "name": "Creeping Snake",
+   "parentId": "Anna-df+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+4",
+   "counterHit": "+10",
+   "notes": [
+    "Combo from 1st hit with 10f delay",
+    "Input can be delayed 10f",
+    "Enter HAM -2 +4 +10 r21 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B3%2C2"
+  },
+  {
+   "id": "Anna-df+3,2,1",
+   "input": "df+3,2,1",
+   "name": null,
+   "parentId": "Anna-df+3,2",
+   "hitLevels": "m,h",
+   "lastHit": null,
+   "startup": 14,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B3%2C2%2C1"
+  },
+  {
+   "id": "Anna-df+3,2,1,2",
+   "input": "df+3,2,1,2",
+   "name": null,
+   "parentId": "Anna-df+3,2,1",
+   "hitLevels": "m,h",
+   "lastHit": null,
+   "startup": 14,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B3%2C2%2C1%2C2"
+  },
+  {
+   "id": "Anna-df+3,2,1,2,4",
+   "input": "df+3,2,1,2,4",
+   "name": null,
+   "parentId": "Anna-df+3,2,1,2",
+   "hitLevels": "m,h",
+   "lastHit": null,
+   "startup": 14,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string",
+    "Transition to -21 -10 +9a CJM with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B3%2C2%2C1%2C2%2C4"
+  },
+  {
+   "id": "Anna-df+3,2,1,2,4,1",
+   "input": "df+3,2,1,2,4,1",
+   "name": null,
+   "parentId": "Anna-df+3,2,1,2,4",
+   "hitLevels": "m,h",
+   "lastHit": null,
+   "startup": 14,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B3%2C2%2C1%2C2%2C4%2C1"
+  },
+  {
+   "id": "Anna-df+3,2,1,2,4,1,2",
+   "input": "df+3,2,1,2,4,1,2",
+   "name": null,
+   "parentId": "Anna-df+3,2,1,2,4,1",
+   "hitLevels": "m,h",
+   "lastHit": null,
+   "startup": 14,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B3%2C2%2C1%2C2%2C4%2C1%2C2"
+  },
+  {
+   "id": "Anna-df+3,2,1,2,4,1,2,2",
+   "input": "df+3,2,1,2,4,1,2,2",
+   "name": null,
+   "parentId": "Anna-df+3,2,1,2,4,1,2",
+   "hitLevels": "m,h",
+   "lastHit": null,
+   "startup": 14,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B3%2C2%2C1%2C2%2C4%2C1%2C2%2C2"
+  },
+  {
+   "id": "Anna-df+3,2,1,2,4,1,2,2,3+4",
+   "input": "df+3,2,1,2,4,1,2,2,3+4",
+   "name": null,
+   "parentId": "Anna-df+3,2,1,2,4,1,2,2",
+   "hitLevels": "m,h",
+   "lastHit": null,
+   "startup": 14,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B3%2C2%2C1%2C2%2C4%2C1%2C2%2C2%2C3%2B4"
+  },
+  {
+   "id": "Anna-df+3,2,1,2,4,1,2,2,3+4,2",
+   "input": "df+3,2,1,2,4,1,2,2,3+4,2",
+   "name": "10 Hit Combo",
+   "parentId": "Anna-df+3,2,1,2,4,1,2,2,3+4",
+   "hitLevels": "m,h",
+   "lastHit": null,
+   "startup": 14,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "10-hit combo string"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B3%2C2%2C1%2C2%2C4%2C1%2C2%2C2%2C3%2B4%2C2"
+  },
+  {
+   "id": "Anna-df+3,2,2",
+   "input": "df+3,2,2",
+   "name": "Creeping Stinger",
+   "parentId": "Anna-df+3,2",
+   "hitLevels": "m,h,M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+12",
+   "counterHit": "+76a (+60)",
+   "notes": [
+    "Combo from 2nd CH",
+    "Input can be delayed 10f",
+    "Move can be delayed 5f",
+    "Transition to HAM on hit automatically"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B3%2C2%2C2"
+  },
+  {
+   "id": "Anna-df+3,2,4",
+   "input": "df+3,2,4",
+   "name": "Creeping Snake > Right High Kick",
+   "parentId": "Anna-df+3,2",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+20a (+11)",
+   "counterHit": "+49a",
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 9f delay",
+    "Input can be delayed 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B3%2C2%2C4"
+  },
+  {
+   "id": "Anna-df+3,2,uf+1+2",
+   "input": "df+3,2,uf+1+2",
+   "name": "Creep-Fried Love",
+   "parentId": "Anna-df+3,2",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-14~+10",
+    "value": 10,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+33a (+18)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 2nd CH with 10f delay",
+    "Input can be delayed 10f",
+    "Move can be delayed 5f",
+    "Chip damage on block",
+    "Recovers 7f slower on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B3%2C2%2Cuf%2B1%2B2"
+  },
+  {
+   "id": "Anna-df+3,3+4",
+   "input": "df+3,3+4",
+   "name": "Furious Hail",
+   "parentId": "Anna-df+3",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+78a (+62)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Knee",
+    "Input can be delayed 10f",
+    "Instant Tornado only if both knees connect",
+    "+27a (+17) if only the last hit connects"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B3%2C3%2B4"
+  },
+  {
+   "id": "Anna-df+4",
+   "input": "df+4",
+   "name": "Wine Opener",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+5c",
+   "counterHit": "+25d",
+   "notes": [
+    "Pseudo homing to SSR side"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-df%2B4"
+  },
+  {
+   "id": "Anna-f+1+2",
+   "input": "f+1+2",
+   "name": "Blonde Bomb",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+19a (+14)",
+   "counterHit": "+28d (+20)",
+   "notes": [
+    "Tornado",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-f%2B1%2B2"
+  },
+  {
+   "id": "Anna-f+2",
+   "input": "f+2",
+   "name": "Poison Sting",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-f%2B2"
+  },
+  {
+   "id": "Anna-f+2,3",
+   "input": "f+2,3",
+   "name": "Poison Wire",
+   "parentId": "Anna-f+2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+12g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 3f? delay",
+    "Input can be delayed 12f",
+    "Move can be delayed 7f",
+    "Jails on block with 5f? delay",
+    "jails on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-f%2B2%2C3"
+  },
+  {
+   "id": "Anna-f+3",
+   "input": "f+3",
+   "name": "Hammer Chance",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to r10 FC with db",
+    "Transition to r16 CJM with b+3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-f%2B3"
+  },
+  {
+   "id": "Anna-FC.df+1",
+   "input": "FC.df+1",
+   "name": "Cat Sith&#039;s Paw",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+21d (+11)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a (+26)",
+    "Balcony Break",
+    "Weapon",
+    "Jab evasion?",
+    "Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-FC.df%2B1"
+  },
+  {
+   "id": "Anna-FC.df+2",
+   "input": "FC.df+2",
+   "name": "Right Handed Sweep",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-21",
+    "value": -21,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+70a (+54)",
+   "counterHit": null,
+   "notes": [
+    "Instant Tornado on hit",
+    "Recovers 6f faster on hit",
+    "Deals only 6 damage when using its follow up attack in Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-FC.df%2B2"
+  },
+  {
+   "id": "Anna-FC.df+2,H.1",
+   "input": "FC.df+2,H.1",
+   "name": "Leanán Sith&#039;s Grail",
+   "parentId": "Anna-FC.df+2",
+   "hitLevels": "L,L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-21",
+    "value": -21,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+64a (+48)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Weapon",
+    "Jail from 1st attack",
+    "Instant Tornado on hit",
+    "24 damage total from 1st hit",
+    "Chip damage on block",
+    "Consumes 210F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-FC.df%2B2%2CH.1"
+  },
+  {
+   "id": "Anna-f,F+1+2",
+   "input": "f,F+1+2",
+   "name": "Sosho Zanha",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+19a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "5 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-f%2CF%2B1%2B2"
+  },
+  {
+   "id": "Anna-f,F+1+2*",
+   "input": "f,F+1+2*",
+   "name": "Sosho Zanha",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 27,
+   "block": {
+    "raw": "+5~+7",
+    "value": 7,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+33a (+12)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "12 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-f%2CF%2B1%2B2*"
+  },
+  {
+   "id": "Anna-f,F+2",
+   "input": "f,F+2",
+   "name": "Headless Horseman",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+2a",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break (airborne)",
+    "Weapon",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-f%2CF%2B2"
+  },
+  {
+   "id": "Anna-f,F+3",
+   "input": "f,F+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-f%2CF%2B3"
+  },
+  {
+   "id": "Anna-f,F+3,2",
+   "input": "f,F+3,2",
+   "name": "Gancanagh&#039;s Pipe",
+   "parentId": "Anna-f,F+3",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+20d",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +67a (+50)",
+    "Balcony Break",
+    "Spike",
+    "Weapon",
+    "Combo from 1st hit with 5f delay",
+    "Interrupt with i6 from 1st block",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-f%2CF%2B3%2C2"
+  },
+  {
+   "id": "Anna-f,F+3,3",
+   "input": "f,F+3,3",
+   "name": "Mouse Trouble",
+   "parentId": "Anna-f,F+3",
+   "hitLevels": "m,L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+4c",
+   "counterHit": "+14",
+   "notes": [
+    "Combo from 1st hit with 5f delay",
+    "Interrupt with i3 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-f%2CF%2B3%2C3"
+  },
+  {
+   "id": "Anna-f,F+3+4",
+   "input": "f,F+3+4",
+   "name": "Treading Water",
+   "parentId": null,
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+9",
+   "counterHit": "+30a (+23)",
+   "notes": [
+    "CH advantage is for the first hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-f%2CF%2B3%2B4"
+  },
+  {
+   "id": "Anna-f,F+4",
+   "input": "f,F+4",
+   "name": "Falling Heel",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 31,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+19a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Enter CJM +6 +20a r28 with B",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-f%2CF%2B4"
+  },
+  {
+   "id": "Anna-f,f,F+2",
+   "input": "f,f,F+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-f%2Cf%2CF%2B2"
+  },
+  {
+   "id": "Anna-f,f,F+2,4",
+   "input": "f,f,F+2,4",
+   "name": "Double Meteor Alter",
+   "parentId": "Anna-f,f,F+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+9a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Knee",
+    "Combo from 1st hit",
+    "Trade with i1?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-f%2Cf%2CF%2B2%2C4"
+  },
+  {
+   "id": "Anna-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-20",
+    "value": -20,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-2c",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Anna-f,f,F+3,2",
+   "input": "f,f,F+3,2",
+   "name": "Grilled with Love",
+   "parentId": "Anna-f,f,F+3",
+   "hitLevels": "L,SL",
+   "lastHit": "SL",
+   "startup": 16,
+   "block": {
+    "raw": "-16~+33g",
+    "value": 33,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+19a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st CH",
+    "Interrupt with i12 from 1st block",
+    "4 chip damage on block",
+    "Power up in Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-f%2Cf%2CF%2B3%2C2"
+  },
+  {
+   "id": "Anna-f,f,F+3,H.2",
+   "input": "f,f,F+3,H.2",
+   "name": "Grilled with Eternal Love",
+   "parentId": "Anna-f,f,F+3",
+   "hitLevels": "L,SL,SL,SL",
+   "lastHit": "SL",
+   "startup": 16,
+   "block": {
+    "raw": "-5~+44g",
+    "value": 44,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+21a (-5)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st CH",
+    "Jails from 2nd hit",
+    "Chip damage on block",
+    "Consumes 300F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-f%2Cf%2CF%2B3%2CH.2"
+  },
+  {
+   "id": "Anna-f,f,F+4",
+   "input": "f,f,F+4",
+   "name": "Imploding Star",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+19a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "8 chip damage on block",
+    "Hitstop 20f on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-f%2Cf%2CF%2B4"
+  },
+  {
+   "id": "Anna-H.2+3",
+   "input": "H.2+3",
+   "name": "From Éire with Love",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 83,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Reversal Break",
+    "Balcony Break",
+    "Transition to attack throw on hit (50 damage)",
+    "Fragile debuff on hit, opponent receives chip damage from any attack, removed when land a hit on you",
+    "Jails",
+    "+17a (+0) on 2nd hit",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-H.2%2B3"
+  },
+  {
+   "id": "Anna-HAM.1",
+   "input": "HAM.1",
+   "name": "Cupid&#039;s Arrow",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+30a (+20)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Elbow",
+    "6 chip damage on block",
+    "Recovers 5f faster on hit or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-HAM.1"
+  },
+  {
+   "id": "Anna-HAM.1+2",
+   "input": "HAM.1+2",
+   "name": "Dullahan Smash",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 24,
+   "block": {
+    "raw": "+2c",
+    "value": 2,
+    "crouch": true
+   },
+   "damage": 30,
+   "hit": "+17a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Weapon",
+    "6 chip damage on block",
+    "9 chip damage on block in heat (30%)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-HAM.1%2B2"
+  },
+  {
+   "id": "Anna-HAM.1+3",
+   "input": "HAM.1+3",
+   "name": "Backhand Slap",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-HAM.1%2B3"
+  },
+  {
+   "id": "Anna-HAM.1+3,1",
+   "input": "HAM.1+3,1",
+   "name": "Arm Break > Double Arm Lock Toss",
+   "parentId": "Anna-HAM.1+3",
+   "hitLevels": "t,t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1",
+    "15 damage to Anna on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-HAM.1%2B3%2C1"
+  },
+  {
+   "id": "Anna-HAM.1+3,2",
+   "input": "HAM.1+3,2",
+   "name": "Arm Snap",
+   "parentId": "Anna-HAM.1+3",
+   "hitLevels": "t,t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2",
+    "15 damage to Anna on break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-HAM.1%2B3%2C2"
+  },
+  {
+   "id": "Anna-HAM.2",
+   "input": "HAM.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "2 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-HAM.2"
+  },
+  {
+   "id": "Anna-HAM.2,1",
+   "input": "HAM.2,1",
+   "name": null,
+   "parentId": "Anna-HAM.2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+17a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit",
+    "Interrupt with i1 from 1st block",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-HAM.2%2C1"
+  },
+  {
+   "id": "Anna-HAM.2,1,2",
+   "input": "HAM.2,1,2",
+   "name": "Banshee Scream",
+   "parentId": "Anna-HAM.2,1",
+   "hitLevels": "m,h,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "+2c",
+    "value": 2,
+    "crouch": true
+   },
+   "damage": 67,
+   "hit": "+17a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Weapon",
+    "Combo from 1st hit",
+    "Interrupt with i4 from 1st block",
+    "6 chip damage on block",
+    "9 chip damage on block in heat (30%)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-HAM.2%2C1%2C2"
+  },
+  {
+   "id": "Anna-HAM.2,2",
+   "input": "HAM.2,2",
+   "name": "Banshee&#039;s Comb",
+   "parentId": "Anna-HAM.2",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+33a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Combo from 1st hit",
+    "Transition to r34 TOM on hit automatically",
+    "Jails attack inputs from 1st block",
+    "Steel Pedal",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-HAM.2%2C2"
+  },
+  {
+   "id": "Anna-HAM.3",
+   "input": "HAM.3",
+   "name": "Rat Sweep",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "-3",
+   "counterHit": "+6c",
+   "notes": [
+    "Homing",
+    "Transition to CJM r25 with B (-7/+4/+13c)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-HAM.3"
+  },
+  {
+   "id": "Anna-HAM.4",
+   "input": "HAM.4",
+   "name": "Piston Kick",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-HAM.4"
+  },
+  {
+   "id": "Anna-HAM.b+3",
+   "input": "HAM.b+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-HAM.b%2B3"
+  },
+  {
+   "id": "Anna-Left throw",
+   "input": "Left throw",
+   "name": "Torso Splitter",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1",
+    "Can side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-Left%20throw"
+  },
+  {
+   "id": "Anna-OTG.d+3+4",
+   "input": "OTG.d+3+4",
+   "name": "Heel Grind",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 17,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "-7d",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-OTG.d%2B3%2B4"
+  },
+  {
+   "id": "Anna-qcf+1",
+   "input": "qcf+1",
+   "name": "Assassin&#039;s Dagger",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "+1~+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+3~+7",
+   "counterHit": "+47a (+37)",
+   "notes": [
+    "Elbow",
+    "Bufferable",
+    "Chip damage on block",
+    "Perfect input d,df,f#1, f and 1 must be pressed on the same frame, grants +3 damage and increased chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-qcf%2B1"
+  },
+  {
+   "id": "Anna-qcf+2",
+   "input": "qcf+2",
+   "name": "Crimson Arrow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Can be buffered"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-qcf%2B2"
+  },
+  {
+   "id": "Anna-qcf+2,1",
+   "input": "qcf+2,1",
+   "name": "Artemis Arrow",
+   "parentId": "Anna-qcf+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+67a (+51)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Elbow",
+    "Combo from 1st hit with 8f delay",
+    "Move cannot be interrupted",
+    "Input can be delayed 8f",
+    "Move can be delayed 7f",
+    "Can be buffered",
+    "Cancel to CJM -13 +2 r34 with B on frame 14"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-qcf%2B2%2C1"
+  },
+  {
+   "id": "Anna-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Some Like It Rough!",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-R.df%2B1%2B2"
+  },
+  {
+   "id": "Anna-Right throw",
+   "input": "Right throw",
+   "name": "Serpentine Arm Break",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-Right%20throw"
+  },
+  {
+   "id": "Anna-ROLL.3",
+   "input": "ROLL.3",
+   "name": "Rolling Stone",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+32d (+24)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Roll adds minimum 20f, effective startup i30~31"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-ROLL.3"
+  },
+  {
+   "id": "Anna-ROLL.4",
+   "input": "ROLL.4",
+   "name": "Falling Frost",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "+7",
+    "value": 7,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+32a (+22)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "6 chip damage on block",
+    "Roll adds minimum 20f, effective startup i40"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-ROLL.4"
+  },
+  {
+   "id": "Anna-SS.1+2",
+   "input": "SS.1+2",
+   "name": "Bloody Chaos",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+32a (+22)",
+   "counterHit": null,
+   "notes": [
+    "Sidestep adds minimum 9f, effective startup i28~29"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-SS.1%2B2"
+  },
+  {
+   "id": "Anna-SS.2",
+   "input": "SS.2",
+   "name": "Chaos Tail",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+0",
+   "counterHit": "+14g",
+   "notes": [
+    "Sidestep adds minimum 9f, effective startup i29~30"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-SS.2"
+  },
+  {
+   "id": "Anna-SS.3",
+   "input": "SS.3",
+   "name": "Heel Mash",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 21,
+   "block": {
+    "raw": "+4c",
+    "value": 4,
+    "crouch": true
+   },
+   "damage": 23,
+   "hit": "+8c",
+   "counterHit": "+25d",
+   "notes": [
+    "Spike",
+    "Sidestep adds minimum 9f, effective startup i30~32"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-SS.3"
+  },
+  {
+   "id": "Anna-TOM.1",
+   "input": "TOM.1",
+   "name": "Machree Fascinator",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 8,
+   "block": {
+    "raw": "+4~+53",
+    "value": 53,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+20a (-6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Fragile debuff on hit or block, opponent receives chip damage from any attack, removed when Anna is damaged",
+    "4 chip damage on block",
+    "6 chip damage on block in Heat",
+    "Power up in Heat: 30dmg",
+    "Consumes 90F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-TOM.1"
+  },
+  {
+   "id": "Anna-TOM.2",
+   "input": "TOM.2",
+   "name": "Machree Penetrator",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 8,
+   "block": {
+    "raw": "-1~+98",
+    "value": 98,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+20a (-6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Wall Crush +10g~ minimum",
+    "12 chip damage on block",
+    "16 chip damage on block in heat (40%)",
+    "Power up in Heat: 40dmg",
+    "Consumes 90F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-TOM.2"
+  },
+  {
+   "id": "Anna-TOM.3",
+   "input": "TOM.3",
+   "name": "Chaos Judgement",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Actionable after 16f",
+    "i3? low parry: parries all lows (including Heat Smash lows)",
+    "i3? throw parry: +0d and 25 damage",
+    "Transition to r13 HAM with f+3"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-TOM.3"
+  },
+  {
+   "id": "Anna-TOM.4",
+   "input": "TOM.4",
+   "name": "Banquet Crasher",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+28g",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-TOM.4"
+  },
+  {
+   "id": "Anna-ub+1+2",
+   "input": "ub+1+2",
+   "name": "Bloody Scissors",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 60,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+46a (+15)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-ub%2B1%2B2"
+  },
+  {
+   "id": "Anna-ub,b",
+   "input": "ub,b",
+   "name": "Back Handspring",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-ub%2Cb"
+  },
+  {
+   "id": "Anna-uf+1",
+   "input": "uf+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-uf%2B1"
+  },
+  {
+   "id": "Anna-uf+1+2",
+   "input": "uf+1+2",
+   "name": "<div class=\"dotlist\">\n\n* Overhead Toss\n* Jumping Flip\n</div>",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+29d (-32)",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2",
+    "Opponent can tech roll to reduce damage to 30",
+    "45 damage on wall splat",
+    "Side switch on break, Anna recovers side turned"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-uf%2B1%2B2"
+  },
+  {
+   "id": "Anna-uf+1,3",
+   "input": "uf+1,3",
+   "name": "Fatal Attack Combo",
+   "parentId": "Anna-uf+1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+7",
+   "counterHit": "+51a",
+   "notes": [
+    "Jail from 1st block with 4F delay",
+    "Combo from 1st CH with 12f delay",
+    "Input can be delayed 12f",
+    "Move can be delayed 11f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-uf%2B1%2C3"
+  },
+  {
+   "id": "Anna-uf+1,3,3+4",
+   "input": "uf+1,3,3+4",
+   "name": "Hail Storm",
+   "parentId": "Anna-uf+1,3",
+   "hitLevels": "h,m,m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+78a (+62)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Knee",
+    "Combo from 2nd hit with 5f delay",
+    "Combo from 1st CH",
+    "Interrupt with i12 from 1st block",
+    "Whiffs vs SSR from 1st block",
+    "+27a (+18) if only the last hit connects",
+    "Instant Tornado on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-uf%2B1%2C3%2C3%2B4"
+  },
+  {
+   "id": "Anna-uf+2",
+   "input": "uf+2",
+   "name": "Bane Stinger",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+12s",
+   "counterHit": "+72a (+56)",
+   "notes": [
+    "Transition to r27 HAM on hit automatically",
+    "Instant Tornado on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-uf%2B2"
+  },
+  {
+   "id": "Anna-uf+3",
+   "input": "uf+3",
+   "name": "Sudden Storm",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+27d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-uf%2B3"
+  },
+  {
+   "id": "Anna-uf+3+4",
+   "input": "uf+3+4",
+   "name": "Dominatrix Heel",
+   "parentId": null,
+   "hitLevels": "M,M",
+   "lastHit": "M",
+   "startup": 25,
+   "block": {
+    "raw": "-3c",
+    "value": -3,
+    "crouch": true
+   },
+   "damage": 22,
+   "hit": "+5c",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-uf%2B3%2B4"
+  },
+  {
+   "id": "Anna-uf+3,H.1",
+   "input": "uf+3,H.1",
+   "name": "Sudden Fascinator",
+   "parentId": "Anna-uf+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 23,
+   "block": {
+    "raw": "+4g~+53g",
+    "value": 53,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+20a (-6)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit",
+    "Fragile debuff on hit or block, opponent receives chip damage from any attack, removed when land a hit on you",
+    "6 chip damage on block",
+    "Consumes 300F of remaining Heat time",
+    "Jails from 1st attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-uf%2B3%2CH.1"
+  },
+  {
+   "id": "Anna-uf+3,H.2",
+   "input": "uf+3,H.2",
+   "name": "Sudden Penetrator",
+   "parentId": "Anna-uf+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 23,
+   "block": {
+    "raw": "-1~+98g",
+    "value": 98,
+    "crouch": false
+   },
+   "damage": 52,
+   "hit": "+20a (-6)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit",
+    "Chip damage on block",
+    "Consumes 300F of remaining Heat time",
+    "Jails from 1st attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-uf%2B3%2CH.2"
+  },
+  {
+   "id": "Anna-uf+4",
+   "input": "uf+4",
+   "name": "Quick Somersault Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+27a (+17)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "18 damage when using ub+4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-uf%2B4"
+  },
+  {
+   "id": "Anna-ws1",
+   "input": "ws1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-ws1"
+  },
+  {
+   "id": "Anna-ws1+2",
+   "input": "ws1+2",
+   "name": "Right Hand Stab",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+14a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "-9 frame advantage and 10 chip damage on block after absorbing an attack in power crush state"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-ws1%2B2"
+  },
+  {
+   "id": "Anna-ws1,2",
+   "input": "ws1,2",
+   "name": "Ocelot Frenzy",
+   "parentId": "Anna-ws1",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+9g",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Transition to r30 TOM on hit automatically",
+    "Combo from 1st hit with 10F delay",
+    "Input can be delayed 10F",
+    "Move can be delayed 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-ws1%2C2"
+  },
+  {
+   "id": "Anna-ws2",
+   "input": "ws2",
+   "name": "Rising Palm",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+27a (+17)",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-ws2"
+  },
+  {
+   "id": "Anna-ws3",
+   "input": "ws3",
+   "name": "Face Wash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+8",
+   "counterHit": "+12",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-ws3"
+  },
+  {
+   "id": "Anna-ws4",
+   "input": "ws4",
+   "name": "Toe Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Anna_movelist#Anna-ws4"
+  }
+ ]
+}

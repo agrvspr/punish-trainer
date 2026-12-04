@@ -1,0 +1,4978 @@
+{
+ "character": "King",
+ "slug": "king",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "King-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-1"
+  },
+  {
+   "id": "King-1+2",
+   "input": "1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "-2",
+   "counterHit": "+0",
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-1%2B2"
+  },
+  {
+   "id": "King-1,2",
+   "input": "1,2",
+   "name": "Palm Strike",
+   "parentId": "King-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack with 6f delay",
+    "Move can be delayed 6f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-1%2C2"
+  },
+  {
+   "id": "King-1+2,1",
+   "input": "1+2,1",
+   "name": "Head Spinner",
+   "parentId": "King-1+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+12a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 1f delay",
+    "Input can be delayed 1f",
+    "Move cannot be delayed",
+    "Interrupt with i5 from 1st block",
+    "Cancel to -18 -9 -7 r35 with B on frame 19"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-1%2B2%2C1"
+  },
+  {
+   "id": "King-1,2,1",
+   "input": "1,2,1",
+   "name": "Palm Strike Uppercut",
+   "parentId": "King-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+5",
+   "counterHit": "+10",
+   "notes": [
+    "Jail from 2nd hit with 4f delay",
+    "Move can be delayed 9f",
+    "Interrupt with i5 from 1st block",
+    "Starter of 10 Strings, 3rd~5th hits are combo"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-1%2C2%2C1"
+  },
+  {
+   "id": "King-1,2,1,2+4",
+   "input": "1,2,1,2+4",
+   "name": "Palm Strike Uppercut > Suplex",
+   "parentId": "King-1,2,1",
+   "hitLevels": "h,h,m,t",
+   "lastHit": "t",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 70,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2",
+    "Can side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-1%2C2%2C1%2C2%2B4"
+  },
+  {
+   "id": "King-1,2,1,d+2+4",
+   "input": "1,2,1,d+2+4",
+   "name": "Palm Strike Uppercut > V Driver",
+   "parentId": "King-1,2,1",
+   "hitLevels": "h,h,m,t",
+   "lastHit": "t",
+   "startup": 10,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 65,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Crouch throw, unbreakable",
+    "Opponent recovers in FDFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-1%2C2%2C1%2Cd%2B2%2B4"
+  },
+  {
+   "id": "King-1,2,2+4",
+   "input": "1,2,2+4",
+   "name": "Palm Strike > Head Jammer",
+   "parentId": "King-1,2",
+   "hitLevels": "h,h,t",
+   "lastHit": "t",
+   "startup": 10,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Throw break 2",
+    "Interrupt with i12 from 1st block",
+    "Can side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-1%2C2%2C2%2B4"
+  },
+  {
+   "id": "King-1+2,3",
+   "input": "1+2,3",
+   "name": "Brutal Sting",
+   "parentId": "King-1+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+12a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 1st hit with 2f delay",
+    "Combo from 1st CH with 3f delay",
+    "Move can be delayed 3f",
+    "Interrupt with i5 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-1%2B2%2C3"
+  },
+  {
+   "id": "King-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Takes some time to charge and can cancel into anything.",
+    "After charged next hit by either side becomes counter hit."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "King-1,2,d+2+4",
+   "input": "1,2,d+2+4",
+   "name": "Palm Strike > V Driver",
+   "parentId": "King-1,2",
+   "hitLevels": "h,h,t",
+   "lastHit": "t",
+   "startup": 10,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Crouch throw, unbreakable",
+    "Interrupt with i8 from 1st block",
+    "Opponent recovers in FDFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-1%2C2%2Cd%2B2%2B4"
+  },
+  {
+   "id": "King-1+3",
+   "input": "1+3",
+   "name": "Winding Nut",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "1 or 2 throw break.",
+    "Input f+1+3 to increase throw range, but its startup is 3 frames slower.",
+    "f+1+3: i15~17, t50 r33",
+    "Opponent recovers in FUFA.",
+    "Side switch on successful throw break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-1%2B3"
+  },
+  {
+   "id": "King-2",
+   "input": "2",
+   "name": "Right Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-2"
+  },
+  {
+   "id": "King-2,1",
+   "input": "2,1",
+   "name": "Right Jab > Uppercut",
+   "parentId": "King-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-2%2C1"
+  },
+  {
+   "id": "King-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "Cancel to r45 with b,b on frame 42",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-2%2B3"
+  },
+  {
+   "id": "King-2+4",
+   "input": "2+4",
+   "name": "Suplex",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "1 or 2 throw break.",
+    "Input f+2+4 to increase throw range, but its startup is 3 frames slower.",
+    "f+2+4: i15~17, t50 r33",
+    "Side switch. Opponent recovers in FUFA."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-2%2B4"
+  },
+  {
+   "id": "King-3",
+   "input": "3",
+   "name": "Left Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-3"
+  },
+  {
+   "id": "King-3,2",
+   "input": "3,2",
+   "name": null,
+   "parentId": "King-3",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+5c",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Move can be delayed 10f",
+    "Interrupt with i1 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-3%2C2"
+  },
+  {
+   "id": "King-3,2,2",
+   "input": "3,2,2",
+   "name": "Stampede Crush",
+   "parentId": "King-3,2",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 59,
+   "hit": "+17g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Elbow",
+    "Transition to JGR +17g r30 automatically on hit",
+    "Cancel JGR transition +12g with B",
+    "Combo from 2nd CH with 10f delay",
+    "Move can be delayed 11f",
+    "Forces tech backroll on hit",
+    "Opponent recovers crouching",
+    "Interrupt with i3 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-3%2C2%2C2"
+  },
+  {
+   "id": "King-3,2,2*",
+   "input": "3,2,2*",
+   "name": "Stampede Crush (Hold)",
+   "parentId": "King-3,2",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "+9c",
+    "value": 9,
+    "crouch": true
+   },
+   "damage": 65,
+   "hit": "+25a (+15)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Elbow",
+    "Transition to JGR +9 +25a (+15) r30 automatically on hit or block",
+    "Cancel JGR transition +4c +20a (+10) r35 with B",
+    "Move can be delayed 11f",
+    "12 chip damage on block",
+    "Interrupt with i14 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-3%2C2%2C2*"
+  },
+  {
+   "id": "King-3+4",
+   "input": "3+4",
+   "name": "Jaguar Step",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Hold to continue spinning and power up strikes, but King doesn&#039;t change direction.",
+    "King gets dizzy and falls after 6th spin: r102 FUFT fs?.",
+    "2nd spin onward: r32 JGS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-3%2B4"
+  },
+  {
+   "id": "King-4",
+   "input": "4",
+   "name": "Right Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+6",
+   "counterHit": "+31d",
+   "notes": [
+    "Balcony Break (CH)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-4"
+  },
+  {
+   "id": "King-AB1.1,1+2",
+   "input": "AB1.1,1+2",
+   "name": "Triple Arm Breaker (AB2a)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+2d",
+   "counterHit": null,
+   "notes": [
+    "1 throw break.",
+    "Opponent recovers in FUFT. Max damage 50."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-AB1.1%2C1%2B2"
+  },
+  {
+   "id": "King-AB1.2,1,1+3",
+   "input": "AB1.2,1,1+3",
+   "name": "Chicken Wing Face Lock (AB2c)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "1+2 throw break.",
+    "Opponent recovers in FDFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-AB1.2%2C1%2C1%2B3"
+  },
+  {
+   "id": "King-AB1.2,4,2+4",
+   "input": "AB1.2,4,2+4",
+   "name": "Head Jammer (AB2b)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "2 throw break.",
+    "Opponent recovers in FUFL."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-AB1.2%2C4%2C2%2B4"
+  },
+  {
+   "id": "King-AB2b.3,4,3+4,1+2",
+   "input": "AB2b.3,4,3+4,1+2",
+   "name": "Struggle Combination (AB2b1)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Cannot throw break.",
+    "Opponent recovers in FUFR. Max Damage 60."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-AB2b.3%2C4%2C3%2B4%2C1%2B2"
+  },
+  {
+   "id": "King-AB2c.1,3,4,2,1+2",
+   "input": "AB2c.1,3,4,2,1+2",
+   "name": "Rolling Death Cradle (AB3cb)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "2 throw break.",
+    "Opponent recovers in FUFL. Max damage 100."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-AB2c.1%2C3%2C4%2C2%2C1%2B2"
+  },
+  {
+   "id": "King-AB2c.2,1,3,1+2",
+   "input": "AB2c.2,1,3,1+2",
+   "name": "Dragon Sleeper Finish (AB3ca)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "1 throw break.",
+    "Opponent recovers in FUFA. Max damage 65."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-AB2c.2%2C1%2C3%2C1%2B2"
+  },
+  {
+   "id": "King-AIR.1+3",
+   "input": "AIR.1+3 / AIR.f+1+3",
+   "name": "Mid-Air Leg Cross Hold",
+   "parentId": null,
+   "hitLevels": "t(a)",
+   "lastHit": "t(a)",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Cannot throw break.",
+    "Input f+1+3 to increase throw range, but its startup is 3 frames slower.",
+    "Opponent recovers in FDFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-AIR.1%2B3"
+  },
+  {
+   "id": "King-AIR.2+4",
+   "input": "AIR.2+4 / AIR.f+2+4",
+   "name": "Spine Cracker",
+   "parentId": null,
+   "hitLevels": "t(a)",
+   "lastHit": "t(a)",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+40d(+35)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Homing",
+    "Cannot throw break.",
+    "Input f+2+4 to increase throw range, but its startup is 3 frames slower.",
+    "Opponent recovers in FUFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-AIR.2%2B4"
+  },
+  {
+   "id": "King-AIR.d+1+3",
+   "input": "AIR.d+1+3_2+4",
+   "name": "Double Heel Hold (DHH)",
+   "parentId": null,
+   "hitLevels": "t(a)",
+   "lastHit": "t(a)",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Cannot throw break.",
+    "Opponent recovers in FDFL."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-AIR.d%2B1%2B3"
+  },
+  {
+   "id": "King-AIR.d+1+3,1+2,1+2",
+   "input": "DHH.1+2,1+2",
+   "name": "Flapjack (From DHH)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "1 throw break.",
+    "Opponent recovers in FDFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-AIR.d%2B1%2B3%2C1%2B2%2C1%2B2"
+  },
+  {
+   "id": "King-Air.d+1+3,2,1,3,4",
+   "input": "DHH.2,1,3,4",
+   "name": "Giant Swing (From DHH)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 57,
+   "hit": "-7d(-40)",
+   "counterHit": null,
+   "notes": [
+    "2 throw break.",
+    "Mash 1/2/3/4 to roll in midscreen to reduce damage, on wall splat damage is 32.",
+    "Opponent recovers in FUFT if fails to roll."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-Air.d%2B1%2B3%2C2%2C1%2C3%2C4"
+  },
+  {
+   "id": "King-AIR.f,f,F+2+4",
+   "input": "AIR.f,f,F+2+4",
+   "name": "Running Jaguar Bomb",
+   "parentId": null,
+   "hitLevels": "t(a)",
+   "lastHit": "t(a)",
+   "startup": 10,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 135,
+   "hit": "+4d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Cannot throw break.",
+    "Input n,f,F+2+4 within 6 frames after dash startup (f,n,f) to execute \"blue spark\" (+5 damage).",
+    "Opponent recovers in FUFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-AIR.f%2Cf%2CF%2B2%2B4"
+  },
+  {
+   "id": "King-AIR.f,hcf+1",
+   "input": "AIR.f,hcf+1",
+   "name": "Aerial Jaguar Bomb",
+   "parentId": null,
+   "hitLevels": "t(a)",
+   "lastHit": "t(a)",
+   "startup": 10,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 115,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Cannot throw break.",
+    "Also by JGR.1+3 against airborne opponent.",
+    "Input all 6 directions of throw, press df for 1-3F, at most 1F of f followed by f+1 or f+2 for blue spark (+5 damage).",
+    "Opponent recovers in FUFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-AIR.f%2Chcf%2B1"
+  },
+  {
+   "id": "King-b+1",
+   "input": "b+1",
+   "name": "Quick Hook",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+3",
+   "counterHit": "+3s",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-b%2B1"
+  },
+  {
+   "id": "King-b+1+2",
+   "input": "b+1+2",
+   "name": "Throw Away",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+14g",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "1+2 throw break. Side switch.",
+    "Damage becomes 15 on wall splat.",
+    "Transition to JGR",
+    "Can range from +22 to +47 (?) on wall hit depending on angle and distance to the wall",
+    "Cancel to standing with f,F or b,B (-2)",
+    "Can range from +6? to +31 (?) on wall hit depending on angle and distance to the wall"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-b%2B1%2B2"
+  },
+  {
+   "id": "King-b+1,2",
+   "input": "b+1,2",
+   "name": "Quick Hook > Uppercut",
+   "parentId": "King-b+1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit with 8f delay",
+    "Combo from 1st CH with 10f delay",
+    "Launches opponent if b+1 counterhits, +70a (+54)",
+    "Move can be delayed by 6f",
+    "Input can be delayed by 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-b%2B1%2C2"
+  },
+  {
+   "id": "King-b+1+2,1+2",
+   "input": "b+1+2,1+2",
+   "name": "Throw Away > Back Swing",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+11g",
+   "counterHit": null,
+   "notes": [
+    "1+2 throw break.",
+    "Damage becomes 15 on wall splat.",
+    "Transition to JGR",
+    "Can range from +20 to +30(?) on wall hit depending on angle and distance to the wall",
+    "Cancel to standing with f,F or b,B (-6)",
+    "Can range from +15 to +25(?) on wall hit depending on angle and distance to the wall"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-b%2B1%2B2%2C1%2B2"
+  },
+  {
+   "id": "King-b+1+3",
+   "input": "b+1+3",
+   "name": "Arm Whip",
+   "parentId": null,
+   "hitLevels": "r(m)",
+   "lastHit": "r(m)",
+   "startup": 10,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+2d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Parry opponent&#039;s right punch.",
+    "Side Switch. Opponent recovers in FUFR."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-b%2B1%2B3"
+  },
+  {
+   "id": "King-b+1,4",
+   "input": "b+1,4",
+   "name": "Quick Hook > Heel Kick",
+   "parentId": "King-b+1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-10d",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st CH with 4f delay",
+    "Move can be delayed by 6f",
+    "Input can be delayed by 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-b%2B1%2C4"
+  },
+  {
+   "id": "King-b+2",
+   "input": "b+2",
+   "name": "Chupacabra",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-b%2B2"
+  },
+  {
+   "id": "King-b+2,1",
+   "input": "b+2,1",
+   "name": "Chupacabra > Spinning Back Elbow",
+   "parentId": "King-b+2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+19a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Combo from 1st hit with 5f delay",
+    "Move can be delayed by 10f",
+    "Input can be delayed by 15f",
+    "Recovers 2f faster on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-b%2B2%2C1"
+  },
+  {
+   "id": "King-b+2,1+2",
+   "input": "b+2,1+2",
+   "name": "Chupacabra > Head Butt",
+   "parentId": "King-b+2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+2c",
+    "value": 2,
+    "crouch": true
+   },
+   "damage": 38,
+   "hit": "+22a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Head",
+    "Move can be delayed by 10f",
+    "Input can be delayed by 15f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-b%2B2%2C1%2B2"
+  },
+  {
+   "id": "King-b+2+4",
+   "input": "b+2+4",
+   "name": "Spinning Heel Hold",
+   "parentId": null,
+   "hitLevels": "r(m)",
+   "lastHit": "r(m)",
+   "startup": 10,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+24d",
+   "counterHit": null,
+   "notes": [
+    "Parry opponent&#039;s left kick.",
+    "Side switches randomly. Opponent recovers in FUFL."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-b%2B2%2B4"
+  },
+  {
+   "id": "King-b+2,4",
+   "input": "b+2,4",
+   "name": "Chupacabra > Olympia Slam",
+   "parentId": "King-b+2",
+   "hitLevels": "h,m,t",
+   "lastHit": "t",
+   "startup": 14,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 54,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Shifts to throw on front grounded hit",
+    "Move can be delayed by 10f",
+    "Input can be delayed by 15f",
+    "Hit vs Side/BT +10s"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-b%2B2%2C4"
+  },
+  {
+   "id": "King-b+2+4:3+4",
+   "input": "b+2+4:3+4",
+   "name": "Leg Screw > Figure Four Leg Lock",
+   "parentId": null,
+   "hitLevels": "r(m)",
+   "lastHit": "r(m)",
+   "startup": 10,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 53,
+   "hit": "+27d(+1d)",
+   "counterHit": null,
+   "notes": [
+    "2 Throw Break",
+    "Parry opponent&#039;s right kick.",
+    "Just frame input right before camera returns to normal position to deal extra damage.",
+    "Opponent recovers in FUFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-b%2B2%2B4%3A3%2B4"
+  },
+  {
+   "id": "King-b+3",
+   "input": "b+3",
+   "name": "Toll Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+13d",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "-5 on block and 9 chip damage (10 in Heat) after absorbing an attack in power crush state",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-b%2B3"
+  },
+  {
+   "id": "King-b+3:1+2",
+   "input": "b+3&#58;1+2",
+   "name": "Guillotine Drop",
+   "parentId": "King-b+3",
+   "hitLevels": "h,t",
+   "lastHit": "t",
+   "startup": 16,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "-7d",
+   "counterHit": null,
+   "notes": [
+    "Shifts to throw on front grounded hit",
+    "Input 1+2 during frames 2~17 of b+3",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-b%2B3%3A1%2B2"
+  },
+  {
+   "id": "King-b+3+4",
+   "input": "b+3+4",
+   "name": "Reverse Jaguar Step",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cannot be held to continue spinning."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-b%2B3%2B4"
+  },
+  {
+   "id": "King-b+4",
+   "input": "b+4",
+   "name": "Disgraceful Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+14gc",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-b%2B4"
+  },
+  {
+   "id": "King-(back to wall).b,b,UB",
+   "input": "(back to wall).b,b,UB",
+   "name": "Wall jump attack",
+   "parentId": null,
+   "hitLevels": "t / m",
+   "lastHit": "t / m",
+   "startup": 43,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 66,
+   "hit": "+2 / +15",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable throw near wall, becomes air attack if throw not connected.",
+    "Side switch on attack throw. King recovers in FUFL. Opponent recovers in FUFA."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-(back%20to%20wall).b%2Cb%2CUB"
+  },
+  {
+   "id": "King-Behind.1+3",
+   "input": "(Behind 1 throw)",
+   "name": "Half Boston Crab",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Cannot throw break.",
+    "Any 1/1+2 break throw behind opponent&#039;s back, as well as RKO and chain throws.",
+    "Side switch. Opponent recovers in FDFL."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-Behind.1%2B3"
+  },
+  {
+   "id": "King-Behind.2+4",
+   "input": "(Behind 2 throw)",
+   "name": "Cobra Twist",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "-1d",
+   "counterHit": null,
+   "notes": [
+    "Cannot throw break.",
+    "Any 2 break throw behind opponent&#039;s back except chain throws.",
+    "Side switch? Opponent recovers in FDFL."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-Behind.2%2B4"
+  },
+  {
+   "id": "King-Behind.b,f+1+2",
+   "input": "Behind.b,f+1+2",
+   "name": "Stretch Buster",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 10,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 75,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Cannot throw break.",
+    "Opponent recovers FUFR."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-Behind.b%2Cf%2B1%2B2"
+  },
+  {
+   "id": "King-BT.1+2",
+   "input": "BT.1+2",
+   "name": "Atomic Blaster",
+   "parentId": null,
+   "hitLevels": "h!",
+   "lastHit": "h!",
+   "startup": 26,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+2d",
+   "counterHit": null,
+   "notes": [
+    "Unblockable high attack."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-BT.1%2B2"
+  },
+  {
+   "id": "King-BT.1+4",
+   "input": "BT.1+4",
+   "name": "Moonsault Body Press",
+   "parentId": null,
+   "hitLevels": "M!",
+   "lastHit": "M!",
+   "startup": 41,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+6d",
+   "counterHit": null,
+   "notes": [
+    "Unblockable mid attack."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-BT.1%2B4"
+  },
+  {
+   "id": "King-BT.3",
+   "input": "BT.3",
+   "name": "Blind Kick",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+9s",
+   "counterHit": "+50d",
+   "notes": [
+    "Tornado",
+    "Hits OTG. Forces standing on normal hit.",
+    "Crumple on CH for full combo."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-BT.3"
+  },
+  {
+   "id": "King-BT3,1+2",
+   "input": "BT.3&#58;1+2",
+   "name": "Blind Kick > Neck Breaker",
+   "parentId": "King-BT.3",
+   "hitLevels": "M,t",
+   "lastHit": "t",
+   "startup": 13,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Throw when hit standing in front close range.",
+    "Just frame input."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-BT3%2C1%2B2"
+  },
+  {
+   "id": "King-BT.3+4",
+   "input": "BT.3+4",
+   "name": "Jaguar Step (BT)",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Jaguar Step away from the oppponent while keeping backturn stance on recovery.",
+    "Can cancel into BT.1+2 / BT.1+4 unblockable.",
+    "Can hold 3+4 to keep spinning.",
+    "Cannot Reverse Jaguar Step in BT stance."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-BT.3%2B4"
+  },
+  {
+   "id": "King-BT.d+4",
+   "input": "BT.d+4",
+   "name": "Low Drop Kick (BT)",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 22,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "-2d",
+   "counterHit": "+28d",
+   "notes": [
+    "Transitions to FC r40 on hit",
+    "Also can be done in backturn crouching."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-BT.d%2B4"
+  },
+  {
+   "id": "King-CD.1+3",
+   "input": "CD.1+3",
+   "name": "Arm Breaker (AB1)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "1 Throw break.",
+    "i28 effective startup (i25 actual startup)",
+    "Opponent recovers in FUFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-CD.1%2B3"
+  },
+  {
+   "id": "King-CD.2+4",
+   "input": "CD.2+4",
+   "name": "Standing Heel Hold (SHH1)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "2 throw break.",
+    "i28 effective startup (i25 actual startup)",
+    "Opponent recovers in FDFR."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-CD.2%2B4"
+  },
+  {
+   "id": "King-CD.DF+1+2",
+   "input": "CD.1+2",
+   "name": "Black Bomb",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-5c",
+    "value": -5,
+    "crouch": true
+   },
+   "damage": 24,
+   "hit": "+16d",
+   "counterHit": "+52a",
+   "notes": [
+    "Balcony Break",
+    "Bounce off ground on CH for full combo."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-CD.DF%2B1%2B2"
+  },
+  {
+   "id": "King-CD.DF+4",
+   "input": "CD.DF+4",
+   "name": "Knee Lift",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+49a(+18)",
+   "counterHit": "+53a",
+   "notes": [
+    "Knee",
+    "Special down state that allows low juggle (on normal hit).",
+    "Crumple on CH for full combo."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-CD.DF%2B4"
+  },
+  {
+   "id": "King-d+1",
+   "input": "d+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r24 with f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-d%2B1"
+  },
+  {
+   "id": "King-d+1+2",
+   "input": "d+1+2",
+   "name": "Atlas Hammer",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-24",
+    "value": -24,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+45a (+35)",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-d%2B1%2B2"
+  },
+  {
+   "id": "King-d+1,2",
+   "input": "d+1,2",
+   "name": "Jab > Uppercut",
+   "parentId": "King-d+1",
+   "hitLevels": "sl,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-d%2B1%2C2"
+  },
+  {
+   "id": "King-d+1+3",
+   "input": "d+1+3",
+   "name": "Iron Lariat",
+   "parentId": null,
+   "hitLevels": "t(c)",
+   "lastHit": "t(c)",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Crouch throw, cannot throw break.",
+    "Can also be done by db+1+3 and in FC too.",
+    "Opponent recovers in FDFA."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-d%2B1%2B3"
+  },
+  {
+   "id": "King-d+1+4",
+   "input": "d+1+4",
+   "name": "Freedom Face Buster",
+   "parentId": null,
+   "hitLevels": "t(c)",
+   "lastHit": "t(c)",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Crouch throw, cannot throw break.",
+    "Cannot heat dash",
+    "Opponent recovers in FDFA."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-d%2B1%2B4"
+  },
+  {
+   "id": "King-d+2",
+   "input": "d+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-d%2B2"
+  },
+  {
+   "id": "King-d+2+3",
+   "input": "d+2+3",
+   "name": "Corporate Elbow",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 30,
+   "block": {
+    "raw": "-8~-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+0c~+5c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Elbow",
+    "Opponent cannot tech roll on FUFT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-d%2B2%2B3"
+  },
+  {
+   "id": "King-d+2+4",
+   "input": "d+2+4",
+   "name": "V Driver",
+   "parentId": null,
+   "hitLevels": "t(c)",
+   "lastHit": "t(c)",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Crouch throw, cannot throw break.",
+    "Can also be done by db+2+4 and in FC too.",
+    "Opponent recovers in FUFA."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-d%2B2%2B4"
+  },
+  {
+   "id": "King-d+3",
+   "input": "d+3",
+   "name": "Stomp",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-d%2B3"
+  },
+  {
+   "id": "King-d+3+4",
+   "input": "d+3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-25",
+    "value": -25,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "-9",
+   "counterHit": null,
+   "notes": [
+    "On CH, can access Stagger Kicks Flurry (d+3+4,4,4,4)",
+    "Can be done from Crouch Level 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-d%2B3%2B4"
+  },
+  {
+   "id": "King-d+3+4,4",
+   "input": "d+3+4,4",
+   "name": null,
+   "parentId": "King-d+3+4",
+   "hitLevels": "L,L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-25",
+    "value": -25,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "-9",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-d%2B3%2B4%2C4"
+  },
+  {
+   "id": "King-d+3+4,4,4",
+   "input": "d+3+4,4,4",
+   "name": "Stagger Kicks",
+   "parentId": "King-d+3+4,4",
+   "hitLevels": "L,L,L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-25",
+    "value": -25,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "-9",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-d%2B3%2B4%2C4%2C4"
+  },
+  {
+   "id": "King-d+3+4,4,4,2",
+   "input": "d+3+4,4,4,2",
+   "name": "Stagger Kick Spinning Uppercut",
+   "parentId": "King-d+3+4,4,4",
+   "hitLevels": "L,L,L,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Combos if the low before the punch counterhits"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-d%2B3%2B4%2C4%2C4%2C2"
+  },
+  {
+   "id": "King-d+3+4,4,4,4",
+   "input": "d+3+4,4,4,4",
+   "name": "Stagger Kick Flurry",
+   "parentId": "King-d+3+4,4,4",
+   "hitLevels": "L,L,L,L,L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-26",
+    "value": -26,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+15",
+   "counterHit": null,
+   "notes": [
+    "Only available if 1st hit counterhits",
+    "Combo from 3rd hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-d%2B3%2B4%2C4%2C4%2C4"
+  },
+  {
+   "id": "King-d+4",
+   "input": "d+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 14,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-d%2B4"
+  },
+  {
+   "id": "King-db+1+2",
+   "input": "db+1+2",
+   "name": "Muscle Armor",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Damage taken during power crush state is recoverable",
+    "Cancel into d+b1+2,2 (Emerald Elbow) on frames 17~60 with input 2",
+    "Cancel to r30 JGR with 3+4 on frame 35",
+    "Cancel into movement or crouch or any attack on frame 40"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-db%2B1%2B2"
+  },
+  {
+   "id": "King-db+1+2,2",
+   "input": "db+1+2,2",
+   "name": "Muscle Armor > Emerald Elbow",
+   "parentId": "King-db+1+2",
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+35g",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Reversal Break after absorbing attack with muscle armor",
+    "Elbow",
+    "Effective startup i32~33",
+    "Transition to attack throw on front standing hit",
+    "+8g on Side/BT hit",
+    "-5 on block after absorbing an attack with muscle armor.",
+    "6 chip damage on block after absorbing an attack with muscle armor",
+    "Transition into +12? JGR with input 3+4 on throw hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-db%2B1%2B2%2C2"
+  },
+  {
+   "id": "King-db+1+2,3+4",
+   "input": "db+1+2,3+4",
+   "name": "Muscle Armor > Jaguar Sprint",
+   "parentId": "King-db+1+2",
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Effective startup for stance moves is increased by 65 frames starting from db+1+2 startup",
+    "pc7~ in Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-db%2B1%2B2%2C3%2B4"
+  },
+  {
+   "id": "King-db+2",
+   "input": "db+2",
+   "name": "Brain Chop",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 25,
+   "block": {
+    "raw": "-5c",
+    "value": -5,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "+19a",
+   "counterHit": null,
+   "notes": [
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-db%2B2"
+  },
+  {
+   "id": "King-db+2+3",
+   "input": "db+2+3",
+   "name": "Figure Four Leg Lock",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 80,
+   "hit": "+1d / +0d",
+   "counterHit": null,
+   "notes": [
+    "1+2 throw break.",
+    "Opponent recovers in FUFT / FDFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-db%2B2%2B3"
+  },
+  {
+   "id": "King-db+3",
+   "input": "db+3",
+   "name": "Crouching Low Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 23,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+4c",
+   "counterHit": "+25a",
+   "notes": [
+    "Tracks left side"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-db%2B3"
+  },
+  {
+   "id": "King-db+4",
+   "input": "db+4",
+   "name": "Low Drop Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 29,
+   "block": {
+    "raw": "-17a",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "-3d",
+   "counterHit": "+27d",
+   "notes": [
+    "r41 FC on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-db%2B4"
+  },
+  {
+   "id": "King-db,n,f+2+4",
+   "input": "db,n,f+2+4",
+   "name": "Tombstone Pile Driver",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 53,
+   "hit": "-1d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "2 throw break",
+    "Input n,f+2+4 in 30 frames",
+    "Cannot be buffered from crouch",
+    "Cannot be executed during while standing",
+    "Opponent recovers in FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-db%2Cn%2Cf%2B2%2B4"
+  },
+  {
+   "id": "King-df+1",
+   "input": "df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-df%2B1"
+  },
+  {
+   "id": "King-df+1,2",
+   "input": "df+1,2",
+   "name": "Elbow Sting",
+   "parentId": "King-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 4f delay",
+    "Combo from 1st CH with 9f delay",
+    "Move can be delayed 11f",
+    "Input can be delayed 12f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-df%2B1%2C2"
+  },
+  {
+   "id": "King-df+1+3",
+   "input": "df+1+3",
+   "name": "Reverse Arm Slam (RAS1)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 32,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "1 throw break. Side Switch.",
+    "i35 actual startup",
+    "Very slow crouch dash then grab.",
+    "Opponent recovers in FUFA."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-df%2B1%2B3"
+  },
+  {
+   "id": "King-df+2",
+   "input": "df+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-df%2B2"
+  },
+  {
+   "id": "King-df+2,1",
+   "input": "df+2,1",
+   "name": "Double Hook Disaster",
+   "parentId": "King-df+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+24a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Combo from 1st CH with 13f delay",
+    "Move can be delayed 13f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-df%2B2%2C1"
+  },
+  {
+   "id": "King-df+2+3",
+   "input": "df+2+3",
+   "name": "Knee Bash",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "2 throw break.",
+    "Opponent recovers in FUFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-df%2B2%2B3"
+  },
+  {
+   "id": "King-df+2+4",
+   "input": "df+2+4",
+   "name": "Reverse Special Stretch Bomb (RSSB1)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 32,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "2 throw break. Side Switch.",
+    "i35 actual startup",
+    "Very slow crouch dash then grab.",
+    "Opponent recovers in FUFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-df%2B2%2B4"
+  },
+  {
+   "id": "King-df+3",
+   "input": "df+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Has good right sidestep tracking"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-df%2B3"
+  },
+  {
+   "id": "King-df+3+4",
+   "input": "df+3+4",
+   "name": "Frankensteiner",
+   "parentId": null,
+   "hitLevels": "SM,t",
+   "lastHit": "t",
+   "startup": 28,
+   "block": {
+    "raw": "-12d~-18d",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+18d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Transition to attack throw on up-close front standing hit",
+    "Recovers in BT on throw success",
+    "-7c~+0c on far/BT/Side hit",
+    "Can perform a special downed animation when hitting the ground with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-df%2B3%2B4"
+  },
+  {
+   "id": "King-df+3,4",
+   "input": "df+3,4",
+   "name": "Lasso Kick",
+   "parentId": "King-df+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+28d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Combo from 1st CH",
+    "Duckable on normal hit",
+    "Available only on 1st hit or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-df%2B3%2C4"
+  },
+  {
+   "id": "King-df+4",
+   "input": "df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 14,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-df%2B4"
+  },
+  {
+   "id": "King-df+4,3",
+   "input": "df+4,3",
+   "name": null,
+   "parentId": "King-df+4",
+   "hitLevels": "l,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-df%2B4%2C3"
+  },
+  {
+   "id": "King-df+4,3,4",
+   "input": "df+4,3,4",
+   "name": "Mincer",
+   "parentId": "King-df+4,3",
+   "hitLevels": "l,h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+6a (-3)",
+   "counterHit": "+47a (+16)",
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH.",
+    "Transition to BT -8 +13a (+4) +54a (+23) r31 with B",
+    "BT transition is -14"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-df%2B4%2C3%2C4"
+  },
+  {
+   "id": "King-df+4,3,d+4",
+   "input": "df+4,3,d+4",
+   "name": "Mincer Low",
+   "parentId": "King-df+4,3",
+   "hitLevels": "l,h,L",
+   "lastHit": "L",
+   "startup": 14,
+   "block": {
+    "raw": "-10d",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "-8a",
+   "counterHit": "+22a",
+   "notes": [
+    "Recovers in FC on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-df%2B4%2C3%2Cd%2B4"
+  },
+  {
+   "id": "King-f+1+2",
+   "input": "f+1+2",
+   "name": "Shadow Lariat",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "+0~+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+10d",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2B1%2B2"
+  },
+  {
+   "id": "King-f+1+4",
+   "input": "f+1+4",
+   "name": "Body Check",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Chest attack, unparryable by Asuka, Nina, etc"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2B1%2B4"
+  },
+  {
+   "id": "King-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2B2"
+  },
+  {
+   "id": "King-f+2,1",
+   "input": "f+2,1",
+   "name": "Elbow Impact",
+   "parentId": "King-f+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+16a",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a (+26)",
+    "Balcony Break",
+    "Combo from 1st hit with 3f delay",
+    "Interrupt with i1? (or i0?)",
+    "Move can be delayed 10f",
+    "Input can be delayed 11f",
+    "Hit vs BT +11d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2B2%2C1"
+  },
+  {
+   "id": "King-f+2+3",
+   "input": "f+2+3",
+   "name": "Shoulder Tackle",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+8a (-1)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a (+26)",
+    "Balcony Break",
+    "Shoulder"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2B2%2B3"
+  },
+  {
+   "id": "King-f+2,d+1",
+   "input": "f+2,d+1",
+   "name": null,
+   "parentId": "King-f+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13c",
+    "value": -13,
+    "crouch": true
+   },
+   "damage": 27,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Interrupt with i4",
+    "Move can be delayed 10f",
+    "Input can be delayed 11f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2B2%2Cd%2B1"
+  },
+  {
+   "id": "King-f+2,d+1,2",
+   "input": "f+2,d+1,2",
+   "name": "Jaguar Smash Combo",
+   "parentId": "King-f+2,d+1",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+27a (+17)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd hit with 13f delay",
+    "Move can be delayed 10f",
+    "Input can be delayed 13f",
+    "Jail from 2nd attack with 3f delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2B2%2Cd%2B1%2C2"
+  },
+  {
+   "id": "King-f+3",
+   "input": "f+3",
+   "name": "Front Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+1",
+   "counterHit": "+9",
+   "notes": [
+    "Hit vs BT +4"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2B3"
+  },
+  {
+   "id": "King-f+3,1+2",
+   "input": "f+3,1+2",
+   "name": "Front Kick > DDT",
+   "parentId": "King-f+3",
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 15,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Input 1+2 during frames 2~20 of f+3",
+    "Shifts to throw on front grounded hit",
+    "Can side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2B3%2C1%2B2"
+  },
+  {
+   "id": "King-f+3+4",
+   "input": "f+3+4",
+   "name": "Jaguar Sprint",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cancel to r25 standing block with b on frame 35~ at the earliest",
+    "Access powered-up JGR moves starting at frame 60?",
+    "Immediately access powered-up JGR moves during Heat",
+    "Becomes pc7~89 during Heat.",
+    "Partially uses remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2B3%2B4"
+  },
+  {
+   "id": "King-f+4",
+   "input": "f+4",
+   "name": "Rolling Sobat",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+12a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2B4"
+  },
+  {
+   "id": "King-FC.db,d,db+1+2",
+   "input": "FC.db,d,db+1+2",
+   "name": "Clothesline Press (Rock Bottom)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "1+2 throw break.",
+    "Opponent recovers in FUFR."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-FC.db%2Cd%2Cdb%2B1%2B2"
+  },
+  {
+   "id": "King-FC.df+1",
+   "input": "FC.df+1",
+   "name": "Leg Breaker",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 32,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+73a(+57)",
+   "counterHit": null,
+   "notes": [
+    "Can also be performed with f,n,d,DF+1/CD.1.",
+    "Tornado on grounded hit."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-FC.df%2B1"
+  },
+  {
+   "id": "King-FC.df+2",
+   "input": "FC.df+2",
+   "name": "Body Blow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "[[King combos#Staples|+56a]]",
+   "counterHit": null,
+   "notes": [
+    "Crumple on hit."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-FC.df%2B2"
+  },
+  {
+   "id": "King-FDFA.db+1+3",
+   "input": "FDFA.db+1+3_2+4",
+   "name": "Wing Tearer",
+   "parentId": null,
+   "hitLevels": "t(g)",
+   "lastHit": "t(g)",
+   "startup": 18,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "1 or 2 throw break, depending on King&#039;s input.",
+    "Opponent recovers in FDFA."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-FDFA.db%2B1%2B3"
+  },
+  {
+   "id": "King-FDFL.db+1+3",
+   "input": "FDFL.db+1+3_2+4",
+   "name": "Bow & Arrow Stretch Hold",
+   "parentId": null,
+   "hitLevels": "t(g)",
+   "lastHit": "t(g)",
+   "startup": 18,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "1 or 2 throw break, depending on King&#039;s input.",
+    "Opponent recovers in FDFL."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-FDFL.db%2B1%2B3"
+  },
+  {
+   "id": "King-FDFR.db+1+3",
+   "input": "FDFR.db+1+3_2+4",
+   "name": "Camel Clutch",
+   "parentId": null,
+   "hitLevels": "t(g)",
+   "lastHit": "t(g)",
+   "startup": 18,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "1 or 2 throw break, depending on King&#039;s input.",
+    "Side Switch.",
+    "Opponent recovers in FDFL."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-FDFR.db%2B1%2B3"
+  },
+  {
+   "id": "King-FDFT.db+1+3",
+   "input": "FDFT.db+1+3_2+4",
+   "name": "Half Boston Crab (OTG)",
+   "parentId": null,
+   "hitLevels": "t(g)",
+   "lastHit": "t(g)",
+   "startup": 18,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+22d",
+   "counterHit": null,
+   "notes": [
+    "1 or 2 throw break, depending on King&#039;s input",
+    "Side Switch",
+    "Opponent recovers in FDFL"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-FDFT.db%2B1%2B3"
+  },
+  {
+   "id": "King-f,F+1",
+   "input": "f,F+1",
+   "name": "Jaguar Hook",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+14g",
+   "counterHit": "+38d",
+   "notes": [
+    "Homing",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2CF%2B1"
+  },
+  {
+   "id": "King-f,F+2",
+   "input": "f,F+2",
+   "name": "Beast Elbow",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 31,
+   "block": {
+    "raw": "+7",
+    "value": 7,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+12c",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Forces crouching on hit.",
+    "Allow crouching throw on hit.",
+    "6 chip damage on block.",
+    "8 chip damage on block in heat."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2CF%2B2"
+  },
+  {
+   "id": "King-f,F+2+3",
+   "input": "f,F+2+3",
+   "name": "Diving Body Press",
+   "parentId": null,
+   "hitLevels": "M,t",
+   "lastHit": "t",
+   "startup": 21,
+   "block": {
+    "raw": "-16c~+2c",
+    "value": 2,
+    "crouch": true
+   },
+   "damage": 35,
+   "hit": "-19c~+3c/-5d",
+   "counterHit": null,
+   "notes": [
+    "Forces crouching on block and hit.",
+    "Throw when hit standing in front close range."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2CF%2B2%2B3"
+  },
+  {
+   "id": "King-f,F+3+4",
+   "input": "f,F+3+4",
+   "name": "Exploder",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 28,
+   "block": {
+    "raw": "0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+24d(-34)",
+   "counterHit": null,
+   "notes": [
+    "Wall Crush +2gc on block",
+    "Balcony Break",
+    "Chip damage on block. (extra near wall)",
+    "Forces crouch on wall crush",
+    "Recovers FUFT on whiff.",
+    "7 chip damage on block.",
+    "10 chip damage on block as wall crush.",
+    "10 chip damage on block in heat.",
+    "13 chip damage on block as wall crush in heat."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2CF%2B3%2B4"
+  },
+  {
+   "id": "King-f,F+4",
+   "input": "f,F+4",
+   "name": "Konvict Kick",
+   "parentId": null,
+   "hitLevels": "m,(t)",
+   "lastHit": "(t)",
+   "startup": 15,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+14a(+4)",
+   "counterHit": "+1d",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Shifts to 14dmg throw on front grounded CH."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2CF%2B4"
+  },
+  {
+   "id": "King-f,f,F+2+4",
+   "input": "f,f,F+2+4",
+   "name": "Tomahawk",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 85,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Homing during heat",
+    "1+2 throw break",
+    "Input f,F+2+4 in 6 frames after f,f for bluespark.",
+    "i13 startup for Bluespark throw with buffered input",
+    "45 damage on bluespark",
+    "18F throw break window on bluespark",
+    "7F throw break window on CH bluespark",
+    "Opponent recovers in FUFL."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2Cf%2CF%2B2%2B4"
+  },
+  {
+   "id": "King-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Strong Knee",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+30(+22)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Knee",
+    "7 chip damage on block.",
+    "10 chip damage on block in heat."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "King-f,f,F+3+4",
+   "input": "f,f,F+3+4",
+   "name": "Running Exploder",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 28,
+   "block": {
+    "raw": "+17",
+    "value": 17,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+32d(-26)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2Cf%2CF%2B3%2B4"
+  },
+  {
+   "id": "King-f,f,n,1+2",
+   "input": "f,f,n,1+2",
+   "name": "Lay Off",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 9,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+7s",
+   "counterHit": "+18s",
+   "notes": [
+    "i10 startup with buffered input",
+    "Forces Standing on hit.",
+    "Allows follow up on CH."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2Cf%2Cn%2C1%2B2"
+  },
+  {
+   "id": "King-f,f,n,2",
+   "input": "f,f,n,2",
+   "name": "Stomach Smash / Jaguar Hammer",
+   "parentId": null,
+   "hitLevels": "L,(t)",
+   "lastHit": "(t)",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+5s/(0d)",
+   "counterHit": null,
+   "notes": [
+    "i19 startup with buffered input",
+    "Shifts to throw on front grounded CH.",
+    "Unexecutable at long range from opponent"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2Cf%2Cn%2C2"
+  },
+  {
+   "id": "King-f,hcf+1",
+   "input": "f,hcf+1",
+   "name": "Giant Swing",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 10,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 170,
+   "hit": "-22d(-50)",
+   "counterHit": null,
+   "notes": [
+    "Homing during heat",
+    "1 throw break",
+    "Side switch",
+    "Input all directions, df for 1-3F, f for 0-1F, and f+1 to execute bluespark.",
+    "i11 startup for Bluespark throw with buffered input",
+    "50 damage on bluespark",
+    "18F throw break window on bluespark",
+    "7F throw break window on CH bluespark",
+    "Perform tech ukemi to reduce 5 damage.",
+    "70 damage on wall splat regardless of input.",
+    "f,b,d,f are required inputs for normal throw",
+    "Opponent recovers in FUFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2Chcf%2B1"
+  },
+  {
+   "id": "King-f,hcf+2",
+   "input": "f,hcf+2",
+   "name": "Tijuana Twister",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 105,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Homing during heat",
+    "2 throw break",
+    "Input all directions, df for 1-3F, f for 0-1F, and f+2 to execute bluespark.",
+    "i13 startup for Bluespark throw with buffered input",
+    "55 damage on bluespark",
+    "18F throw break window on bluespark",
+    "7F throw break window on CH bluespark",
+    "f,b,d,f are required inputs for normal throw",
+    "Opponent recovers in FUFL."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2Chcf%2B2"
+  },
+  {
+   "id": "King-f,n,d,df",
+   "input": "f,n,d,df",
+   "name": "Beast Step",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Duck high while moving forward.",
+    "Input f,n,d,df,f+(button) for instant ws moves.",
+    "1st f cannot be held more than 10 frames."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-f%2Cn%2Cd%2Cdf"
+  },
+  {
+   "id": "King-FUFA.db+1+3",
+   "input": "FUFA.db+1+3_2+4",
+   "name": "Shoulder Cracker",
+   "parentId": null,
+   "hitLevels": "t(g)",
+   "lastHit": "t(g)",
+   "startup": 18,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "1 or 2 throw break, depending on King&#039;s input.",
+    "Opponent recovers in FUFR."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-FUFA.db%2B1%2B3"
+  },
+  {
+   "id": "King-FUFL/FUFR.db+1+3",
+   "input": "FUFL.db+1+3_2+4/ FUFR.db+1+3_2+4",
+   "name": "Turn Over",
+   "parentId": null,
+   "hitLevels": "t(g)",
+   "lastHit": "t(g)",
+   "startup": 18,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+25d",
+   "counterHit": null,
+   "notes": [
+    "1 or 2 throw break, depending on King&#039;s input.",
+    "Opponent recovers in FDFL/FDFR."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-FUFL%2FFUFR.db%2B1%2B3"
+  },
+  {
+   "id": "King-FUFT.b+3+4",
+   "input": "FUFT.b+3+4",
+   "name": "Whirling Spring Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-25",
+    "value": -25,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+4a(-6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Faster than normal spring kick and knocks down."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-FUFT.b%2B3%2B4"
+  },
+  {
+   "id": "King-FUFT.db+1+3",
+   "input": "FUFT.db+1+3_2+4",
+   "name": "Swing Away",
+   "parentId": null,
+   "hitLevels": "t(g)",
+   "lastHit": "t(g)",
+   "startup": 18,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 65,
+   "hit": "+1d(-40)",
+   "counterHit": null,
+   "notes": [
+    "1 or 2 throw break, depending on King&#039;s input",
+    "Mash 1/2/3/4 to roll in midscreen to reduce 10 damage, on wall splat damage is 35",
+    "Opponent recovers in FUFT if fails to roll"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-FUFT.db%2B1%2B3"
+  },
+  {
+   "id": "King-FUFT.DB+1+3",
+   "input": "FUFT.DB+1+3",
+   "name": "Head Bomber",
+   "parentId": null,
+   "hitLevels": "t(g)",
+   "lastHit": "t(g)",
+   "startup": 18,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "1 throw break",
+    "7?F throw break window on NH or CH (press 1 after 5F of grab; throw escape cannot be buffered or held)",
+    "Opponent recovers in FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-FUFT.DB%2B1%2B3"
+  },
+  {
+   "id": "King-FUFT.DB+2+4",
+   "input": "FUFT.DB+2+4",
+   "name": "Figure Four Leg Lock (OTG)",
+   "parentId": null,
+   "hitLevels": "t(g)",
+   "lastHit": "t(g)",
+   "startup": 18,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "2 throw break",
+    "7?F throw break window on NH or CH (press 1 after 15F of grab; throw escape cannot be buffered or held)",
+    "Opponent recovers in FUFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-FUFT.DB%2B2%2B4"
+  },
+  {
+   "id": "King-H.2+3",
+   "input": "H.2+3",
+   "name": "Ultimo Jaguar",
+   "parentId": null,
+   "hitLevels": "M,t",
+   "lastHit": "t",
+   "startup": 17,
+   "block": {
+    "raw": "+12 JGR",
+    "value": 12,
+    "crouch": false
+   },
+   "damage": 60,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Floor Break",
+    "Transition to attack throw on standing hit",
+    "Transition to JGR on block",
+    "Cancel transition to JGR on block with B (+7)",
+    "Transition to 2nd i21~22 23dmg mid hit on 1st block or whiff",
+    "Tornado",
+    "Balcony Break",
+    "Hard balcony break",
+    "i21~22 23dmg",
+    "Jail from 1st block",
+    "Forces crouch on 2nd hit",
+    "+24 JGR on hit",
+    "Cancel transition to JGR on hit with B (+19)",
+    "Hits OTG",
+    "5 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-H.2%2B3"
+  },
+  {
+   "id": "King-hFC.1+2",
+   "input": "hFC.1+2",
+   "name": "Ultimate Tackle (UT)",
+   "parentId": null,
+   "hitLevels": "t(m)",
+   "lastHit": "t(m)",
+   "startup": 32,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+3d",
+   "counterHit": null,
+   "notes": [
+    "1+2 throw break (except from behind).",
+    "Throw break 1+2 in a 6f window, frames 1~6",
+    "Reverse tackle with 1+2 in a 17f window, frames 7~23, then 1+2 in a 2f window, frames 24~25",
+    "Transition to UT r30 on hit",
+    "Catches standing and crouching opponent from all directions.",
+    "Can be done from Crouch Level 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-hFC.1%2B2"
+  },
+  {
+   "id": "King-hFC.3",
+   "input": "hFC.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [
+    "Get extra range by FC.df+3/CD.DF+3."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-hFC.3"
+  },
+  {
+   "id": "King-JGR.1",
+   "input": "JGR.1",
+   "name": "Running Elbow Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+26c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Power up into JGR.1",
+    "after 30F? or during Heat",
+    "Partially uses remaining Heat time during Heat."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-JGR.1"
+  },
+  {
+   "id": "King-JGR.1*",
+   "input": "JGR.1*",
+   "name": "Running Elbow Smash (charged)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+75a (+59)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Elbow",
+    "Effective startup i46~47?",
+    "Partially uses remaining Heat time during Heat."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-JGR.1*"
+  },
+  {
+   "id": "King-JGR.1+2",
+   "input": "JGR.1+2",
+   "name": "Diving Body Press",
+   "parentId": null,
+   "hitLevels": "M,t",
+   "lastHit": "t",
+   "startup": 21,
+   "block": {
+    "raw": "-16c~+2c",
+    "value": 2,
+    "crouch": true
+   },
+   "damage": 35,
+   "hit": "-19c~+3c/-5d",
+   "counterHit": null,
+   "notes": [
+    "Throw when hit standing in front close range.",
+    "King recovers off axis",
+    "Power up into JGR.1+2",
+    "after 30F? or during Heat",
+    "24,15dmg and i51~73? effective startup (without Heat)",
+    "Partially uses remaining Heat time during Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-JGR.1%2B2"
+  },
+  {
+   "id": "King-JGR.1+3",
+   "input": "JGR.1+3_2+4",
+   "name": "Rapid King Onslaught",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 23,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Homing",
+    "Cannot throw break. Cannot heat dash.",
+    "Opponent recovers in FUFA.",
+    "Power up into JGR.1+3",
+    "after 30F? or during Heat",
+    "49dmg and i53? effective startup (without Heat)",
+    "Partially uses remaining Heat time during Heat."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-JGR.1%2B3"
+  },
+  {
+   "id": "King-JGR.2",
+   "input": "JGR.2",
+   "name": "Jaguar Axe",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+5a",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "4 chip damage on block.",
+    "Power up into JGR.2",
+    "after 30F? or during Heat",
+    "Partially uses remaining Heat time during Heat."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-JGR.2"
+  },
+  {
+   "id": "King-JGR.2*",
+   "input": "JGR.2*",
+   "name": "Jaguar Axe (charged)",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 18,
+   "block": {
+    "raw": "+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+32a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Effective startup i48~49?",
+    "8 chip damage on block",
+    "Partially uses remaining Heat time during Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-JGR.2*"
+  },
+  {
+   "id": "King-JGR.3",
+   "input": "JGR.3",
+   "name": "Sprint K.",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+12d (+2)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Homing",
+    "Power up into JGR.3",
+    "after 30F? or during Heat",
+    "Partially uses remaining Heat time during Heat."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-JGR.3"
+  },
+  {
+   "id": "King-JGR.3*",
+   "input": "JGR.3*",
+   "name": "Sprint K. (charged)",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+21a (-5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Homing",
+    "Effective startup i52~53?",
+    "10 chip damage on block",
+    "Partially uses remaining Heat time during Heat"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-JGR.3*"
+  },
+  {
+   "id": "King-JGR.4",
+   "input": "JGR.4",
+   "name": "Dashing Low Drop Kick",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-21",
+    "value": -21,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+0c",
+   "counterHit": null,
+   "notes": [
+    "Power up into JGR.4",
+    "after 30F? or during Heat",
+    "Partially uses remaining Heat time during Heat."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-JGR.4"
+  },
+  {
+   "id": "King-JGR.4*",
+   "input": "JGR.4*",
+   "name": "Dashing Low Drop Kick (charged)",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-21",
+    "value": -21,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+20a",
+   "counterHit": null,
+   "notes": [
+    "Effective startup i50~54?",
+    "Partially uses remaining Heat time during Heat."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-JGR.4*"
+  },
+  {
+   "id": "King-JGS.1",
+   "input": "JGS.1",
+   "name": "Jaguar Step > Hook",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-7/-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 77,
+   "hit": "+47d/+53d",
+   "counterHit": null,
+   "notes": [
+    "Crumple on hit.",
+    "On block / hit / startup increases up to 2nd spin.",
+    "Damage increase up to 3rd spin."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-JGS.1"
+  },
+  {
+   "id": "King-JGS.1+3_2+4",
+   "input": "JGS.1+3_2+4",
+   "name": "Cobra Clutch (MMD1)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "1 or 2 throw break, depending on King&#039;s input.",
+    "Opponent recovers in FDFT.",
+    "Becomes f,hcf+1 / 2+4 on air grab / wall splat."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-JGS.1%2B3_2%2B4"
+  },
+  {
+   "id": "King-JGS.2",
+   "input": "JGS.2",
+   "name": "Jaguar Step > Hammer",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-9/-2/0c",
+    "value": 0,
+    "crouch": true
+   },
+   "damage": 55,
+   "hit": "+12c",
+   "counterHit": null,
+   "notes": [
+    "Forces Crouching on hit.",
+    "Forces Crouching on block from 3rd spin on.",
+    "Damage increase up to 3rd spin."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-JGS.2"
+  },
+  {
+   "id": "King-JGS.3",
+   "input": "JGS.3",
+   "name": "Jaguar Step > Sobat",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-5/-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 84,
+   "hit": "+21a(+12)/+25a(+16)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Strong Aerial Tailspin",
+    "On block / hit increases up to 2nd spin.",
+    "Damage increase up to 3rd spin."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-JGS.3"
+  },
+  {
+   "id": "King-JGS.3,2+3",
+   "input": "JGS.3,2+3",
+   "name": "Jaguar Step > Sobat & Press",
+   "parentId": "King-JGS.3",
+   "hitLevels": "m,M,t",
+   "lastHit": "t",
+   "startup": 22,
+   "block": {
+    "raw": "-16c~+2c",
+    "value": 2,
+    "crouch": true
+   },
+   "damage": 119,
+   "hit": "-19c~+3c/-5d",
+   "counterHit": null,
+   "notes": [
+    "Throw when hit standing in front close range.",
+    "Doesn&#039;t combo from JGS.3, but trades with 10 frame jab.",
+    "Properties not changed with extra spins."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-JGS.3%2C2%2B3"
+  },
+  {
+   "id": "King-JGS.4",
+   "input": "JGS.4",
+   "name": "Jaguar Step > High Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+8/+15",
+    "value": 15,
+    "crouch": false
+   },
+   "damage": 134,
+   "hit": "+5a(-4)/+10a(+1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Guard Break",
+    "Chip damage on block.",
+    "On block / hit increases up to 2nd spin.",
+    "Damage increase up to 3rd spin."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-JGS.4"
+  },
+  {
+   "id": "King-JGS.df+4",
+   "input": "JGS.df+4",
+   "name": "Jaguar Step > Mid Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-16/+8",
+    "value": 8,
+    "crouch": false
+   },
+   "damage": 111,
+   "hit": "+5a(-4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "On block increases up to 2nd spin.",
+    "Damage increase up to 3rd spin."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-JGS.df%2B4"
+  },
+  {
+   "id": "King-LeftSide.1+3",
+   "input": "(Left side throw)",
+   "name": "Argentina Backbreaker",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+36d",
+   "counterHit": null,
+   "notes": [
+    "1 throw break.",
+    "Any throw on standing opponent&#039;s left side.",
+    "Side switch. Opponent recovers in FUFR."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-LeftSide.1%2B3"
+  },
+  {
+   "id": "King-MMD1.1,4,2,3",
+   "input": "MMD1.1,4,2,3",
+   "name": "Cobra Twist (MMD2)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Cannot throw break.",
+    "Opponent recovers in FUFL."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-MMD1.1%2C4%2C2%2C3"
+  },
+  {
+   "id": "King-MMD2.1,1+3_2,2+4",
+   "input": "MMD2.1,1+3/ MMD2.2,2+4",
+   "name": "Reverse DDT (MMD3)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "1 or 2 throw break, depending on King&#039;s input.",
+    "Opponent recovers in FDFA."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-MMD2.1%2C1%2B3_2%2C2%2B4"
+  },
+  {
+   "id": "King-MMD3.1+2,1,1+3_1+2,2,2+4",
+   "input": "MMD3.1+2,1,1+3/ MMD3.1+2,2,2+4",
+   "name": "Reverse Special Stretch Bomb (MMD4)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "1 or 2 throw break, depending on King&#039;s input.",
+    "Opponent recovers in FUFA."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-MMD3.1%2B2%2C1%2C1%2B3_1%2B2%2C2%2C2%2B4"
+  },
+  {
+   "id": "King-MMD3.2,3,1,1+2",
+   "input": "MMD3.2,3,1,1+2",
+   "name": "Samurai Rock (MMD4a)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "1+2 Throw break.",
+    "Opponent recovers in FDFR. Max Damage 69."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-MMD3.2%2C3%2C1%2C1%2B2"
+  },
+  {
+   "id": "King-MMD4.3+4,1+2",
+   "input": "MMD4.3+4,1+2",
+   "name": "Backdrop (MMD5)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Cannot throw break.",
+    "Opponent recovers in FDFA."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-MMD4.3%2B4%2C1%2B2"
+  },
+  {
+   "id": "King-MMD5.1+2,3,1+3_1+2,4,2+4",
+   "input": "MMD5.1+2,3,1+3/ MMD5.1+2,4,2+4",
+   "name": "Burning Hammer (MMD6)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "1 or 2 throw break, depending on King&#039;s input.",
+    "Opponent recovers in FDFA."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-MMD5.1%2B2%2C3%2C1%2B3_1%2B2%2C4%2C2%2B4"
+  },
+  {
+   "id": "King-MMD5.1+2,4,2,1+2",
+   "input": "MMD5.1+2,4,2,1+2",
+   "name": "Sol Naciente (MMD6a)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "1+2 throw break.",
+    "Opponent recovers in FDFL. Max Damage 93."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-MMD5.1%2B2%2C4%2C2%2C1%2B2"
+  },
+  {
+   "id": "King-MMD6.2,4,3,1,1+3_2,4,3,1,2+4",
+   "input": "MMD6.2,4,3,1,1+3/ MMD6.2,4,3,1,2+4",
+   "name": "Screwdriver (MMD7)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "-10d",
+   "counterHit": null,
+   "notes": [
+    "1 or 2 throw break, depending on King&#039;s input.",
+    "Opponent recovers in FUFA. Max Damage 116."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-MMD6.2%2C4%2C3%2C1%2C1%2B3_2%2C4%2C3%2C1%2C2%2B4"
+  },
+  {
+   "id": "King-PD.1+2,1+2",
+   "input": "PD.1+2,1+2",
+   "name": "Double Arm Face Buster (from PD)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "-14d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "2 throw break. (when legs lifted to the top)",
+    "Opponent recovers in FDFA."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-PD.1%2B2%2C1%2B2"
+  },
+  {
+   "id": "King-PD.1+2,3,4,1+2",
+   "input": "PD.1+2,3,4,1+2",
+   "name": "Boston Crab (from PD)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "1+2 throw break. (when legs lifted to the top)",
+    "Could use ki charge button for 1+2 input.",
+    "Opponent recovers in FDFL."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-PD.1%2B2%2C3%2C4%2C1%2B2"
+  },
+  {
+   "id": "King-qcb+1+2",
+   "input": "qcb+1+2",
+   "name": "Muscle Buster",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "-6d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Homing during heat",
+    "1+2 throw break",
+    "Side switch",
+    "King recovers in BT",
+    "Opponent recovers in FUFA."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-qcb%2B1%2B2"
+  },
+  {
+   "id": "King-qcb+1+3",
+   "input": "qcb+1+3",
+   "name": "Elevating Spine Cracker",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 14,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+51a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Tornado on hit",
+    "1 throw break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-qcb%2B1%2B3"
+  },
+  {
+   "id": "King-qcf+1",
+   "input": "qcf+1",
+   "name": "Pile Driver (PD)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-2/-7",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+8d",
+   "counterHit": null,
+   "notes": [
+    "1 throw break.",
+    "Opponent recovers in FUFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-qcf%2B1"
+  },
+  {
+   "id": "King-RAS1.1_2",
+   "input": "RAS1.1_2",
+   "name": "Backdrop (RAS2)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Cannot throw break.",
+    "Input with 2,1,1+2 for more damage.",
+    "Opponent recovers in FUFR."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-RAS1.1_2"
+  },
+  {
+   "id": "King-RAS2.1_2",
+   "input": "RAS2.1_2",
+   "name": "German Suplex (RAS3)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "1 or 2 throw break, depending on King&#039;s input.",
+    "Input with 3+4,1 or 3+4,2 for more damage.",
+    "Opponent recovers in FUFR."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-RAS2.1_2"
+  },
+  {
+   "id": "King-RAS3.1_2",
+   "input": "RAS3.1_2",
+   "name": "Power Bomb (RAS4)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Cannot throw break.",
+    "Input with 1,2,3+4 for more damage.",
+    "Opponent recovers in FUFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-RAS3.1_2"
+  },
+  {
+   "id": "King-RAS4.1",
+   "input": "RAS4.1",
+   "name": "Giant Swing (RAS5a)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 66,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "1 throw break. Side Switch.",
+    "Input with 2,1,3,4 for more damage.",
+    "On wall splat damage is 31.",
+    "Opponent recovers in FUFT. Max damage 97."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-RAS4.1"
+  },
+  {
+   "id": "King-RAS4.2",
+   "input": "RAS4.2",
+   "name": "Muscle Buster (RAS5b)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "2 throw break. Side Switch.",
+    "Input with 3,1,2,3+4,1+2 for more damage.",
+    "King recovers in backturn stance.",
+    "Opponent recovers in FUFA. Max damage 91."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-RAS4.2"
+  },
+  {
+   "id": "King-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Anger Of The Beast",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-R.df%2B1%2B2"
+  },
+  {
+   "id": "King-RightSide.2+4",
+   "input": "(Right side throw)",
+   "name": "Knee Crusher",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+21d",
+   "counterHit": null,
+   "notes": [
+    "2 throw break.",
+    "Any throw on standing opponent&#039;s right side.",
+    "Opponent recovers in FUFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-RightSide.2%2B4"
+  },
+  {
+   "id": "King-RSSB1.1_2",
+   "input": "RSSB1.1_2",
+   "name": "Cannonball Buster (RSSB2)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Cannot throw break.",
+    "Input with 2,2,1+2 for more damage.",
+    "Opponent recovers in FUFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-RSSB1.1_2"
+  },
+  {
+   "id": "King-RSSB2.1_2",
+   "input": "RSSB2.1_2",
+   "name": "Manhattan Drop (RSSB3)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "1 or 2 throw break, depending on King&#039;s input.",
+    "Input with 3+4,1 or 3+4,2 for more damage.",
+    "Opponent recovers in FDFA."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-RSSB2.1_2"
+  },
+  {
+   "id": "King-RSSB3.1_2",
+   "input": "RSSB3.1_2",
+   "name": "Victory Bomb (RSSB4)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Cannot throw break.",
+    "Input with 1,2,3+4,1+2 for more damage.",
+    "Opponent recovers in FUFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-RSSB3.1_2"
+  },
+  {
+   "id": "King-RSSB4.1",
+   "input": "RSSB4.1",
+   "name": "Giant Swing (RSSB5a)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 66,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "1 throw break. Side Switch.",
+    "Input with 2,1,3,4 for more damage.",
+    "Opponent recovers in FUFT. Max damage 94."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-RSSB4.1"
+  },
+  {
+   "id": "King-RSSB4.2",
+   "input": "RSSB4.2",
+   "name": "Muscle Buster (RSSB5b)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "2 throw break.",
+    "Input with 3,1,2,3+4,1+2 for more damage.",
+    "King recovers in backturn stance.",
+    "Opponent recovers in FUFA. Max damage 88."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-RSSB4.2"
+  },
+  {
+   "id": "King-SHH1.1,2,1+2",
+   "input": "SHH1.1,2,1+2",
+   "name": "S.T.F. (SHH2a)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "1 throw break. Side Switch.",
+    "Opponent recovers in FDFR. Max damage 50."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-SHH1.1%2C2%2C1%2B2"
+  },
+  {
+   "id": "King-SHH1.1+2,1,3",
+   "input": "SHH1.1+2,1,3",
+   "name": "Indian Death Lock (SHH2c)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "1+2 throw break.",
+    "Opponent recovers in FDFL."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-SHH1.1%2B2%2C1%2C3"
+  },
+  {
+   "id": "King-SHH1.2,1,1+3",
+   "input": "SHH1.2,1,1+3",
+   "name": "Scorpion Death Lock (SHH2b)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "2 throw break.",
+    "Opponent recovers in FDFR. Max damage 55."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-SHH1.2%2C1%2C1%2B3"
+  },
+  {
+   "id": "King-SHH2c.3,4,1+2,3+4",
+   "input": "SHH2c.3,4,1+2,3+4",
+   "name": "King&#039;s Bridge (SHH3ca)",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Cannot throw break.",
+    "Opponent recovers in FDFT. Max Damage 85."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-SHH2c.3%2C4%2C1%2B2%2C3%2B4"
+  },
+  {
+   "id": "King-ss2",
+   "input": "ss2",
+   "name": "Victory Palm",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+35a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-ss2"
+  },
+  {
+   "id": "King-ss2+4",
+   "input": "ss2+4",
+   "name": "Side Step to RSSB2 / RSSB1",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 13,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d / +1d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "2 throw break (except from behind).",
+    "i38 effective startup animation",
+    "RSSB2 from side/behind, RSSB1 from front, doesn&#039;t change to left/right/behind throw.",
+    "Opponent recovers in FUFT.",
+    "Cancel to r35 FC with b (cs1~35)."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-ss2%2B4"
+  },
+  {
+   "id": "King-ss2+4,b",
+   "input": "ss2+4,b/db",
+   "name": "Reverse Special Stretch Bomb (Cancel)",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Side Step that ducks high and covers long distance quickly, recovers in crouch.",
+    "Input by u/d,n,n+2+4,b/db."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-ss2%2B4%2Cb"
+  },
+  {
+   "id": "King-ss3+4",
+   "input": "ss3+4",
+   "name": "Deadly Boomerang",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 27,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Deals a lot of chip damage on block.",
+    "Tracks side steps.",
+    "In game frame data incorrectly shows that SSL 3+4 is i21"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-ss3%2B4"
+  },
+  {
+   "id": "King-u+1+2",
+   "input": "u+1+2",
+   "name": "Capital Punishment",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 35,
+   "block": {
+    "raw": "+2c",
+    "value": 2,
+    "crouch": true
+   },
+   "damage": 25,
+   "hit": "+22a",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Parryable by traditional punch parries"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-u%2B1%2B2"
+  },
+  {
+   "id": "King-u+1+2*",
+   "input": "u+1+2*",
+   "name": "Burning Knuckle",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 67,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+11d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Auto switch side if fly over opponent"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-u%2B1%2B2*"
+  },
+  {
+   "id": "King-ub+4",
+   "input": "ub+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+19a (+9)",
+   "counterHit": "+33a (+23)",
+   "notes": [
+    "Balcony Break",
+    "Knee",
+    "Jump in-place knee, stubby range"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-ub%2B4"
+  },
+  {
+   "id": "King-uf+1",
+   "input": "uf+1",
+   "name": "Water Parting Chop",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 20,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+36a (+27)",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-uf%2B1"
+  },
+  {
+   "id": "King-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Executioner Drop",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+19d(-7) / +17d(-13)",
+   "counterHit": null,
+   "notes": [
+    "1+2 throw break.",
+    "Hold b to throw backwards.",
+    "Damage becomes 15 on wall splat.",
+    "Opponent recovers in FUFT."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-uf%2B1%2B2"
+  },
+  {
+   "id": "King-uf+2",
+   "input": "uf+2",
+   "name": "High Elbow Drop",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 47,
+   "block": {
+    "raw": "-17d (-17)",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-7d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Elbow",
+    "u+2 to jump vertical (js9~), ub+2 to jump back (js9~)",
+    "Auto switch side if fly over opponent",
+    "Opponent forced crouching on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-uf%2B2"
+  },
+  {
+   "id": "King-uf+3",
+   "input": "uf+3",
+   "name": "Falling Heel Kick",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 22,
+   "block": {
+    "raw": "-10d",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "-1d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "King lands off-axis on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-uf%2B3"
+  },
+  {
+   "id": "King-uf+3+4",
+   "input": "uf+3+4",
+   "name": "Sole Crusher",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+25g",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break (airborne)",
+    "-7 on block and 9 chip damage (10 in Heat) after absorbing an attack in power crush state",
+    "Shifts to r29 JGR on hit",
+    "Cancel shift into JGR on hit at +22g with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-uf%2B3%2B4"
+  },
+  {
+   "id": "King-uf+4",
+   "input": "uf+4",
+   "name": "Jumping Knee Lift",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "[[King combos#Staples|+33a (+23)]]",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Recovers 2f faster on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-uf%2B4"
+  },
+  {
+   "id": "King-uf,n,4",
+   "input": "uf,n,4",
+   "name": "Delayed Rising Toe Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+32a (+22)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-uf%2Cn%2C4"
+  },
+  {
+   "id": "King-UT,1+2",
+   "input": "UT,1+2",
+   "name": "Armbar",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "1+2 throw break (Hold 1+2 up to frame 18).",
+    "Can also input at 3rd hit of Ultimate Punch.",
+    "Opponent recovers in FUFR."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-UT%2C1%2B2"
+  },
+  {
+   "id": "King-UT,1+2,1+2",
+   "input": "UT,1+2,1+2",
+   "name": "Arm Twist",
+   "parentId": "King-UT,1+2",
+   "hitLevels": "t,t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Cannot throw break.",
+    "Opponent recovers in FUFA."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-UT%2C1%2B2%2C1%2B2"
+  },
+  {
+   "id": "King-UT,2,1,2,1",
+   "input": "UT,2,1,2,1",
+   "name": "Ultimate Punch",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 46,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Could be any 1/2 combination (e.g. 1,1,1,1 / 1,2,2,1)",
+    "2 Combinations are 1F faster",
+    "Throw break the 1st/4th hit by input the opposite to King&#039;s 1st/4th button.",
+    "23F throw break window (1st)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-UT%2C2%2C1%2C2%2C1"
+  },
+  {
+   "id": "King-UT,3+4",
+   "input": "UT,3+4",
+   "name": "Leg Cross Hold",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 69,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "3+4 throw break.",
+    "Throw break window: input or hold 3+4 during frames 20-60",
+    "Can also input at 3rd hit of Ultimate Punch.",
+    "Opponent recovers in FUFR."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-UT%2C3%2B4"
+  },
+  {
+   "id": "King-UT,3+4,1+2",
+   "input": "UT,3+4&#58;1+2",
+   "name": "Stretch Combo",
+   "parentId": "King-UT,3+4",
+   "hitLevels": "t,t",
+   "lastHit": "t",
+   "startup": 69,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+1d",
+   "counterHit": null,
+   "notes": [
+    "Input 1+2 during frames 68-70 of Leg Cross Hold",
+    "Cannot throw break.",
+    "Opponent recovers in FDFL."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-UT%2C3%2B4%2C1%2B2"
+  },
+  {
+   "id": "King-WALL.f,hcf+1",
+   "input": "WALL.f,hcf+1",
+   "name": "Shining Torpedo",
+   "parentId": null,
+   "hitLevels": "t(w)",
+   "lastHit": "t(w)",
+   "startup": 10,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 135,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Cannot throw break. Also converts from RKO.",
+    "(f,hcf+1_2): Input all 6 directions of throw, press df for 1-3F, at most 1F of f followed by f+1 or f+2 for blue spark (+5 damage).",
+    "(f,f,F+2+4): Input n,f,F+2+4 within 6 frames after dash startup (f,n,f) to execute \"blue spark\" (+5 damage).",
+    "Opponent recovers in FUFR."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-WALL.f%2Chcf%2B1"
+  },
+  {
+   "id": "King-ws1",
+   "input": "ws1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+4s",
+   "counterHit": null,
+   "notes": [
+    "Acts like 11 frame attack.",
+    "Forces Standing on hit."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-ws1"
+  },
+  {
+   "id": "King-ws1+2",
+   "input": "ws1+2",
+   "name": "Snap Uppercut",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "[[King combos#Staples|+35a(+25)]]",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-ws1%2B2"
+  },
+  {
+   "id": "King-ws2",
+   "input": "ws2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+1s",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Forces Standing on hit."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-ws2"
+  },
+  {
+   "id": "King-ws2,2",
+   "input": "ws2,2",
+   "name": "Round Trip Chop",
+   "parentId": "King-ws2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+12g",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit with 9F delay",
+    "Combo from 1st CH with 16F delay",
+    "Recover 3F faster on hit(r30? t66?)",
+    "Transition to JGR on hit",
+    "Cancel to standing with B",
+    "Move can be delayed by 10F",
+    "Input can be delayed by 16F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-ws2%2C2"
+  },
+  {
+   "id": "King-ws3",
+   "input": "ws3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+22a(+12)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-ws3"
+  },
+  {
+   "id": "King-ws4",
+   "input": "ws4",
+   "name": "Toe Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/King_movelist#King-ws4"
+  }
+ ]
+}

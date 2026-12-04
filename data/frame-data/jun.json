@@ -1,0 +1,3489 @@
+{
+ "character": "Jun",
+ "slug": "jun",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Jun-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-1"
+  },
+  {
+   "id": "Jun-1,1",
+   "input": "1,1",
+   "name": "Suikei > Izumo Smash",
+   "parentId": "Jun-1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+8",
+   "counterHit": "[[Jun combos#Mini-combos|+13]]",
+   "notes": [
+    "Move can be delayed by 1f",
+    "Input can be delayed by 2f",
+    "Interrupt with i7 from 1st block",
+    "Transition to standing with B (t64 r28)",
+    "Restores 2 health and 2 recoverable on hit",
+    "Gain 6 Kazama Essence on normal hit and 5 on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-1%2C1"
+  },
+  {
+   "id": "Jun-1+2",
+   "input": "1+2",
+   "name": "Shunkei",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+28a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Heat Engager",
+    "Heat Dash +43d (+35)",
+    "Gain 10 Kazama Essence on Heat activation"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-1%2B2"
+  },
+  {
+   "id": "Jun-1,2",
+   "input": "1,2",
+   "name": "Spear Step",
+   "parentId": "Jun-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack with 2f delay",
+    "Combo from 1st hit with 2f delay",
+    "Transition to r16 SS with u_d (+1/-13, +10g/-4?)",
+    "r16 when attacking in SS stance",
+    "r30? when exiting SS stance"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-1%2C2"
+  },
+  {
+   "id": "Jun-1,2,2",
+   "input": "1,2,2",
+   "name": "Spear Step > Izumo Strike",
+   "parentId": "Jun-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+11",
+   "counterHit": "+20c",
+   "notes": [
+    "Homing",
+    "Combo from 2nd hit with 9F delay",
+    "Jails attack inputs with 1F delay (crouch assist bufferable)",
+    "Duckable",
+    "Restores 2 health on hit",
+    "Gain 6 Kazama Essence on normal hit and 5 on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-1%2C2%2C2"
+  },
+  {
+   "id": "Jun-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can&#039;t block for 5 seconds",
+    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
+    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Attacks taken will be CH for 5 seconds"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Jun-1,2,4",
+   "input": "1,2,4",
+   "name": "Spear Step > Spin Kick",
+   "parentId": "Jun-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+5",
+   "counterHit": "+15a (+6)",
+   "notes": [
+    "Balcony Break (airborne)",
+    "Wall Crush +17g on hit and 3 chip damage",
+    "Not a true combo on 2nd hit or CH (bug? breaks neutral guard)",
+    "Interrupt with i5 from 1st block",
+    "Input can be delayed 9f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-1%2C2%2C4"
+  },
+  {
+   "id": "Jun-1+3",
+   "input": "1+3",
+   "name": "Shiho Nage",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-1%2B3"
+  },
+  {
+   "id": "Jun-1,3",
+   "input": "1,3",
+   "name": "Suiren Leg Scythe",
+   "parentId": "Jun-1",
+   "hitLevels": "h,L",
+   "lastHit": "L",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+2",
+   "counterHit": "+6c",
+   "notes": [
+    "Combo from 1st CH with 2f delay",
+    "Interrupt with i5 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-1%2C3"
+  },
+  {
+   "id": "Jun-1+4",
+   "input": "1+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "SL,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-3 / -19",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "-3",
+   "counterHit": "+4",
+   "notes": [
+    "-19 from 1st block",
+    "CH advantage listed is for the 2nd hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-1%2B4"
+  },
+  {
+   "id": "Jun-1+4,2",
+   "input": "1+4,2",
+   "name": null,
+   "parentId": "Jun-1+4",
+   "hitLevels": "SL,h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+9",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH",
+    "Interrupt with i16 from 1st block",
+    "Move cannot be interrupted from 2nd block",
+    "Whiffs vs SS, SW from 1st block (SSR/SWR more consistent w/ big bodies)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-1%2B4%2C2"
+  },
+  {
+   "id": "Jun-1+4,2,4",
+   "input": "1+4,2,4",
+   "name": "White Heron Dance",
+   "parentId": "Jun-1+4,2",
+   "hitLevels": "SL,h,h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 46,
+   "hit": "+11a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 3rd CH",
+    "Interrupt with i4 from 3rd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-1%2B4%2C2%2C4"
+  },
+  {
+   "id": "Jun-1+4,2,d+4",
+   "input": "1+4,2,d+4",
+   "name": "White Heron Lower Dance",
+   "parentId": "Jun-1+4,2",
+   "hitLevels": "SL,h,h,L",
+   "lastHit": "L",
+   "startup": 14,
+   "block": {
+    "raw": "-23~-22",
+    "value": -22,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+27a",
+   "counterHit": null,
+   "notes": [
+    "Combo from 3rd CH",
+    "Interrupt with i4 from 3rd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-1%2B4%2C2%2Cd%2B4"
+  },
+  {
+   "id": "Jun-1+4,3",
+   "input": "1+4,3",
+   "name": null,
+   "parentId": "Jun-1+4",
+   "hitLevels": "SL,h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-11~-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+1~+2",
+   "counterHit": null,
+   "notes": [
+    "Combo from 2nd CH",
+    "Interrupt with i19 from 1st block",
+    "Interrupt with i3 from 2nd block",
+    "Whiffs vs SS, SW from 1st block (SSR/SWR more consistent w/ big bodies)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-1%2B4%2C3"
+  },
+  {
+   "id": "Jun-1+4,3,1",
+   "input": "1+4,3,1",
+   "name": "White Heron Sun Palm",
+   "parentId": "Jun-1+4,3",
+   "hitLevels": "SL,h,m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+17a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i12 from 3rd block",
+    "Whiffs vs SWL from 3rd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-1%2B4%2C3%2C1"
+  },
+  {
+   "id": "Jun-1+4,3,4",
+   "input": "1+4,3,4",
+   "name": "White Heron Moon Kick",
+   "parentId": "Jun-1+4,3",
+   "hitLevels": "SL,h,m,L",
+   "lastHit": "L",
+   "startup": 14,
+   "block": {
+    "raw": "-13~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+4c~+5c",
+   "counterHit": "+26a",
+   "notes": [
+    "Combo from 3rd CH",
+    "Interrupt with i4 from 3rd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-1%2B4%2C3%2C4"
+  },
+  {
+   "id": "Jun-2",
+   "input": "2",
+   "name": "Right Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-2"
+  },
+  {
+   "id": "Jun-2,1",
+   "input": "2,1",
+   "name": null,
+   "parentId": "Jun-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Combo from 1st hit with 9f delay",
+    "Interrupt with i1 from 1st block",
+    "Input can be delayed 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-2%2C1"
+  },
+  {
+   "id": "Jun-2,1,1+2",
+   "input": "2,1,1+2",
+   "name": "Byakuren Misogi",
+   "parentId": "Jun-2,1",
+   "hitLevels": "h,m,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+22cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Combo from 2nd CH with 9f delay",
+    "Interrupt with i6 from 2nd block",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-2%2C1%2C1%2B2"
+  },
+  {
+   "id": "Jun-2,1,4",
+   "input": "2,1,4",
+   "name": null,
+   "parentId": "Jun-2,1",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "Jail from 2nd block",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-2%2C1%2C4"
+  },
+  {
+   "id": "Jun-2,1,4,1",
+   "input": "2,1,4,1",
+   "name": "Byakuren Tsukinuki",
+   "parentId": "Jun-2,1,4",
+   "hitLevels": "h,m,m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 58,
+   "hit": "+10a (+1)",
+   "counterHit": "+42a (-5)",
+   "notes": [
+    "Balcony Break",
+    "Weapon (Projectile)",
+    "Combo from 3rd CH",
+    "Move can be delayed 10f",
+    "Interrupt with i10 from 1st block",
+    "Whiffs vs SWL from 1st block",
+    "9 chip damage on block",
+    "Deals 6 damage to self (4 recoverable)",
+    "Unparryable by traditional parries, Asuka, Nina, etc",
+    "Gain 10 Kazama Essence on normal hit and 7 on block or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-2%2C1%2C4%2C1"
+  },
+  {
+   "id": "Jun-2,1,4,3",
+   "input": "2,1,4,3",
+   "name": "Byakuren Tamasudare",
+   "parentId": "Jun-2,1,4",
+   "hitLevels": "h,m,m,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 49,
+   "hit": "+13a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 3rd CH with 5F delay",
+    "Interrupt with i5 from 1st block",
+    "Input can be delayed 10f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-2%2C1%2C4%2C3"
+  },
+  {
+   "id": "Jun-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "Cancel to r45 with b,b on frame 42",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O.",
+    "Gain 5 Kazama Essence on Heat Burst activation"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-2%2B3"
+  },
+  {
+   "id": "Jun-2+4",
+   "input": "2+4",
+   "name": "Katanuki",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break 1 or 2",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-2%2B4"
+  },
+  {
+   "id": "Jun-3",
+   "input": "3",
+   "name": "Shion",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-3"
+  },
+  {
+   "id": "Jun-3,1",
+   "input": "3,1",
+   "name": "Shion Kannagi",
+   "parentId": "Jun-3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+22cg",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Combo from 1st hit with 9F delay",
+    "Interrupt with i4 from 1st block",
+    "Forces tech back roll on hit",
+    "Move can be delayed by 6F",
+    "Input can be delayed by 9F",
+    "Gain 6 Kazama essence on normal hit and 5 on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-3%2C1"
+  },
+  {
+   "id": "Jun-3+4",
+   "input": "3+4",
+   "name": "Ryuuntsui - Misogi",
+   "parentId": null,
+   "hitLevels": "m,M,M",
+   "lastHit": "M",
+   "startup": 23,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+26a (+8)",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "3rd hit available only as combo from 2nd hit",
+    "Transition to r22 FC with D on whiff or block",
+    "Deals 12 damage to self (8 recoverable)",
+    "Gain 12 Kazama Essence on normal hit and 6 on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-3%2B4"
+  },
+  {
+   "id": "Jun-4",
+   "input": "4",
+   "name": "Magic Four",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+7",
+   "counterHit": "+32d",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-4"
+  },
+  {
+   "id": "Jun-b+1",
+   "input": "b+1",
+   "name": "Violet",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 29,
+   "block": {
+    "raw": "-10~-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 19,
+   "hit": "+6~+7",
+   "counterHit": "+0d",
+   "notes": [
+    "Cancel to r39 FC with D on frame 25",
+    "Transition to attack throw on CH, +22 damage, total 44",
+    "Opponent recovers FDFA on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-b%2B1"
+  },
+  {
+   "id": "Jun-b+1+2",
+   "input": "b+1+2",
+   "name": "Miare",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Enter SS r16 with u_d",
+    "r30 when blocking after SS",
+    "Cancel to r15 with DB",
+    "Stays in stance indefinitely",
+    "Restores 3 recoverable health and gain Kazama Essence with each pulse"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-b%2B1%2B2"
+  },
+  {
+   "id": "Jun-b+1+3",
+   "input": "b+1+3",
+   "name": "Attack Reversal",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Parries mid or high punches or kicks"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-b%2B1%2B3"
+  },
+  {
+   "id": "Jun-b+1+3,P",
+   "input": "b+1+3,P",
+   "name": null,
+   "parentId": "Jun-b+1+3",
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "-4d",
+   "counterHit": null,
+   "notes": [
+    "Opponent recovers FDFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-b%2B1%2B3%2CP"
+  },
+  {
+   "id": "Jun-b+2",
+   "input": "b+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-b%2B2"
+  },
+  {
+   "id": "Jun-b+2,1",
+   "input": "b+2,1",
+   "name": null,
+   "parentId": "Jun-b+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Combo from 1st hit with 15F delay",
+    "Interrupt with i4 from 1st block",
+    "Enter GEN +0 +11g r18 with F",
+    "Enter MIA +0 +11g r18 with B",
+    "Move can be delayed by 5F",
+    "Input can be delayed by 15F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-b%2B2%2C1"
+  },
+  {
+   "id": "Jun-b+2,1,1",
+   "input": "b+2,1,1",
+   "name": "Ryuen Saika Shikei",
+   "parentId": "Jun-b+2,1",
+   "hitLevels": "m,h,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+13a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 4f delay",
+    "Interrupt with i6 from 2nd block",
+    "Move can be delayed 14f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-b%2B2%2C1%2C1"
+  },
+  {
+   "id": "Jun-b+2,1,2",
+   "input": "b+2,1,2",
+   "name": "Ryuen Saika Renken",
+   "parentId": "Jun-b+2,1",
+   "hitLevels": "m,h,M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+30a (+15)",
+   "counterHit": "+69a (+53)",
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Projectile",
+    "Combo from 2nd CH with 6F delay",
+    "Interrupt with i4 from 2nd block",
+    "9 chip damage on block",
+    "Deals 12 damage to self (8 recoverable)",
+    "Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit",
+    "Move can be delayed by 14f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-b%2B2%2C1%2C2"
+  },
+  {
+   "id": "Jun-b+2,1,4",
+   "input": "b+2,1,4",
+   "name": "Ryuen Saika Renshuu",
+   "parentId": "Jun-b+2,1",
+   "hitLevels": "m,h,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-8~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+16cg",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 6f delay",
+    "Interrupt with i4 from 2nd block",
+    "Move can be delayed 14f",
+    "Forces tech back roll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-b%2B2%2C1%2C4"
+  },
+  {
+   "id": "Jun-b+2,2",
+   "input": "b+2,2",
+   "name": "Ryuen Magushi",
+   "parentId": "Jun-b+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 15F delay",
+    "Interrupt with i5 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-b%2B2%2C2"
+  },
+  {
+   "id": "Jun-b+3",
+   "input": "b+3",
+   "name": "Dragon Wheel Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-19~-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+22a (+12)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-b%2B3"
+  },
+  {
+   "id": "Jun-b+3,2",
+   "input": "b+3,2",
+   "name": "Ryuusha Renken",
+   "parentId": "Jun-b+3",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 57,
+   "hit": "+30a (+15)",
+   "counterHit": "+69a (+53)",
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Projectile",
+    "Airborne combo from 1st hit with 25F delay (+67a (+51))",
+    "Interrupt with i26 from 1st block",
+    "Whiffs vs SW from 1st block",
+    "Chip damage (8) on block",
+    "Deals 12 damage to self (8 recoverable)",
+    "Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-b%2B3%2C2"
+  },
+  {
+   "id": "Jun-b+3+4",
+   "input": "b+3+4",
+   "name": "Omoikane",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+9a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "-8 and 10 chip damage on block after attack absorption"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-b%2B3%2B4"
+  },
+  {
+   "id": "Jun-b+3,4",
+   "input": "b+3,4",
+   "name": "Dragon Wheel Leg Cutter",
+   "parentId": "Jun-b+3",
+   "hitLevels": "m,L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+0~+2",
+   "counterHit": "+3",
+   "notes": [
+    "Combo from 1st hit with 25F delay",
+    "Interrupt with i26 from 1st block",
+    "Links to db+4 extensions",
+    "Transition in r28 FC with D",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-b%2B3%2C4"
+  },
+  {
+   "id": "Jun-b+4",
+   "input": "b+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-b%2B4"
+  },
+  {
+   "id": "Jun-b+4,2",
+   "input": "b+4,2",
+   "name": "Shirabyoushi",
+   "parentId": "Jun-b+4",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+12g",
+   "counterHit": "+28a (+18)",
+   "notes": [
+    "Combo from 1st hit with 8f delay",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-b%2B4%2C2"
+  },
+  {
+   "id": "Jun-Back throw",
+   "input": "Back throw",
+   "name": "Twisted Limbs",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+7d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable",
+    "Side switch"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-Back%20throw"
+  },
+  {
+   "id": "Jun-(Back to wall).b,b,UB",
+   "input": "(Back to wall).b,b,UB",
+   "name": "Wall Jump Attack",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 39,
+   "block": {
+    "raw": "+4c~+6c",
+    "value": 6,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "+22a",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-(Back%20to%20wall).b%2Cb%2CUB"
+  },
+  {
+   "id": "Jun-d+1+2",
+   "input": "d+1+2",
+   "name": "Kamudo-no-Tsurugi",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 26,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+72a (+56)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Chip damage (11) on block",
+    "Divine Aura: 12 chip damage on block",
+    "Divine Aura: +4 damage on hit (32)",
+    "Deals 12 damage to self (8 recoverable)",
+    "Unparryable (projectile)",
+    "Gain 8 Kazama Essence on normal hit and 6 on block or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-d%2B1%2B2"
+  },
+  {
+   "id": "Jun-d+2",
+   "input": "d+2",
+   "name": "Narumi",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-4c",
+    "value": -4,
+    "crouch": true
+   },
+   "damage": 18,
+   "hit": "+9c",
+   "counterHit": "+18a",
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-d%2B2"
+  },
+  {
+   "id": "Jun-d+3+4",
+   "input": "d+3+4",
+   "name": "Double Lift Kicks",
+   "parentId": null,
+   "hitLevels": "l,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+30a (+20)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH",
+    "Jail from 1st attack",
+    "-25 if 1st hit is blocked"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-d%2B3%2B4"
+  },
+  {
+   "id": "Jun-d+4",
+   "input": "d+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 15,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "-1c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-d%2B4"
+  },
+  {
+   "id": "Jun-d+4,4",
+   "input": "d+4,4",
+   "name": "Suminagashi",
+   "parentId": "Jun-d+4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+13a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH",
+    "Interrupt with i6 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-d%2B4%2C4"
+  },
+  {
+   "id": "Jun-db+1",
+   "input": "db+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-db%2B1"
+  },
+  {
+   "id": "Jun-db+1,1",
+   "input": "db+1,1",
+   "name": null,
+   "parentId": "Jun-db+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-db%2B1%2C1"
+  },
+  {
+   "id": "Jun-db+1,1,1+2",
+   "input": "db+1,1,1+2",
+   "name": "Hourai&#039;s Dance",
+   "parentId": "Jun-db+1,1",
+   "hitLevels": "m,m,m,m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+21a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 1st block with 2F delay",
+    "Combo from 1st hit with 2F delay",
+    "Restores 4 health and 4 recoverable",
+    "Unparryable",
+    "Gain 10 Kazama Essence on normal hit and 7 on airborne hit",
+    "Move cannot be delayed",
+    "Input can be delayed by 2F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-db%2B1%2C1%2C1%2B2"
+  },
+  {
+   "id": "Jun-db+2",
+   "input": "db+2",
+   "name": "Ayame",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 23,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+2",
+   "counterHit": "+14g",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-db%2B2"
+  },
+  {
+   "id": "Jun-db+3",
+   "input": "db+3",
+   "name": "Leg Scythe",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+2",
+   "counterHit": "+6c",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-db%2B3"
+  },
+  {
+   "id": "Jun-db+4",
+   "input": "db+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 22,
+   "block": {
+    "raw": "-11~-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+0~+2",
+   "counterHit": "+3~+5",
+   "notes": [
+    "Transition to r28 FC with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-db%2B4"
+  },
+  {
+   "id": "Jun-db+4,1+4",
+   "input": "db+4,1+4",
+   "name": "Kariashi Hakuro",
+   "parentId": "Jun-db+4",
+   "hitLevels": "L,sl,h",
+   "lastHit": "h",
+   "startup": 22,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "-3",
+   "counterHit": "+4",
+   "notes": [
+    "Combo from 1st CH with 8F delay",
+    "Airborne combo from 2nd or 3rd CH with 8F delay (+29a (+22))",
+    "Interrupt with i12 from any block",
+    "Links to 1+4 extensions",
+    "Alternate inputs:",
+    "db+4,4,n,1+4 (t124)",
+    "db+4,4,4,1+4 (t156)",
+    "Move cannot be delayed",
+    "Input can be delayed by 8F",
+    "CH advantage listed is for the last hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-db%2B4%2C1%2B4"
+  },
+  {
+   "id": "Jun-db+4,4",
+   "input": "db+4,4",
+   "name": null,
+   "parentId": "Jun-db+4",
+   "hitLevels": "L,L",
+   "lastHit": "L",
+   "startup": 22,
+   "block": {
+    "raw": "-7~-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+4~+6",
+   "counterHit": "+35a",
+   "notes": [
+    "Combo from 1st CH",
+    "Interrupt with i12 from 1st block",
+    "Slight mid evasion",
+    "Can be low parried from block or normal hit only",
+    "Transition to r28 FC with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-db%2B4%2C4"
+  },
+  {
+   "id": "Jun-db+4,4,4",
+   "input": "db+4,4,4",
+   "name": "Kariashi",
+   "parentId": "Jun-db+4,4",
+   "hitLevels": "L,L,L",
+   "lastHit": "L",
+   "startup": 22,
+   "block": {
+    "raw": "-7~-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 56,
+   "hit": "+4~+6",
+   "counterHit": "+35a",
+   "notes": [
+    "Airborne combo from 2nd CH (+24a (+17))",
+    "Transition to r28 FC with D",
+    "Interrupt with i12 from 2nd block",
+    "Can be low parried from block or normal hit only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-db%2B4%2C4%2C4"
+  },
+  {
+   "id": "Jun-df+1",
+   "input": "df+1",
+   "name": "Mid Check",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-df%2B1"
+  },
+  {
+   "id": "Jun-df+1,1",
+   "input": "df+1,1",
+   "name": "Habotan",
+   "parentId": "Jun-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+5",
+   "counterHit": "+13g",
+   "notes": [
+    "Combo from 1st hit",
+    "Interrupt with i5 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-df%2B1%2C1"
+  },
+  {
+   "id": "Jun-df+1,2",
+   "input": "df+1,2",
+   "name": "Aya Stitch",
+   "parentId": "Jun-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+6",
+   "counterHit": "+11",
+   "notes": [
+    "Combo from 1st hit with 1F delay",
+    "Interrupt with i4 from 1st block",
+    "Move cannot be delayed",
+    "Input can be delayed by 1F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-df%2B1%2C2"
+  },
+  {
+   "id": "Jun-df+2",
+   "input": "df+2",
+   "name": "Mizuho",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+29a (+19)",
+   "counterHit": null,
+   "notes": [
+    "Launches crouching opponent",
+    "Increased tracking when f2,1+2&#039;s input is buffered late"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-df%2B2"
+  },
+  {
+   "id": "Jun-df+2,1+2",
+   "input": "df+2,1+2",
+   "name": "Ame-no-Murakumo",
+   "parentId": "Jun-df+2",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+38a (+28)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Chip damage (4) on block",
+    "First hit does 8dmg, 20dmg total",
+    "Deals 24 damage to self (16 recoverable)",
+    "Available only on hit or block",
+    "Gain 10 Kazama Essence on normal hit and 7 on block or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-df%2B2%2C1%2B2"
+  },
+  {
+   "id": "Jun-df+2+3",
+   "input": "df+2+3",
+   "name": "White Mountain",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-6d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2",
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-df%2B2%2B3"
+  },
+  {
+   "id": "Jun-df+3",
+   "input": "df+3",
+   "name": "Kazakiri",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+19a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-df%2B3"
+  },
+  {
+   "id": "Jun-df+3+4",
+   "input": "df+3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-df%2B3%2B4"
+  },
+  {
+   "id": "Jun-df+3+4,1",
+   "input": "df+3+4,1",
+   "name": "Heavenly Sun Palm",
+   "parentId": "Jun-df+3+4",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "+17a (+10)",
+   "counterHit": null,
+   "notes": [
+    "Interrupt with i12 from 1st block",
+    "Whiffs vs SWL from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-df%2B3%2B4%2C1"
+  },
+  {
+   "id": "Jun-df+3+4,4",
+   "input": "df+3+4,4",
+   "name": "Heavenly Moon Kick",
+   "parentId": "Jun-df+3+4",
+   "hitLevels": "m,L",
+   "lastHit": "L",
+   "startup": 24,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+4c",
+   "counterHit": "+26a",
+   "notes": [
+    "Combo from 1st CH",
+    "Interrupt with i4 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-df%2B3%2B4%2C4"
+  },
+  {
+   "id": "Jun-df+4",
+   "input": "df+4",
+   "name": "Katabami",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+48a (+17)",
+   "counterHit": "+52a",
+   "notes": [
+    "Tornado",
+    "Balcony Break (airborne)",
+    "Crumple stun launcher (+52a) on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-df%2B4"
+  },
+  {
+   "id": "Jun-f+1",
+   "input": "f+1",
+   "name": "Izumo Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+9",
+   "counterHit": "+14",
+   "notes": [
+    "Restores 2 health and 2 recoverable on hit",
+    "Recover to standing with B (t48 r28)",
+    "Gain 6 Kazama Essence on normal hit and 5 on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-f%2B1"
+  },
+  {
+   "id": "Jun-f+1+2",
+   "input": "f+1+2",
+   "name": "Inner Peace",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "+2",
+    "value": 2,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+26g",
+   "counterHit": "+23",
+   "notes": [
+    "Balcony Break (airborne)",
+    "Transition to r20 MIA on hit only",
+    "Deals 5 recoverable damage",
+    "Cannot cause a K.O.",
+    "Deals 6 damage to self (4 recoverable)",
+    "Power up in Heat (ps5~12)",
+    "Unparryable",
+    "Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-f%2B1%2B2"
+  },
+  {
+   "id": "Jun-f+2",
+   "input": "f+2",
+   "name": "Demon Slayer",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+33a (+23)",
+   "counterHit": null,
+   "notes": [
+    "Cancel to r26 FC with D",
+    "Increased tracking when f2,1+2&#039;s input is buffered late"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-f%2B2"
+  },
+  {
+   "id": "Jun-f+2,1+2",
+   "input": "f+2,1+2",
+   "name": "Ame-no-Habakiri",
+   "parentId": "Jun-f+2",
+   "hitLevels": "M,M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+32a (+17)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +42a (+27)",
+    "Balcony Break",
+    "Jail from 1st attack",
+    "Chip damage (8) on block",
+    "Deals 18 damage to self (12 recoverable)",
+    "Available only on hit or block",
+    "Gain 16 Kazama Essence on Heat activation",
+    "Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-f%2B2%2C1%2B2"
+  },
+  {
+   "id": "Jun-f+2+3",
+   "input": "f+2+3",
+   "name": "Wheel Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 28,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+25a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Punch sabaki",
+    "Crumple stun launcher (+51a) on parry effect"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-f%2B2%2B3"
+  },
+  {
+   "id": "Jun-f+3",
+   "input": "f+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Enter SS -16 +14g r21 with u_d",
+    "r21 when attacking after SS",
+    "r35 when blocking after SS"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-f%2B3"
+  },
+  {
+   "id": "Jun-f+3,2",
+   "input": "f+3,2",
+   "name": "Kanbashira > Izumo Strike",
+   "parentId": "Jun-f+3",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+11",
+   "counterHit": "+20c",
+   "notes": [
+    "Homing",
+    "Combo from 1st hit with 10F delay",
+    "Interrupt with i5 from 1st block",
+    "Move can be delayed by 5F",
+    "Input can be delayed by 10F",
+    "Restores 2 health on hit",
+    "Gain 6 Kazama Essence on normal hit and 5 on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-f%2B3%2C2"
+  },
+  {
+   "id": "Jun-f+3+4",
+   "input": "f+3+4",
+   "name": "Genjitsu",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to r18 FC with D",
+    "Stance moves can be delayed by 24F",
+    "Parries low punches or kicks",
+    "Parries throws"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-f%2B3%2B4"
+  },
+  {
+   "id": "Jun-f+3,4",
+   "input": "f+3,4",
+   "name": "Double Kanbashira",
+   "parentId": "Jun-f+3",
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 16,
+   "block": {
+    "raw": "-13~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+28a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit with 10F delay",
+    "Interrupt with i5 from 1st block",
+    "Move can be delayed by 5F",
+    "Input can be delayed by 10F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-f%2B3%2C4"
+  },
+  {
+   "id": "Jun-f+4",
+   "input": "f+4",
+   "name": "Getsukankyaku",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 19,
+   "block": {
+    "raw": "+3~+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+13~+15",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Homing"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-f%2B4"
+  },
+  {
+   "id": "Jun-FC.db+1+2",
+   "input": "FC.db+1+2",
+   "name": "Falling Rain",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 14,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+56a (+28)",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2",
+    "Opponent can tech roll to reduce the landing damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-FC.db%2B1%2B2"
+  },
+  {
+   "id": "Jun-FC.df+1",
+   "input": "FC.df+1",
+   "name": "Divine Exile - Earth",
+   "parentId": null,
+   "hitLevels": "sl,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+26a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Deals 18 damage to self (12 recoverable)",
+    "2nd hit available only on hit or block",
+    "Recovery listed is for the 1st hit, t74 both hits",
+    "Gain 10 Kazama Essence on normal hit and 7 on block or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-FC.df%2B1"
+  },
+  {
+   "id": "Jun-FC.df+2",
+   "input": "FC.df+2",
+   "name": "Grace",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+0",
+   "counterHit": "+14",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-FC.df%2B2"
+  },
+  {
+   "id": "Jun-FC.df+3",
+   "input": "FC.df+3",
+   "name": "Kanamegaeshi",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 21,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+0c",
+   "counterHit": null,
+   "notes": [
+    "Clean hit +10a, 15 damage",
+    "Opponent recovers FDFA on CL"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-FC.df%2B3"
+  },
+  {
+   "id": "Jun-f,F+1+2",
+   "input": "f,F+1+2",
+   "name": "Tokkei - Misogi",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+23a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Transition to +9, +26a (+16) GEN with F",
+    "Transition to +9, +26a (+16) MIA with B",
+    "20?f hitstop on hit",
+    "6 chip damage on block",
+    "Deals 6 damage to self (4 recoverable)",
+    "Non-limb attack, unparryable by Asuka, Nina, etc",
+    "Gain 8 Kazama Essence on normal hit and 6 on block or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-f%2CF%2B1%2B2"
+  },
+  {
+   "id": "Jun-f,F+2",
+   "input": "f,F+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Transition to GEN +1 +16g r18 with F on frame 21 with 10F delay",
+    "Transition to MIA +1 +16g r18 with B on frame 21 with 10F delay"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-f%2CF%2B2"
+  },
+  {
+   "id": "Jun-f,F+2,2",
+   "input": "f,F+2,2",
+   "name": "Suiei Ura Saika",
+   "parentId": "Jun-f,F+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+8a",
+   "counterHit": "+53a",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Elbow",
+    "Combo from 1st hit with 8f delay",
+    "Interrupt with i1 from 1st block",
+    "+7F crumple stun on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-f%2CF%2B2%2C2"
+  },
+  {
+   "id": "Jun-f,F+2,3",
+   "input": "f,F+2,3",
+   "name": "Suiei Kagetsu",
+   "parentId": "Jun-f,F+2",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-8~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+29a (+14)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 8f delay",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-f%2CF%2B2%2C3"
+  },
+  {
+   "id": "Jun-f,F+3",
+   "input": "f,F+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break (airborne)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-f%2CF%2B3"
+  },
+  {
+   "id": "Jun-f,F+3,3+4",
+   "input": "f,F+3,3+4",
+   "name": "Yukimiguruma",
+   "parentId": "Jun-f,F+3",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+14a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "7 chip damage on block",
+    "Interrupt with i11 from 1st block",
+    "Interrupt with i5 from 1st hit",
+    "Whiffs vs SSR from 1st block",
+    "+14d on BT hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-f%2CF%2B3%2C3%2B4"
+  },
+  {
+   "id": "Jun-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Ame-no-Uzume",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "+3~+7",
+    "value": 7,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+14a (+5)",
+   "counterHit": "+46d (-1)",
+   "notes": [
+    "Balcony Break",
+    "8 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Jun-GEN.1",
+   "input": "GEN.1",
+   "name": "Rurikoukai",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+3c",
+   "counterHit": "+26a",
+   "notes": [
+    "Has good left sidestep tracking"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-GEN.1"
+  },
+  {
+   "id": "Jun-GEN.2",
+   "input": "GEN.2",
+   "name": "Kazama Style Spirit",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 16,
+   "block": {
+    "raw": "-13~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Transition to attack throw on front standing or airborne hit",
+    "Deals 12 damage to self (8 recoverable)",
+    "Frame advantage is -9 if an attack is absorbed",
+    "Chip damage on block if an attack is absorbed",
+    "+10a (+1) and Balcony Break on BT hit",
+    "Gain 8 Kazama Essence on normal hit or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-GEN.2"
+  },
+  {
+   "id": "Jun-GEN.3",
+   "input": "GEN.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-4c~-1c",
+    "value": -1,
+    "crouch": true
+   },
+   "damage": 14,
+   "hit": "+4c~+7c",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-GEN.3"
+  },
+  {
+   "id": "Jun-GEN.3,2",
+   "input": "GEN.3,2",
+   "name": "Getsuun Renken",
+   "parentId": "Jun-GEN.3",
+   "hitLevels": "M,M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+33a (+18)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 8f delay",
+    "Move cannot be interrupted",
+    "Deals 12 damage to self (8 recoverable)",
+    "Unparryable",
+    "Move can be delayed by 10F",
+    "Gain 8 Kazama Essence on normal hit and 6 on block or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-GEN.3%2C2"
+  },
+  {
+   "id": "Jun-GEN.4",
+   "input": "GEN.4",
+   "name": "Nichiun",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 26,
+   "block": {
+    "raw": "+4~+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+26a (+17)",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-GEN.4"
+  },
+  {
+   "id": "Jun-Gen.P (Low)",
+   "input": "GEN.P (Low)",
+   "name": "Amaterasu",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Restores 14 health and 14 recoverable",
+    "Opponent recovers FDFA",
+    "Gain 20 Kazama Essence"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-Gen.P%20(Low)"
+  },
+  {
+   "id": "Jun-GEN.P (Throw)",
+   "input": "GEN.P (Throw)",
+   "name": "Throw Reversal",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Restores 8 health and 8 recoverable",
+    "Opponent recovers FUFA (sideways)",
+    "Gain 20 Kazama Essence"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-GEN.P%20(Throw)"
+  },
+  {
+   "id": "Jun-H.2+3",
+   "input": "H.2+3",
+   "name": "Yomotsu Ooyumi",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-6~+37g",
+    "value": 37,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+21a~+64a (-5~+38)",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Balcony Break",
+    "Restores 32 recoverable on hit (16 on block)",
+    "10 chip damage on block",
+    "Gain 8 Kazama Essence on normal hit and 6 on block or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-H.2%2B3"
+  },
+  {
+   "id": "Jun-H.f+1+2,P",
+   "input": "H.f+1+2,P",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": "+40g",
+   "counterHit": null,
+   "notes": [
+    "Sabaki, parries mid or high punches or kicks",
+    "Consumes 240F of remaining Heat time"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-H.f%2B1%2B2%2CP"
+  },
+  {
+   "id": "Jun-hFC.3+4",
+   "input": "hFC.3+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+5c",
+   "counterHit": null,
+   "notes": [
+    "Transition to r24 FC with D",
+    "Can be done from Crouch Level 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-hFC.3%2B4"
+  },
+  {
+   "id": "Jun-hFC.3+4,3",
+   "input": "hFC.3+4,3",
+   "name": "Twin Cloud Kicks",
+   "parentId": "Jun-hFC.3+4",
+   "hitLevels": "m,m,m,m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "+0~+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+15a",
+   "counterHit": null,
+   "notes": [
+    "Transition to r24 FC with D",
+    "Interrupt with i11 from 1st block",
+    "Whiffs vs SS, SW from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-hFC.3%2B4%2C3"
+  },
+  {
+   "id": "Jun-H.GEN.1,1+2",
+   "input": "H.GEN.1,1+2",
+   "name": "Yomotsu Mihashira",
+   "parentId": null,
+   "hitLevels": "L,M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 58,
+   "hit": "+25a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Reversal Break",
+    "Balcony Break",
+    "Jail from 1st block",
+    "Airborne combo from 1st hit",
+    "Has good left sidestep tracking",
+    "Restores 6 recoverable (3 on block)",
+    "5 chip damage on block",
+    "Consumes 600F of remaining Heat time",
+    "Gain 5 Kazama Essence on normal hit, airborne hit or block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-H.GEN.1%2C1%2B2"
+  },
+  {
+   "id": "Jun-IZU.1",
+   "input": "IZU.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 7,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Enter GEN -6, +5 r18 with F",
+    "Enter MIA -6, +5 r18 with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-IZU.1"
+  },
+  {
+   "id": "Jun-IZU.1,1",
+   "input": "IZU.1,1",
+   "name": "Haraede Kannagi",
+   "parentId": "Jun-IZU.1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+22d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Combo from 1st hit with 6f delay",
+    "Interrupt with i4 from 1st block",
+    "Restores 1 health on hit",
+    "Restores 1 additional recoverable on hit",
+    "Non-limb attack, unparryable by Asuka, Nina, etc",
+    "Gain 6 Kazama Essence on normal hit and 5 on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-IZU.1%2C1"
+  },
+  {
+   "id": "Jun-IZU.1+2",
+   "input": "IZU.1+2",
+   "name": "Mihikarioroshi",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 21,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+19a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Frame advantage is -6c if an attack is absorbed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-IZU.1%2B2"
+  },
+  {
+   "id": "Jun-IZU.1,2",
+   "input": "IZU.1,2",
+   "name": "Haraede Musubi",
+   "parentId": "Jun-IZU.1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+6a",
+   "counterHit": "+15a",
+   "notes": [
+    "Spike",
+    "Combo from 1st hit with 5F delay",
+    "Interrupt with i5 from 1st block",
+    "Move can be delayed by 6F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-IZU.1%2C2"
+  },
+  {
+   "id": "Jun-IZU.1+3",
+   "input": "IZU.1+3",
+   "name": "Tsukuyomi",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 14,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2",
+    "Restores 8 life and 12 recoverable",
+    "Gain 8 Kazama Essence on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-IZU.1%2B3"
+  },
+  {
+   "id": "Jun-IZU.2",
+   "input": "IZU.2",
+   "name": "Setsurinbu - Misogi",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 23,
+   "block": {
+    "raw": "-13~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+34a (+24)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Chip damage (9) on block",
+    "Deals 12 damage to self (8 recoverable)",
+    "Unparryable",
+    "Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-IZU.2"
+  },
+  {
+   "id": "Jun-IZU.3",
+   "input": "IZU.3",
+   "name": "Zuiun Renkyaku",
+   "parentId": null,
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+12a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +36a (+26)",
+    "Balcony Break",
+    "Jail from 1st attack",
+    "Gain 10 Kazama Essence on Heat activation"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-IZU.3"
+  },
+  {
+   "id": "Jun-IZU.4",
+   "input": "IZU.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 19,
+   "block": {
+    "raw": "-37",
+    "value": -37,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-1c",
+   "counterHit": "+23a",
+   "notes": [
+    "Stagger low"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-IZU.4"
+  },
+  {
+   "id": "Jun-IZU.4,1",
+   "input": "IZU.4,1",
+   "name": "Wakeikazuchi - Misogi",
+   "parentId": "Jun-IZU.4",
+   "hitLevels": "L,M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-14~-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 31,
+   "hit": "+14a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "2nd hit only available as combo from 1st hit",
+    "DA: +9 damage on hit (30)",
+    "Deals 18 damage to self (12 recoverable)",
+    "Unparryable",
+    "Gain 20 Kazama Essence on normal or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-IZU.4%2C1"
+  },
+  {
+   "id": "Jun-IZU.f+1+2",
+   "input": "IZU.f+1+2",
+   "name": "Dianthus Garden",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+5",
+   "counterHit": "+25",
+   "notes": [
+    "Homing",
+    "Balcony Break (airborne)",
+    "Only i15 or faster attacks guaranteed on CH",
+    "Jab evasion",
+    "Gain 6 Kazama Essence on normal hit and 5 on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-IZU.f%2B1%2B2"
+  },
+  {
+   "id": "Jun-Left throw",
+   "input": "Left throw",
+   "name": "Cloud Taste",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-Left%20throw"
+  },
+  {
+   "id": "Jun-MIA.1",
+   "input": "MIA.1",
+   "name": "Ame-no-Sakahoko",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 24,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+72a (+56)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "12 Chip damage on block",
+    "Deals 9 damage to self (8 recoverable)",
+    "Unparryable",
+    "Gain 8 Kazama Essence on normal hit and 6 on block or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-MIA.1"
+  },
+  {
+   "id": "Jun-MIA.1+2",
+   "input": "MIA.1+2",
+   "name": "Yakumodachi",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+11g",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Strong Aerial Tailspin",
+    "Balcony Break on airborne hit",
+    "Transitions to IZU on hit or block",
+    "Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-MIA.1%2B2"
+  },
+  {
+   "id": "Jun-MIA.2",
+   "input": "MIA.2",
+   "name": "Ame-no-Nuboko",
+   "parentId": null,
+   "hitLevels": "sm",
+   "lastHit": "sm",
+   "startup": 16,
+   "block": {
+    "raw": "-20",
+    "value": -20,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+26a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "DA: Range increases to 4.0",
+    "Deals 8 (DA:11) chip damage on block",
+    "Deals 6 damage to self (4 recoverable)",
+    "Unparryable",
+    "Gain 16 Kazama Essence on Heat activation",
+    "Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-MIA.2"
+  },
+  {
+   "id": "Jun-MIA.F",
+   "input": "MIA.F",
+   "name": "Genjitsu",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to r18 FC with D",
+    "Stance moves can be delayed by 24F",
+    "Parries low punches or kicks",
+    "Parries throws"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-MIA.F"
+  },
+  {
+   "id": "Jun-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Amatsu Izanami",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation and on hit",
+    "Restores recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-R.df%2B1%2B2"
+  },
+  {
+   "id": "Jun-Right throw",
+   "input": "Right throw",
+   "name": "Wind Wheel",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 2",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-Right%20throw"
+  },
+  {
+   "id": "Jun-SS.1+2",
+   "input": "SS.1+2",
+   "name": "Sankouchou",
+   "parentId": null,
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+7c",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Spike",
+    "Jail from 1st attack",
+    "Combo from 1st or 2nd hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-SS.1%2B2"
+  },
+  {
+   "id": "Jun-SS.2",
+   "input": "SS.2",
+   "name": "Kasanegasumi",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+14a (+5)",
+   "counterHit": "+34d (+26)",
+   "notes": [
+    "Balcony Break",
+    "Tornado",
+    "Restores 3 health and 3 recoverable on hit",
+    "Gain 6 Kazama Essence on normal hit and 5 on airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-SS.2"
+  },
+  {
+   "id": "Jun-SS.4",
+   "input": "SS.4",
+   "name": "Kagura",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+8c",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +67a (+50)",
+    "Spike",
+    "Gain 10 Kazama Essence on Heat activation"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-SS.4"
+  },
+  {
+   "id": "Jun-u+2",
+   "input": "u+2",
+   "name": "Izumo Strike",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 23,
+   "block": {
+    "raw": "+4",
+    "value": 4,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+11",
+   "counterHit": "+20c",
+   "notes": [
+    "Homing",
+    "Restores 2 health and 2 recoverable on hit",
+    "Gain 6 Kazama Essence on normal hit and 5 on airborne hit",
+    "Stance moves can be delayed by 15F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-u%2B2"
+  },
+  {
+   "id": "Jun-u+4",
+   "input": "u+4",
+   "name": "Chikura",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 22,
+   "block": {
+    "raw": "-3~-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+22a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-u%2B4"
+  },
+  {
+   "id": "Jun-ub+1+2",
+   "input": "ub+1+2",
+   "name": "Shinki",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 57,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+6a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-ub%2B1%2B2"
+  },
+  {
+   "id": "Jun-UB,b",
+   "input": "ub,b",
+   "name": "Back Handspring",
+   "parentId": null,
+   "hitLevels": "sp",
+   "lastHit": "sp",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-UB%2Cb"
+  },
+  {
+   "id": "Jun-uf+1",
+   "input": "uf+1",
+   "name": "Divine Exile - Heaven",
+   "parentId": null,
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+12a (+3)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 1st attack",
+    "Deals 12 damage to self (8 recoverable)",
+    "2nd hit available only on hit or block",
+    "Recovery listed is for the 1st hit",
+    "Gain 10 Kazama Essence on normal hit and 7 on block or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-uf%2B1"
+  },
+  {
+   "id": "Jun-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Riai",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-uf%2B1%2B2"
+  },
+  {
+   "id": "Jun-uf+2",
+   "input": "uf+2",
+   "name": "Totsuka-no-Tsurugi",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+30a (+15)",
+   "counterHit": "+69a (+53)",
+   "notes": [
+    "Tornado",
+    "9 chip damage on block",
+    "Deals 12 damage to self (8 recoverable)",
+    "Unparryable",
+    "Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-uf%2B2"
+  },
+  {
+   "id": "Jun-uf+3",
+   "input": "uf+3",
+   "name": "Iwato",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+5",
+   "counterHit": "+30a",
+   "notes": [
+    "Balcony Break (airborne)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-uf%2B3"
+  },
+  {
+   "id": "Jun-uf+3+4",
+   "input": "uf+3+4",
+   "name": "Saiuntsui",
+   "parentId": null,
+   "hitLevels": "m,M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-8~-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+18a",
+   "counterHit": null,
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-uf%2B3%2B4"
+  },
+  {
+   "id": "Jun-uf+4",
+   "input": "uf+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-20",
+    "value": -20,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-9s",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-uf%2B4"
+  },
+  {
+   "id": "Jun-uf+4,3",
+   "input": "uf+4,3",
+   "name": "Housenka - Misogi",
+   "parentId": "Jun-uf+4",
+   "hitLevels": "m,m,M",
+   "lastHit": "M",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+84a (+68)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit",
+    "Whiffs vs SSR, SWR from 1st block",
+    "Interrupt with i8 from 1st block",
+    "Transition to MIA on hit only",
+    "3rd hit available only as combo from 2nd hit",
+    "3rd hit deals 12 damage to self (8 recoverable)",
+    "Gain 5 Kazama Essence on normal hit or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-uf%2B4%2C3"
+  },
+  {
+   "id": "Jun-ws1",
+   "input": "ws1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-ws1"
+  },
+  {
+   "id": "Jun-ws1,1",
+   "input": "ws1,1",
+   "name": null,
+   "parentId": "Jun-ws1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Elbow",
+    "Combo from 1st hit with 4F delay",
+    "Move cannot be interrupted",
+    "Enter GEN +0 +11g r18 with F",
+    "Enter MIA +0 +11g r18 with B",
+    "Move cannot be delayed",
+    "Input can be delayed by 4F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-ws1%2C1"
+  },
+  {
+   "id": "Jun-ws1,1,1",
+   "input": "ws1,1,1",
+   "name": "Tenkan Saika Shikei",
+   "parentId": "Jun-ws1,1",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+13a (+4)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 4f delay",
+    "Interrupt with i6 from 2nd block",
+    "Move can be delayed by 14f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-ws1%2C1%2C1"
+  },
+  {
+   "id": "Jun-ws1,1,2",
+   "input": "ws1,1,2",
+   "name": "Tenkan Saika Renken",
+   "parentId": "Jun-ws1,1",
+   "hitLevels": "h,h,M",
+   "lastHit": "M",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+30a (+15)",
+   "counterHit": "+69a (+53)",
+   "notes": [
+    "Tornado",
+    "Combo from 2nd CH with 6f delay",
+    "Interrupt with i4 from 2nd block",
+    "Move can be delayed by 14f",
+    "8 chip damage on block",
+    "Deals recoverable self-damage when not in Heat",
+    "Unparryable",
+    "Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-ws1%2C1%2C2"
+  },
+  {
+   "id": "Jun-ws1,1,4",
+   "input": "ws1,1,4",
+   "name": "Tenkan Saika Renshuu",
+   "parentId": "Jun-ws1,1",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+16c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 2nd CH with 6f delay",
+    "Interrupt with i4 from 2nd block",
+    "Move can be delayed by 14f",
+    "+13d on BT hit",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-ws1%2C1%2C4"
+  },
+  {
+   "id": "Jun-ws1+2",
+   "input": "ws1+2",
+   "name": "Sudare Nagashi",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 21,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+5",
+   "counterHit": "+14 +63a",
+   "notes": [
+    "Elbow",
+    "Cancel to r39 FC with D on frame 20"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-ws1%2B2"
+  },
+  {
+   "id": "Jun-ws1,4",
+   "input": "ws1,4",
+   "name": null,
+   "parentId": "Jun-ws1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+0c",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st hit with 7F delay",
+    "Interrupt with i5 from 1st block",
+    "Move can be delayed 10f",
+    "Input can be delayed 12f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-ws1%2C4"
+  },
+  {
+   "id": "Jun-ws1,4,1+2",
+   "input": "ws1,4,1+2",
+   "name": "Tomoefuji",
+   "parentId": "Jun-ws1,4",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-20",
+    "value": -20,
+    "crouch": false
+   },
+   "damage": 58,
+   "hit": "+16a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Elbow",
+    "Combo from 2nd CH",
+    "Interrupt with i7 from 1st block",
+    "Whiffs vs SSL, SWL from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-ws1%2C4%2C1%2B2"
+  },
+  {
+   "id": "Jun-ws1,4,2",
+   "input": "ws1,4,2",
+   "name": "Tomoezakura",
+   "parentId": "Jun-ws1,4",
+   "hitLevels": "h,m,L",
+   "lastHit": "L",
+   "startup": 12,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+0c",
+   "counterHit": "+13a",
+   "notes": [
+    "Spike",
+    "Combo from 2nd CH",
+    "Interrupt with i5 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-ws1%2C4%2C2"
+  },
+  {
+   "id": "Jun-ws2",
+   "input": "ws2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+5",
+   "counterHit": "+32a",
+   "notes": [
+    "Hits grounded up-close only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-ws2"
+  },
+  {
+   "id": "Jun-ws2,1",
+   "input": "ws2,1",
+   "name": "Hyakkaou",
+   "parentId": "Jun-ws2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+19a (10)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st hit",
+    "Interrupt with i3 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-ws2%2C1"
+  },
+  {
+   "id": "Jun-ws3",
+   "input": "ws3",
+   "name": "Gioh",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 14,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+25a (+5)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-ws3"
+  },
+  {
+   "id": "Jun-ws3+4",
+   "input": "ws3+4",
+   "name": "Flowing Moon Scent",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-21",
+    "value": -21,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+38a (+28)",
+   "counterHit": null,
+   "notes": [
+    "Tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-ws3%2B4"
+  },
+  {
+   "id": "Jun-ws4",
+   "input": "ws4",
+   "name": "Ichikaku",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+18a (+11)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-ws4"
+  }
+ ]
+}

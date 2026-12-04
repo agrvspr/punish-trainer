@@ -1,0 +1,3886 @@
+{
+ "character": "Kunimitsu",
+ "slug": "kunimitsu",
+ "source": "https://wavu.wiki (CC0)",
+ "moves": [
+  {
+   "id": "Kunimitsu-1",
+   "input": "1",
+   "name": "Jab",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Recovers 2f faster on hit or block (t27 r17)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-1"
+  },
+  {
+   "id": "Kunimitsu-1,1",
+   "input": "1,1",
+   "name": "Memai Tsuki",
+   "parentId": "Kunimitsu-1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 2f delay",
+    "Interrupt with i2 from 1st block",
+    "Move can be delayed 2f",
+    "Enter KAT -7 +4 r26 with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-1%2C1"
+  },
+  {
+   "id": "Kunimitsu-1,1,1",
+   "input": "1,1,1",
+   "name": "Memai Tsuki > Ryu Enko",
+   "parentId": "Kunimitsu-1,1",
+   "hitLevels": "h,m,M",
+   "lastHit": "M",
+   "startup": 10,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+15a (-2)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 2nd CH with 9f delay",
+    "Interrupt with i10 from 2nd block",
+    "Input can be delayed 9f",
+    "Move cannot be delayed",
+    "Available on hit or block only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-1%2C1%2C1"
+  },
+  {
+   "id": "Kunimitsu-1,1,2",
+   "input": "1,1,2",
+   "name": "Memai Tsuki > Dark Clutch",
+   "parentId": "Kunimitsu-1,1",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 41,
+   "hit": "+14a (+5)",
+   "counterHit": "+46a (-1)",
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Combo from 2nd CH with 9f delay",
+    "Available on hit or block only",
+    "Interrupt with i8 from 2nd block",
+    "Whiffs vs SSR, SWR from 2nd block",
+    "Input can be delayed 9f",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-1%2C1%2C2"
+  },
+  {
+   "id": "Kunimitsu-1,1,4",
+   "input": "1,1,4",
+   "name": "Memai Tsuki > Pouncing Strike",
+   "parentId": "Kunimitsu-1,1",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+5a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Interrupt with i15 from 2nd block",
+    "Whiffs vs SS, SW from 2nd block",
+    "Input can be delayed 9f",
+    "Move cannot be delayed",
+    "Available on hit or block only",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-1%2C1%2C4"
+  },
+  {
+   "id": "Kunimitsu-1+2",
+   "input": "1+2",
+   "name": "Katon",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Actionable after 17f",
+    "Stance moves can be delayed by 18F",
+    "Transition to r22 BT with B",
+    "Transition to r14 SET with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-1%2B2"
+  },
+  {
+   "id": "Kunimitsu-1,2",
+   "input": "1,2",
+   "name": "Multi-palm Strike",
+   "parentId": "Kunimitsu-1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack with 2f delay",
+    "Move can be delayed 2f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-1%2C2"
+  },
+  {
+   "id": "Kunimitsu-1,2,2",
+   "input": "1,2,2",
+   "name": "Spinning Slash",
+   "parentId": "Kunimitsu-1,2",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Weapon",
+    "Combo from 1st hit",
+    "Move cannot be interrupted",
+    "Transition to BT with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-1%2C2%2C2"
+  },
+  {
+   "id": "Kunimitsu-1+2+3+4",
+   "input": "1+2+3+4",
+   "name": "Ki Charge",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Can&#039;t block for 5 seconds",
+    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
+    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Attacks taken will be CH for 5 seconds"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-1%2B2%2B3%2B4"
+  },
+  {
+   "id": "Kunimitsu-1,2,4",
+   "input": "1,2,4",
+   "name": "Flash Kick Combination",
+   "parentId": "Kunimitsu-1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+12d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Combo from 1st CH with 3F delay",
+    "Interrupt with i3 from 1st block",
+    "Hit vs BT +9d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-1%2C2%2C4"
+  },
+  {
+   "id": "Kunimitsu-1+3",
+   "input": "1+3",
+   "name": "Tamaki",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Throw break: 1 or 2",
+    "Opponent recovers in FUFL."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-1%2B3"
+  },
+  {
+   "id": "Kunimitsu-1+3+4",
+   "input": "1+3+4",
+   "name": "Taunt 1",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-1%2B3%2B4"
+  },
+  {
+   "id": "Kunimitsu-2",
+   "input": "2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-2"
+  },
+  {
+   "id": "Kunimitsu-2,2",
+   "input": "2,2",
+   "name": "Lotus Blade",
+   "parentId": "Kunimitsu-2",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Jail from 1st block with 5f delay",
+    "Combo from 1st hit with 5f delay",
+    "Transition to KAT -6 +5 r26 with 1+2",
+    "Input can be delayed 5f",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-2%2C2"
+  },
+  {
+   "id": "Kunimitsu-2,2,2",
+   "input": "2,2,2",
+   "name": "Shrouded Lotus Blade",
+   "parentId": "Kunimitsu-2,2",
+   "hitLevels": "h,m,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 2nd CH with 4f delay",
+    "Interrupt with i4 from 2nd block",
+    "Enter SET -4 +7 r27 with F",
+    "Input can be delayed 4f",
+    "Move is delayed 7f",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-2%2C2%2C2"
+  },
+  {
+   "id": "Kunimitsu-2,2,2,2",
+   "input": "2,2,2,2",
+   "name": null,
+   "parentId": "Kunimitsu-2,2,2",
+   "hitLevels": "h,m,h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 58,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Weapon",
+    "Jail from 3rd block with 5F delay",
+    "Combo from 2nd CH or 3rd hit with 5f delay",
+    "Input can be delayed 5f",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-2%2C2%2C2%2C2"
+  },
+  {
+   "id": "Kunimitsu-2,2,2,2,2",
+   "input": "2,2,2,2,2",
+   "name": "Shadow Lotus Blade",
+   "parentId": "Kunimitsu-2,2,2,2",
+   "hitLevels": "h,m,h,h,M",
+   "lastHit": "M",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 76,
+   "hit": "+19a (+2)",
+   "counterHit": "+33a (+23)",
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Move cannot be interrupted",
+    "Move cannot be delayed",
+    "Input can be delayed 7f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-2%2C2%2C2%2C2%2C2"
+  },
+  {
+   "id": "Kunimitsu-2+3",
+   "input": "2+3",
+   "name": "Heat Burst",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Heat Burst",
+    "Cancel to r45 with b,b on frame 42",
+    "2 chip damage on block",
+    "12 chip damage on hit",
+    "Only deals recoverable damage",
+    "Cannot cause a K.O."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-2%2B3"
+  },
+  {
+   "id": "Kunimitsu-2+3+4",
+   "input": "2+3+4",
+   "name": "Taunt 2",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-2%2B3%2B4"
+  },
+  {
+   "id": "Kunimitsu-2+4",
+   "input": "2+4",
+   "name": "Mizore",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "-3d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Homing",
+    "Throw break: 1 or 2",
+    "Side switch",
+    "Opponent recovers in FDFA."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-2%2B4"
+  },
+  {
+   "id": "Kunimitsu-3",
+   "input": "3",
+   "name": "Crescent Kick",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Homing",
+    "Balcony Break (airborne)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-3"
+  },
+  {
+   "id": "Kunimitsu-3+4",
+   "input": "3+4",
+   "name": "Growling Jewel",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 21,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+21a (+12)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-3%2B4"
+  },
+  {
+   "id": "Kunimitsu-3,4",
+   "input": "3,4",
+   "name": "Getsurin Renkyaku",
+   "parentId": "Kunimitsu-3",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+20a",
+   "counterHit": "+46a",
+   "notes": [
+    "Balcony Break (airborne)",
+    "Combo from 1st hit with 10f delay",
+    "Interrupt with i9 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block",
+    "Input can be delayed 10f",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-3%2C4"
+  },
+  {
+   "id": "Kunimitsu-4",
+   "input": "4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-4"
+  },
+  {
+   "id": "Kunimitsu-4,2",
+   "input": "4,2",
+   "name": "Kagenade Slash",
+   "parentId": "Kunimitsu-4",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 12,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Weapon",
+    "Transition to BT",
+    "Jail from 1st attack with 1F delay",
+    "Combo from 1st hit with 1F delay",
+    "Input can be delayed 1f",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-4%2C2"
+  },
+  {
+   "id": "Kunimitsu-(Airborne).ub+3+4",
+   "input": "(Airborne).ub+3+4",
+   "name": "Hiryu Falling Sakura",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 19,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Transitions to attack throw on front airborne hit",
+    "Does not transition on BT hit",
+    "Hit vs BT +36a (+26)",
+    "17 total scaled damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-(Airborne).ub%2B3%2B4"
+  },
+  {
+   "id": "Kunimitsu-b+1",
+   "input": "b+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+1",
+    "value": 1,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": "+12",
+   "notes": [
+    "Can continue into db+3 up to 3 times (at 13,15,16f respectively) after up to 3 b+1 hits."
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-b%2B1"
+  },
+  {
+   "id": "Kunimitsu-b+1,1",
+   "input": "b+1,1",
+   "name": null,
+   "parentId": "Kunimitsu-b+1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+6",
+   "counterHit": "+11",
+   "notes": [
+    "Combo from 1st hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-b%2B1%2C1"
+  },
+  {
+   "id": "Kunimitsu-b+1,1,1",
+   "input": "b+1,1,1",
+   "name": null,
+   "parentId": "Kunimitsu-b+1,1",
+   "hitLevels": "h,h,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "+6",
+   "counterHit": "+11",
+   "notes": [
+    "Combo from 1st hit",
+    "Combo from 2nd hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-b%2B1%2C1%2C1"
+  },
+  {
+   "id": "Kunimitsu-b+1,1,1,1",
+   "input": "b+1,1,1,1",
+   "name": null,
+   "parentId": "Kunimitsu-b+1,1,1",
+   "hitLevels": "h,h,h,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+6",
+   "counterHit": "+11",
+   "notes": [
+    "Combo from 3rd CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-b%2B1%2C1%2C1%2C1"
+  },
+  {
+   "id": "Kunimitsu-b+1,1,1,1,1",
+   "input": "b+1,1,1,1,1",
+   "name": null,
+   "parentId": "Kunimitsu-b+1,1,1,1",
+   "hitLevels": "h,h,h,h,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 53,
+   "hit": "+6",
+   "counterHit": "+11",
+   "notes": [
+    "Combo from 4th hit",
+    "Combo from 3rd CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-b%2B1%2C1%2C1%2C1%2C1"
+  },
+  {
+   "id": "Kunimitsu-b+1,1,1,1,1,1",
+   "input": "b+1,1,1,1,1,1",
+   "name": "Slap U Silly",
+   "parentId": "Kunimitsu-b+1,1,1,1,1",
+   "hitLevels": "h,h,h,h,h,h",
+   "lastHit": "h",
+   "startup": 17,
+   "block": {
+    "raw": "-72",
+    "value": -72,
+    "crouch": false
+   },
+   "damage": 69,
+   "hit": "-71",
+   "counterHit": "-66",
+   "notes": [
+    "Combo from 4th hit",
+    "Combo from 3rd CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-b%2B1%2C1%2C1%2C1%2C1%2C1"
+  },
+  {
+   "id": "Kunimitsu-b+1+2",
+   "input": "b+1+2",
+   "name": "Burning Petals",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 15,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "-3a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Transitions to attack throw on grounded hit automatically",
+    "Does not transition on BT hit",
+    "Hit vs BT +9"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-b%2B1%2B2"
+  },
+  {
+   "id": "Kunimitsu-b+1+3",
+   "input": "b+1+3",
+   "name": "Secret Flower",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 19,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+3a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Parry mid and high punches and kicks"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-b%2B1%2B3"
+  },
+  {
+   "id": "Kunimitsu-b+2",
+   "input": "b+2",
+   "name": "Hakkouen",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+5",
+   "counterHit": "+57",
+   "notes": [
+    "Balcony Break (airborne)",
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-b%2B2"
+  },
+  {
+   "id": "Kunimitsu-b+3",
+   "input": "b+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 21,
+   "block": {
+    "raw": "-10~-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+1c~+4c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-b%2B3"
+  },
+  {
+   "id": "Kunimitsu-b+3+4",
+   "input": "b+3+4",
+   "name": "Disengage",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Actionable after 20f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-b%2B3%2B4"
+  },
+  {
+   "id": "Kunimitsu-b+3,4",
+   "input": "b+3,4",
+   "name": "Kodama Flip",
+   "parentId": "Kunimitsu-b+3",
+   "hitLevels": "M,M",
+   "lastHit": "M",
+   "startup": 21,
+   "block": {
+    "raw": "-20",
+    "value": -20,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+9a (+2)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit",
+    "Move is delayed 1f",
+    "Steel pedal"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-b%2B3%2C4"
+  },
+  {
+   "id": "Kunimitsu-b+4",
+   "input": "b+4",
+   "name": "Tenrou",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-b%2B4"
+  },
+  {
+   "id": "Kunimitsu-b+4,3",
+   "input": "b+4,3",
+   "name": "Uratenrou",
+   "parentId": "Kunimitsu-b+4",
+   "hitLevels": "M,M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+25a (+10)",
+   "counterHit": "+34a (+24)",
+   "notes": [
+    "Tornado",
+    "Combo from 1st hit with 8f delay",
+    "Input can be delayed 8f",
+    "Move cannot be delayed",
+    "Steel pedal"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-b%2B4%2C3"
+  },
+  {
+   "id": "Kunimitsu-Back Throw",
+   "input": "Back Throw",
+   "name": "Yamikazan",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Unbreakable",
+    "Opponent recovers FDFT"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-Back%20Throw"
+  },
+  {
+   "id": "Kunimitsu-(Back to wall).b,b,UB",
+   "input": "(Back to wall).b,b,UB",
+   "name": "Wall Jump Attack",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 37,
+   "block": {
+    "raw": "-3c",
+    "value": -3,
+    "crouch": true
+   },
+   "damage": 21,
+   "hit": "+15a",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-(Back%20to%20wall).b%2Cb%2CUB"
+  },
+  {
+   "id": "Kunimitsu-BT.1",
+   "input": "BT.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-BT.1"
+  },
+  {
+   "id": "Kunimitsu-BT.1+2",
+   "input": "BT.1+2",
+   "name": "Lycoris Radiata",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 14,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-BT.1%2B2"
+  },
+  {
+   "id": "Kunimitsu-BT.1,2",
+   "input": "BT.1,2",
+   "name": "Aratama Slash",
+   "parentId": "Kunimitsu-BT.1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st hit with 8f delay",
+    "Input can be delayed 8f",
+    "Move can be delayed 4f",
+    "Interrupt with i5 from 1st block",
+    "Transition to KAT -8 +3 r28 with 1+2"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-BT.1%2C2"
+  },
+  {
+   "id": "Kunimitsu-BT.1,2,1",
+   "input": "BT.1,2,1",
+   "name": "Aratama Slash > Ryu Enko",
+   "parentId": "Kunimitsu-BT.1,2",
+   "hitLevels": "h,m,M",
+   "lastHit": "M",
+   "startup": 11,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+15a (-2)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Weapon",
+    "Available on hit or block only",
+    "Combo from 2nd hit CH with 10f delay",
+    "Interrupt with i10 from 2nd block",
+    "Whiffs vs SSR from 2nd block (Inconsistent w/ all body types)",
+    "Input can be delayed 10f",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-BT.1%2C2%2C1"
+  },
+  {
+   "id": "Kunimitsu-BT.1,2,2",
+   "input": "BT.1,2,2",
+   "name": "Aratama Slash > Dark Clutch",
+   "parentId": "Kunimitsu-BT.1,2",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 48,
+   "hit": "+14a (+5)",
+   "counterHit": "+46a (-1)",
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Available on hit or block only",
+    "Combo from 2nd hit CH with 10f delay",
+    "Interrupt with i8 from 2nd block",
+    "Input can be delayed 10f",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-BT.1%2C2%2C2"
+  },
+  {
+   "id": "Kunimitsu-BT.1,2,4",
+   "input": "BT.1,2,4",
+   "name": "Aratama Slash > Pouncing Strike",
+   "parentId": "Kunimitsu-BT.1,2",
+   "hitLevels": "h,m,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+5d",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Available on hit or block only",
+    "Interrupt with i15 from 2nd block",
+    "Whiffs vs SS, SW from 2nd block",
+    "Input can be delayed 10f",
+    "Move cannot be delayed",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-BT.1%2C2%2C4"
+  },
+  {
+   "id": "Kunimitsu-BT.1,3",
+   "input": "BT.1,3",
+   "name": "Aratama Kick",
+   "parentId": "Kunimitsu-BT.1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+2",
+   "counterHit": "+11",
+   "notes": [
+    "Knee",
+    "Combo from 1st hit with 8f delay",
+    "Interrupt with i6 from 1st block",
+    "Input can be delayed 8f",
+    "Move can be delayed 4f",
+    "Transition to SET -1 +6 +15 r19 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-BT.1%2C3"
+  },
+  {
+   "id": "Kunimitsu-BT.1+4",
+   "input": "BT.1+4",
+   "name": "Skybound Falling Sakura",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1+2",
+    "Opponent recovers in FDFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-BT.1%2B4"
+  },
+  {
+   "id": "Kunimitsu-BT.1,4",
+   "input": "BT.1,4",
+   "name": "Aratama Crusher",
+   "parentId": "Kunimitsu-BT.1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+15c",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Combo from 1st hit with 8f delay",
+    "Interrupt with i5 from 2nd block",
+    "Input can be delayed 8f",
+    "Move can be delayed 4f",
+    "Forces tech backroll on hit",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-BT.1%2C4"
+  },
+  {
+   "id": "Kunimitsu-BT.2",
+   "input": "BT.2",
+   "name": "Cross Strike",
+   "parentId": null,
+   "hitLevels": "h,t",
+   "lastHit": "t",
+   "startup": 19,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "-4d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Weapon",
+    "Transitions to attack throw on front standing hit",
+    "Hit vs BT/Side +5",
+    "Chip damage and +0 block advantage on successful attack absorption"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-BT.2"
+  },
+  {
+   "id": "Kunimitsu-BT.3",
+   "input": "BT.3",
+   "name": "Tobitengu",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+11d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-BT.3"
+  },
+  {
+   "id": "Kunimitsu-BT.3+4",
+   "input": "BT.3+4",
+   "name": "Secret Flower Ura",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 19,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+3a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Parry mid and high punches and kicks"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-BT.3%2B4"
+  },
+  {
+   "id": "Kunimitsu-BT.4",
+   "input": "BT.4",
+   "name": "Graceful Tail Whip",
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+35d",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Homing",
+    "Balcony Break",
+    "Transition to SET +6 +35d r31 with F",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-BT.4"
+  },
+  {
+   "id": "Kunimitsu-BT.d+2",
+   "input": "BT.d+2",
+   "name": "Sinking Thrust",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 17,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+4",
+   "counterHit": "+8d",
+   "notes": [
+    "Floor Break",
+    "Weapon",
+    "Transition to FC with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-BT.d%2B2"
+  },
+  {
+   "id": "Kunimitsu-BT.d+4",
+   "input": "BT.d+4",
+   "name": "Araremaki",
+   "parentId": null,
+   "hitLevels": "L,L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 28,
+   "hit": "+5c",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-BT.d%2B4"
+  },
+  {
+   "id": "Kunimitsu-BT.f+1+2",
+   "input": "BT.f+1+2",
+   "name": "Shadow Strike",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+54a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break (airborne)",
+    "Weapon",
+    "Hit vs BT +9a (+0)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-BT.f%2B1%2B2"
+  },
+  {
+   "id": "Kunimitsu-CH.SET.2",
+   "input": "CH.SET.2",
+   "name": "Souenzan",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": null,
+   "counterHit": "+55a (+48)",
+   "notes": [
+    "Weapon",
+    "Attack Throw",
+    "Instant tornado"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-CH.SET.2"
+  },
+  {
+   "id": "Kunimitsu-d+1",
+   "input": "d+1",
+   "name": "Sakumaishi",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 19,
+   "block": {
+    "raw": "+3c",
+    "value": 3,
+    "crouch": true
+   },
+   "damage": 23,
+   "hit": "+6c",
+   "counterHit": "+13c",
+   "notes": [
+    "Spike"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-d%2B1"
+  },
+  {
+   "id": "Kunimitsu-d+1+2",
+   "input": "d+1+2",
+   "name": "Seneizan",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 20,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+0",
+   "counterHit": "+15g",
+   "notes": [
+    "Weapon",
+    "Recovers 3f faster on hit (t50 r30)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-d%2B1%2B2"
+  },
+  {
+   "id": "Kunimitsu-d+2",
+   "input": "d+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+2c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Weapon",
+    "Does not floor break if string is continued"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-d%2B2"
+  },
+  {
+   "id": "Kunimitsu-d+2,1",
+   "input": "d+2,1",
+   "name": null,
+   "parentId": "Kunimitsu-d+2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "-1",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 1st CH",
+    "Input cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-d%2B2%2C1"
+  },
+  {
+   "id": "Kunimitsu-d+2,1,2",
+   "input": "d+2,1,2",
+   "name": null,
+   "parentId": "Kunimitsu-d+2,1",
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Jail from 1st block with 1f delay",
+    "Combo from 2nd hit with 1f delay",
+    "Input can be delayed 1f",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-d%2B2%2C1%2C2"
+  },
+  {
+   "id": "Kunimitsu-d+2,1,2,1+2",
+   "input": "d+2,1,2,1+2",
+   "name": "Amamikanameishi",
+   "parentId": "Kunimitsu-d+2,1,2",
+   "hitLevels": "m,m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+7a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Jail from 1st block",
+    "Combo from 3rd CH",
+    "Hitstop 20f on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-d%2B2%2C1%2C2%2C1%2B2"
+  },
+  {
+   "id": "Kunimitsu-d+3",
+   "input": "d+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "-3",
+   "counterHit": null,
+   "notes": [
+    "-3c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-d%2B3"
+  },
+  {
+   "id": "Kunimitsu-d+3+4",
+   "input": "d+3+4",
+   "name": "Blazing Fire Lilies",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 20,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+12a (-5)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "On successful attack absorption shift to Wrathful Bloom:",
+    "Reversal Break",
+    "-9 on block",
+    "8 chip damage on block",
+    "Two additional mid hits (i9~12 i7~10)",
+    "28 damage in total"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-d%2B3%2B4"
+  },
+  {
+   "id": "Kunimitsu-d+3,4",
+   "input": "d+3,4",
+   "name": null,
+   "parentId": "Kunimitsu-d+3",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+0",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st CH with 7f delay",
+    "Interrupt with i3 from 1st block",
+    "Input can be delayed 7f",
+    "Move can be delayed 6f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-d%2B3%2C4"
+  },
+  {
+   "id": "Kunimitsu-d+3,4,1",
+   "input": "d+3,4,1",
+   "name": "Rinbu Kick > Savage Kunai Throw",
+   "parentId": "Kunimitsu-d+3,4",
+   "hitLevels": "L,h,sm,t",
+   "lastHit": "t",
+   "startup": 16,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 61,
+   "hit": "-4d",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 2nd hit with 1f delay",
+    "Combo from 1st CH",
+    "Interrupt with i6 from 2nd block",
+    "Input can be delayed 1f",
+    "Move cannot be delayed",
+    "Recovers 11f faster on block (t115 r38)",
+    "Transitions to attack throw automatically on hit",
+    "15 scaled damage on attack throw",
+    "Shift to Piercing Kunai Throw with F (Side switch on hit)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-d%2B3%2C4%2C1"
+  },
+  {
+   "id": "Kunimitsu-db+2",
+   "input": "db+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 16,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-db%2B2"
+  },
+  {
+   "id": "Kunimitsu-db+2,4",
+   "input": "db+2,4",
+   "name": null,
+   "parentId": "Kunimitsu-db+2",
+   "hitLevels": "M,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Combo from 1st hit with 7f delay",
+    "Input can be delayed 7f",
+    "Move can be delayed 6f",
+    "Interrupt with i3 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-db%2B2%2C4"
+  },
+  {
+   "id": "Kunimitsu-db+2,4,2",
+   "input": "db+2,4,2",
+   "name": "Kousa Renbu",
+   "parentId": "Kunimitsu-db+2,4",
+   "hitLevels": "M,m,M",
+   "lastHit": "M",
+   "startup": 16,
+   "block": {
+    "raw": "-8c",
+    "value": -8,
+    "crouch": true
+   },
+   "damage": 48,
+   "hit": "+15a",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Input can be delayed 1f",
+    "Move cannot be delayed",
+    "Interrupt with i17 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-db%2B2%2C4%2C2"
+  },
+  {
+   "id": "Kunimitsu-db+3",
+   "input": "db+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 18,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "-14",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-db%2B3"
+  },
+  {
+   "id": "Kunimitsu-db+3,3",
+   "input": "db+3,3",
+   "name": null,
+   "parentId": "Kunimitsu-db+3",
+   "hitLevels": "l,l",
+   "lastHit": "l",
+   "startup": 18,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "-7",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st attack"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-db%2B3%2C3"
+  },
+  {
+   "id": "Kunimitsu-db+3,3,3",
+   "input": "db+3,3,3",
+   "name": null,
+   "parentId": "Kunimitsu-db+3,3",
+   "hitLevels": "l,l,l",
+   "lastHit": "l",
+   "startup": 18,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "-7",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 2nd CH",
+    "Interrupt with i13 from 2nd block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-db%2B3%2C3%2C3"
+  },
+  {
+   "id": "Kunimitsu-db+3,3,3,3",
+   "input": "db+3,3,3,3",
+   "name": null,
+   "parentId": "Kunimitsu-db+3,3,3",
+   "hitLevels": "l,l,l,l",
+   "lastHit": "l",
+   "startup": 18,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 27,
+   "hit": "-7",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 3rd CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-db%2B3%2C3%2C3%2C3"
+  },
+  {
+   "id": "Kunimitsu-db+3,3,3,3,3",
+   "input": "db+3,3,3,3,3",
+   "name": null,
+   "parentId": "Kunimitsu-db+3,3,3,3",
+   "hitLevels": "l,l,l,l,l",
+   "lastHit": "l",
+   "startup": 18,
+   "block": {
+    "raw": "-19",
+    "value": -19,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "-7",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 4th CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-db%2B3%2C3%2C3%2C3%2C3"
+  },
+  {
+   "id": "Kunimitsu-db+3,3,3,3,3,3",
+   "input": "db+3,3,3,3,3,3",
+   "name": "Manji Spin Low Kicks",
+   "parentId": "Kunimitsu-db+3,3,3,3,3",
+   "hitLevels": "l,l,l,l,l,l",
+   "lastHit": "l",
+   "startup": 18,
+   "block": {
+    "raw": "-47",
+    "value": -47,
+    "crouch": false
+   },
+   "damage": 37,
+   "hit": "-35",
+   "counterHit": null,
+   "notes": [
+    "Jail from 1st block",
+    "Combo from 5th CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-db%2B3%2C3%2C3%2C3%2C3%2C3"
+  },
+  {
+   "id": "Kunimitsu-db+3,3,3,3,3,4",
+   "input": "db+3,3,3,3,3,4",
+   "name": "Manji Spin Low Kicks Front Kick",
+   "parentId": "Kunimitsu-db+3,3,3,3,3",
+   "hitLevels": "l,l,l,l,l,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 47,
+   "hit": "+23a (+13)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Same animation as ws4",
+    "Can be performed following any number of db+3 lows except the first and last"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-db%2B3%2C3%2C3%2C3%2C3%2C4"
+  },
+  {
+   "id": "Kunimitsu-db+4",
+   "input": "db+4",
+   "name": "Yamashiro Kuzushi",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+0",
+   "counterHit": "+8",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-db%2B4"
+  },
+  {
+   "id": "Kunimitsu-df+1",
+   "input": "df+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-df%2B1"
+  },
+  {
+   "id": "Kunimitsu-df+1,2",
+   "input": "df+1,2",
+   "name": null,
+   "parentId": "Kunimitsu-df+1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st CH with 7f delay",
+    "Input can be delayed 9f",
+    "Move can be delayed 8f",
+    "Move cannot be interrupted"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-df%2B1%2C2"
+  },
+  {
+   "id": "Kunimitsu-df+1,2,2",
+   "input": "df+1,2,2",
+   "name": "Unmuzan > Oboro Engetsu",
+   "parentId": "Kunimitsu-df+1,2",
+   "hitLevels": "m,m,M",
+   "lastHit": "M",
+   "startup": 13,
+   "block": {
+    "raw": "-14c",
+    "value": -14,
+    "crouch": true
+   },
+   "damage": 42,
+   "hit": "+8a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Combo from 2nd hit with 1f delay",
+    "Input can be delayed 1f",
+    "Move cannot be delayed",
+    "Interrupt with i2 from 2nd block",
+    "Combo from 1st CH",
+    "Chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-df%2B1%2C2%2C2"
+  },
+  {
+   "id": "Kunimitsu-df+1,3",
+   "input": "df+1,3",
+   "name": "Muten Cannon",
+   "parentId": "Kunimitsu-df+1",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+5",
+   "counterHit": "+44a (+34)",
+   "notes": [
+    "Tornado",
+    "Combo from 1st Ch with 4f delay",
+    "Input can be delayed 9f",
+    "Move can be delayed 8f",
+    "Interrupt with i3 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-df%2B1%2C3"
+  },
+  {
+   "id": "Kunimitsu-df+2",
+   "input": "df+2",
+   "name": "Rising Moon Slash",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 15,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+30a (+20)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Can launch crouching opponent",
+    "Recovers 5f faster on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-df%2B2"
+  },
+  {
+   "id": "Kunimitsu-df+3",
+   "input": "df+3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+2",
+   "counterHit": "+4",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-df%2B3"
+  },
+  {
+   "id": "Kunimitsu-df+3,2",
+   "input": "df+3,2",
+   "name": "Ice Cleaver",
+   "parentId": "Kunimitsu-df+3",
+   "hitLevels": "m,L",
+   "lastHit": "L",
+   "startup": 17,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+1c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Weapon",
+    "Combo from 1st CH",
+    "Cancel to FC -13 -5 -3 r34 with D",
+    "Interrupt with i6 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-df%2B3%2C2"
+  },
+  {
+   "id": "Kunimitsu-df+3+4",
+   "input": "df+3+4",
+   "name": "Falling Hail",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-2",
+    "value": -2,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Transition to BT",
+    "Can hit grounded when off-axis",
+    "High evasion at frame 5?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-df%2B3%2B4"
+  },
+  {
+   "id": "Kunimitsu-df+4",
+   "input": "df+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-df%2B4"
+  },
+  {
+   "id": "Kunimitsu-f+1+2",
+   "input": "f+1+2",
+   "name": "Gozuryu",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+9a (+0)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +45a (+35)",
+    "Balcony Break",
+    "Weapon",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-f%2B1%2B2"
+  },
+  {
+   "id": "Kunimitsu-f+1+4",
+   "input": "f+1+4",
+   "name": "Manji Rana",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 11,
+   "block": {
+    "raw": "-3 BT",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1",
+    "Side switch",
+    "Kunimitsu and the opponent recover in BT on break",
+    "Opponent recovers in FUFA",
+    "SET.1+4: i15 (t43 r28)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-f%2B1%2B4"
+  },
+  {
+   "id": "Kunimitsu-f+2",
+   "input": "f+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+2",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-f%2B2"
+  },
+  {
+   "id": "Kunimitsu-f+2,3",
+   "input": "f+2,3",
+   "name": "Phoenix Tail",
+   "parentId": "Kunimitsu-f+2",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 13,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+20a (+11)",
+   "counterHit": null,
+   "notes": [
+    "Combo from 1st hit with 8f delay",
+    "Input can be delayed 8f",
+    "Move can be delayed 3f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-f%2B2%2C3"
+  },
+  {
+   "id": "Kunimitsu-f+3",
+   "input": "f+3",
+   "name": "Setsunagake",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Transition to r16 FC with D",
+    "Cancel to r25 with B (can block mids or highs on frame 12~)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-f%2B3"
+  },
+  {
+   "id": "Kunimitsu-f+3+4",
+   "input": "f+3+4",
+   "name": "Whirling Snapdragon",
+   "parentId": null,
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 15,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+23a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "BT transition is -11"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-f%2B3%2B4"
+  },
+  {
+   "id": "Kunimitsu-f+4",
+   "input": "f+4",
+   "name": "Kusabiyuki",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "-1",
+   "counterHit": "+7",
+   "notes": [
+    "Knee",
+    "Enter SET +3 +7 +15 r19 with F"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-f%2B4"
+  },
+  {
+   "id": "Kunimitsu-f,d,df+2",
+   "input": "f,d,df+2",
+   "name": "Tensho Kaisen",
+   "parentId": null,
+   "hitLevels": "M,h",
+   "lastHit": "h",
+   "startup": 14,
+   "block": {
+    "raw": "-17~-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 36,
+   "hit": "+73a (+57)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "2nd hit available only as combo from 1st hit",
+    "Bufferable",
+    "29 total scaled damage",
+    "3 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-f%2Cd%2Cdf%2B2"
+  },
+  {
+   "id": "Kunimitsu-f,F+2",
+   "input": "f,F+2",
+   "name": "Climbing Shadow",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 19,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "+19a (+2)",
+   "counterHit": "+33a (+22)",
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-f%2CF%2B2"
+  },
+  {
+   "id": "Kunimitsu-f,F+4",
+   "input": "f,F+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 9,
+   "block": {
+    "raw": "-17~-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "-1~+1",
+   "counterHit": null,
+   "notes": [
+    "Knee"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-f%2CF%2B4"
+  },
+  {
+   "id": "Kunimitsu-f,F+4,2",
+   "input": "f,F+4,2",
+   "name": "Raging Blizzard",
+   "parentId": "Kunimitsu-f,F+4",
+   "hitLevels": "m,h",
+   "lastHit": "h",
+   "startup": 9,
+   "block": {
+    "raw": "-17~-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+10c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Weapon",
+    "Jail from 1st attack with 1f delay",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-f%2CF%2B4%2C2"
+  },
+  {
+   "id": "Kunimitsu-f,f,F+2",
+   "input": "f,f,F+2",
+   "name": "Sword Smash",
+   "parentId": null,
+   "hitLevels": "h,t",
+   "lastHit": "t",
+   "startup": 15,
+   "block": {
+    "raw": "+6",
+    "value": 6,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)",
+    "Weapon",
+    "Transitions to attack throw on front standing hit",
+    "4 chip damage on block",
+    "Side switch on hit",
+    "Hit vs Side +15a",
+    "Hit vs BT +15a (+6)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-f%2Cf%2CF%2B2"
+  },
+  {
+   "id": "Kunimitsu-f,f,F+3",
+   "input": "f,f,F+3",
+   "name": "Kuga",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "+3~+7",
+    "value": 7,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+18c",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Hit vs BT +15d",
+    "Forces tech backroll on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-f%2Cf%2CF%2B3"
+  },
+  {
+   "id": "Kunimitsu-H.2+3",
+   "input": "H.2+3",
+   "name": "Flame Riot: Lunar Mirror",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 14,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 50,
+   "hit": "-5d",
+   "counterHit": null,
+   "notes": [
+    "Heat Smash",
+    "Reversal Break",
+    "Balcony Break",
+    "Transition to attack throw on hit",
+    "10 chip damage on block",
+    "High evasion at frame 6?"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-H.2%2B3"
+  },
+  {
+   "id": "Kunimitsu-H.db+1+2",
+   "input": "H.db+1+2",
+   "name": "Flame Dance: Waxing Moon",
+   "parentId": null,
+   "hitLevels": "M,M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+59a (+43)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Instant Tornado on normal hit",
+    "Consumes 600F of remaining Heat Time",
+    "5 chip damage on block",
+    "Steel pedal"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-H.db%2B1%2B2"
+  },
+  {
+   "id": "Kunimitsu-hFC.1",
+   "input": "hFC.1",
+   "name": "Crouch Jab",
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 10,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 5,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Transition to standing r24 with f at frame 25",
+    "+6c on crouching hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-hFC.1"
+  },
+  {
+   "id": "Kunimitsu-hFC.1+2",
+   "input": "hFC.1+2",
+   "name": "Yakouga",
+   "parentId": null,
+   "hitLevels": "l,sm",
+   "lastHit": "sm",
+   "startup": 18,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 23,
+   "hit": "+5 BT",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Can hit grounded when off-axis",
+    "Transition to BT on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-hFC.1%2B2"
+  },
+  {
+   "id": "Kunimitsu-hFC.2",
+   "input": "hFC.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "sl",
+   "lastHit": "sl",
+   "startup": 11,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+7",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-hFC.2"
+  },
+  {
+   "id": "Kunimitsu-hFC.3",
+   "input": "hFC.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 16,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 10,
+   "hit": "-6",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-hFC.3"
+  },
+  {
+   "id": "Kunimitsu-hFC.4",
+   "input": "hFC.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 12,
+   "block": {
+    "raw": "-15",
+    "value": -15,
+    "crouch": false
+   },
+   "damage": 6,
+   "hit": "-4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-hFC.4"
+  },
+  {
+   "id": "Kunimitsu-H.KAT.d+1+2",
+   "input": "H.KAT.d+1+2",
+   "name": "Flame Dance: Waning Moon",
+   "parentId": null,
+   "hitLevels": "L,m,m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "+23a (+5)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Consumes 600F of remaining Heat Time",
+    "6 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-H.KAT.d%2B1%2B2"
+  },
+  {
+   "id": "Kunimitsu-H.u+1+2",
+   "input": "H.u+1+2",
+   "name": "Flame Dance: Izayoi Moon",
+   "parentId": null,
+   "hitLevels": "m,m,m",
+   "lastHit": "m",
+   "startup": 16,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "+25a (+1)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Consumes 240F of remaining Heat Time",
+    "7 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-H.u%2B1%2B2"
+  },
+  {
+   "id": "Kunimitsu-KAT.1",
+   "input": "KAT.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 11,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [
+    "Has good left sidestep tracking"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-KAT.1"
+  },
+  {
+   "id": "Kunimitsu-KAT.1+2",
+   "input": "KAT.1+2",
+   "name": "Fire Blossom Breath",
+   "parentId": null,
+   "hitLevels": "h!",
+   "lastHit": "h!",
+   "startup": 24,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 20,
+   "hit": "+0d~+12d",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-KAT.1%2B2"
+  },
+  {
+   "id": "Kunimitsu-KAT.1,2",
+   "input": "KAT.1,2",
+   "name": "Severing Snow",
+   "parentId": "Kunimitsu-KAT.1",
+   "hitLevels": "h,m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 32,
+   "hit": "+9g",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit with 11f delay",
+    "Interrupt with i3 from 1st block",
+    "Input can be delayed 11f",
+    "Move can be delayed 7f",
+    "Cancel to FC -14 -3 r31 with D on frame 12 (cs7~)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-KAT.1%2C2"
+  },
+  {
+   "id": "Kunimitsu-KAT.2",
+   "input": "KAT.2",
+   "name": "Veil of Night",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 23,
+   "block": {
+    "raw": "+5",
+    "value": 5,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+20d",
+   "counterHit": "+80a (+60)",
+   "notes": [
+    "Spike",
+    "Weapon",
+    "Transition to FC with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-KAT.2"
+  },
+  {
+   "id": "Kunimitsu-KAT.3",
+   "input": "KAT.3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-12~-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+2c~+9c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Evasive, can go over mids and some highs"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-KAT.3"
+  },
+  {
+   "id": "Kunimitsu-KAT.3,2",
+   "input": "KAT.3,2",
+   "name": "Leaping Moon Blade",
+   "parentId": "Kunimitsu-KAT.3",
+   "hitLevels": "M,M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+34a (+24)",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st hit with 3f delay",
+    "Interrupt with i9 from 1st block",
+    "Whiffs vs SSR or SWR from 1st block (inconsistent)",
+    "Input can be delayed 3f",
+    "Move cannot be delayed",
+    "Steel pedal"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-KAT.3%2C2"
+  },
+  {
+   "id": "Kunimitsu-KAT.4",
+   "input": "KAT.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 22,
+   "block": {
+    "raw": "-16~-10",
+    "value": -10,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "-2~+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-KAT.4"
+  },
+  {
+   "id": "Kunimitsu-KAT.4,2",
+   "input": "KAT.4,2",
+   "name": "Moonlight Assassin",
+   "parentId": "Kunimitsu-KAT.4",
+   "hitLevels": "L,h",
+   "lastHit": "h",
+   "startup": 22,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+15a (+6)",
+   "counterHit": null,
+   "notes": [
+    "Strong Aerial Tailspin",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st CH with 2f delay",
+    "Interrupt with i11 from 1st block",
+    "Whiffs vs SSL from 1st block",
+    "Input can be delayed 2f",
+    "Move cannot be delayed"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-KAT.4%2C2"
+  },
+  {
+   "id": "Kunimitsu-KAT.U",
+   "input": "KAT.U",
+   "name": "Cumulonimbi",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Kunimitsu teleports upwards and lands in place"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-KAT.U"
+  },
+  {
+   "id": "Kunimitsu-Left Throw",
+   "input": "Left Throw",
+   "name": "Avalanche",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "-2d",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1",
+    "Opponent recovers FUFA"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-Left%20Throw"
+  },
+  {
+   "id": "Kunimitsu-MUS.2",
+   "input": "MUS.2",
+   "name": "Sasabi Barai",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 25,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+21d",
+   "counterHit": "+39a",
+   "notes": [
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-MUS.2"
+  },
+  {
+   "id": "Kunimitsu-MUS.3+4",
+   "input": "MUS.3+4",
+   "name": "Sasabi Tobikage",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Initial uf+3+4 jump takes 35f",
+    "Evasive jump, can side switch"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-MUS.3%2B4"
+  },
+  {
+   "id": "Kunimitsu-MUS.4",
+   "input": "MUS.4",
+   "name": "Sasabi Kujiki",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 30,
+   "hit": "-8a",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Massive pushback, difficult to punish without walls"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-MUS.4"
+  },
+  {
+   "id": "Kunimitsu-qcf+1",
+   "input": "qcf+1",
+   "name": "Savage Kunai Throw",
+   "parentId": null,
+   "hitLevels": "sm,t",
+   "lastHit": "t",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "-4d",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Bufferable",
+    "Block advantage is always -13",
+    "Transitions to attack throw on hit",
+    "25 total scaled damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-qcf%2B1"
+  },
+  {
+   "id": "Kunimitsu-qcf+1+2",
+   "input": "qcf+1+2",
+   "name": "Ensa Sogetsu",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 20,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+6a",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Weapon",
+    "Bufferable",
+    "5 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-qcf%2B1%2B2"
+  },
+  {
+   "id": "Kunimitsu-qcf+1,F",
+   "input": "qcf+1,F",
+   "name": "Piercing Kunai Throw",
+   "parentId": null,
+   "hitLevels": "sm,t",
+   "lastHit": "t",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 38,
+   "hit": "-4d",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Bufferable",
+    "Block advantage is always -13",
+    "Transitions to attack throw on hit",
+    "25 total scaled damage",
+    "Available on hit only",
+    "Side switch on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-qcf%2B1%2CF"
+  },
+  {
+   "id": "Kunimitsu-qcf+2",
+   "input": "qcf+2",
+   "name": "Oboro Engetsu",
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 13,
+   "block": {
+    "raw": "-12c",
+    "value": -12,
+    "crouch": true
+   },
+   "damage": 24,
+   "hit": "+8a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break",
+    "Spike",
+    "Weapon",
+    "Bufferable",
+    "2 chip damage on block",
+    "Hit vs BT +3d"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-qcf%2B2"
+  },
+  {
+   "id": "Kunimitsu-R.df+1+2",
+   "input": "R.df+1+2",
+   "name": "Nine-Tailed Razing Lily",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 20,
+   "block": {
+    "raw": "-18",
+    "value": -18,
+    "crouch": false
+   },
+   "damage": 55,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Rage Art",
+    "Removes Recoverable Health",
+    "Reversal Break",
+    "Damage increases with lower health, maximum 82",
+    "Freezes match timer on activation and on hit",
+    "Restores recoverable health on hit",
+    "Transition to attack throw on hit",
+    "Consumes Rage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-R.df%2B1%2B2"
+  },
+  {
+   "id": "Kunimitsu-Right Throw",
+   "input": "Right Throw",
+   "name": "Tornado",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": null,
+   "block": {
+    "raw": "-3",
+    "value": -3,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 2",
+    "Randomly side switches",
+    "Opponent recovers FDFT or FDFR on side switch"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-Right%20Throw"
+  },
+  {
+   "id": "Kunimitsu-SET.1",
+   "input": "SET.1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-1",
+    "value": -1,
+    "crouch": false
+   },
+   "damage": 8,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Elbow"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-SET.1"
+  },
+  {
+   "id": "Kunimitsu-SET.1+2",
+   "input": "SET.1+2",
+   "name": "Twin Crescent Slash",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+22a (+12)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +45a (+35)",
+    "Balcony Break",
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-SET.1%2B2"
+  },
+  {
+   "id": "Kunimitsu-SET.1,2",
+   "input": "SET.1,2",
+   "name": "Gekka Renzan",
+   "parentId": "Kunimitsu-SET.1",
+   "hitLevels": "h,h",
+   "lastHit": "h",
+   "startup": 10,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+8",
+   "counterHit": null,
+   "notes": [
+    "Weapon",
+    "Combo from 1st hit with 12f delay",
+    "Jail from 1st attack with 3f delay",
+    "Input can be delayed 12f",
+    "Move can be delayed 10f",
+    "Transition to BT with B"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-SET.1%2C2"
+  },
+  {
+   "id": "Kunimitsu-SET.1,2,1",
+   "input": "SET.1,2,1",
+   "name": "Gekka Renzan > Ryu Enko",
+   "parentId": "Kunimitsu-SET.1,2",
+   "hitLevels": "h,h,M",
+   "lastHit": "M",
+   "startup": 10,
+   "block": {
+    "raw": "-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 39,
+   "hit": "+15a (-2)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 2nd CH with 10f delay",
+    "Input can be delayed 10f",
+    "Move cannot be delayed",
+    "Available on hit or block only",
+    "Interrupt with i10 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-SET.1%2C2%2C1"
+  },
+  {
+   "id": "Kunimitsu-SET.1,2,2",
+   "input": "SET.1,2,2",
+   "name": "Gekka Renzan > Dark Clutch",
+   "parentId": "Kunimitsu-SET.1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 45,
+   "hit": "+14a (+5)",
+   "counterHit": "+46a (-1)",
+   "notes": [
+    "Balcony Break",
+    "Weapon",
+    "Combo from 2nd CH with 10f delay",
+    "Input can be delayed 10f",
+    "Move cannot be delayed",
+    "Available on hit or block only",
+    "Interrupt with i8 from 1st block",
+    "Whiffs vs SSR, SWR from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-SET.1%2C2%2C2"
+  },
+  {
+   "id": "Kunimitsu-SET.1,2,3",
+   "input": "SET.1,2,3",
+   "name": "Gekka Renzan > Moon Light Dance",
+   "parentId": "Kunimitsu-SET.1,2",
+   "hitLevels": "h,h,M",
+   "lastHit": "M",
+   "startup": 10,
+   "block": {
+    "raw": "-4",
+    "value": -4,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+25d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Combo from 2nd CH",
+    "Interrupt with i12 from 1st block",
+    "Whiffs vs SS, SW from 1st block",
+    "Available on hit or block only"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-SET.1%2C2%2C3"
+  },
+  {
+   "id": "Kunimitsu-SET.1,2,4",
+   "input": "SET.1,2,4",
+   "name": "Gekka Renzan > Pouncing Strike",
+   "parentId": "Kunimitsu-SET.1,2",
+   "hitLevels": "h,h,m",
+   "lastHit": "m",
+   "startup": 10,
+   "block": {
+    "raw": "+3",
+    "value": 3,
+    "crouch": false
+   },
+   "damage": 44,
+   "hit": "+5a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Input can be delayed 10f",
+    "Move cannot be delayed",
+    "Available on hit or block only",
+    "Interrupt with i15 from 1st block",
+    "Whiffs vs SS, SW from 1st block",
+    "4 chip damage on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-SET.1%2C2%2C4"
+  },
+  {
+   "id": "Kunimitsu-SET.1+4",
+   "input": "SET.1+4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": 15,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-SET.1%2B4"
+  },
+  {
+   "id": "Kunimitsu-SET.2",
+   "input": "SET.2",
+   "name": "Kasumi Slash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+8",
+   "counterHit": "+55a (+48)",
+   "notes": [
+    "Balcony Break (airborne)",
+    "Weapon",
+    "Shifts to Attack Throw \"Souenzan\" on CH from the front on standing opponent",
+    "Instant Tornado on CH"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-SET.2"
+  },
+  {
+   "id": "Kunimitsu-SET.3",
+   "input": "SET.3",
+   "name": "Frost Slide",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 18,
+   "block": {
+    "raw": "-16~-11",
+    "value": -11,
+    "crouch": false
+   },
+   "damage": 17,
+   "hit": "+0c~+5c",
+   "counterHit": "+25a",
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-SET.3"
+  },
+  {
+   "id": "Kunimitsu-SET.4",
+   "input": "SET.4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+6",
+   "counterHit": null,
+   "notes": [
+    "Hits grounded but can miss when too close vs small bodies"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-SET.4"
+  },
+  {
+   "id": "Kunimitsu-SET.4,3",
+   "input": "SET.4,3",
+   "name": "Into the Dark",
+   "parentId": "Kunimitsu-SET.4",
+   "hitLevels": "M,m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+5a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Combo from 1st hit with 9f delay",
+    "Input can be delayed 9f",
+    "Move can be delayed 5f",
+    "Interrupt with i5 from 1st block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-SET.4%2C3"
+  },
+  {
+   "id": "Kunimitsu-SET.B",
+   "input": "SET.B",
+   "name": "Sliding Sweep",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Cancels to standing block (blocks at frame 12)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-SET.B"
+  },
+  {
+   "id": "Kunimitsu-SET.uf+1+2",
+   "input": "SET.uf+1+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": 16,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-SET.uf%2B1%2B2"
+  },
+  {
+   "id": "Kunimitsu-SET.uf+4",
+   "input": "SET.uf+4",
+   "name": "Chakra Drop",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 13,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 24,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Shift to Attack Throw when hit from the front",
+    "Hit vs BT/Side +8a (+1)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-SET.uf%2B4"
+  },
+  {
+   "id": "Kunimitsu-SS.2",
+   "input": "SS.2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 17,
+   "block": {
+    "raw": "-5",
+    "value": -5,
+    "crouch": false
+   },
+   "damage": 13,
+   "hit": "+6",
+   "counterHit": "+11",
+   "notes": [
+    "Floor Break",
+    "Weapon",
+    "Sidestep adds 9f, effective startup i26~27"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-SS.2"
+  },
+  {
+   "id": "Kunimitsu-SS.2,1+2",
+   "input": "SS.2,1+2",
+   "name": "Spiral Sunder",
+   "parentId": "Kunimitsu-SS.2",
+   "hitLevels": "m,M,M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 43,
+   "hit": "+5c",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Weapon",
+    "Combo from 1st hit CH",
+    "Interrupt with i4 from 1st block",
+    "Sidestep adds 9f, effective startup i31~32",
+    "Move is delayed 1f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-SS.2%2C1%2B2"
+  },
+  {
+   "id": "Kunimitsu-SS.4",
+   "input": "SS.4",
+   "name": "Will-O-the-Wisp",
+   "parentId": null,
+   "hitLevels": "l",
+   "lastHit": "l",
+   "startup": 20,
+   "block": {
+    "raw": "-37",
+    "value": -37,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+4c",
+   "counterHit": null,
+   "notes": [
+    "Clean Hit +13d",
+    "Clean Hit damage 20",
+    "Sidestep adds 9f, effective startup i29~31",
+    "Stagger on block"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-SS.4"
+  },
+  {
+   "id": "Kunimitsu-u+2",
+   "input": "u+2",
+   "name": "Kurama Itto",
+   "parentId": null,
+   "hitLevels": "L",
+   "lastHit": "L",
+   "startup": 35,
+   "block": {
+    "raw": "-16",
+    "value": -16,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+6",
+   "counterHit": "+25a",
+   "notes": [
+    "Weapon",
+    "Cancel to r47 FC with D"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-u%2B2"
+  },
+  {
+   "id": "Kunimitsu-u+3+4",
+   "input": "u+3+4",
+   "name": "Guillotine Crow Kick",
+   "parentId": null,
+   "hitLevels": "M,M",
+   "lastHit": "M",
+   "startup": 39,
+   "block": {
+    "raw": "+1c",
+    "value": 1,
+    "crouch": true
+   },
+   "damage": 22,
+   "hit": "+24a",
+   "counterHit": null,
+   "notes": [
+    "Spike",
+    "Kunimitsu is invisible on frames 12~29, but can still be hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-u%2B3%2B4"
+  },
+  {
+   "id": "Kunimitsu-ub+2",
+   "input": "ub+2",
+   "name": "Tenton",
+   "parentId": null,
+   "hitLevels": "m!",
+   "lastHit": "m!",
+   "startup": 51,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 21,
+   "hit": "+10a",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Weapon",
+    "Hitstop 20f on hit"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-ub%2B2"
+  },
+  {
+   "id": "Kunimitsu-ub+3",
+   "input": "ub+3",
+   "name": "Nigemizu",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Evasive"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-ub%2B3"
+  },
+  {
+   "id": "Kunimitsu-ub+3+4",
+   "input": "ub+3+4",
+   "name": "Hiryu Scorching Blossoms",
+   "parentId": null,
+   "hitLevels": "m,t",
+   "lastHit": "t",
+   "startup": 19,
+   "block": {
+    "raw": "-17",
+    "value": -17,
+    "crouch": false
+   },
+   "damage": 35,
+   "hit": "+31a (+26)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Transitions to attack throw on front hit",
+    "Does not transition on BT hit",
+    "Hit vs BT +36a (+26)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-ub%2B3%2B4"
+  },
+  {
+   "id": "Kunimitsu-uf+1",
+   "input": "uf+1",
+   "name": "Cloud Scorching Blossoms",
+   "parentId": null,
+   "hitLevels": "h,t",
+   "lastHit": "t",
+   "startup": 16,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 42,
+   "hit": "+31a (+26)",
+   "counterHit": null,
+   "notes": [
+    "Tornado",
+    "Weapon",
+    "Only hits airborne opponents",
+    "Transitions to attack throw on airborne hit",
+    "Does not transition on BT hit or after Tornado",
+    "Hit vs BT or after Tornado +15a (+8)",
+    "25 total scaled damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-uf%2B1"
+  },
+  {
+   "id": "Kunimitsu-uf+1+2",
+   "input": "uf+1+2",
+   "name": "Manji Cartwheel",
+   "parentId": null,
+   "hitLevels": "t",
+   "lastHit": "t",
+   "startup": 12,
+   "block": {
+    "raw": "+0",
+    "value": 0,
+    "crouch": false
+   },
+   "damage": 40,
+   "hit": "+0d",
+   "counterHit": null,
+   "notes": [
+    "Throw break: 1+2",
+    "Side switch",
+    "Opponent recovers in FDFT",
+    "SET.uf+1+2: i16 (t44 r28)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-uf%2B1%2B2"
+  },
+  {
+   "id": "Kunimitsu-uf+2",
+   "input": "uf+2",
+   "name": "Ashura Blade",
+   "parentId": null,
+   "hitLevels": "M,M",
+   "lastHit": "M",
+   "startup": 17,
+   "block": {
+    "raw": "-14~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 29,
+   "hit": "+11a",
+   "counterHit": null,
+   "notes": [
+    "Floor Break",
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-uf%2B2"
+  },
+  {
+   "id": "Kunimitsu-uf+3",
+   "input": "uf+3",
+   "name": "Double Rising Knee",
+   "parentId": null,
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13~-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 33,
+   "hit": "+25a (+18)",
+   "counterHit": null,
+   "notes": [
+    "Knee",
+    "2nd hit available on hit or block only",
+    "27 total scaled damage"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-uf%2B3"
+  },
+  {
+   "id": "Kunimitsu-uf+3+4",
+   "input": "uf+3+4",
+   "name": "Musasabi (MUS)",
+   "parentId": null,
+   "hitLevels": "",
+   "lastHit": null,
+   "startup": null,
+   "block": {
+    "raw": null,
+    "value": null,
+    "crouch": false
+   },
+   "damage": 0,
+   "hit": null,
+   "counterHit": null,
+   "notes": [
+    "Actionable after 18f",
+    "Transition to FC on frame 40~"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-uf%2B3%2B4"
+  },
+  {
+   "id": "Kunimitsu-uf+4",
+   "input": "uf+4",
+   "name": "Crescent Moon Kick",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 22,
+   "hit": "+20a",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break (airborne)"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-uf%2B4"
+  },
+  {
+   "id": "Kunimitsu-uf,n,3",
+   "input": "uf,n,3",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 31,
+   "block": {
+    "raw": "-29",
+    "value": -29,
+    "crouch": false
+   },
+   "damage": 25,
+   "hit": "+2a (-8)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-uf%2Cn%2C3"
+  },
+  {
+   "id": "Kunimitsu-uf,n,4",
+   "input": "uf,n,4",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 24,
+   "block": {
+    "raw": "-14",
+    "value": -14,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+17a (+7)",
+   "counterHit": null,
+   "notes": [
+    "Balcony Break"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-uf%2Cn%2C4"
+  },
+  {
+   "id": "Kunimitsu-ws1",
+   "input": "ws1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-7",
+    "value": -7,
+    "crouch": false
+   },
+   "damage": 11,
+   "hit": "+4",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-ws1"
+  },
+  {
+   "id": "Kunimitsu-ws1,1",
+   "input": "ws1,1",
+   "name": "Shigure",
+   "parentId": "Kunimitsu-ws1",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 12,
+   "block": {
+    "raw": "-12",
+    "value": -12,
+    "crouch": false
+   },
+   "damage": 26,
+   "hit": "+8c",
+   "counterHit": "+13d",
+   "notes": [
+    "Floor Break",
+    "Combo from 1st hit with 10f delay",
+    "Combo from 1st CH with 15f delay",
+    "Interrupt with i2 from 1st block",
+    "Input can be delayed 15f",
+    "Move can be delayed 8f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-ws1%2C1"
+  },
+  {
+   "id": "Kunimitsu-ws2",
+   "input": "ws2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-9",
+    "value": -9,
+    "crouch": false
+   },
+   "damage": 14,
+   "hit": "+1",
+   "counterHit": null,
+   "notes": [
+    "Weapon"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-ws2"
+  },
+  {
+   "id": "Kunimitsu-ws2,1",
+   "input": "ws2,1",
+   "name": "Kaisen Ryujin",
+   "parentId": "Kunimitsu-ws2",
+   "hitLevels": "m,m",
+   "lastHit": "m",
+   "startup": 13,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 34,
+   "hit": "+18a (+9)",
+   "counterHit": null,
+   "notes": [
+    "Heat Engager",
+    "Heat Dash +5, +43d (+35)",
+    "Balcony Break",
+    "Weapon",
+    "Combo from 1st hit with 9f delay",
+    "Interrupt with i1 from 1st block",
+    "Input can be delayed 9f",
+    "Move can be delayed 6f"
+   ],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-ws2%2C1"
+  },
+  {
+   "id": "Kunimitsu-ws3",
+   "input": "ws3",
+   "name": "Kaede",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 15,
+   "block": {
+    "raw": "-13",
+    "value": -13,
+    "crouch": false
+   },
+   "damage": 16,
+   "hit": "+32a (+22)",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-ws3"
+  },
+  {
+   "id": "Kunimitsu-ws4",
+   "input": "ws4",
+   "name": "Fox Toe Smash",
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 11,
+   "block": {
+    "raw": "-6",
+    "value": -6,
+    "crouch": false
+   },
+   "damage": 15,
+   "hit": "+5",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Kunimitsu_movelist#Kunimitsu-ws4"
+  }
+ ]
+}
