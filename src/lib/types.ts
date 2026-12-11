@@ -33,7 +33,10 @@ export type Stance = "standing" | "crouching";
 export interface Punisher {
   moveId: string;
   input: string;
+  /** Real startup when punishing, including any motion-input delay. */
   startup: number;
+  /** Startup as listed in frame data (counted from the button press). */
+  listedStartup: number;
   damage: number;
   label: string;
   /** Launches for a full combo, so its own damage understates the reward. */

@@ -25,7 +25,7 @@ function move(overrides: Omit<Partial<Move>, "block"> & { block?: Partial<Move["
 }
 
 const p = (moveId: string, startup: number, damage: number, launcher = false): Punisher => ({
-  moveId, input: moveId, startup, damage, label: "", launcher,
+  moveId, input: moveId, startup, listedStartup: startup, damage, label: "", launcher,
 });
 
 const set: PunisherSet = {
@@ -141,6 +141,21 @@ describe("with real data", () => {
     expect(bestPunishers(15, kuni.standing).map((x) => x.moveId)).toEqual([
       "Kunimitsu-f,d,df+2", "Kunimitsu-df+2", "Kunimitsu-uf+3",
     ]);
+  });
+
+  it("keeps Kunimitsu's bufferable f,n,df+2 at i14", async () => {
+    const kuni = await getPunishers("kunimitsu");
+    const fndf2 = kuni.standing.find((p) => p.moveId === "Kunimitsu-f,d,df+2");
+    expect(fndf2?.startup).toBe(14);
+  });
+
+  it("treats Kazuya's electric as an i13 punish, not i11", async () => {
+    const kaz = await getPunishers("kazuya");
+    const ewgf = kaz.standing.find((p) => p.input === "f,n,d,df+2");
+    expect(ewgf?.startup).toBe(13);
+    expect(ewgf?.listedStartup).toBe(11);
+    // So an 11 or 12 frame window can't be punished with it.
+    expect(bestPunishers(12, kaz.standing).some((p) => p.input === "f,n,d,df+2")).toBe(false);
   });
 
   it("derives a punisher list for every character", async () => {

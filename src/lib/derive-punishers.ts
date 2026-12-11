@@ -12,6 +12,34 @@ const LAUNCH_ADVANTAGE = 25;
 
 const ORDINAL_HIT = /(\d+)(?:st|nd|rd|th) hit/gi;
 
+const DIRECTIONS = new Set(["f", "b", "d", "u", "n", "df", "db", "uf", "ub"]);
+const MOTION_SHORTHAND: Record<string, string> = {
+  qcf: "d,df,f", qcb: "d,db,b", hcf: "b,db,d,df,f", hcb: "f,df,d,db,b",
+};
+
+/** The wiki marks motions that can be entered during blockstun ("Bufferable", "Can be buffered"). */
+export function isBufferable(notes: string[]): boolean {
+  return notes.some((n) => /\bbufferable\b|\bcan be buffered\b/i.test(n));
+}
+
+/**
+ * Startup when actually punishing. Frame data counts from the button press, but a
+ * motion input needs its directions entered first: each direction before the button,
+ * beyond the first, costs a frame. So f,n,d,df+2 listed at i11 comes out at i13 at best.
+ * Bufferable motions can be entered during blockstun, so they keep their listed startup.
+ */
+export function effectiveStartup(input: string, listed: number, notes: string[] = []): number {
+  if (isBufferable(notes)) return listed;
+  const expanded = input.replace(/^(qcf|qcb|hcf|hcb)/, (m) => `${MOTION_SHORTHAND[m]},`).replace(/,\+/, "+");
+  const tokens = expanded.split(",");
+  let steps = 0;
+  while (steps < tokens.length - 1 && DIRECTIONS.has(tokens[steps])) steps++;
+  // The last direction is pressed together with the button, as in "df+2".
+  const last = tokens[steps]?.split("+")[0] ?? "";
+  if (steps > 0 && DIRECTIONS.has(last)) steps++;
+  return listed + Math.max(0, steps - 2);
+}
+
 /** "+30a (+20)" on hit means the opponent is airborne with time to combo. */
 export function isLauncher(move: Move): boolean {
   const m = (move.hit ?? "").match(/\+(\d+)a/);
@@ -40,7 +68,14 @@ function hitCount(hitLevels: string) {
  * Every move (single hits and natural-combo strings) that could be a punisher,
  * with the stance it's used from.
  */
-export function punishCandidates(data: CharacterData): { move: Move; stance: Stance }[] {
+export interface Candidate {
+  move: Move;
+  stance: Stance;
+  /** Real startup when punishing (see effectiveStartup). */
+  startup: number;
+}
+
+export function punishCandidates(data: CharacterData): Candidate[] {
   const byId = new Map(data.moves.map((m) => [m.id, m]));
   const chain = (m: Move): Move[] => {
     const out = [m];
@@ -74,15 +109,16 @@ export function punishCandidates(data: CharacterData): { move: Move; stance: Sta
     return ok;
   };
 
-  const out: { move: Move; stance: Stance }[] = [];
+  const out: Candidate[] = [];
   for (const m of data.moves) {
     const stance = punishStance(m.input);
-    if (!stance) continue;
-    if (m.startup === null || m.startup < MIN_PUNISH || m.startup > MAX_PUNISH) continue;
+    if (!stance || m.startup === null) continue;
+    const startup = effectiveStartup(m.input, m.startup, m.notes);
+    if (startup < MIN_PUNISH || startup > MAX_PUNISH) continue;
     if (/t|!/.test(m.hitLevels)) continue; // throws and unblockables
     if (/heat burst/i.test(m.name ?? "")) continue; // once per round, not a real punish
     if (!combosFromStart(m)) continue;
-    out.push({ move: m, stance });
+    out.push({ move: m, stance, startup });
   }
   return out;
 }
@@ -101,28 +137,35 @@ function label(move: Move): string {
  * Picks the best punish at each frame (10f to 15f) and keeps a slower one only
  * when it beats everything faster, so "slowest that fits" is always the best.
  */
-function bestPerFrame(candidates: Move[]): Punisher[] {
+function bestPerFrame(candidates: Candidate[]): Punisher[] {
   const list: Punisher[] = [];
   let bestSoFar = -Infinity;
   for (let frame = MIN_PUNISH; frame <= MAX_PUNISH; frame++) {
-    const atFrame = candidates
-      .filter((m) => m.startup === frame)
+    const best = candidates
+      .filter((c) => c.startup === frame)
+      .map((c) => c.move)
       // Prefer higher score, then shorter strings (easier to land and read).
-      .sort((a, b) => score(b) - score(a) || a.input.length - b.input.length);
-    const best = atFrame[0];
+      .sort((a, b) => score(b) - score(a) || a.input.length - b.input.length)[0];
     if (best && score(best) > bestSoFar) {
       bestSoFar = score(best);
-      list.push({
-        moveId: best.id,
-        input: best.input,
-        startup: frame,
-        damage: best.damage,
-        label: label(best),
-        launcher: isLauncher(best),
-      });
+      list.push(toPunisher(best, label(best)));
     }
   }
   return list;
+}
+
+/** A punisher entry for a move, using its real (motion-adjusted) startup. */
+export function toPunisher(move: Move, label: string): Punisher {
+  const listed = move.startup!;
+  return {
+    moveId: move.id,
+    input: move.input,
+    startup: effectiveStartup(move.input, listed, move.notes),
+    listedStartup: listed,
+    damage: move.damage,
+    label,
+    launcher: isLauncher(move),
+  };
 }
 
 /**
@@ -139,7 +182,7 @@ export function derivePunishers(main: CharacterData, generic?: CharacterData): P
     character: main.character,
     slug: main.slug,
     source: "auto",
-    standing: bestPerFrame(all.filter((c) => c.stance === "standing").map((c) => c.move)),
-    crouching: bestPerFrame(all.filter((c) => c.stance === "crouching").map((c) => c.move)),
+    standing: bestPerFrame(all.filter((c) => c.stance === "standing")),
+    crouching: bestPerFrame(all.filter((c) => c.stance === "crouching")),
   };
 }

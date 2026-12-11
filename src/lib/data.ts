@@ -1,6 +1,6 @@
 import characters from "../../data/characters.json";
 import generic from "../../data/frame-data/generic.json";
-import { derivePunishers, isLauncher } from "./derive-punishers";
+import { derivePunishers, toPunisher } from "./derive-punishers";
 import type { CharacterData, CharacterSummary, Punisher, PunisherSet } from "./types";
 
 // Data files are imported as modules rather than read from disk, so the bundler
@@ -31,8 +31,15 @@ export async function getCharacter(slug: string): Promise<CharacterData> {
 interface PunisherFile {
   character: string;
   slug: string;
-  standing: { moveId: string; label: string }[];
-  crouching: { moveId: string; label: string }[];
+  standing: PunisherEntry[];
+  crouching: PunisherEntry[];
+}
+
+interface PunisherEntry {
+  moveId: string;
+  label: string;
+  /** Optional: real startup when punishing, if it differs from the motion-input estimate. */
+  startup?: number;
 }
 
 /** A main's punishers: their curated list if there is one, otherwise derived from frame data. */
@@ -42,20 +49,14 @@ export async function getPunishers(slug: string): Promise<PunisherSet> {
 
   const file = (await import(`../../data/punishers/${slug}.json`)).default as PunisherFile;
   const byId = new Map(data.moves.map((m) => [m.id, m]));
-  const resolve = (entries: PunisherFile["standing"]): Punisher[] =>
-    entries.map(({ moveId, label }) => {
+  const resolve = (entries: PunisherEntry[]): Punisher[] =>
+    entries.map(({ moveId, label, startup }) => {
       const move = byId.get(moveId);
       if (!move || move.startup === null) {
         throw new Error(`Punisher ${moveId} is missing from ${slug} frame data`);
       }
-      return {
-        moveId,
-        input: move.input,
-        startup: move.startup,
-        damage: move.damage,
-        label,
-        launcher: isLauncher(move),
-      };
+      const punisher = toPunisher(move, label);
+      return startup ? { ...punisher, startup } : punisher;
     });
 
   return {

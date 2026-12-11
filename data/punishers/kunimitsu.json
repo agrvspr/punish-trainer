@@ -1,12 +1,12 @@
 {
   "character": "Kunimitsu",
   "slug": "kunimitsu",
-  "comment": "Best punish per frame window, ordered fastest to slowest. Damage and frames are read from data/frame-data/kunimitsu.json; 'label' is shown in the answer options. Edit freely: if two entries share a startup, either counts as correct.",
+  "comment": "Best punish per frame window, ordered fastest to slowest. Damage and frames are read from data/frame-data/kunimitsu.json; 'label' is shown in the answer options. Motion inputs that aren't bufferable get a delay added automatically (each direction before the button beyond the first adds a frame); set 'startup' on an entry to override that with the real punish speed.",
   "standing": [
     { "moveId": "Kunimitsu-1,2,2", "label": "Natural 3-hit combo" },
     { "moveId": "Kunimitsu-4,2", "label": "Natural combo, ends back-turned" },
     { "moveId": "Kunimitsu-f+2,3", "label": "Natural combo, knocks airborne" },
-    { "moveId": "Kunimitsu-f,d,df+2", "label": "Launcher (f,n,df+2)" },
+    { "moveId": "Kunimitsu-f,d,df+2", "label": "Launcher (f,n,df+2, bufferable)" },
     { "moveId": "Kunimitsu-df+2", "label": "Launcher" },
     { "moveId": "Kunimitsu-uf+3", "label": "Knee launcher" }
   ],

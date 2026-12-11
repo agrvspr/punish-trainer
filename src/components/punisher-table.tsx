@@ -22,7 +22,10 @@ export default function PunisherTable({ set }: { set: PunisherSet }) {
                 <li key={p.moveId} className="flex gap-3">
                   <span className="w-10 shrink-0 font-mono text-accent">i{p.startup}</span>
                   <span className="font-mono">{p.input}</span>
-                  <span className="text-muted">{p.launcher ? "launcher" : `${p.damage} dmg`}</span>
+                  <span className="text-muted">
+                    {p.launcher ? "launcher" : `${p.damage} dmg`}
+                    {p.listedStartup !== p.startup && ` · listed i${p.listedStartup}, motion input`}
+                  </span>
                 </li>
               ))}
             </ul>

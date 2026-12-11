@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { derivePunishers, isLauncher, punishCandidates, punishStance } from "./derive-punishers";
+import { derivePunishers, effectiveStartup, isLauncher, punishCandidates, punishStance } from "./derive-punishers";
 import type { CharacterData, Move } from "./types";
 
 function mv(id: string, input: string, o: Partial<Move> = {}): Move {
@@ -40,6 +40,25 @@ describe("punishStance", () => {
   });
 });
 
+describe("effectiveStartup", () => {
+  it("adds the motion-input delay", () => {
+    expect(effectiveStartup("f,n,d,df+2", 11)).toBe(13); // electric: i11 listed, i13 in practice
+    expect(effectiveStartup("f,d,df+2", 14)).toBe(15);
+    expect(effectiveStartup("f,n,b+2", 14)).toBe(15);
+    expect(effectiveStartup("qcf+1", 13)).toBe(14);
+  });
+  it("adds no delay to bufferable motions", () => {
+    expect(effectiveStartup("f,d,df+2", 14, ["Tornado", "Bufferable"])).toBe(14);
+    expect(effectiveStartup("f,n,b+2", 14, ["Can be buffered"])).toBe(14);
+    expect(effectiveStartup("db,n,f+2+4", 11, ["Cannot be buffered from crouch"])).toBe(12);
+  });
+  it("leaves normal inputs alone", () => {
+    for (const input of ["1,2", "df+2", "f+2,3", "uf+4", "ws2,1", "f,b+2", "2,f+3", "hFC.1"]) {
+      expect(effectiveStartup(input, 12), input).toBe(12);
+    }
+  });
+});
+
 describe("isLauncher", () => {
   it("needs a big airborne hit advantage", () => {
     expect(isLauncher(mv("a", "df+2", { hit: "+30a (+20)" }))).toBe(true);
@@ -73,6 +92,16 @@ describe("punishCandidates", () => {
 });
 
 describe("derivePunishers", () => {
+  it("buckets motion inputs by their real startup", () => {
+    const moves = [
+      mv("1", "1", { startup: 10, damage: 20 }),
+      mv("ewgf", "f,n,d,df+2", { startup: 11, damage: 20, hit: "+39a" }),
+    ];
+    const ewgf = derivePunishers(char(moves)).standing.find((p) => p.input === "f,n,d,df+2")!;
+    expect(ewgf.startup).toBe(13);
+    expect(ewgf.listedStartup).toBe(11);
+  });
+
   it("keeps a slower punish only if it beats everything faster", () => {
     const moves = [
       mv("1", "1", { startup: 10, damage: 20 }),

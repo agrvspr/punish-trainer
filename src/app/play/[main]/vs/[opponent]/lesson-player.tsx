@@ -233,7 +233,16 @@ function QuestionView({
   onSelect: (id: string) => void;
 }) {
   const choices = [
-    ...question.options.map((o) => ({ id: o.moveId, input: o.input, detail: `${o.damage} dmg · ${o.label}`, frames: `i${o.startup}` })),
+    ...question.options.map((o) => ({
+      id: o.moveId,
+      input: o.input,
+      detail: [
+        `${o.damage} dmg`,
+        o.label,
+        o.listedStartup !== o.startup && `listed i${o.listedStartup}, +${o.startup - o.listedStartup} for the motion`,
+      ].filter(Boolean).join(" · "),
+      frames: `i${o.startup}`,
+    })),
     { id: NOT_PUNISHABLE, input: "Not punishable", detail: "It's safe on block", frames: "" },
   ];
   const bestIds = new Set(result?.best.map((b) => b.moveId) ?? []);
