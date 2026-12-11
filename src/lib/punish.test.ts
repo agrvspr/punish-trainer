@@ -158,6 +158,13 @@ describe("with real data", () => {
     expect(bestPunishers(12, kaz.standing).some((p) => p.input === "f,n,d,df+2")).toBe(false);
   });
 
+  it("uses Clive's df+2 as the 15f punish, not df+2,2,2", async () => {
+    const clive = await getPunishers("clive");
+    const inputs = clive.standing.map((p) => p.input);
+    expect(inputs).toContain("df+2");
+    expect(inputs).not.toContain("df+2,2,2");
+  });
+
   it("derives a punisher list for every character", async () => {
     for (const c of await listCharacters()) {
       const set = await getPunishers(c.slug);

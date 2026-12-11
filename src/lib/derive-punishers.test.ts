@@ -91,6 +91,26 @@ describe("punishCandidates", () => {
   });
 });
 
+describe("launchers inside strings", () => {
+  it("uses the launching hit, not the string that continues past it", () => {
+    const moves = [
+      mv("df+2", "df+2", { startup: 15, damage: 12, hit: "+30a" }),
+      mv("df+2,2", "df+2,2", { parentId: "Test-df+2", hitLevels: "h,h", startup: 15, damage: 30, hit: "+40a", notes: ["Combo from 1st hit"] }),
+    ];
+    const inputs = punishCandidates(char(moves)).map((c) => c.move.input);
+    expect(inputs).toEqual(["df+2"]);
+  });
+  it("keeps a slower launcher even if a faster one does more damage", () => {
+    const moves = [
+      mv("1", "1", { startup: 10, damage: 20 }),
+      mv("df+1,2", "df+1,2", { startup: 14, damage: 38, hit: "+30a" }),
+      mv("df+2", "df+2", { startup: 15, damage: 12, hit: "+30a" }),
+      mv("big", "uf+4", { startup: 15, damage: 60 }), // more damage, but not a launcher
+    ];
+    expect(derivePunishers(char(moves)).standing.map((p) => p.input)).toEqual(["1", "df+1,2", "df+2"]);
+  });
+});
+
 describe("derivePunishers", () => {
   it("buckets motion inputs by their real startup", () => {
     const moves = [

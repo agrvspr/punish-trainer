@@ -18,9 +18,11 @@ at `/play/<main>`, and the lesson runs at `/play/<main>/vs/<opponent>`.
     in `src/lib/data.ts`. Frames and damage are filled in from the frame data.
   - **Automatic** (everyone else, `src/lib/derive-punishers.ts`): plain-input moves and strings
     with 10–15f startup that the wiki marks as natural combos ("Combo from 1st hit"). Stance,
-    Heat, hold and just-frame inputs and throws are skipped. Each frame keeps its best option
-    (damage, with a bonus for launchers), and a slower one is only listed if it beats everything
-    faster. Generic moves (1,2 jab, crouch jab, ws4) fill any gaps.
+    Heat, hold and just-frame inputs and throws are skipped, and so are strings that continue
+    past a hit that already launches (`df+2`, not `df+2,2,2`). Every frame with a launcher lists
+    its best launcher. Before the first launcher, a slower move is only listed if it beats
+    everything faster. Unbuffered motion inputs get their real startup (`f,n,d,df+2` is i13,
+    not i11). Generic moves (1,2 jab, crouch jab, ws4) fill any gaps.
 - **Grading** (`src/lib/punish.ts`): anything −10 or worse is punishable. If a launcher fits the
   window, every launcher that fits counts as correct. Otherwise the most damaging punisher that
   fits wins. Lows and `c` block values put you in the while-standing list.

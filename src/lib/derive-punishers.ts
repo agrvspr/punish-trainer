@@ -118,6 +118,10 @@ export function punishCandidates(data: CharacterData): Candidate[] {
     if (/t|!/.test(m.hitLevels)) continue; // throws and unblockables
     if (/heat burst/i.test(m.name ?? "")) continue; // once per round, not a real punish
     if (!combosFromStart(m)) continue;
+    // If an earlier hit already launches (df+2 in df+2,2,2), finishing the string trades
+    // the juggle combo for a few hits. The launching hit is the real punish, and it's a
+    // candidate in its own right.
+    if (chain(m).slice(0, -1).some(isLauncher)) continue;
     out.push({ move: m, stance, startup });
   }
   return out;
@@ -140,14 +144,20 @@ function label(move: Move): string {
 function bestPerFrame(candidates: Candidate[]): Punisher[] {
   const list: Punisher[] = [];
   let bestSoFar = -Infinity;
+  let haveLauncher = false;
   for (let frame = MIN_PUNISH; frame <= MAX_PUNISH; frame++) {
-    const best = candidates
+    const atFrame = candidates
       .filter((c) => c.startup === frame)
       .map((c) => c.move)
       // Prefer higher score, then shorter strings (easier to land and read).
-      .sort((a, b) => score(b) - score(a) || a.input.length - b.input.length)[0];
-    if (best && score(best) > bestSoFar) {
-      bestSoFar = score(best);
+      .sort((a, b) => score(b) - score(a) || a.input.length - b.input.length);
+    // Launchers all lead to a full combo, so each frame keeps its best launcher. Once
+    // there is one, slower non-launchers are never the right answer, so they're dropped.
+    const best = haveLauncher ? atFrame.find(isLauncher) : atFrame[0];
+    if (!best) continue;
+    if (isLauncher(best) || score(best) > bestSoFar) {
+      bestSoFar = Math.max(bestSoFar, score(best));
+      haveLauncher ||= isLauncher(best);
       list.push(toPunisher(best, label(best)));
     }
   }
