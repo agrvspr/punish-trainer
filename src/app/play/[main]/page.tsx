@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import { RememberMain } from "@/components/last-main";
 import PunisherTable from "@/components/punisher-table";
 import { getPunishers, listCharacters, NotFoundError } from "@/lib/data";
@@ -10,7 +11,15 @@ export async function generateStaticParams() {
   return (await listCharacters()).map((c) => ({ main: c.slug }));
 }
 
-export default async function MainPage({ params }: PageProps<"/play/[main]">) {
+export default function MainPage({ params }: PageProps<"/play/[main]">) {
+  return (
+    <Suspense fallback={<p className="mt-20 text-center text-muted">Loading…</p>}>
+      <MainContent params={params} />
+    </Suspense>
+  );
+}
+
+async function MainContent({ params }: { params: PageProps<"/play/[main]">["params"] }) {
   const { main } = await params;
   let punishers: PunisherSet;
   try {
