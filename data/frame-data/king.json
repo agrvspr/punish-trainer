@@ -492,7 +492,7 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Hold to continue spinning and power up strikes, but King doesn&#039;t change direction.",
+    "Hold to continue spinning and power up strikes, but King doesn't change direction.",
     "King gets dizzy and falls after 6th spin: r102 FUFT fs?.",
     "2nd spin onward: r32 JGS"
    ],
@@ -932,7 +932,7 @@
    "counterHit": null,
    "notes": [
     "Floor Break",
-    "Parry opponent&#039;s right punch.",
+    "Parry opponent's right punch.",
     "Side Switch. Opponent recovers in FUFR."
    ],
    "wikiUrl": "https://wavu.wiki/t/King_movelist#King-b%2B1%2B3"
@@ -1047,7 +1047,7 @@
    "hit": "+24d",
    "counterHit": null,
    "notes": [
-    "Parry opponent&#039;s left kick.",
+    "Parry opponent's left kick.",
     "Side switches randomly. Opponent recovers in FUFL."
    ],
    "wikiUrl": "https://wavu.wiki/t/King_movelist#King-b%2B2%2B4"
@@ -1094,7 +1094,7 @@
    "counterHit": null,
    "notes": [
     "2 Throw Break",
-    "Parry opponent&#039;s right kick.",
+    "Parry opponent's right kick.",
     "Just frame input right before camera returns to normal position to deal extra damage.",
     "Opponent recovers in FUFT."
    ],
@@ -1126,7 +1126,7 @@
   },
   {
    "id": "King-b+3:1+2",
-   "input": "b+3&#58;1+2",
+   "input": "b+3:1+2",
    "name": "Guillotine Drop",
    "parentId": "King-b+3",
    "hitLevels": "h,t",
@@ -1229,7 +1229,7 @@
    "counterHit": null,
    "notes": [
     "Cannot throw break.",
-    "Any 1/1+2 break throw behind opponent&#039;s back, as well as RKO and chain throws.",
+    "Any 1/1+2 break throw behind opponent's back, as well as RKO and chain throws.",
     "Side switch. Opponent recovers in FDFL."
    ],
    "wikiUrl": "https://wavu.wiki/t/King_movelist#King-Behind.1%2B3"
@@ -1252,7 +1252,7 @@
    "counterHit": null,
    "notes": [
     "Cannot throw break.",
-    "Any 2 break throw behind opponent&#039;s back except chain throws.",
+    "Any 2 break throw behind opponent's back except chain throws.",
     "Side switch? Opponent recovers in FDFL."
    ],
    "wikiUrl": "https://wavu.wiki/t/King_movelist#King-Behind.2%2B4"
@@ -1347,7 +1347,7 @@
   },
   {
    "id": "King-BT3,1+2",
-   "input": "BT.3&#58;1+2",
+   "input": "BT.3:1+2",
    "name": "Blind Kick > Neck Breaker",
    "parentId": "King-BT.3",
    "hitLevels": "M,t",
@@ -2665,7 +2665,7 @@
    "hit": "+0d",
    "counterHit": null,
    "notes": [
-    "1 or 2 throw break, depending on King&#039;s input.",
+    "1 or 2 throw break, depending on King's input.",
     "Opponent recovers in FDFA."
    ],
    "wikiUrl": "https://wavu.wiki/t/King_movelist#King-FDFA.db%2B1%2B3"
@@ -2687,7 +2687,7 @@
    "hit": "+0d",
    "counterHit": null,
    "notes": [
-    "1 or 2 throw break, depending on King&#039;s input.",
+    "1 or 2 throw break, depending on King's input.",
     "Opponent recovers in FDFL."
    ],
    "wikiUrl": "https://wavu.wiki/t/King_movelist#King-FDFL.db%2B1%2B3"
@@ -2709,7 +2709,7 @@
    "hit": "+0d",
    "counterHit": null,
    "notes": [
-    "1 or 2 throw break, depending on King&#039;s input.",
+    "1 or 2 throw break, depending on King's input.",
     "Side Switch.",
     "Opponent recovers in FDFL."
    ],
@@ -2732,7 +2732,7 @@
    "hit": "+22d",
    "counterHit": null,
    "notes": [
-    "1 or 2 throw break, depending on King&#039;s input",
+    "1 or 2 throw break, depending on King's input",
     "Side Switch",
     "Opponent recovers in FDFL"
    ],
@@ -3079,7 +3079,7 @@
    "hit": "+0d",
    "counterHit": null,
    "notes": [
-    "1 or 2 throw break, depending on King&#039;s input.",
+    "1 or 2 throw break, depending on King's input.",
     "Opponent recovers in FUFR."
    ],
    "wikiUrl": "https://wavu.wiki/t/King_movelist#King-FUFA.db%2B1%2B3"
@@ -3101,7 +3101,7 @@
    "hit": "+25d",
    "counterHit": null,
    "notes": [
-    "1 or 2 throw break, depending on King&#039;s input.",
+    "1 or 2 throw break, depending on King's input.",
     "Opponent recovers in FDFL/FDFR."
    ],
    "wikiUrl": "https://wavu.wiki/t/King_movelist#King-FUFL%2FFUFR.db%2B1%2B3"
@@ -3145,7 +3145,7 @@
    "hit": "+1d(-40)",
    "counterHit": null,
    "notes": [
-    "1 or 2 throw break, depending on King&#039;s input",
+    "1 or 2 throw break, depending on King's input",
     "Mash 1/2/3/4 to roll in midscreen to reduce 10 damage, on wall splat damage is 35",
     "Opponent recovers in FUFT if fails to roll"
    ],
@@ -3569,7 +3569,7 @@
    "counterHit": null,
    "notes": [
     "Homing",
-    "1 or 2 throw break, depending on King&#039;s input.",
+    "1 or 2 throw break, depending on King's input.",
     "Opponent recovers in FDFT.",
     "Becomes f,hcf+1 / 2+4 on air grab / wall splat."
    ],
@@ -3640,7 +3640,7 @@
    "counterHit": null,
    "notes": [
     "Throw when hit standing in front close range.",
-    "Doesn&#039;t combo from JGS.3, but trades with 10 frame jab.",
+    "Doesn't combo from JGS.3, but trades with 10 frame jab.",
     "Properties not changed with extra spins."
    ],
    "wikiUrl": "https://wavu.wiki/t/King_movelist#King-JGS.3%2C2%2B3"
@@ -3711,7 +3711,7 @@
    "counterHit": null,
    "notes": [
     "1 throw break.",
-    "Any throw on standing opponent&#039;s left side.",
+    "Any throw on standing opponent's left side.",
     "Side switch. Opponent recovers in FUFR."
    ],
    "wikiUrl": "https://wavu.wiki/t/King_movelist#King-LeftSide.1%2B3"
@@ -3755,7 +3755,7 @@
    "hit": "+0d",
    "counterHit": null,
    "notes": [
-    "1 or 2 throw break, depending on King&#039;s input.",
+    "1 or 2 throw break, depending on King's input.",
     "Opponent recovers in FDFA."
    ],
    "wikiUrl": "https://wavu.wiki/t/King_movelist#King-MMD2.1%2C1%2B3_2%2C2%2B4"
@@ -3777,7 +3777,7 @@
    "hit": "+1d",
    "counterHit": null,
    "notes": [
-    "1 or 2 throw break, depending on King&#039;s input.",
+    "1 or 2 throw break, depending on King's input.",
     "Opponent recovers in FUFA."
    ],
    "wikiUrl": "https://wavu.wiki/t/King_movelist#King-MMD3.1%2B2%2C1%2C1%2B3_1%2B2%2C2%2C2%2B4"
@@ -3843,7 +3843,7 @@
    "hit": "+0d",
    "counterHit": null,
    "notes": [
-    "1 or 2 throw break, depending on King&#039;s input.",
+    "1 or 2 throw break, depending on King's input.",
     "Opponent recovers in FDFA."
    ],
    "wikiUrl": "https://wavu.wiki/t/King_movelist#King-MMD5.1%2B2%2C3%2C1%2B3_1%2B2%2C4%2C2%2B4"
@@ -3887,7 +3887,7 @@
    "hit": "-10d",
    "counterHit": null,
    "notes": [
-    "1 or 2 throw break, depending on King&#039;s input.",
+    "1 or 2 throw break, depending on King's input.",
     "Opponent recovers in FUFA. Max Damage 116."
    ],
    "wikiUrl": "https://wavu.wiki/t/King_movelist#King-MMD6.2%2C4%2C3%2C1%2C1%2B3_2%2C4%2C3%2C1%2C2%2B4"
@@ -4049,7 +4049,7 @@
    "hit": "+0d",
    "counterHit": null,
    "notes": [
-    "1 or 2 throw break, depending on King&#039;s input.",
+    "1 or 2 throw break, depending on King's input.",
     "Input with 3+4,1 or 3+4,2 for more damage.",
     "Opponent recovers in FUFR."
    ],
@@ -4176,7 +4176,7 @@
    "counterHit": null,
    "notes": [
     "2 throw break.",
-    "Any throw on standing opponent&#039;s right side.",
+    "Any throw on standing opponent's right side.",
     "Opponent recovers in FUFT."
    ],
    "wikiUrl": "https://wavu.wiki/t/King_movelist#King-RightSide.2%2B4"
@@ -4221,7 +4221,7 @@
    "hit": "+0d",
    "counterHit": null,
    "notes": [
-    "1 or 2 throw break, depending on King&#039;s input.",
+    "1 or 2 throw break, depending on King's input.",
     "Input with 3+4,1 or 3+4,2 for more damage.",
     "Opponent recovers in FDFA."
    ],
@@ -4366,7 +4366,7 @@
   {
    "id": "King-SHH2c.3,4,1+2,3+4",
    "input": "SHH2c.3,4,1+2,3+4",
-   "name": "King&#039;s Bridge (SHH3ca)",
+   "name": "King's Bridge (SHH3ca)",
    "parentId": null,
    "hitLevels": "t",
    "lastHit": "t",
@@ -4426,7 +4426,7 @@
     "Homing",
     "2 throw break (except from behind).",
     "i38 effective startup animation",
-    "RSSB2 from side/behind, RSSB1 from front, doesn&#039;t change to left/right/behind throw.",
+    "RSSB2 from side/behind, RSSB1 from front, doesn't change to left/right/behind throw.",
     "Opponent recovers in FUFT.",
     "Cancel to r35 FC with b (cs1~35)."
    ],
@@ -4767,7 +4767,7 @@
    "notes": [
     "Could be any 1/2 combination (e.g. 1,1,1,1 / 1,2,2,1)",
     "2 Combinations are 1F faster",
-    "Throw break the 1st/4th hit by input the opposite to King&#039;s 1st/4th button.",
+    "Throw break the 1st/4th hit by input the opposite to King's 1st/4th button.",
     "23F throw break window (1st)"
    ],
    "wikiUrl": "https://wavu.wiki/t/King_movelist#King-UT%2C2%2C1%2C2%2C1"
@@ -4798,7 +4798,7 @@
   },
   {
    "id": "King-UT,3+4,1+2",
-   "input": "UT,3+4&#58;1+2",
+   "input": "UT,3+4:1+2",
    "name": "Stretch Combo",
    "parentId": "King-UT,3+4",
    "hitLevels": "t,t",

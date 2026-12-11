@@ -142,9 +142,9 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Can&#039;t block for 5 seconds",
-    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
-    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Can't block for 5 seconds",
+    "CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)''",
+    "10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)''",
     "Attacks taken will be CH for 5 seconds"
    ],
    "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-1%2B2%2B3%2B4"
@@ -1239,7 +1239,7 @@
   {
    "id": "Jun-db+1,1,1+2",
    "input": "db+1,1,1+2",
-   "name": "Hourai&#039;s Dance",
+   "name": "Hourai's Dance",
    "parentId": "Jun-db+1,1",
    "hitLevels": "m,m,m,m,m",
    "lastHit": "m",
@@ -1485,7 +1485,7 @@
    "counterHit": null,
    "notes": [
     "Launches crouching opponent",
-    "Increased tracking when f2,1+2&#039;s input is buffered late"
+    "Increased tracking when f2,1+2's input is buffered late"
    ],
    "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-df%2B2"
   },
@@ -1714,7 +1714,7 @@
    "counterHit": null,
    "notes": [
     "Cancel to r26 FC with D",
-    "Increased tracking when f2,1+2&#039;s input is buffered late"
+    "Increased tracking when f2,1+2's input is buffered late"
    ],
    "wikiUrl": "https://wavu.wiki/t/Jun_movelist#Jun-f%2B2"
   },

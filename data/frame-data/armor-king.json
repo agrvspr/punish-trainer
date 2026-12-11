@@ -1248,7 +1248,7 @@
    "counterHit": null,
    "notes": [
     "Could be any 1/2 combination (e.g. 1,1,1,1 / 1,2,2,1)",
-    "Throw break the 1st/4th hit by input the opposite to King&#039;s 1st/4th button.",
+    "Throw break the 1st/4th hit by input the opposite to King's 1st/4th button.",
     "Opponent recovers FDFT",
     "AK recovers FUFA on throw break"
    ],
@@ -2525,7 +2525,7 @@
    "hit": "-10d",
    "counterHit": null,
    "notes": [
-    "1 or 2 throw break, depending on Armor King&#039;s input.",
+    "1 or 2 throw break, depending on Armor King's input.",
     "Transitions to Back Mount (BM), which has the Ultimate Punch followup",
     "Opponent recovers in FDFT."
    ],
@@ -2855,7 +2855,7 @@
    "hit": "+0",
    "counterHit": null,
    "notes": [
-    "1 or 2 break depending on Armor King&#039;s input",
+    "1 or 2 break depending on Armor King's input",
     "1 for CD1+3/1+4, 2 for CD2+4/2+3",
     "Transition to DMD",
     "i20 fastest possible startup in neutral (f,n,d,df,1+3_2+4)",
@@ -2974,7 +2974,7 @@
    "hit": "+25d",
    "counterHit": null,
    "notes": [
-    "1 or 2 throw break, depending on Armor King&#039;s input.",
+    "1 or 2 throw break, depending on Armor King's input.",
     "Opponent recovers in FDFL/FDFR."
    ],
    "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-FUFL.db%2B1%2B3"
@@ -3851,7 +3851,7 @@
    "counterHit": null,
    "notes": [
     "Could be any 1/2 combination (e.g. 1,1,1,1 / 1,2,2,1)",
-    "Throw break the 1st/4th hit by input the opposite to King&#039;s 1st/4th button."
+    "Throw break the 1st/4th hit by input the opposite to King's 1st/4th button."
    ],
    "wikiUrl": "https://wavu.wiki/t/Armor_King_movelist#Armor%20King-UT.2%2C1%2C2%2C1"
   },

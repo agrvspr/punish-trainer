@@ -36,11 +36,15 @@ export interface Punisher {
   startup: number;
   damage: number;
   label: string;
+  /** Launches for a full combo, so its own damage understates the reward. */
+  launcher: boolean;
 }
 
 export interface PunisherSet {
   character: string;
   slug: string;
+  /** "curated": hand-made list in data/punishers; "auto": derived from frame data. */
+  source: "curated" | "auto";
   standing: Punisher[];
   crouching: Punisher[];
 }

@@ -1029,7 +1029,7 @@
    "hit": "+6",
    "counterHit": null,
    "notes": [
-    "Transition to standing r24 with f at frame 25",
+    "Transition to standing r24 cs1~25 with f at frame 25",
     "+6c on crouching hit"
    ],
    "wikiUrl": "https://wavu.wiki/t/Hwoarang_movelist#Hwoarang-d%2B1"
@@ -1613,7 +1613,7 @@
     "crouch": false
    },
    "damage": 28,
-   "hit": "+8",
+   "hit": "+8b",
    "counterHit": null,
    "notes": [
     "11 chip damage on block",

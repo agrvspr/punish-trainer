@@ -390,7 +390,7 @@
   {
    "id": "Shaheen-4,4",
    "input": "4,4",
-   "name": "Hallux Kick > Ra&#039;d",
+   "name": "Hallux Kick > Ra'd",
    "parentId": "Shaheen-4",
    "hitLevels": "h,m",
    "lastHit": "m",
@@ -576,14 +576,16 @@
    "lastHit": "m",
    "startup": 35,
    "block": {
-    "raw": "+1",
-    "value": 1,
+    "raw": "+1~+4",
+    "value": 4,
     "crouch": false
    },
    "damage": 21,
-   "hit": "+34d",
+   "hit": "+34d~+37d",
    "counterHit": null,
-   "notes": [],
+   "notes": [
+    "Typically +1~+3 on block"
+   ],
    "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-(back%20to%20wall).b%2Cb%2CUB"
   },
   {
@@ -595,14 +597,16 @@
    "lastHit": "m",
    "startup": 14,
    "block": {
-    "raw": "-3",
-    "value": -3,
+    "raw": "-3~-2",
+    "value": -2,
     "crouch": false
    },
    "damage": 20,
-   "hit": "+42a",
+   "hit": "+42a~+43a",
    "counterHit": null,
-   "notes": [],
+   "notes": [
+    "+24a (+17a) on BT hit"
+   ],
    "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-BT.2"
   },
   {
@@ -723,7 +727,7 @@
    "hit": "+6",
    "counterHit": null,
    "notes": [
-    "Transition to standing r24 with f at frame 25",
+    "Transition to standing r24 cs1~25 with f at frame 25",
     "+6c on crouching hit"
    ],
    "wikiUrl": "https://wavu.wiki/t/Shaheen_movelist#Shaheen-db%2B1"
@@ -799,7 +803,7 @@
   {
    "id": "Shaheen-db+3",
    "input": "db+3",
-   "name": "Snake&#039;s Bite",
+   "name": "Snake's Bite",
    "parentId": null,
    "hitLevels": "L",
    "lastHit": "L",
@@ -818,7 +822,7 @@
   {
    "id": "Shaheen-db+3,4",
    "input": "db+3,4",
-   "name": "Snake&#039;s Bite > Rising Scimitar",
+   "name": "Snake's Bite > Rising Scimitar",
    "parentId": "Shaheen-db+3",
    "hitLevels": "L,h",
    "lastHit": "h",
@@ -1556,8 +1560,12 @@
     "Removes Recoverable Health",
     "Reversal Break",
     "Damage increases with lower health, maximum 82",
-    "Freezes match timer on activation and on hit",
-    "Restores recoverable health on hit",
+    "Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action",
+    "Freezes match timer on hit by 15F",
+    "114F timestop on activation",
+    "20F timestop on block",
+    "r24 opponent blockstun (r44 effective blockstun w/ timestop)",
+    "Restores 13 recoverable health on hit",
     "Transition to attack throw on hit",
     "Consumes Rage"
    ],

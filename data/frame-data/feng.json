@@ -155,9 +155,9 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Can&#039;t block for 5 seconds",
-    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
-    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Can't block for 5 seconds",
+    "CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)''",
+    "10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)''",
     "Attacks taken will be CH for 5 seconds"
    ],
    "wikiUrl": "https://wavu.wiki/t/Feng_movelist#Feng-1%2B2%2B3%2B4*"
@@ -1066,7 +1066,7 @@
   {
    "id": "Feng-CD+1+2",
    "input": "CD.1+2",
-   "name": "Yan Wang&#039;s Wrath",
+   "name": "Yan Wang's Wrath",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -1764,7 +1764,7 @@
   {
    "id": "Feng-f+1+2",
    "input": "f+1+2",
-   "name": "Tiger&#039;s Claw",
+   "name": "Tiger's Claw",
    "parentId": null,
    "hitLevels": "h",
    "lastHit": "h",
@@ -1830,7 +1830,7 @@
   {
    "id": "Feng-f+2,1,2",
    "input": "f+2,1,2",
-   "name": "Boar&#039;s Tusk",
+   "name": "Boar's Tusk",
    "parentId": "Feng-f+2,1",
    "hitLevels": "m,m,m",
    "lastHit": "m",
@@ -2346,7 +2346,7 @@
     "Consumes 300F of remaining Heat time",
     "4 chip damage on block",
     "+38d on aerial hit",
-    "Creates an unblockable low shockwave along the ground that deals 5 recoverable damage and +7g on hit and forces the opponent to crouch. The shockwave comes out even if the kick itself whiffs, or is parried by certain parries like Jin&#039;s or Reina&#039;s. It does not come out when the first hit is blocked or absorbed by a Power Crush.",
+    "Creates an unblockable low shockwave along the ground that deals 5 recoverable damage and +7g on hit and forces the opponent to crouch. The shockwave comes out even if the kick itself whiffs, or is parried by certain parries like Jin's or Reina's. It does not come out when the first hit is blocked or absorbed by a Power Crush.",
     "Recovers 3F faster on hit (t67 r35 BT)"
    ],
    "wikiUrl": "https://wavu.wiki/t/Feng_movelist#Feng-H.3%2B4"
@@ -2835,7 +2835,7 @@
   {
    "id": "Feng-STC.P",
    "input": "STC.P",
-   "name": "Falcon Beak&#039;s Snare",
+   "name": "Falcon Beak's Snare",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -2877,7 +2877,7 @@
   {
    "id": "Feng-ub+1",
    "input": "ub+1",
-   "name": "Falcon&#039;s Beak",
+   "name": "Falcon's Beak",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -3087,7 +3087,7 @@
   {
    "id": "Feng-uf+3+4,3",
    "input": "uf+3+4,3",
-   "name": "Assassin&#039;s Bow",
+   "name": "Assassin's Bow",
    "parentId": "Feng-uf+3+4",
    "hitLevels": "M,h,h,h",
    "lastHit": "h",

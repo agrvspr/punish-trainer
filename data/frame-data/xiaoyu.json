@@ -1722,7 +1722,7 @@
   {
    "id": "Xiaoyu-BT.f+2+3",
    "input": "BT.f+2+3",
-   "name": "Wang&#039;s Waning Moon (BT)",
+   "name": "Wang's Waning Moon (BT)",
    "parentId": null,
    "hitLevels": "t",
    "lastHit": "t",
@@ -2426,7 +2426,7 @@
   {
    "id": "Xiaoyu-f+2+3",
    "input": "f+2+3",
-   "name": "Wang&#039;s Waning Moon",
+   "name": "Wang's Waning Moon",
    "parentId": null,
    "hitLevels": "t",
    "lastHit": "t",
@@ -2465,7 +2465,7 @@
    "counterHit": null,
    "notes": [
     "Knee",
-    "Doesn&#039;t hit grounded if opponent is on-axis in FUFT"
+    "Doesn't hit grounded if opponent is on-axis in FUFT"
    ],
    "wikiUrl": "https://wavu.wiki/t/Xiaoyu_movelist#Xiaoyu-f%2B3"
   },
@@ -3357,7 +3357,7 @@
   {
    "id": "Xiaoyu-R.df+1+2",
    "input": "R.df+1+2",
-   "name": "Wang&#039;s Celestial Epic",
+   "name": "Wang's Celestial Epic",
    "parentId": null,
    "hitLevels": "m,t",
    "lastHit": "t",

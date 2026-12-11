@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { getCharacter, getPunishers } from "./data";
+import { getCharacter, getPunishers, listCharacters } from "./data";
 import { buildLesson } from "./lesson";
 import { bestPunishers, defenderStance, grade, isQuizzable, punishWindow } from "./punish";
 import { NOT_PUNISHABLE, type Move, type Punisher, type PunisherSet } from "./types";
@@ -24,15 +24,16 @@ function move(overrides: Omit<Partial<Move>, "block"> & { block?: Partial<Move["
   };
 }
 
-const p = (moveId: string, startup: number, damage = 20): Punisher => ({
-  moveId, input: moveId, startup, damage, label: "",
+const p = (moveId: string, startup: number, damage: number, launcher = false): Punisher => ({
+  moveId, input: moveId, startup, damage, label: "", launcher,
 });
 
 const set: PunisherSet = {
   character: "Main",
   slug: "main",
-  standing: [p("s10", 10), p("s12", 12), p("s13", 13), p("s15a", 15), p("s15b", 15)],
-  crouching: [p("c11", 11), p("c15", 15)],
+  source: "curated",
+  standing: [p("s10", 10, 20), p("s12", 12, 28), p("s13", 13, 32), p("s14L", 14, 36, true), p("s15L", 15, 13, true)],
+  crouching: [p("c11", 11, 15), p("c15", 15, 16, true)],
 };
 
 describe("punishWindow", () => {
@@ -70,13 +71,18 @@ describe("isQuizzable", () => {
 });
 
 describe("bestPunishers", () => {
-  it("picks the slowest punisher that still fits", () => {
+  it("picks the most damaging punisher that fits", () => {
     expect(bestPunishers(12, set.standing).map((x) => x.moveId)).toEqual(["s12"]);
-    expect(bestPunishers(14, set.standing).map((x) => x.moveId)).toEqual(["s13"]);
+    expect(bestPunishers(13, set.standing).map((x) => x.moveId)).toEqual(["s13"]);
     expect(bestPunishers(11, set.standing).map((x) => x.moveId)).toEqual(["s10"]);
   });
-  it("returns every tie", () => {
-    expect(bestPunishers(18, set.standing).map((x) => x.moveId)).toEqual(["s15a", "s15b"]);
+  it("prefers launchers, and accepts every launcher that fits", () => {
+    expect(bestPunishers(14, set.standing).map((x) => x.moveId)).toEqual(["s14L"]);
+    expect(bestPunishers(18, set.standing).map((x) => x.moveId)).toEqual(["s14L", "s15L"]);
+  });
+  it("does not depend on list order", () => {
+    const shuffled = [...set.standing].reverse();
+    expect(bestPunishers(13, shuffled).map((x) => x.moveId)).toEqual(["s13"]);
   });
   it("returns nothing for safe moves or windows faster than every punisher", () => {
     expect(bestPunishers(null, set.standing)).toEqual([]);
@@ -91,14 +97,14 @@ describe("grade", () => {
     expect(r.window).toBe(13);
   });
   it("rejects a punisher that is too slow", () => {
-    const r = grade(move({ block: { raw: "-12", value: -12 } }), "s15a", set);
+    const r = grade(move({ block: { raw: "-12", value: -12 } }), "s15L", set);
     expect(r.correct).toBe(false);
     expect(r.explanation).toMatch(/Too slow/);
   });
   it("rejects a punisher that works but is not the best", () => {
     const r = grade(move({ block: { raw: "-15", value: -15 } }), "s10", set);
     expect(r.correct).toBe(false);
-    expect(r.explanation).toMatch(/works, but/);
+    expect(r.explanation).toMatch(/works, but .*launches/);
   });
   it("expects 'not punishable' on safe moves", () => {
     expect(grade(move({ block: { raw: "-6", value: -6 } }), NOT_PUNISHABLE, set).correct).toBe(true);
@@ -117,6 +123,7 @@ describe("grade", () => {
 describe("with real data", () => {
   it("resolves every Kunimitsu punisher from frame data", async () => {
     const kuni = await getPunishers("kunimitsu");
+    expect(kuni.source).toBe("curated");
     expect(kuni.standing.length).toBeGreaterThan(0);
     expect(kuni.crouching.length).toBeGreaterThan(0);
     for (const list of [kuni.standing, kuni.crouching]) {
@@ -130,6 +137,22 @@ describe("with real data", () => {
     const best = bestPunishers(14, kuni.standing).map((x) => x.moveId);
     expect(best).toEqual(["Kunimitsu-f,d,df+2"]);
     expect(bestPunishers(13, kuni.standing).map((x) => x.moveId)).toEqual(["Kunimitsu-f+2,3"]);
+    // At -15 every launcher that fits counts, including f,n,df+2.
+    expect(bestPunishers(15, kuni.standing).map((x) => x.moveId)).toEqual([
+      "Kunimitsu-f,d,df+2", "Kunimitsu-df+2", "Kunimitsu-uf+3",
+    ]);
+  });
+
+  it("derives a punisher list for every character", async () => {
+    for (const c of await listCharacters()) {
+      const set = await getPunishers(c.slug);
+      expect(set.standing.length, `${c.slug} standing`).toBeGreaterThan(0);
+      expect(set.crouching.length, `${c.slug} crouching`).toBeGreaterThan(0);
+      for (const p of [...set.standing, ...set.crouching]) {
+        expect(p.startup).toBeGreaterThanOrEqual(10);
+        expect(p.startup).toBeLessThanOrEqual(15);
+      }
+    }
   });
 
   it("builds a full lesson with a mix of punishable and safe moves", async () => {

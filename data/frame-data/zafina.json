@@ -108,9 +108,9 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Can&#039;t block for 5 seconds",
-    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
-    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Can't block for 5 seconds",
+    "CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)''",
+    "10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)''",
     "Attacks taken will be CH for 5 seconds"
    ],
    "wikiUrl": "https://wavu.wiki/t/Zafina_movelist#Zafina-1%2B2%2B3%2B4"
@@ -465,7 +465,7 @@
   },
   {
    "id": "Zafina-b+1:1",
-   "input": "b+1&#58;1",
+   "input": "b+1:1",
    "name": "Cursed Claw",
    "parentId": "Zafina-b+1",
    "hitLevels": "m,t",
@@ -483,7 +483,7 @@
     "Deal 5 (8) recoverable damage to self without Heat",
     "Side switch on hit",
     "Gain ORB on hit",
-    "Azazel&#039;s Power"
+    "Azazel's Power"
    ],
    "wikiUrl": "https://wavu.wiki/t/Zafina_movelist#Zafina-b%2B1%3A1"
   },
@@ -508,7 +508,7 @@
     "Weapon",
     "Deals 12 recoverable damage to self without Heat",
     "Gain ORB on hit",
-    "Azazel&#039;s Power",
+    "Azazel's Power",
     "5 chip damage on block"
    ],
    "wikiUrl": "https://wavu.wiki/t/Zafina_movelist#Zafina-b%2B1%2B2"
@@ -534,10 +534,10 @@
     "Deals 12 recoverable damage to self without Heat",
     "Consumes ORB",
     "Consumes 240F of remaining Heat time",
-    "Azazel&#039;s Power",
-    "Deals 5 additional damage when Zafina&#039;s remaining health is below 48",
+    "Azazel's Power",
+    "Deals 5 additional damage when Zafina's remaining health is below 48",
     "8 chip damage on block",
-    "Deals 13 chip damage on block when Zafina&#039;s remaining health is below 48",
+    "Deals 13 chip damage on block when Zafina's remaining health is below 48",
     "Available only on hit or block",
     "Jail from 1st block"
    ],
@@ -569,7 +569,7 @@
   },
   {
    "id": "Zafina-b+1:ORB.1+2",
-   "input": "b+1&#58;ORB.1+2",
+   "input": "b+1:ORB.1+2",
    "name": "Anathematic Claw",
    "parentId": "Zafina-b+1",
    "hitLevels": "m,t",
@@ -586,9 +586,9 @@
    "notes": [
     "Consumes ORB",
     "Consumes 180F of remaining Heat time",
-    "Azazel&#039;s Power",
+    "Azazel's Power",
     "Deals (5) 8 recoverable damage to Zafina without Heat",
-    "Deals 5 additional damage when Zafina&#039;s remaining health is below 48",
+    "Deals 5 additional damage when Zafina's remaining health is below 48",
     "Available only from 1st front hit"
    ],
    "wikiUrl": "https://wavu.wiki/t/Zafina_movelist#Zafina-b%2B1%3AORB.1%2B2"
@@ -659,11 +659,11 @@
     "Balcony Break",
     "Consumes ORB",
     "Consumes 240F of remaining Heat time",
-    "Deals 3 additional damage when Zafina&#039;s remaining health is below 48",
+    "Deals 3 additional damage when Zafina's remaining health is below 48",
     "8 chip damage on block",
-    "13 chip damage on block when Zafina&#039;s remaining health is below 48",
+    "13 chip damage on block when Zafina's remaining health is below 48",
     "-9 frame advantage and 17 chip damage on block after absorbing an attack in power crush state",
-    "22 chip damage when Zafina&#039;s remaining health is below 48",
+    "22 chip damage when Zafina's remaining health is below 48",
     "Available only on hit or block",
     "Jail from 1st block"
    ],
@@ -691,7 +691,7 @@
   {
    "id": "Zafina-b+4,4",
    "input": "b+4,4",
-   "name": "Tiamat&#039;s Tail",
+   "name": "Tiamat's Tail",
    "parentId": "Zafina-b+4",
    "hitLevels": "m,m",
    "lastHit": "m",
@@ -1071,7 +1071,7 @@
     "27 damage with aerial combo scaling",
     "Gain ORB on hit",
     "16 chip damage on block",
-    "Azazel&#039;s Power",
+    "Azazel's Power",
     "Available on 1st hit or block only"
    ],
    "wikiUrl": "https://wavu.wiki/t/Zafina_movelist#Zafina-db%2B2%2C1%2B2"
@@ -1230,7 +1230,7 @@
     "Interrupt with i13 from 2nd block",
     "27 damage with aerial combo scaling",
     "Gain ORB on hit",
-    "Azazel&#039;s Power",
+    "Azazel's Power",
     "16 chip damage on block",
     "Available on 2nd hit or block only"
    ],
@@ -1395,7 +1395,7 @@
     "Interrupt with i11 from 1st block",
     "Whiffs vs SS, SW from 1st block",
     "8 chip damage on block",
-    "Azazel&#039;s Power",
+    "Azazel's Power",
     "Gain ORB on hit or heat activation"
    ],
    "wikiUrl": "https://wavu.wiki/t/Zafina_movelist#Zafina-df%2B4%2C1"
@@ -1448,7 +1448,7 @@
     "Second hit available only on hit or block",
     "8 chip damage on block",
     "Deal 10 recoverable damage to self without Heat",
-    "Azazel&#039;s Power",
+    "Azazel's Power",
     "Gain ORB on hit or heat activation"
    ],
    "wikiUrl": "https://wavu.wiki/t/Zafina_movelist#Zafina-f%2B1%2B2"
@@ -2193,7 +2193,7 @@
     "Transition to standing with B (+6/+11a)",
     "Deal 8 recoverable damage to self without heat",
     "Gain ORB on hit or heat activation",
-    "Azazel&#039;s Power"
+    "Azazel's Power"
    ],
    "wikiUrl": "https://wavu.wiki/t/Zafina_movelist#Zafina-MNT.df%2B1"
   },
@@ -2219,7 +2219,7 @@
   {
    "id": "Zafina-MNT.df+3",
    "input": "MNT.df+3",
-   "name": "Negal&#039;s Lance",
+   "name": "Negal's Lance",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -2302,9 +2302,9 @@
     "Transition to 3rd hit on 2nd hit",
     "Consumes ORB",
     "Consumes 450F of Heat time",
-    "Deals 4 additional damage when Zafina&#039;s remaining health is below 48",
+    "Deals 4 additional damage when Zafina's remaining health is below 48",
     "4 chip damage on block",
-    "Deals 6 chip damage on block when Zafina&#039;s remaining health is below 48",
+    "Deals 6 chip damage on block when Zafina's remaining health is below 48",
     "Jail from 1st block"
    ],
    "wikiUrl": "https://wavu.wiki/t/Zafina_movelist#Zafina-ORB.SCR.df%2B3%2B4"
@@ -2469,7 +2469,7 @@
     "Interrupt with i5 from 1st block",
     "Deal 10 recoverable damage to self without Heat",
     "Gain ORB on hit",
-    "Azazel&#039;s Power"
+    "Azazel's Power"
    ],
    "wikiUrl": "https://wavu.wiki/t/Zafina_movelist#Zafina-SCR.2%2C1"
   },
@@ -2608,7 +2608,7 @@
     "Evasive (can go under some mids)",
     "Deal 10 recoverable damage to self without Heat",
     "Gain ORB on hit",
-    "Azazel&#039;s Power"
+    "Azazel's Power"
    ],
    "wikiUrl": "https://wavu.wiki/t/Zafina_movelist#Zafina-SCR.b%2B1%2B2"
   },
@@ -2723,7 +2723,7 @@
     "15 chip damage on block",
     "Deal 18 recoverable damage to self without Heat",
     "Gain ORB on hit",
-    "Azazel&#039;s Power"
+    "Azazel's Power"
    ],
    "wikiUrl": "https://wavu.wiki/t/Zafina_movelist#Zafina-SCR.df%2B1"
   },
@@ -2920,7 +2920,7 @@
   {
    "id": "Zafina-TRT.4,3",
    "input": "TRT.4,3",
-   "name": "Tarantula&#039;s Bite",
+   "name": "Tarantula's Bite",
    "parentId": "Zafina-TRT.4",
    "hitLevels": "m,m",
    "lastHit": "m",
@@ -2982,7 +2982,7 @@
     "12 chip damage on block",
     "Deal 8 recoverable damage to self without Heat",
     "Gain ORB on hit or heat activation",
-    "Azazel&#039;s Power"
+    "Azazel's Power"
    ],
    "wikiUrl": "https://wavu.wiki/t/Zafina_movelist#Zafina-TRT.df%2B1"
   },
@@ -3093,7 +3093,7 @@
   {
    "id": "Zafina-uf+1+2",
    "input": "uf+1+2",
-   "name": "Dumuzi&#039;s Fate",
+   "name": "Dumuzi's Fate",
    "parentId": null,
    "hitLevels": "t",
    "lastHit": "t",

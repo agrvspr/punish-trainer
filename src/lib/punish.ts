@@ -36,19 +36,20 @@ export function isQuizzable(move: Move): boolean {
 }
 
 /**
- * The best punishers for a frame window: the slowest ones that still fit.
- * Punisher lists are ordered fastest to slowest, with slower ones doing more,
- * so ties (same startup) all count as best.
+ * The best punishers for a frame window. If any launcher fits, every launcher that
+ * fits counts (each leads to a full combo); otherwise the most damaging punish wins.
  */
 export function bestPunishers(window: number | null, list: Punisher[]): Punisher[] {
   if (window === null) return [];
   const fitting = list.filter((p) => p.startup <= window);
+  const launchers = fitting.filter((p) => p.launcher);
+  if (launchers.length) return launchers;
   if (!fitting.length) return [];
-  const slowest = Math.max(...fitting.map((p) => p.startup));
-  return fitting.filter((p) => p.startup === slowest);
+  const most = Math.max(...fitting.map((p) => p.damage));
+  return fitting.filter((p) => p.damage === most);
 }
 
-const describe = (p: Punisher) => `${p.input} (i${p.startup}, ${p.damage} dmg)`;
+const describe = (p: Punisher) => `${p.input} (i${p.startup}, ${p.launcher ? "launcher" : `${p.damage} dmg`})`;
 const list = (ps: Punisher[]) => ps.map(describe).join(" or ");
 
 export function grade(move: Move, choice: string, punishers: PunisherSet): GradeResult {
@@ -83,7 +84,8 @@ export function grade(move: Move, choice: string, punishers: PunisherSet): Grade
     explanation = `Too slow: ${chosen.input} is i${chosen.startup}, but you only have ${window} frames (${frames}). Best: ${list(best)}.${where}`;
   } else {
     correct = false;
-    explanation = `${chosen?.input ?? "That"} works, but ${list(best)} fits the ${window}-frame window and does more.${where}`;
+    const why = best[0].launcher ? "launches for a full combo" : "does more";
+    explanation = `${chosen?.input ?? "That"} works, but ${list(best)} fits the ${window}-frame window and ${why}.${where}`;
   }
 
   return {

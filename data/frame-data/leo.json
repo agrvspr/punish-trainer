@@ -889,7 +889,7 @@
   {
    "id": "Leo-b+4,1",
    "input": "b+4,1",
-   "name": "Dragon&#039;s Impact",
+   "name": "Dragon's Impact",
    "parentId": "Leo-b+4",
    "hitLevels": "m,m",
    "lastHit": "m",
@@ -914,7 +914,7 @@
   {
    "id": "Leo-b+4,1~4",
    "input": "b+4,1~4",
-   "name": "Dragon&#039;s Impact > Jin Ji Du Li",
+   "name": "Dragon's Impact > Jin Ji Du Li",
    "parentId": "Leo-b+4",
    "hitLevels": "m,m",
    "lastHit": "m",
@@ -2660,7 +2660,7 @@
     "Tornado",
     "Balcony Break",
     "CH only",
-    "Doesn&#039;t Balcony Break on airborne"
+    "Doesn't Balcony Break on airborne"
    ],
    "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-u%2B1"
   },
@@ -2805,7 +2805,7 @@
     "Tornado",
     "Balcony Break",
     "CH only",
-    "Doesn&#039;t Balcony Break on airborne",
+    "Doesn't Balcony Break on airborne",
     "Interrupt with i4 from 1st block"
    ],
    "wikiUrl": "https://wavu.wiki/t/Leo_movelist#Leo-uf%2B1%2C1"

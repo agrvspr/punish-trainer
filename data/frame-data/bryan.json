@@ -178,9 +178,9 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Can&#039;t block for 5 seconds",
-    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
-    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Can't block for 5 seconds",
+    "CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)''",
+    "10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)''",
     "Attacks taken will be CH for 5 seconds"
    ],
    "wikiUrl": "https://wavu.wiki/t/Bryan_movelist#Bryan-1%2B2%2B3%2B4"
@@ -344,7 +344,7 @@
   {
    "id": "Bryan-1,4,2,1,2",
    "input": "1,4,2,1,2",
-   "name": "Lair&#039;s Dance",
+   "name": "Lair's Dance",
    "parentId": "Bryan-1,4,2,1",
    "hitLevels": "h,h,h,h,h",
    "lastHit": "h",
@@ -2107,7 +2107,7 @@
   {
    "id": "Bryan-df+4",
    "input": "df+4",
-   "name": "Wolf&#039;s Tail",
+   "name": "Wolf's Tail",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -3763,7 +3763,7 @@
   {
    "id": "Bryan-ws2",
    "input": "ws2",
-   "name": "Fisherman&#039;s Slam",
+   "name": "Fisherman's Slam",
    "parentId": null,
    "hitLevels": "m,t",
    "lastHit": "t",

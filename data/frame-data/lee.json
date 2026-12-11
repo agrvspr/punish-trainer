@@ -171,7 +171,7 @@
   },
   {
    "id": "Lee-1,2:4",
-   "input": "1,2&#58;4",
+   "input": "1,2:4",
    "name": "Left Right Mid Kick",
    "parentId": "Lee-1,2",
    "hitLevels": "h,h,m",
@@ -245,7 +245,7 @@
   },
   {
    "id": "Lee-1,3:3",
-   "input": "1,3&#58;3",
+   "input": "1,3:3",
    "name": null,
    "parentId": "Lee-1,3",
    "hitLevels": "h,h,m",
@@ -269,7 +269,7 @@
   },
   {
    "id": "Lee-1,3:3:3",
-   "input": "1,3&#58;3&#58;3",
+   "input": "1,3:3:3",
    "name": "Acid Rain",
    "parentId": "Lee-1,3:3",
    "hitLevels": "h,h,m,h",
@@ -610,7 +610,7 @@
   },
   {
    "id": "Lee-3~3:4",
-   "input": "3~3&#58;4",
+   "input": "3~3:4",
    "name": "Mist Trap Throw",
    "parentId": "Lee-3~3",
    "hitLevels": "h,t",
@@ -806,7 +806,7 @@
   },
   {
    "id": "Lee-4,4:4",
-   "input": "4,4&#58;4",
+   "input": "4,4:4",
    "name": "Machinegun Kicks Cardinal",
    "parentId": "Lee-4,4",
    "hitLevels": "h,h,h",
@@ -901,7 +901,7 @@
   },
   {
    "id": "Lee-b+1:1",
-   "input": "b+1&#58;1",
+   "input": "b+1:1",
    "name": null,
    "parentId": null,
    "hitLevels": "h,m",
@@ -948,7 +948,7 @@
   },
   {
    "id": "Lee-b+1:1+2",
-   "input": "b+1&#58;1+2",
+   "input": "b+1:1+2",
    "name": "Double Fang Cardinal",
    "parentId": null,
    "hitLevels": "h,h",
@@ -973,7 +973,7 @@
   },
   {
    "id": "Lee-b+1:1,2",
-   "input": "b+1&#58;1,2",
+   "input": "b+1:1,2",
    "name": "Triple Fang Cardinal",
    "parentId": "Lee-b+1:1",
    "hitLevels": "h,m,h",
@@ -1009,12 +1009,14 @@
     "crouch": false
    },
    "damage": 0,
-   "hit": "+14BT",
+   "hit": "+14b",
    "counterHit": null,
    "notes": [
     "High and Mid parry",
     "Puts you behind opponent",
-    "Alternate input b+2+4, HMS.b+1+3, HMS.b+2+4"
+    "Alternate input b+2+4, HMS.b+1+3, HMS.b+2+4",
+    "effectively +7 without Illusion Edge (4) followup.",
+    "(strongly recommend duckable BT string: 1, 43[delay]4 against Non-Xiaoyu Raven)"
    ],
    "wikiUrl": "https://wavu.wiki/t/Lee_movelist#Lee-b%2B1%2B3"
   },
@@ -1037,7 +1039,7 @@
    "notes": [
     "Balcony Break",
     "Only available upon successful parry",
-    "Guaranteed hit"
+    "Guaranteed hit (with exceptions of Zafina/Xiaoyu BT pc6 or ps6 mids / kicks parry)"
    ],
    "wikiUrl": "https://wavu.wiki/t/Lee_movelist#Lee-b%2B1%2B3%2C4"
   },
@@ -1165,7 +1167,8 @@
    "hit": "+15a (+6)",
    "counterHit": null,
    "notes": [
-    "Balcony Break"
+    "Balcony Break",
+    "Universal realignment upon successful absorption"
    ],
    "wikiUrl": "https://wavu.wiki/t/Lee_movelist#Lee-b%2B3%2B4"
   },
@@ -1224,12 +1227,12 @@
    "lastHit": "m",
    "startup": 35,
    "block": {
-    "raw": "+1",
-    "value": 1,
+    "raw": "+1~+4",
+    "value": 4,
     "crouch": false
    },
    "damage": 21,
-   "hit": "+34d",
+   "hit": "+34d~+37d",
    "counterHit": null,
    "notes": [],
    "wikiUrl": "https://wavu.wiki/t/Lee_movelist#Lee-(back%20to%20wall).b%2Cb%2CUB"
@@ -1449,7 +1452,7 @@
    "hit": "+6",
    "counterHit": null,
    "notes": [
-    "Transition to standing r24 with f at frame 25",
+    "Transition to standing r24 cs1~25 with f at frame 25",
     "+6c on crouching hit"
    ],
    "wikiUrl": "https://wavu.wiki/t/Lee_movelist#Lee-db%2B1"
@@ -2020,7 +2023,7 @@
   },
   {
    "id": "Lee-f+3,3,3,3,3:4",
-   "input": "f+3,3,3,3,3&#58;4",
+   "input": "f+3,3,3,3,3:4",
    "name": "Acid Storm Cardinal",
    "parentId": "Lee-f+3,3,3,3,3",
    "hitLevels": "m,m,h,h,h,h",
@@ -2118,7 +2121,7 @@
   },
   {
    "id": "Lee-f+4:1",
-   "input": "f+4&#58;1",
+   "input": "f+4:1",
    "name": "Deadly Revolution Cardinal",
    "parentId": "Lee-f+4",
    "hitLevels": "h,h",
@@ -2415,7 +2418,7 @@
   },
   {
    "id": "Lee-f:F+2",
-   "input": "f&#58;F+2",
+   "input": "f:F+2",
    "name": "Jostle Wolf Cardinal",
    "parentId": null,
    "hitLevels": "h",
@@ -2793,6 +2796,7 @@
     "Strong Aerial Tailspin",
     "Homing",
     "Shifts to throw on hit from the front",
+    "Post-throw animation disables input buffer.",
     "6 chip damage on block",
     "+1 and 8 chip damage on block after attack absorption"
    ],
@@ -3363,7 +3367,7 @@
   },
   {
    "id": "Lee-ws1:4",
-   "input": "ws1&#58;4",
+   "input": "ws1:4",
    "name": "Wonderful Combo Cardinal",
    "parentId": "Lee-ws1",
    "hitLevels": "m,h",

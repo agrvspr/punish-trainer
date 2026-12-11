@@ -112,9 +112,9 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Can&#039;t block for 5 seconds",
-    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
-    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Can't block for 5 seconds",
+    "CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)''",
+    "10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)''",
     "Attacks taken will be CH for 5 seconds"
    ],
    "wikiUrl": "https://wavu.wiki/t/Yoshimitsu_movelist#Yoshimitsu-1%2B2%2B3%2B4"
@@ -436,7 +436,7 @@
   {
    "id": "Yoshimitsu-3,1",
    "input": "3,1",
-   "name": "Enma&#039;s Flame",
+   "name": "Enma's Flame",
    "parentId": "Yoshimitsu-3",
    "hitLevels": "m,h",
    "lastHit": "h",
@@ -487,7 +487,7 @@
   {
    "id": "Yoshimitsu-3,2,1+2",
    "input": "3,2,1+2",
-   "name": "Enma&#039;s Cleansing Sword",
+   "name": "Enma's Cleansing Sword",
    "parentId": "Yoshimitsu-3,2",
    "hitLevels": "m,m,M",
    "lastHit": "M",
@@ -515,7 +515,7 @@
   {
    "id": "Yoshimitsu-3,2,NSS.1+2",
    "input": "3,2,NSS.1+2",
-   "name": "Enma&#039;s Soul Blade",
+   "name": "Enma's Soul Blade",
    "parentId": "Yoshimitsu-3,2",
    "hitLevels": "m,m,M",
    "lastHit": "M",
@@ -2918,7 +2918,7 @@
    "hit": "+6c",
    "counterHit": "+28a",
    "notes": [
-    "Airborne attack, can&#039;t be low parried"
+    "Airborne attack, can't be low parried"
    ],
    "wikiUrl": "https://wavu.wiki/t/Yoshimitsu_movelist#Yoshimitsu-DGF.3"
   },
@@ -3416,7 +3416,7 @@
   },
   {
    "id": "Yoshimitsu-f,F+2:2",
-   "input": "f,F+2&#58;2",
+   "input": "f,F+2:2",
    "name": "Yomi Kakenuke",
    "parentId": "Yoshimitsu-f,F+2",
    "hitLevels": "m,t",
@@ -5796,7 +5796,7 @@
    "counterHit": null,
    "notes": [
     "Floor Break",
-    "Can&#039;t be low parried",
+    "Can't be low parried",
     "Opponent recovers crouching"
    ],
    "wikiUrl": "https://wavu.wiki/t/Yoshimitsu_movelist#Yoshimitsu-NSS.u%2B1%2B2"
@@ -6598,7 +6598,7 @@
     "In 1SS enter FLE r28 with d+1+2",
     "In 1SS enter IND r28 with d+1+2 (or NSS.d+1+2)",
     "On hit, transitions to -4a r49 backward jump automatically",
-    "Landing on opponent&#039;s head, transitions to -48a (-58) r75 hop automatically, hitting Yoshimitsu during this animation forces him into BT"
+    "Landing on opponent's head, transitions to -48a (-58) r75 hop automatically, hitting Yoshimitsu during this animation forces him into BT"
    ],
    "wikiUrl": "https://wavu.wiki/t/Yoshimitsu_movelist#Yoshimitsu-uf%2B3%2B4"
   },

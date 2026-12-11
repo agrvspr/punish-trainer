@@ -163,7 +163,7 @@
   {
    "id": "Lars-1,4",
    "input": "1,4",
-   "name": "Legionnaire&#039;s Spin",
+   "name": "Legionnaire's Spin",
    "parentId": "Lars-1",
    "hitLevels": "h,L",
    "lastHit": "L",
@@ -1085,7 +1085,7 @@
   {
    "id": "Lars-DEN.4",
    "input": "DEN.4",
-   "name": "Legionnaire&#039;s Shot",
+   "name": "Legionnaire's Shot",
    "parentId": null,
    "hitLevels": "l",
    "lastHit": "l",

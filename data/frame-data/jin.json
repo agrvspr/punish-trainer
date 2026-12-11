@@ -136,9 +136,9 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Can&#039;t block for 5 seconds",
-    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
-    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Can't block for 5 seconds",
+    "CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)''",
+    "10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)''",
     "Attacks taken will be CH for 5 seconds"
    ],
    "wikiUrl": "https://wavu.wiki/t/Jin_movelist#Jin-1%2B2%2B3%2B4"
@@ -1658,7 +1658,7 @@
   {
    "id": "Jin-DVS.3",
    "input": "DVS.3",
-   "name": "Awakened Demon&#039;s Hoof",
+   "name": "Awakened Demon's Hoof",
    "parentId": null,
    "hitLevels": "M",
    "lastHit": "M",
@@ -1724,7 +1724,7 @@
   {
    "id": "Jin-DVS.DF+3",
    "input": "DVS.DF+3",
-   "name": "Awakened Demon&#039;s Tail",
+   "name": "Awakened Demon's Tail",
    "parentId": null,
    "hitLevels": "L",
    "lastHit": "L",
@@ -1906,7 +1906,7 @@
   {
    "id": "Jin-f,F+2",
    "input": "f,F+2",
-   "name": "Demon&#039;s Paw",
+   "name": "Demon's Paw",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",

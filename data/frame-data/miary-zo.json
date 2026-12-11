@@ -128,7 +128,7 @@
   {
    "id": "Miary Zo-1,2,2",
    "input": "1,2,2",
-   "name": "Lefon&#039;hery",
+   "name": "Lefon'hery",
    "parentId": "Miary Zo-1,2",
    "hitLevels": "h,h,h",
    "lastHit": "h",
@@ -171,9 +171,9 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Can&#039;t block for 5 seconds",
-    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
-    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Can't block for 5 seconds",
+    "CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)''",
+    "10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)''",
     "Attacks taken will be CH for 5 seconds"
    ],
    "wikiUrl": "https://wavu.wiki/t/Miary_Zo_movelist#Miary%20Zo-1%2B2%2B3%2B4"
@@ -268,7 +268,7 @@
   {
    "id": "Miary Zo-2,2",
    "input": "2,2",
-   "name": "Lefon&#039;aina",
+   "name": "Lefon'aina",
    "parentId": "Miary Zo-2",
    "hitLevels": "h,h",
    "lastHit": "h",
@@ -793,7 +793,7 @@
   {
    "id": "Miary Zo-BAO.1,4",
    "input": "BAO.1,4",
-   "name": "Hiran&#039;ny Vonikazo",
+   "name": "Hiran'ny Vonikazo",
    "parentId": "Miary Zo-BAO.1",
    "hitLevels": "h,m,m",
    "lastHit": "m",
@@ -820,7 +820,7 @@
   {
    "id": "Miary Zo-BAO.2",
    "input": "BAO.2",
-   "name": "Hiran&#039;ny Fakany",
+   "name": "Hiran'ny Fakany",
    "parentId": null,
    "hitLevels": "M",
    "lastHit": "M",
@@ -843,7 +843,7 @@
   {
    "id": "Miary Zo-BAO.3",
    "input": "BAO.3",
-   "name": "Hiran&#039;ny Raviny",
+   "name": "Hiran'ny Raviny",
    "parentId": null,
    "hitLevels": "m,m",
    "lastHit": "m",
@@ -867,7 +867,7 @@
   {
    "id": "Miary Zo-BAO.4",
    "input": "BAO.4",
-   "name": "Hiran&#039;ny Raviny",
+   "name": "Hiran'ny Raviny",
    "parentId": null,
    "hitLevels": "L,m",
    "lastHit": "m",
@@ -930,7 +930,7 @@
   {
    "id": "Miary Zo-b,B+2+3",
    "input": "b,B+2+3",
-   "name": "Afo&#039;n Andrianerinerina",
+   "name": "Afo'n Andrianerinerina",
    "parentId": null,
    "hitLevels": "m!",
    "lastHit": "m!",
@@ -951,7 +951,7 @@
   {
    "id": "Miary Zo-d+1+2",
    "input": "d+1+2",
-   "name": "Dandrok&#039;ady",
+   "name": "Dandrok'ady",
    "parentId": null,
    "hitLevels": "M",
    "lastHit": "M",
@@ -975,7 +975,7 @@
   {
    "id": "Miary Zo-d+2",
    "input": "d+2",
-   "name": "Famakin&#039;naina",
+   "name": "Famakin'naina",
    "parentId": null,
    "hitLevels": "M",
    "lastHit": "M",
@@ -1193,7 +1193,7 @@
   {
    "id": "Miary Zo-df+1,1,1+2",
    "input": "df+1,1,1+2",
-   "name": "Tandrokin&#039;ny Ala",
+   "name": "Tandrokin'ny Ala",
    "parentId": "Miary Zo-df+1,1",
    "hitLevels": "m,h,M",
    "lastHit": "M",
@@ -1220,7 +1220,7 @@
   {
    "id": "Miary Zo-df+1,1,2",
    "input": "df+1,1,2",
-   "name": "Famakin&#039;ny Ala",
+   "name": "Famakin'ny Ala",
    "parentId": "Miary Zo-df+1,1",
    "hitLevels": "m,h,M",
    "lastHit": "M",
@@ -1246,7 +1246,7 @@
   {
    "id": "Miary Zo-df+1,4",
    "input": "df+1,4",
-   "name": "Sifaka An&#039;ala",
+   "name": "Sifaka An'ala",
    "parentId": "Miary Zo-df+1",
    "hitLevels": "m,m",
    "lastHit": "m",
@@ -1273,7 +1273,7 @@
   {
    "id": "Miary Zo-df+2",
    "input": "df+2",
-   "name": "Sifaka An&#039;ala",
+   "name": "Sifaka An'ala",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -1508,7 +1508,7 @@
   {
    "id": "Miary Zo-f+3+4,2",
    "input": "f+3+4,2",
-   "name": "Fanasin&#039;ny Mpamsavy",
+   "name": "Fanasin'ny Mpamsavy",
    "parentId": "Miary Zo-f+3+4",
    "hitLevels": "m,m",
    "lastHit": "m",
@@ -1555,7 +1555,7 @@
   {
    "id": "Miary Zo-f+4,2",
    "input": "f+4,2",
-   "name": "Fombafomban&#039;ny Menarana",
+   "name": "Fombafomban'ny Menarana",
    "parentId": "Miary Zo-f+4",
    "hitLevels": "m,m",
    "lastHit": "m",
@@ -1609,7 +1609,7 @@
   {
    "id": "Miary Zo-f+4,4,4",
    "input": "f+4,4,4",
-   "name": "Fomba&#039;ny Vazimba",
+   "name": "Fomba'ny Vazimba",
    "parentId": "Miary Zo-f+4,4",
    "hitLevels": "m,h,h",
    "lastHit": "h",
@@ -1635,7 +1635,7 @@
   {
    "id": "Miary Zo-f+4,H.2",
    "input": "f+4,H.2",
-   "name": "Fombafomban&#039;ny Zanahary",
+   "name": "Fombafomban'ny Zanahary",
    "parentId": "Miary Zo-f+4",
    "hitLevels": "m,m",
    "lastHit": "m",
@@ -1731,7 +1731,7 @@
   {
    "id": "Miary Zo-f,F+2,H.2",
    "input": "f,F+2,H.2",
-   "name": "Rano Masini&#039;i Zanahary",
+   "name": "Rano Masini'i Zanahary",
    "parentId": "Miary Zo-f,F+2",
    "hitLevels": "m,m",
    "lastHit": "m",
@@ -1825,7 +1825,7 @@
   {
    "id": "Miary Zo-f,f,F+3",
    "input": "f,f,F+3",
-   "name": "Dakan&#039;ny Vazimba",
+   "name": "Dakan'ny Vazimba",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -2129,7 +2129,7 @@
   {
    "id": "Miary Zo-MOR.4,3,H.1+2",
    "input": "MOR.4,3,H.1+2",
-   "name": "Tandrok&#039;i Zanahary",
+   "name": "Tandrok'i Zanahary",
    "parentId": "Miary Zo-MOR.4,3",
    "hitLevels": "L,h,m",
    "lastHit": "m",
@@ -2196,7 +2196,7 @@
   {
    "id": "Miary Zo-R.df+1+2",
    "input": "R.df+1+2",
-   "name": "Hazon&#039;n Andriamanitry ny Hay-ady",
+   "name": "Hazon'n Andriamanitry ny Hay-ady",
    "parentId": null,
    "hitLevels": "m,t",
    "lastHit": "t",
@@ -2344,7 +2344,7 @@
   {
    "id": "Miary Zo-u+3,H.2",
    "input": "u+3,H.2",
-   "name": "Hazavan&#039;i Zanahary",
+   "name": "Hazavan'i Zanahary",
    "parentId": "Miary Zo-u+3",
    "hitLevels": "m,m",
    "lastHit": "m",
@@ -2504,7 +2504,7 @@
   {
    "id": "Miary Zo-uf+2,4",
    "input": "uf+2,4",
-   "name": "Vavak&#039;ariva",
+   "name": "Vavak'ariva",
    "parentId": "Miary Zo-uf+2",
    "hitLevels": "h,m",
    "lastHit": "m",
@@ -2549,7 +2549,7 @@
   {
    "id": "Miary Zo-uf+3+4",
    "input": "uf+3+4",
-   "name": "Dakan&#039;ny Kalanoro",
+   "name": "Dakan'ny Kalanoro",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -2640,7 +2640,7 @@
   {
    "id": "Miary Zo-WAL.4",
    "input": "WAL.4",
-   "name": "Dakan&#039;ny Famadihana",
+   "name": "Dakan'ny Famadihana",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",

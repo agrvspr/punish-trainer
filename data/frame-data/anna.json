@@ -496,7 +496,7 @@
   {
    "id": "Anna-3+4",
    "input": "3+4",
-   "name": "Aphrodite&#039;s Scorn",
+   "name": "Aphrodite's Scorn",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -1225,7 +1225,7 @@
   {
    "id": "Anna-d+1+2",
    "input": "d+1+2",
-   "name": "Pooka&#039;s Misfortune",
+   "name": "Pooka's Misfortune",
    "parentId": null,
    "hitLevels": "L",
    "lastHit": "L",
@@ -1463,7 +1463,7 @@
   {
    "id": "Anna-db+1+2",
    "input": "db+1+2",
-   "name": "Queen&#039;s Reward",
+   "name": "Queen's Reward",
    "parentId": null,
    "hitLevels": "t",
    "lastHit": "t",
@@ -2276,7 +2276,7 @@
   {
    "id": "Anna-FC.df+1",
    "input": "FC.df+1",
-   "name": "Cat Sith&#039;s Paw",
+   "name": "Cat Sith's Paw",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -2325,7 +2325,7 @@
   {
    "id": "Anna-FC.df+2,H.1",
    "input": "FC.df+2,H.1",
-   "name": "Leanán Sith&#039;s Grail",
+   "name": "Leanán Sith's Grail",
    "parentId": "Anna-FC.df+2",
    "hitLevels": "L,L",
    "lastHit": "L",
@@ -2439,7 +2439,7 @@
   {
    "id": "Anna-f,F+3,2",
    "input": "f,F+3,2",
-   "name": "Gancanagh&#039;s Pipe",
+   "name": "Gancanagh's Pipe",
    "parentId": "Anna-f,F+3",
    "hitLevels": "m,M",
    "lastHit": "M",
@@ -2696,7 +2696,7 @@
   {
    "id": "Anna-HAM.1",
    "input": "HAM.1",
-   "name": "Cupid&#039;s Arrow",
+   "name": "Cupid's Arrow",
    "parentId": null,
    "hitLevels": "h",
    "lastHit": "h",
@@ -2886,7 +2886,7 @@
   {
    "id": "Anna-HAM.2,2",
    "input": "HAM.2,2",
-   "name": "Banshee&#039;s Comb",
+   "name": "Banshee's Comb",
    "parentId": "Anna-HAM.2",
    "hitLevels": "m,M",
    "lastHit": "M",
@@ -3018,7 +3018,7 @@
   {
    "id": "Anna-qcf+1",
    "input": "qcf+1",
-   "name": "Assassin&#039;s Dagger",
+   "name": "Assassin's Dagger",
    "parentId": null,
    "hitLevels": "h",
    "lastHit": "h",

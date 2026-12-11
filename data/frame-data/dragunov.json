@@ -159,9 +159,9 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Can&#039;t block for 5 seconds",
-    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
-    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Can't block for 5 seconds",
+    "CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)''",
+    "10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)''",
     "Attacks taken will be CH for 5 seconds"
    ],
    "wikiUrl": "https://wavu.wiki/t/Dragunov_movelist#Dragunov-1%2B2%2B3%2B4"
@@ -842,7 +842,7 @@
   },
   {
    "id": "Dragunov-b+3+4:1+2",
-   "input": "b+3+4&#58;1+2",
+   "input": "b+3+4:1+2",
    "name": "Inertia Kick (throw)",
    "parentId": "Dragunov-b+3+4",
    "hitLevels": "h,t",
@@ -1337,7 +1337,7 @@
   {
    "id": "Dragunov-db+2,1,2",
    "input": "db+2,1,2",
-   "name": "Death&#039;s Door",
+   "name": "Death's Door",
    "parentId": "Dragunov-db+2,1",
    "hitLevels": "m,m,m",
    "lastHit": "m",
@@ -1557,7 +1557,7 @@
   {
    "id": "Dragunov-(During enemy wall stun).f,f,F+4",
    "input": "(During enemy wall stun).f,f,F+4",
-   "name": "Death&#039;s Fragrance",
+   "name": "Death's Fragrance",
    "parentId": null,
    "hitLevels": "m,t",
    "lastHit": "t",
@@ -2166,7 +2166,7 @@
    "counterHit": null,
    "notes": [
     "Tornado",
-    "on wall hit only (Death&#039;s Fragrance)",
+    "on wall hit only (Death's Fragrance)",
     "Knee",
     "Transition to attack throw on front standing or wall hit",
     "Throw is unbreakable",
@@ -2720,7 +2720,7 @@
   {
    "id": "Dragunov-Tackle.2",
    "input": "Tackle.2",
-   "name": "Achilles&#039; Hold",
+   "name": "Achilles' Hold",
    "parentId": null,
    "hitLevels": "t",
    "lastHit": "t",

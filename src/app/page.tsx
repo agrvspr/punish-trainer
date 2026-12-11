@@ -1,8 +1,9 @@
 import Link from "next/link";
-import { getPunishers, listCharacters } from "@/lib/data";
+import { ContinueAsLastMain } from "@/components/last-main";
+import { CURATED_MAINS, listCharacters } from "@/lib/data";
 
 export default async function Home() {
-  const [characters, kunimitsu] = await Promise.all([listCharacters(), getPunishers("kunimitsu")]);
+  const characters = await listCharacters();
 
   return (
     <main className="mx-auto w-full max-w-4xl px-6 py-12">
@@ -10,47 +11,32 @@ export default async function Home() {
         <p className="text-sm font-semibold uppercase tracking-widest text-accent">Tekken 8</p>
         <h1 className="mt-2 text-4xl font-bold">Punish Trainer</h1>
         <p className="mt-3 max-w-xl text-muted">
-          Short lessons on what to punish and with what. Pick an opponent, see what they
-          did, and choose your best punish before the frames are revealed.
+          Short lessons on what to punish and with what. Pick your main, pick an opponent,
+          and choose your best punish before the frames are revealed.
         </p>
       </header>
 
-      <section className="mb-10 rounded-2xl border border-border bg-surface p-5">
-        <div className="flex items-baseline justify-between">
-          <h2 className="text-lg font-semibold">Your main: {kunimitsu.character}</h2>
-          <span className="text-sm text-muted">More mains coming</span>
-        </div>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {(["standing", "crouching"] as const).map((stance) => (
-            <div key={stance}>
-              <h3 className="mb-2 text-xs font-semibold uppercase tracking-wider text-muted">
-                {stance === "standing" ? "Standing punishes" : "While-standing punishes (after blocking a low)"}
-              </h3>
-              <ul className="space-y-1 text-sm">
-                {kunimitsu[stance].map((p) => (
-                  <li key={p.moveId} className="flex gap-3">
-                    <span className="w-10 shrink-0 font-mono text-accent">i{p.startup}</span>
-                    <span className="font-mono">{p.input}</span>
-                    <span className="text-muted">{p.damage} dmg</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-      </section>
+      <ContinueAsLastMain />
 
       <section>
-        <h2 className="mb-4 text-lg font-semibold">Choose an opponent</h2>
+        <h2 className="mb-1 text-lg font-semibold">Choose your main</h2>
+        <p className="mb-4 text-sm text-muted">
+          Punishes marked <span className="text-accent">★</span> are hand-picked. The rest are
+          picked automatically from frame data.
+        </p>
         <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">
           {characters.map((c) => (
             <li key={c.slug}>
               <Link
-                href={`/learn/${c.slug}`}
-                className="block rounded-xl border border-border bg-surface px-4 py-3 transition hover:border-accent hover:bg-surface-2"
+                href={`/play/${c.slug}`}
+                className="flex items-center justify-between rounded-xl border border-border bg-surface px-4 py-3 transition hover:border-accent hover:bg-surface-2"
               >
                 <span className="font-medium">{c.name}</span>
-                <span className="block text-xs text-muted">{c.moveCount} moves</span>
+                {CURATED_MAINS.has(c.slug) && (
+                  <span className="text-accent" title="Hand-picked punishes">
+                    ★
+                  </span>
+                )}
               </Link>
             </li>
           ))}

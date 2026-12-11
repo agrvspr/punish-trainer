@@ -19,7 +19,9 @@
    "damage": 15,
    "hit": "+8",
    "counterHit": null,
-   "notes": [],
+   "notes": [
+    "BT.2: longer-range, mirrored animation, slightly higher profile"
+   ],
    "wikiUrl": "https://wavu.wiki/t/Generic_movelist#BT.1"
   },
   {
@@ -38,7 +40,9 @@
    "damage": 18,
    "hit": "+8",
    "counterHit": null,
-   "notes": [],
+   "notes": [
+    "BT.4: longer-range, mirrored animation, slightly higher hitbox"
+   ],
    "wikiUrl": "https://wavu.wiki/t/Generic_movelist#BT.3"
   },
   {
@@ -54,10 +58,13 @@
     "value": -5,
     "crouch": false
    },
-   "damage": 15,
+   "damage": 5,
    "hit": "+6",
    "counterHit": null,
-   "notes": [],
+   "notes": [
+    "BT.d+2: longer-range, mirrored animation, slightly lower hitbox",
+    "+6c on crouching hit"
+   ],
    "wikiUrl": "https://wavu.wiki/t/Generic_movelist#BT.d%2B1"
   },
   {
@@ -76,7 +83,10 @@
    "damage": 6,
    "hit": "-4",
    "counterHit": null,
-   "notes": [],
+   "notes": [
+    "BT.d+4: shorter-range, mirrored animation",
+    "-4c on crouching hit"
+   ],
    "wikiUrl": "https://wavu.wiki/t/Generic_movelist#BT.d%2B3"
   },
   {
@@ -97,9 +107,48 @@
    "counterHit": null,
    "notes": [
     "Balcony Break",
-    "Effective minimum startup i17"
+    "Effective minimum startup i17",
+    "BT.uf+4: identical animation"
    ],
    "wikiUrl": "https://wavu.wiki/t/Generic_movelist#BT.u%2B3"
+  },
+  {
+   "id": "BT.uf+1",
+   "input": "BT.uf+1",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "m",
+   "lastHit": "m",
+   "startup": 18,
+   "block": {
+    "raw": "-8",
+    "value": -8,
+    "crouch": false
+   },
+   "damage": 12,
+   "hit": "+3",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#BT.uf%2B1"
+  },
+  {
+   "id": "BT.uf+2",
+   "input": "BT.uf+2",
+   "name": null,
+   "parentId": null,
+   "hitLevels": "M",
+   "lastHit": "M",
+   "startup": 11,
+   "block": {
+    "raw": "-23~-21",
+    "value": -21,
+    "crouch": false
+   },
+   "damage": 18,
+   "hit": "-13c~-11c",
+   "counterHit": null,
+   "notes": [],
+   "wikiUrl": "https://wavu.wiki/t/Generic_movelist#BT.uf%2B2"
   },
   {
    "id": "FUFT.f,1+2",
@@ -183,9 +232,9 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Can&#039;t block for 5 seconds",
-    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
-    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Can't block for 5 seconds",
+    "CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)''",
+    "10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)''",
     "Attacks taken will be CH for 5 seconds"
    ],
    "wikiUrl": "https://wavu.wiki/t/Generic_movelist#Generic-1%2B2%2B3%2B4"
@@ -350,12 +399,12 @@
    "lastHit": "m",
    "startup": 35,
    "block": {
-    "raw": "+1",
-    "value": 1,
+    "raw": "+1~+4",
+    "value": 4,
     "crouch": false
    },
    "damage": 21,
-   "hit": "+34d",
+   "hit": "+34d~+37d",
    "counterHit": null,
    "notes": [
     "Anna",
@@ -368,6 +417,7 @@
     "Miary Zo",
     "Nina",
     "Raven (similar properties)",
+    "Roger Jr.",
     "Shaheen",
     "Xiaoyu",
     "Yoshimitsu"

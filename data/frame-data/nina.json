@@ -189,9 +189,9 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Can&#039;t block for 5 seconds",
-    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
-    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Can't block for 5 seconds",
+    "CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)''",
+    "10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)''",
     "Attacks taken will be CH for 5 seconds"
    ],
    "wikiUrl": "https://wavu.wiki/t/Nina_movelist#Nina-1%2B2%2B3%2B4"
@@ -292,7 +292,7 @@
   {
    "id": "Nina-1,4,1",
    "input": "1,4,1",
-   "name": "PK Combo > Assassin&#039;s Blade",
+   "name": "PK Combo > Assassin's Blade",
    "parentId": "Nina-1,4",
    "hitLevels": "h,h,m",
    "lastHit": "m",
@@ -808,7 +808,7 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Damage is 25 + 50% of the opponent&#039;s attack",
+    "Damage is 25 + 50% of the opponent's attack",
     "Parries mid or high punches or kicks"
    ],
    "wikiUrl": "https://wavu.wiki/t/Nina_movelist#Nina-b%2B1%2B3_b%2B2%2B4"
@@ -2606,7 +2606,7 @@
   {
    "id": "Nina-f+3",
    "input": "f+3",
-   "name": "Siren&#039;s Kiss",
+   "name": "Siren's Kiss",
    "parentId": null,
    "hitLevels": "h,h",
    "lastHit": "h",

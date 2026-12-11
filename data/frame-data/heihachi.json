@@ -230,9 +230,9 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Can&#039;t block for 5 seconds",
-    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
-    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Can't block for 5 seconds",
+    "CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)''",
+    "10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)''",
     "Attacks taken will be CH for 5 seconds"
    ],
    "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2B2%2B3%2B4"
@@ -459,7 +459,7 @@
     "Head",
     "Combo from 2nd hit",
     "6 chip damage on block",
-    "Erases opponent&#039;s recoverable health on hit",
+    "Erases opponent's recoverable health on hit",
     "+42d on airborne hit, opponent can tech roll after"
    ],
    "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-1%2Cb%2B2%2CWAR.2"
@@ -709,7 +709,7 @@
   {
    "id": "Heihachi-b+1+2",
    "input": "b+1+2",
-   "name": "Heaven&#039;s Merciless Wrath",
+   "name": "Heaven's Merciless Wrath",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -925,7 +925,7 @@
   {
    "id": "Heihachi-b+4",
    "input": "b+4",
-   "name": "Indra&#039;s Kick",
+   "name": "Indra's Kick",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -992,7 +992,7 @@
   {
    "id": "Heihachi-d+1+2",
    "input": "d+1+2",
-   "name": "<div class=\"dotlist\">\n\n* Fujin\n* Wind God&#039;s Kamae\n</div>",
+   "name": "<div class=\"dotlist\">\n\n* Fujin\n* Wind God's Kamae\n</div>",
    "parentId": null,
    "hitLevels": "",
    "lastHit": null,
@@ -1234,7 +1234,7 @@
   },
   {
    "id": "Heihachi-df+1:2*",
-   "input": "df+1&#58;2*",
+   "input": "df+1:2*",
    "name": "Zenith Muso Tekken",
    "parentId": "Heihachi-df+1",
    "hitLevels": "m,m",
@@ -1563,7 +1563,7 @@
   {
    "id": "Heihachi-f+3+4",
    "input": "f+3+4",
-   "name": "Thunder God&#039;s Kamae",
+   "name": "Thunder God's Kamae",
    "parentId": null,
    "hitLevels": "",
    "lastHit": null,
@@ -2152,7 +2152,7 @@
   {
    "id": "Heihachi-FUJ.1+2",
    "input": "FUJ.1+2",
-   "name": "Tengu&#039;s Wings",
+   "name": "Tengu's Wings",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -2331,7 +2331,7 @@
    "notes": [
     "Transition to r4 CD after 4 frames in FUJ (r8?)",
     "Low parry on frames 1?~14?",
-    "Doesn&#039;t require a just frame input for Electric or Omen Thunder God Fist"
+    "Doesn't require a just frame input for Electric or Omen Thunder God Fist"
    ],
    "wikiUrl": "https://wavu.wiki/t/Heihachi_movelist#Heihachi-FUJ.DF"
   },
@@ -2804,7 +2804,7 @@
   {
    "id": "Heihachi-uf+1",
    "input": "uf+1",
-   "name": "Demon&#039;s Wings",
+   "name": "Demon's Wings",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",

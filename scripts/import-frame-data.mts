@@ -49,7 +49,9 @@ async function listCharacters(): Promise<string[]> {
 
 const decode = (s: string) =>
   s.replace(/&gt;/g, ">").replace(/&lt;/g, "<").replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'").replace(/&amp;/g, "&").replace(/​/g, "");
+    .replace(/&amp;/g, "&") // some fields are double-encoded ("&amp;#58;"), so do this first
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
+    .replace(/​/g, "");
 
 const stripWikitext = (s: string) =>
   decode(s)

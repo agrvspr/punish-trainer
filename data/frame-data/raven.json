@@ -84,7 +84,7 @@
    "counterHit": null,
    "notes": [
     "CH state for 5 seconds",
-    "Can&#039;t block for 5 seconds"
+    "Can't block for 5 seconds"
    ],
    "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-1%2B2%2B3%2B4"
   },
@@ -695,7 +695,7 @@
   {
    "id": "Raven-b+2,2,3",
    "input": "b+2,2,3",
-   "name": "Unicorn&#039;s Tail",
+   "name": "Unicorn's Tail",
    "parentId": "Raven-b+2,2",
    "hitLevels": "h,m,M",
    "lastHit": "M",
@@ -1998,7 +1998,7 @@
   {
    "id": "Raven-db+2",
    "input": "db+2",
-   "name": "Assassin&#039;s Sting",
+   "name": "Assassin's Sting",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -2019,7 +2019,7 @@
   {
    "id": "Raven-db+2,1",
    "input": "db+2,1",
-   "name": "Assassin&#039;s Sting Combo",
+   "name": "Assassin's Sting Combo",
    "parentId": "Raven-db+2",
    "hitLevels": "m,h",
    "lastHit": "h",
@@ -2041,7 +2041,7 @@
   {
    "id": "Raven-db+2,1,1",
    "input": "db+2,1,1",
-   "name": "Assassin&#039;s Sting > Phantom Javelin",
+   "name": "Assassin's Sting > Phantom Javelin",
    "parentId": "Raven-db+2,1",
    "hitLevels": "m,h,sm",
    "lastHit": "sm",
@@ -2067,7 +2067,7 @@
   {
    "id": "Raven-db+2,1,H.1",
    "input": "db+2,1,H.1",
-   "name": "Assassin&#039;s Sting > Phantom Javelin",
+   "name": "Assassin's Sting > Phantom Javelin",
    "parentId": "Raven-db+2,1",
    "hitLevels": "m,h,sm,sm",
    "lastHit": "sm",
@@ -3466,7 +3466,7 @@
     "Transitions to r76 Ki Charge on hit only",
     "Alternate input: ub+3,3",
     "Interrupt with i4",
-    "Hit cancels 1st hit&#039;s 2nd active frame",
+    "Hit cancels 1st hit's 2nd active frame",
     "Can be performed during CD (Shadow Sprint)"
    ],
    "wikiUrl": "https://wavu.wiki/t/Raven_movelist#Raven-u%2B3%2C3"

@@ -110,9 +110,9 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Can&#039;t block for 5 seconds",
-    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
-    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Can't block for 5 seconds",
+    "CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)''",
+    "10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)''",
     "Attacks taken will be CH for 5 seconds"
    ],
    "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-1%2B2%2B3%2B4"
@@ -197,7 +197,7 @@
    "counterHit": null,
    "notes": [
     "Regenerates heat",
-    "Heat meter won&#039;t disappear, even if it fully depletes"
+    "Heat meter won't disappear, even if it fully depletes"
    ],
    "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-1%2B3%2B4*"
   },
@@ -880,7 +880,7 @@
   },
   {
    "id": "Azucena-BT.2,2",
-   "input": "BT.2&#58;2",
+   "input": "BT.2:2",
    "name": "Qhapaq Ñan",
    "parentId": "Azucena-BT.2",
    "hitLevels": "m,t",
@@ -1135,7 +1135,7 @@
     "Heat Engager",
     "Crouch throw",
     "Unbreakable",
-    "Can&#039;t Heat Dash cancel"
+    "Can't Heat Dash cancel"
    ],
    "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-d%2B1%2B3"
   },
@@ -1811,7 +1811,7 @@
    "counterHit": null,
    "notes": [
     "Restores 120F, 150F and 240F of remaining Heat time",
-    "Heat meter won&#039;t disappear, even if it fully depletes"
+    "Heat meter won't disappear, even if it fully depletes"
    ],
    "wikiUrl": "https://wavu.wiki/t/Azucena_movelist#Azucena-f%2B3%2B4*"
   },

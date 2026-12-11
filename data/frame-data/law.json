@@ -336,7 +336,7 @@
   {
    "id": "Law-1+2+3+4~1,3",
    "input": "1+2+3+4~1,3",
-   "name": "Blackout > Muggin&#039;",
+   "name": "Blackout > Muggin'",
    "parentId": "Law-1+2+3+4~1",
    "hitLevels": "h,l",
    "lastHit": "l",
@@ -379,7 +379,7 @@
   {
    "id": "Law-1+3",
    "input": "1+3",
-   "name": "Dragon&#039;s Fire",
+   "name": "Dragon's Fire",
    "parentId": null,
    "hitLevels": "t",
    "lastHit": "t",
@@ -712,7 +712,7 @@
   {
    "id": "Law-3+4,4",
    "input": "3+4,4",
-   "name": "Wild Dragon&#039;s Flight",
+   "name": "Wild Dragon's Flight",
    "parentId": "Law-3+4",
    "hitLevels": "m,m,h",
    "lastHit": "h",
@@ -728,6 +728,7 @@
    "notes": [
     "Balcony Break",
     "Combos from 1st hit",
+    "Interrupt with i13",
     "5 chip damage on block",
     "Forces tech backroll on hit",
     "Alternate input DSS.3+4,4"
@@ -1817,7 +1818,7 @@
   {
    "id": "Law-db+4",
    "input": "db+4",
-   "name": "Dragon&#039;s Tail",
+   "name": "Dragon's Tail",
    "parentId": null,
    "hitLevels": "l",
    "lastHit": "l",
@@ -1838,7 +1839,7 @@
   {
    "id": "Law-db+4,4",
    "input": "db+4,4",
-   "name": "Dragon&#039;s Tail > Somersault Kick",
+   "name": "Dragon's Tail > Somersault Kick",
    "parentId": "Law-db+4",
    "hitLevels": "l,m",
    "lastHit": "m",
@@ -1871,7 +1872,7 @@
    "hit": "+5",
    "counterHit": null,
    "notes": [
-    "First hit of Law&#039;s 10 String"
+    "First hit of Law's 10 String"
    ],
    "wikiUrl": "https://wavu.wiki/t/Law_movelist#Law-df%2B1"
   },
@@ -1896,7 +1897,7 @@
     "Balcony Break",
     "Strong Aerial Tailspin",
     "Combo from 1st hit with 2F delay",
-    "Interrupt wiht i2",
+    "Interrupt with i2",
     "Powered up in Heat",
     "Move cannot be delayed"
    ],
@@ -2219,7 +2220,7 @@
   {
    "id": "Law-DSS.f+4",
    "input": "DSS.f+4",
-   "name": "Dragon&#039;s Flight",
+   "name": "Dragon's Flight",
    "parentId": null,
    "hitLevels": "h",
    "lastHit": "h",
@@ -2457,7 +2458,7 @@
   {
    "id": "Law-f,F+2",
    "input": "f,F+2",
-   "name": "Dragon&#039;s Poke",
+   "name": "Dragon's Poke",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -2551,7 +2552,7 @@
   {
    "id": "Law-f,F+2,f+1+2",
    "input": "f,F+2,f+1+2",
-   "name": "Dragon&#039;s Poke > Poison Arrow",
+   "name": "Dragon's Poke > Poison Arrow",
    "parentId": "Law-f,F+2",
    "hitLevels": "m,m",
    "lastHit": "m",
@@ -2619,7 +2620,7 @@
   {
    "id": "Law-f,F+4",
    "input": "f,F+4",
-   "name": "Dragon&#039;s Leap Shot",
+   "name": "Dragon's Leap Shot",
    "parentId": null,
    "hitLevels": "M",
    "lastHit": "M",
@@ -3216,7 +3217,7 @@
   {
    "id": "Law-uf+1,3",
    "input": "uf+1,3",
-   "name": "Blackout > Muggin&#039;",
+   "name": "Blackout > Muggin'",
    "parentId": "Law-uf+1",
    "hitLevels": "h,l",
    "lastHit": "l",
@@ -3264,7 +3265,7 @@
   {
    "id": "Law-uf+3",
    "input": "uf+3",
-   "name": "Dragon&#039;s Fury",
+   "name": "Dragon's Fury",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -3288,7 +3289,7 @@
   {
    "id": "Law-uf+3+4",
    "input": "uf+3+4",
-   "name": "Dragon&#039;s Descent",
+   "name": "Dragon's Descent",
    "parentId": null,
    "hitLevels": "l",
    "lastHit": "l",
@@ -3309,7 +3310,7 @@
   {
    "id": "Law-uf+4",
    "input": "uf+4",
-   "name": "Dragon&#039;s Rising Kick",
+   "name": "Dragon's Rising Kick",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -3378,7 +3379,7 @@
   {
    "id": "Law-uf,n,4",
    "input": "uf,n,4",
-   "name": "Dragon&#039;s Rising Cannon",
+   "name": "Dragon's Rising Cannon",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",

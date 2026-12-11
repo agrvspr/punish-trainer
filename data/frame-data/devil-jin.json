@@ -184,9 +184,9 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Can&#039;t block for 5 seconds",
-    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
-    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Can't block for 5 seconds",
+    "CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)''",
+    "10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)''",
     "Attacks taken will be CH for 5 seconds"
    ],
    "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-1%2B2%2B3%2B4"
@@ -704,7 +704,8 @@
     "50% damage reduction when absorbing attacks",
     "Attack only available on successful power crush",
     "Reversal Break , -8 on block and 12 chip damage on block after attack absorption",
-    "t49 r34 on hit or block"
+    "t49 r34 on hit or block",
+    "Can be performed in reverse during backturn (Fox Step)"
    ],
    "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-b%2B1%2B3"
   },
@@ -749,7 +750,7 @@
   {
    "id": "Devil Jin-b+2,1",
    "input": "b+2,1",
-   "name": "Rakshasa&#039;s Rampage",
+   "name": "Rakshasa's Rampage",
    "parentId": "Devil Jin-b+2",
    "hitLevels": "h,m",
    "lastHit": "m",
@@ -774,7 +775,7 @@
   {
    "id": "Devil Jin-b+2,3",
    "input": "b+2,3",
-   "name": "Rakshasa&#039;s Fury",
+   "name": "Rakshasa's Fury",
    "parentId": "Devil Jin-b+2",
    "hitLevels": "h,m",
    "lastHit": "m",
@@ -1253,7 +1254,7 @@
   {
    "id": "Devil Jin-db+1+2",
    "input": "db+1+2",
-   "name": "Demon&#039;s Spear",
+   "name": "Demon's Spear",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -1275,7 +1276,7 @@
   {
    "id": "Devil Jin-db+1+2*",
    "input": "db+1+2*",
-   "name": "Demon&#039;s Spear (Slight Hold)",
+   "name": "Demon's Spear (Slight Hold)",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -1298,7 +1299,7 @@
   {
    "id": "Devil Jin-db+1+2**",
    "input": "db+1+2**",
-   "name": "Demon&#039;s Lance (Max Hold)",
+   "name": "Demon's Lance (Max Hold)",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -1735,7 +1736,7 @@
   {
    "id": "Devil Jin-f,F+2",
    "input": "f,F+2",
-   "name": "Demon&#039;s Paw",
+   "name": "Demon's Paw",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -1760,7 +1761,7 @@
   {
    "id": "Devil Jin-f,F+4",
    "input": "f,F+4",
-   "name": "Demon&#039;s Shaft",
+   "name": "Demon's Shaft",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -1824,8 +1825,8 @@
    "counterHit": null,
    "notes": [
     "Throw break 1+2",
-    "Side switch on hit when done on opponent&#039;s front and left sides from P1 side",
-    "Sideswap on hit when done on opponent&#039;s left side from P2 side",
+    "Side switch on hit when done on opponent's front and left sides from P1 side",
+    "Sideswap on hit when done on opponent's left side from P2 side",
     "Can be done from FC"
    ],
    "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-f%2Chcf%2B1%2B2"
@@ -2217,7 +2218,7 @@
   {
    "id": "Devil Jin-f,n,d,df+1,UF",
    "input": "f,n,d,df+1,UF",
-   "name": "Heaven&#039;s Door",
+   "name": "Heaven's Door",
    "parentId": "Devil Jin-f,n,d,df+1",
    "hitLevels": "m,t",
    "lastHit": "t",
@@ -2264,7 +2265,7 @@
   {
    "id": "Devil Jin-f,n,d,df+3",
    "input": "f,n,d,df+3",
-   "name": "Demon&#039;s Hoof",
+   "name": "Demon's Hoof",
    "parentId": null,
    "hitLevels": "M",
    "lastHit": "M",
@@ -2288,7 +2289,7 @@
   {
    "id": "Devil Jin-f,n,d,DF+3",
    "input": "f,n,d,DF+3",
-   "name": "Demon&#039;s Tail",
+   "name": "Demon's Tail",
    "parentId": null,
    "hitLevels": "L",
    "lastHit": "L",
@@ -2887,7 +2888,7 @@
    "hit": "[[Devil Jin combos#Staples|+72a]]",
    "counterHit": null,
    "notes": [
-    "Transition to Hell&#039;s Gate on hit with U",
+    "Transition to Hell's Gate on hit with U",
     "Sidestep adds 9f, effective move startup: i26"
    ],
    "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-SS.2"
@@ -2895,7 +2896,7 @@
   {
    "id": "Devil Jin-SS.2,U",
    "input": "SS.2,U",
-   "name": "Hell&#039;s Gate",
+   "name": "Hell's Gate",
    "parentId": "Devil Jin-SS.2",
    "hitLevels": "m,m!,M!",
    "lastHit": "M!",
@@ -2931,7 +2932,8 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Hits airborne opponents only"
+    "Hits airborne opponents only",
+    "Can be performed in reverse during backturn with BT.ub+1~1+2 (Fox Step)"
    ],
    "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-u%2B1%2B2"
   },
@@ -2984,7 +2986,8 @@
     "Transition to MCR r29 on hit or block only",
     "-14/-9 on an \"empty\" transition",
     "r47 opponent hitstun",
-    "2 chip damage on block"
+    "2 chip damage on block",
+    "Can be performed in reverse with BT.ub+1 during backturn (Fox Step)"
    ],
    "wikiUrl": "https://wavu.wiki/t/Devil_Jin_movelist#Devil%20Jin-uf%2B1"
   },
@@ -3037,7 +3040,7 @@
   {
    "id": "Devil Jin-uf+3",
    "input": "uf+3",
-   "name": "Reaper&#039;s Scythe",
+   "name": "Reaper's Scythe",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",

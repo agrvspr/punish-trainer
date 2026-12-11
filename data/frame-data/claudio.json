@@ -87,8 +87,8 @@
    "notes": [
     "Combo from 1st hit",
     "Only comes out on standing hit",
-    "Doesn&#039;t work at tip range",
-    "Doesn&#039;t work in the side or back",
+    "Doesn't work at tip range",
+    "Doesn't work in the side or back",
     "Not a timed input"
    ],
    "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-1%2B2%2C1%2B2"
@@ -137,9 +137,9 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Can&#039;t block for 5 seconds",
-    "CH state on your next attack for 5 seconds &#039;&#039;(Tekken 7 and prior games)&#039;&#039;",
-    "10% damage increase on the next attack for 5 seconds &#039;&#039;(Tekken 8 season 2 patch onward)&#039;&#039;",
+    "Can't block for 5 seconds",
+    "CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)''",
+    "10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)''",
     "Attacks taken will be CH for 5 seconds"
    ],
    "wikiUrl": "https://wavu.wiki/t/Claudio_movelist#Claudio-1%2B2%2B3%2B4"
@@ -1182,7 +1182,7 @@
   {
    "id": "Claudio-df+1,2",
    "input": "df+1,2",
-   "name": "Sky&#039;s Arc",
+   "name": "Sky's Arc",
    "parentId": "Claudio-df+1",
    "hitLevels": "m,m",
    "lastHit": "m",
@@ -2098,7 +2098,7 @@
   {
    "id": "Claudio-uf+3+4,2",
    "input": "uf+3+4,2",
-   "name": "Orion&#039;s Belt",
+   "name": "Orion's Belt",
    "parentId": "Claudio-uf+3+4",
    "hitLevels": "m,m,m",
    "lastHit": "m",

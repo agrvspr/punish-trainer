@@ -612,7 +612,7 @@
   {
    "id": "Leroy-b+1",
    "input": "b+1",
-   "name": "Hermit&#039;s Fist",
+   "name": "Hermit's Fist",
    "parentId": null,
    "hitLevels": "h",
    "lastHit": "h",
@@ -751,7 +751,7 @@
   {
    "id": "Leroy-Back throw",
    "input": "Back throw",
-   "name": "Lone Dragon&#039;s Rage",
+   "name": "Lone Dragon's Rage",
    "parentId": null,
    "hitLevels": "t",
    "lastHit": "t",
@@ -1127,7 +1127,7 @@
   {
    "id": "Leroy-db+2+3",
    "input": "db+2+3",
-   "name": "Master&#039;s Sermon",
+   "name": "Master's Sermon",
    "parentId": null,
    "hitLevels": "L,M",
    "lastHit": "M",
@@ -1503,7 +1503,7 @@
   {
    "id": "Leroy-f+2+3",
    "input": "f+2+3",
-   "name": "Master&#039;s Lesson",
+   "name": "Master's Lesson",
    "parentId": null,
    "hitLevels": "m,m,m",
    "lastHit": "m",
@@ -1840,7 +1840,7 @@
   {
    "id": "Leroy-f,f,F+3",
    "input": "f,f,F+3",
-   "name": "Dragon&#039;s Heel",
+   "name": "Dragon's Heel",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",

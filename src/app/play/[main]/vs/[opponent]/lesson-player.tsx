@@ -14,9 +14,11 @@ interface Props {
   opponentSlug: string;
   opponentName: string;
   mainSlug: string;
+  mainName: string;
 }
 
-export default function LessonPlayer({ opponentSlug, opponentName, mainSlug }: Props) {
+export default function LessonPlayer({ opponentSlug, opponentName, mainSlug, mainName }: Props) {
+  const backHref = `/play/${mainSlug}`;
   const [status, setStatus] = useState<Status>("loading");
   const [error, setError] = useState<string | null>(null);
   const [total, setTotal] = useState(0);
@@ -126,7 +128,10 @@ export default function LessonPlayer({ opponentSlug, opponentName, mainSlug }: P
 
   return (
     <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col px-5 py-6">
-      <TopBar progress={total ? cleared / total : 0} hearts={hearts} />
+      <TopBar progress={total ? cleared / total : 0} hearts={hearts} backHref={backHref} />
+      <p className="mt-3 text-center text-xs uppercase tracking-widest text-muted">
+        {mainName} vs {opponentName}
+      </p>
 
       {status === "loading" && <p className="mt-20 text-center text-muted">Building your lesson…</p>}
 
@@ -159,6 +164,7 @@ export default function LessonPlayer({ opponentSlug, opponentName, mainSlug }: P
           missed={missed}
           opponentName={opponentName}
           onRestart={restart}
+          backHref={backHref}
         />
       )}
 
@@ -176,10 +182,10 @@ export default function LessonPlayer({ opponentSlug, opponentName, mainSlug }: P
   );
 }
 
-function TopBar({ progress, hearts }: { progress: number; hearts: number }) {
+function TopBar({ progress, hearts, backHref }: { progress: number; hearts: number; backHref: string }) {
   return (
     <div className="flex items-center gap-4">
-      <Link href="/" aria-label="Quit lesson" className="text-2xl leading-none text-muted hover:text-foreground">
+      <Link href={backHref} aria-label="Quit lesson" className="text-2xl leading-none text-muted hover:text-foreground">
         ×
       </Link>
       <div className="h-3 flex-1 overflow-hidden rounded-full bg-surface-2">
@@ -337,8 +343,9 @@ function FeedbackBar({
 }
 
 function Summary({
-  won, xp, cleared, total, missed, opponentName, onRestart,
+  won, xp, cleared, total, missed, opponentName, onRestart, backHref,
 }: {
+  backHref: string;
   won: boolean;
   xp: number;
   cleared: number;
@@ -381,7 +388,7 @@ function Summary({
         <button onClick={onRestart} className="rounded-xl bg-accent px-6 py-3 font-bold text-black">
           New lesson
         </button>
-        <Link href="/" className="rounded-xl bg-surface-2 px-6 py-3 font-bold">
+        <Link href={backHref} className="rounded-xl bg-surface-2 px-6 py-3 font-bold">
           Change opponent
         </Link>
       </div>

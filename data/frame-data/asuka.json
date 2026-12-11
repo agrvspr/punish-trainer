@@ -1136,7 +1136,7 @@
   {
    "id": "Asuka-d+2",
    "input": "d+2",
-   "name": "Heaven&#039;s Hammer",
+   "name": "Heaven's Hammer",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -1472,7 +1472,7 @@
     "Input can be delayed 7f",
     "+18a on off-axis hit, +16a on BT hit",
     "Transition to attack throw on standing front hit",
-    "Won&#039;t transition to throw if opponent is too far (Jack-8 range 3.3~), gives +13 on hit instead"
+    "Won't transition to throw if opponent is too far (Jack-8 range 3.3~), gives +13 on hit instead"
    ],
    "wikiUrl": "https://wavu.wiki/t/Asuka_movelist#Asuka-df%2B1%2C2"
   },
@@ -2888,7 +2888,7 @@
     "Floor Break",
     "+12a on off-axis hit, +10a on BT hit",
     "Transition to attack throw on standing front hit",
-    "Won&#039;t transition to throw if opponent is too far (Jack-8 range 2.7~), gives +7 on hit instead"
+    "Won't transition to throw if opponent is too far (Jack-8 range 2.7~), gives +7 on hit instead"
    ],
    "wikiUrl": "https://wavu.wiki/t/Asuka_movelist#Asuka-uf%2B2"
   },

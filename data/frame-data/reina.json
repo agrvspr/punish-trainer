@@ -466,7 +466,7 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Input d+2+3+4 to get Heihachi&#039;s secret taunt"
+    "Input d+2+3+4 to get Heihachi's secret taunt"
    ],
    "wikiUrl": "https://wavu.wiki/t/Reina_movelist#Reina-2%2B3%2B4"
   },
@@ -1001,7 +1001,7 @@
   {
    "id": "Reina-d+1+2",
    "input": "d+1+2",
-   "name": "Heaven&#039;s Wrath",
+   "name": "Heaven's Wrath",
    "parentId": null,
    "hitLevels": "",
    "lastHit": null,
@@ -1046,7 +1046,7 @@
   {
    "id": "Reina-d+2,H.1+2",
    "input": "d+2,H.1+2",
-   "name": "Demon&#039;s Lethal Fury",
+   "name": "Demon's Lethal Fury",
    "parentId": "Reina-d+2",
    "hitLevels": "mm",
    "lastHit": "m",
@@ -2960,7 +2960,7 @@
   {
    "id": "Reina-WRA.1+3",
    "input": "WRA.1+3",
-   "name": "Heaven&#039;s Roar",
+   "name": "Heaven's Roar",
    "parentId": null,
    "hitLevels": "t(h)",
    "lastHit": "t(h)",

@@ -181,7 +181,7 @@
    "hit": null,
    "counterHit": null,
    "notes": [
-    "Can&#039;t block for 5 seconds",
+    "Can't block for 5 seconds",
     "CH state for 5 seconds"
    ],
    "wikiUrl": "https://wavu.wiki/t/Lidia_movelist#Lidia-1%2B2%2B3%2B4"
@@ -2407,7 +2407,7 @@
   {
    "id": "Lidia-HAE.1",
    "input": "HAE.1",
-   "name": "Heaven&#039;s Gavel: Injustice Banish",
+   "name": "Heaven's Gavel: Injustice Banish",
    "parentId": null,
    "hitLevels": "m",
    "lastHit": "m",
@@ -2433,7 +2433,7 @@
   {
    "id": "Lidia-HAE.1+2",
    "input": "HAE.1+2",
-   "name": "Heaven&#039;s Cannon: Crushing Defamation",
+   "name": "Heaven's Cannon: Crushing Defamation",
    "parentId": null,
    "hitLevels": "h!",
    "lastHit": "h!",
@@ -2455,7 +2455,7 @@
   {
    "id": "Lidia-HAE.2",
    "input": "HAE.2",
-   "name": "Heaven&#039;s Sword: Wreath Puncture",
+   "name": "Heaven's Sword: Wreath Puncture",
    "parentId": null,
    "hitLevels": "m,m",
    "lastHit": "m",
